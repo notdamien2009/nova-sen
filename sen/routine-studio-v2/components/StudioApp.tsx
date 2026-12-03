@@ -11,6 +11,7 @@ import type {
 } from "../lib/types";
 import { TEMPLATES, createRoutineFromTemplate } from "../lib/data";
 import { loadState, saveState } from "../lib/storage";
+import { recordNovaRoutineStep } from "../lib/nova-day-bridge";
 import { decodeRoutine } from "../lib/share";
 import { newId } from "../lib/ids";
 import {
@@ -452,6 +453,7 @@ export default function StudioApp() {
             readAloud={!!workspace.readAloud}
             onDone={() => {
               if (isRoutineComplete(childIndex, routine.steps.length)) return;
+              if (!shared) recordNovaRoutineStep(routine, childIndex, workspace.active);
               setChildIndex(nextChildIndex(childIndex, routine.steps.length));
             }}
             onStartAgain={reset}

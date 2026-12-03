@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {patchStudio} from '../scripts/patch-studio.mjs';
+test('completion hook only patches the reviewed anchor once',()=>{const src='import { loadState, saveState } from "../lib/storage";\n              setChildIndex(nextChildIndex(childIndex, routine.steps.length));';const p=patchStudio(src);assert.match(p,/recordNovaRoutineStep\(routine, childIndex, workspace.active\)/);assert.equal(patchStudio(p),p);assert.throws(()=>patchStudio('different studio source'));});

@@ -1,17 +1,7 @@
 import type { Metadata } from "next";
 import StudioApp from "../../components/StudioApp";
-
-export const metadata: Metadata = {
-  title: "Studio",
-  description:
-    "Build a picture routine, run it in Child mode or First / Then, and print it. Free and saved only on this device.",
-  alternates: { canonical: "/studio" },
-};
-
+import NovaStudioControls from "../../components/NovaStudioControls";
+export const metadata: Metadata = { title: "Routine Studio · NOVA Golden Steps", description: "Your full-page visual routine workspace." };
 export default function StudioPage() {
-  return (
-    <div id="main">
-      <StudioApp />
-    </div>
-  );
+  return <div id="main"><NovaStudioControls /><StudioApp /></div>;
 }

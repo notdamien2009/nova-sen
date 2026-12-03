@@ -1,6 +1,9 @@
 node_modules/
+.next/
+.nova-runtime/
 .env*
 !.env.example
+*.log
 public/content/lesson/
 public/content/game/
 public/content/routine/
