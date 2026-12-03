@@ -8,3 +8,6 @@ public/content/lesson/
 public/content/game/
 public/content/routine/
 public/content/curriculum/
+/dist/
+/sen/routine-studio-v2/out/
+.vercel/

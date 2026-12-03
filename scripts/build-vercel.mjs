@@ -1,0 +1,50 @@
+import {cp, mkdir, readFile, writeFile, rm, stat} from 'node:fs/promises';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {spawnSync} from 'node:child_process';
+import {buildCatalogue,walk,safeFile} from './content.mjs';
+import {readRoutineIcons} from './routine-icons.mjs';
+import {installStudioBridge} from './patch-studio.mjs';
+export const appRoutes=['my-day','learning','games','quiet','calendar','parent','settings','progress'];
+const assetExt=new Set(['.js','.mjs','.css','.json','.svg','.png','.jpg','.jpeg','.webp','.gif','.mp3','.ogg','.wav','.woff','.woff2','.pdf','.ico','.webmanifest','.mp4','.webm','.vtt']);
+async function copy(src,dst){await mkdir(path.dirname(dst),{recursive:true});await cp(src,dst,{recursive:true});}
+async function copySafe(root,rel,out){const f=await safeFile(root,rel);if(!f)throw Error('Missing or unsafe content: '+rel);await copy(f,path.join(out,rel));}
+export async function assemble(root,studioExport,{requireComplete=true}={}){
+ const dist=path.join(root,'dist'),publicDir=path.join(root,'public'),sen=path.join(root,'sen'),bank=path.join(sen,'ks2 DONE'),runtime=path.join(root,'.nova-runtime');
+ const catalogue=await buildCatalogue(root);const routineIcons=await readRoutineIcons(root);
+ if(requireComplete){if(catalogue.lessons.length<1200||catalogue.games.length!==35||!catalogue.fun.length||Object.keys(routineIcons).length<100)throw Error('Incomplete source catalogue: '+JSON.stringify(catalogue.stats)+'; '+catalogue.warnings.join('; '));}
+ for(const page of ['studio.html','print.html'])if(!(await stat(path.join(studioExport,page))).isFile())throw Error('Missing exported studio page '+page);
+ await rm(dist,{recursive:true,force:true});await mkdir(dist,{recursive:true});await copy(studioExport,dist);
+ // Next's public root is replaced by the approved NOVA homepage. Other exported pages remain intact.
+ for(const f of ['app.js','style.css','home.css','home.js','brand.svg','home.html'])await copy(path.join(publicDir,f),path.join(dist,f));
+ await copy(path.join(publicDir,'home.html'),path.join(dist,'index.html'));
+ await copy(path.join(publicDir,'index.html'),path.join(dist,'workspace.html'));
+ await mkdir(path.join(dist,'api'),{recursive:true});await writeFile(path.join(dist,'api','catalog.json'),JSON.stringify({...catalogue,hosted:true,routineIcons}));
+ for(const item of [...catalogue.lessons,...catalogue.extras]){const rel=item.relative||decodeURIComponent(item.url.slice('/lessons/'.length));await copySafe(bank,rel,path.join(dist,'lessons'));}
+ // Preserve relative paths for lesson images/audio/scripts without deploying other HTML lessons or archives.
+ for(const rel of await walk(bank))if(assetExt.has(path.extname(rel).toLowerCase()))await copySafe(bank,rel,path.join(dist,'lessons'));
+ for(const dir of ['games','fun']){await mkdir(path.join(dist,dir),{recursive:true});await copy(path.join(runtime,dir),path.join(dist,dir));}
+ for(const item of catalogue.curriculum){const rel=decodeURIComponent(item.url.slice('/curriculum/'.length));await copySafe(sen,rel,path.join(dist,'curriculum'));}
+ // Disable the original root-scoped offline cache for this combined hosted app; do not cache learner content.
+ await writeFile(path.join(dist,'sw.js'),`self.addEventListener('install',()=>self.skipWaiting());self.addEventListener('activate',e=>e.waitUntil(caches.delete('golden-steps-shell-v1').then(()=>self.registration.unregister())));`);
+ await writeFile(path.join(dist,'robots.txt'),'User-agent: *\nDisallow: /\n');
+ await rm(path.join(dist,'sitemap.xml'),{force:true});
+ console.log('Hosted catalogue:',catalogue.stats,'artwork:',Object.keys(routineIcons).length,'warnings:',catalogue.warnings);
+ return catalogue;
+}
+export async function build(root){
+ const studio=path.join(root,'sen','routine-studio-v2');await installStudioBridge(root);
+ const executable=path.join(studio,'node_modules','next','dist','bin','next');
+ // Keep Next client-side Home links pointed at the public homepage, not the retired standalone landing page.
+ const rootPage=path.join(studio,'app','page.tsx');const original=await readFile(rootPage,'utf8');
+ const metadataFiles=await Promise.all(['robots.ts','sitemap.ts'].map(async name=>{const file=path.join(studio,'app',name);return {file,source:await readFile(file,'utf8')};}));
+ const siteUrl=process.env.NEXT_PUBLIC_SITE_URL||'https://nova-golden-steps.vercel.app';
+ try{
+  await writeFile(rootPage,`"use client";import {useEffect} from "react";export default function Home(){useEffect(()=>{window.location.replace("/home.html")},[]);return <main><a href="/home.html">Return to NOVA Golden Steps</a></main>}`);
+  for(const {file,source} of metadataFiles)if(!/export\s+const\s+dynamic\b/.test(source))await writeFile(file,source+'\nexport const dynamic = "force-static";\n');
+  const result=spawnSync(process.execPath,[executable,'build'],{cwd:studio,stdio:'inherit',env:{...process.env,NOVA_STATIC_EXPORT:'1',NEXT_TELEMETRY_DISABLED:'1',NEXT_PUBLIC_SITE_URL:siteUrl,NEXT_PUBLIC_WAITLIST_URL:'',NEXT_PUBLIC_STRIPE_FAMILY_MONTHLY_LINK:'',NEXT_PUBLIC_STRIPE_FAMILY_YEARLY_LINK:''}});
+  if(result.error||result.status!==0)throw Error('Routine Studio static export failed: '+(result.error?.message||result.status));
+ }finally{await writeFile(rootPage,original);for(const {file,source} of metadataFiles)await writeFile(file,source);}
+ return assemble(root,path.join(studio,'out'));
+}
+if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url))await build(fileURLToPath(new URL('..',import.meta.url)));
