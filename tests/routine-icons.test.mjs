@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {extractRoutineIcons} from '../scripts/routine-icons.mjs';
+test('static studio artwork extracted, unsafe SVG excluded',()=>{const icons=extractRoutineIcons(`  toilet:\n    '<path class="a" d="M10 22h28v2a14 12 0 0 1-28 0z"/><path d="M14 22V9a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v13M18 35l-2 6h16l-2-6"/>',\n "bad": '<path onload="alert(1)" d="M1 1"/>',\n "bad2": '<path d="M1 1"/><script>alert(1)</script>',`);assert.ok(icons.toilet);assert.equal(icons.bad,undefined);assert.equal(icons.bad2,undefined);});
