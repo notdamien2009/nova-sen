@@ -1,0 +1,7 @@
+SCI-Y5-L005 — Life cycle of a bird
+PASS: exact plan row retained; five stages; 23 tracked blocks; unique IDs and answer validation by factory.
+PASS: planned WebP generated, visually inspected; three hotspots placed on eggs, young robin and adult. Artwork is stylised, not a literal hatchling reference; fledgling taught separately.
+PASS: curriculum review includes incubation, hatching, fledging, reproduction, parental care, bat/penguin classification, unfertilised eggs, seasonal nests, safe observation and evidence.
+PASS: original factory engine and templates untouched; image check passed; build passed.
+BLOCKED: supplied browser harness returned pass:false, ERR_BLOCKED_BY_ADMINISTRATOR for file:// navigation, then failed writing its hardcoded report directory. No interaction, progress, responsive or reduced-motion certification.
+Safety: observe wild birds from a distance, never disturb nests or handle healthy fledglings; wildlife charity advice if concerned; wash hands after handling cooking eggs; no raw egg tasting.

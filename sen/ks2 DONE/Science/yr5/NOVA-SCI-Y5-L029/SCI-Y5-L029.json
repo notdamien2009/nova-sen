@@ -1,0 +1,422 @@
+{
+  "id": "SCI-Y5-L029",
+  "year": 5,
+  "lesson": 29,
+  "subject": "Science",
+  "strand": "Earth and space",
+  "title": "A month of Moon observations",
+  "subtitle": "I can record how the Moon appears to change over days and relate this, in simple terms, to the Moon’s movement around the Earth and the Sun’s light.",
+  "chips": [
+    "Earth and space",
+    "Moon phases",
+    "🔬 Science"
+  ],
+  "skin": "older",
+  "objects": "cookies",
+  "sticker": {
+    "emoji": "📔",
+    "label": "Moon Diarist"
+  },
+  "source": "NOVA KS2 Science production kit v2",
+  "curriculum": {
+    "id": "SCI-Y5-L029",
+    "year": 5,
+    "n": 29,
+    "term": 5,
+    "term_name": "Summer 1",
+    "unit": "Earth and space",
+    "title": "A month of Moon observations",
+    "objective": "I can record how the Moon appears to change over days and relate this, in simple terms, to the Moon’s movement around the Earth and the Sun’s light.",
+    "desc": "A diary lesson that can use observations gathered since L026, plus a lamp-and-ball phases model.",
+    "vocab": "Moon, phase, crescent, full, new, gibbous, orbit, reflect, diary",
+    "ws": "Observing over time; recording data; using a model to explain a pattern; thinking about missed nights (clouds) and trust in a data set.",
+    "exp": "Complete or start a Moon diary: each clear evening, sketch the shape and the date (a grown-up steps outside with the child). Then a grown-up holds a lamp, the child holds a white ball as the Moon and slowly orbits, looking at the lit part. Match sketches to the model. Missed cloudy nights are useful to talk about, not a failure.",
+    "kit": "A diary sheet, a pencil, a white ball, a lamp, a grown-up, a view of the sky from a safe place.",
+    "safety": "A grown-up accompanies any outdoor night visit. Stay away from roads. Dress for the weather. Never look at the Sun, even at sunset, through binoculars. The Moon is fine to look at with eyes. Do not feel pressure to stay up very late — sometimes the Moon is visible in the day.",
+    "adult": "yes",
+    "ix": "Moon-diary table. Predict-then-reveal phases model. Practice: order four phases and say what is actually changing (the lit part we can see, not the Moon's shape as an object). Exit: a simple, accurate sentence and a sticker. Parent notes: cloudy gaps are OK.",
+    "misc": "The Moon changes shape as a physical lump (a bite is taken out); the Earth's shadow causes the monthly phases (that is a lunar eclipse, not the usual phases); a new Moon has been destroyed; the Moon is only out at night; missed nights ruin the science; the dark part of the Moon is painted black.",
+    "skin": "older",
+    "sticker": "📔 Moon Diarist",
+    "images": [
+      {
+        "file": "SCI-Y5-L029-predict.webp",
+        "slot": "predict",
+        "widget": "predictreveal",
+        "aspect": "16:9",
+        "shows": "The experiment SET-UP for this lesson: A month of Moon observations. Show the starting scene clearly, before the change, with matching characters that can appear again in the result picture. Faces: hopeful or waiting, not yet the final mood. Home experiment flavour: Complete or start a Moon diary: each clear evening, sketch the shape and the date (a grown-up steps outside with the child). Then a grown-up holds a lamp, the child holds a white ball as the Moon and slowly orbits, looking at the lit part. ",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Never show a character looking at the Sun. The Sun may have a friendly face but is not for staring at. Batteries (cells) only. No mains plugs, no wall sockets, no cut household cables. Aspect ratio 16:9, wide landscape. This is the EXPERIMENT SET-UP, before the change. Leave space for a matching result picture later, same camera, same characters, same layout. The experiment SET-UP for this lesson: A month of Moon observations. Show the starting scene clearly, before the change, with matching characters that can appear again in the result picture. Faces: hopeful or waiting, not yet the final mood. Home experiment flavour: Complete or start a Moon diary: each clear evening, sketch the shape and the date (a grown-up steps outside with the child). Then a grown-up holds a lamp, the child holds a white ball as the Moon and slowly orbits, looking at the lit part.  Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots. Keep set-up and result as the same scene so they can fade."
+      },
+      {
+        "file": "SCI-Y5-L029-predict-result.webp",
+        "slot": "predict-result",
+        "widget": "predictreveal",
+        "aspect": "16:9",
+        "shows": "The experiment RESULT for this lesson: A month of Moon observations. Same camera, same characters and layout as the set-up. Show what changed (growth, a shadow appearing, a lamp lighting, layers settling, ice melting, a magnet moving, and so on) with faces that match the outcome (happy/glowing vs sad/droopy/dark).",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Never show a character looking at the Sun. The Sun may have a friendly face but is not for staring at. Batteries (cells) only. No mains plugs, no wall sockets, no cut household cables. Aspect ratio 16:9, wide landscape. This is the RESULT after the change, using the SAME camera, characters and layout as the set-up picture, so a fade looks like a time-lapse not a cut. The experiment RESULT for this lesson: A month of Moon observations. Same camera, same characters and layout as the set-up. Show what changed (growth, a shadow appearing, a lamp lighting, layers settling, ice melting, a magnet moving, and so on) with faces that match the outcome (happy/glowing vs sad/droopy/dark). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots. Keep set-up and result as the same scene so they can fade."
+      }
+    ]
+  },
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "Moon detective",
+      "jeff": [
+        "The Moon can look different on different days. Recall how it orbits Earth. Let’s collect evidence rather than guess."
+      ],
+      "parent": "An adult accompanies outdoor observations in a safe place away from roads. Never look directly at the Sun. Cloudy gaps are fine; the Moon can also be visible by day. Use a cool battery lamp for the model.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "q03",
+          "prompt": "What does the Moon orbit?",
+          "answer": "Earth",
+          "choices": [
+            "The lamp",
+            "Jupiter",
+            "Mars",
+            "Earth"
+          ],
+          "explain": "The Moon is Earth’s natural satellite.",
+          "hint": "Recall lesson 026."
+        },
+        {
+          "type": "mcq",
+          "id": "q04",
+          "prompt": "Where does visible moonlight mostly come from?",
+          "answer": "Reflected sunlight",
+          "choices": [
+            "Its own fire",
+            "Street lamps",
+            "Earth’s shadow",
+            "Reflected sunlight"
+          ],
+          "explain": "The Moon reflects sunlight.",
+          "hint": "It is not a star."
+        },
+        {
+          "type": "explain",
+          "id": "q05",
+          "prompt": "Describe a Moon shape you have seen, or say if you have not observed one yet.",
+          "model": "For example, I saw a thin crescent. If I have no observation yet, I can record that honestly.",
+          "parent": "Listen for reflected sunlight, orbit and honest observations.",
+          "starter": "I think… because…"
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "One Moon, different views",
+      "jeff": [
+        "A phase is the shape of the sunlit part of the Moon that we can see from Earth. The Moon stays roughly spherical. As it orbits Earth, our view of its sunlit half changes. A cycle of phases takes about 29.5 days."
+      ],
+      "parent": "An adult accompanies outdoor observations in a safe place away from roads. Never look directly at the Sun. Cloudy gaps are fine; the Moon can also be visible by day. Use a cool battery lamp for the model.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "q06",
+          "prompt": "What changes during ordinary Moon phases?",
+          "answer": "The amount of the lit part we can see",
+          "choices": [
+            "The Moon’s physical shape",
+            "The amount of the lit part we can see",
+            "The brightness of the Sun",
+            "The size of Earth"
+          ],
+          "explain": "Our viewing angle changes.",
+          "hint": "The Moon remains a sphere."
+        },
+        {
+          "type": "mcq",
+          "id": "q07",
+          "prompt": "What is a crescent?",
+          "answer": "A thin curved lit portion",
+          "choices": [
+            "A completely invisible star",
+            "A fully lit disc",
+            "A thin curved lit portion",
+            "A square Moon"
+          ],
+          "explain": "A crescent shows less than half of the visible disc lit.",
+          "hint": "Think of a curved sliver."
+        },
+        {
+          "type": "mcq",
+          "id": "q08",
+          "prompt": "What does gibbous mean?",
+          "answer": "More than half but not all of the visible disc is lit",
+          "choices": [
+            "Exactly half",
+            "A smaller Moon",
+            "More than half but not all of the visible disc is lit",
+            "No visible lit part"
+          ],
+          "explain": "Gibbous is between quarter and full.",
+          "hint": "More than half."
+        },
+        {
+          "type": "explain",
+          "id": "q09",
+          "prompt": "Explain why a new Moon has not disappeared from space.",
+          "model": "The Moon is still there; its sunlit side mostly faces away from Earth.",
+          "parent": "Listen for reflected sunlight, orbit and honest observations.",
+          "starter": "I think… because…"
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Model the phases",
+      "jeff": [
+        "Keep the lamp fixed. Stand at the observer position and move a white ball around you at arm’s length, turning to face it. Hold it slightly above eye level when opposite the lamp so your head does not cast a shadow on it."
+      ],
+      "parent": "An adult accompanies outdoor observations in a safe place away from roads. Never look directly at the Sun. Cloudy gaps are fine; the Moon can also be visible by day. Use a cool battery lamp for the model.",
+      "blocks": [
+        {
+          "type": "widget",
+          "id": "q01",
+          "widget": "predictreveal",
+          "title": "Lamp and ball model",
+          "kicker": "Predict then reveal",
+          "intro": "The lamp represents the Sun, the stool our viewpoint on Earth and the ball the Moon. The ball starts between the lamp and observer.",
+          "prompt": "Imagine viewing the ball from the stool after it moves a quarter orbit.",
+          "scene": "earth",
+          "setup_image_file": "art/SCI-Y5-L029-predict.webp",
+          "result_image_file": "art/SCI-Y5-L029-predict-result.webp",
+          "items": [
+            {
+              "q": "How much of the lit half will the observer see at the side position?",
+              "choices": [
+                "About half of the visible disc",
+                "The entire disc",
+                "None of the disc"
+              ],
+              "answer": "About half of the visible disc",
+              "why": "The lamp still lights the same fraction of the ball. From the centre we now see about half of its illuminated hemisphere.",
+              "hint": "Look from the centre, not from above the model."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "q10",
+          "prompt": "What does the lamp represent?",
+          "answer": "The Sun",
+          "choices": [
+            "The Moon",
+            "The Sun",
+            "Earth",
+            "A cloud"
+          ],
+          "explain": "The lamp supplies light.",
+          "hint": "What lights the Moon?"
+        },
+        {
+          "type": "mcq",
+          "id": "q11",
+          "prompt": "What should remain fixed in the model?",
+          "answer": "The lamp position",
+          "choices": [
+            "The lamp position",
+            "The phase we see",
+            "The viewing direction",
+            "The ball position"
+          ],
+          "explain": "The ball changes position around the observer.",
+          "hint": "Keep the light fixed."
+        },
+        {
+          "type": "explain",
+          "id": "q12",
+          "prompt": "Why is the usual monthly phase cycle not caused by Earth’s shadow?",
+          "model": "The phases are changing views of the sunlit half; Earth’s shadow causes a lunar eclipse only when the bodies align.",
+          "parent": "Listen for reflected sunlight, orbit and honest observations.",
+          "starter": "I think… because…"
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Build a reliable Moon diary",
+      "jeff": [
+        "Record a date, time, visible shape and sky conditions. A missing observation is not a missing Moon. Use the diary below or a paper notebook."
+      ],
+      "parent": "An adult accompanies outdoor observations in a safe place away from roads. Never look directly at the Sun. Cloudy gaps are fine; the Moon can also be visible by day. Use a cool battery lamp for the model.",
+      "blocks": [
+        {
+          "type": "order",
+          "id": "q02",
+          "prompt": "Order these four selected phases starting with new Moon.",
+          "items": [
+            "Full Moon",
+            "Last quarter",
+            "New Moon",
+            "First quarter"
+          ],
+          "answer": [
+            "New Moon",
+            "First quarter",
+            "Full Moon",
+            "Last quarter"
+          ],
+          "hint": "The visible lit part grows towards full, then shrinks."
+        },
+        {
+          "type": "mcq",
+          "id": "q13",
+          "prompt": "Which entry is most useful?",
+          "answer": "12 June, 7 pm, crescent, clear sky",
+          "choices": [
+            "Probably full although cloudy",
+            "12 June, 7 pm, crescent, clear sky",
+            "Moon looked nice",
+            "A shape without a date"
+          ],
+          "explain": "Date, time and conditions help comparisons.",
+          "hint": "Record what you actually see."
+        },
+        {
+          "type": "mcq",
+          "id": "q14",
+          "prompt": "What should you record on a cloudy evening?",
+          "answer": "Cloudy: no observation",
+          "choices": [
+            "No Moon exists",
+            "Full Moon for certain",
+            "Copy yesterday’s shape",
+            "Cloudy: no observation"
+          ],
+          "explain": "Honest gaps are part of real data.",
+          "hint": "Do not invent evidence."
+        },
+        {
+          "type": "mcq",
+          "id": "q15",
+          "prompt": "Can the Moon sometimes be visible in daylight?",
+          "answer": "Yes",
+          "choices": [
+            "Only during an eclipse",
+            "Only at midnight",
+            "Never",
+            "Yes"
+          ],
+          "explain": "Its position can make it visible in daylight.",
+          "hint": "It orbits Earth."
+        },
+        {
+          "type": "mcq",
+          "id": "q16",
+          "prompt": "Which phase has a nearly fully lit visible disc?",
+          "answer": "Full Moon",
+          "choices": [
+            "New Moon",
+            "Full Moon",
+            "First quarter",
+            "Crescent"
+          ],
+          "explain": "At full Moon we see nearly the whole sunlit hemisphere.",
+          "hint": "Full means nearly all."
+        },
+        {
+          "type": "explain",
+          "id": "q17",
+          "prompt": "How could several dated sketches help you spot a pattern?",
+          "model": "Compare the shapes in date order to see the lit portion grow and shrink over time.",
+          "parent": "Listen for reflected sunlight, orbit and honest observations.",
+          "starter": "I think… because…"
+        },
+        {
+          "type": "mcq",
+          "id": "q18",
+          "prompt": "What is a safe way to observe at night?",
+          "answer": "With an adult in a safe place",
+          "choices": [
+            "Through binoculars aimed at the Sun",
+            "On a roof",
+            "Alone beside a road",
+            "With an adult in a safe place"
+          ],
+          "explain": "An adult helps choose a safe place.",
+          "hint": "Safety first."
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Moon Diarist",
+      "jeff": [
+        "You can explain the phases and collect evidence over time. Keep recording whenever the Moon is visible and it is safe to observe."
+      ],
+      "parent": "An adult accompanies outdoor observations in a safe place away from roads. Never look directly at the Sun. Cloudy gaps are fine; the Moon can also be visible by day. Use a cool battery lamp for the model.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "q19",
+          "prompt": "What makes ordinary Moon phases happen?",
+          "answer": "The Moon orbits Earth and we see changing views of its sunlit half",
+          "choices": [
+            "The Sun switches off",
+            "Earth’s shadow covers it every month",
+            "The Moon orbits Earth and we see changing views of its sunlit half",
+            "The Moon melts"
+          ],
+          "explain": "The orbit changes the viewing angle.",
+          "hint": "Think of the lamp and ball."
+        },
+        {
+          "type": "mcq",
+          "id": "q20",
+          "prompt": "About how long is a full phase cycle?",
+          "answer": "29.5 days",
+          "choices": [
+            "7 hours",
+            "24 hours",
+            "29.5 days",
+            "365 days"
+          ],
+          "explain": "The phases repeat about every 29.5 days.",
+          "hint": "About a month."
+        },
+        {
+          "type": "mcq",
+          "id": "q21",
+          "prompt": "Why should cloudy gaps be marked?",
+          "answer": "So readers know which dates lack observations",
+          "choices": [
+            "To erase all previous data",
+            "To make every sketch identical",
+            "To pretend the Moon vanished",
+            "So readers know which dates lack observations"
+          ],
+          "explain": "Missing data should be clearly identified.",
+          "hint": "Be honest about evidence."
+        },
+        {
+          "type": "explain",
+          "id": "q22",
+          "prompt": "Use reflect in a sentence about the Moon.",
+          "model": "The Moon reflects sunlight towards Earth.",
+          "parent": "Listen for reflected sunlight, orbit and honest observations.",
+          "starter": "I think… because…"
+        },
+        {
+          "type": "explain",
+          "id": "q23",
+          "prompt": "Explain what happens to the Moon’s actual shape during the phase cycle.",
+          "model": "It stays roughly spherical; only the visible sunlit portion changes.",
+          "parent": "Listen for reflected sunlight, orbit and honest observations.",
+          "starter": "I think… because…"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+import type {Metadata,Viewport} from "next";import type {ReactNode} from "react";import "./globals.css";
+export const metadata:Metadata={title:"Routine Studio",manifest:"/manifest.webmanifest",icons:{icon:"/icon.svg"},description:"Make a visual morning or bedtime routine in seconds. Print it or run it on your phone."};export const viewport:Viewport={themeColor:"#F6F1E8"};export default function Layout({children}:{children:ReactNode}){return <html lang="en-GB"><body>{children}</body></html>;}

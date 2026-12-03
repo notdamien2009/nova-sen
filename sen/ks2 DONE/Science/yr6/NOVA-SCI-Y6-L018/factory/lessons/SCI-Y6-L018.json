@@ -1,0 +1,453 @@
+{
+  "id": "SCI-Y6-L018",
+  "year": 6,
+  "n": 18,
+  "term": 4,
+  "term_name": "Spring 2",
+  "unit": "Evolution and inheritance",
+  "title": "Variation in a species",
+  "objective": "I can describe variation within a species and I can collect a small set of data to show it.",
+  "desc": "A measurement enquiry (hand span, leaf length, or bean-seed length) that stays away from body-shaming measures such as weight or height contests.",
+  "vocab": "variation, species, data, range, sample, measure, inherited, environment (preview)",
+  "ws": "Taking measurements; recording a table or a bar/line or scatter-style display; discussing a sample and its limits.",
+  "exp": "Measure a safe, kind variable in a sample of 8–15: length of leaves from the same plant, or mass of uncooked beans, or hand span of family members who are happy to join in (no ranking of people). Make a table and a simple chart. Talk about the range, and about whether a bigger sample might change our picture.",
+  "kit": "A ruler or scales, a sample (leaves or beans, or willing hands), a table, graph paper or the on-screen chart, a grown-up.",
+  "safety": "Do not measure weight, body shape, or 'who is better'. Hand spans are optional and private. Wash hands after leaves and beans. A grown-up helps with fair measuring. Do not pick rare plants to get a sample.",
+  "adult": "yes",
+  "ix": "Data-table and chart widget. Practice: what does this set show about variation? Exit: members of a species vary, with a number range from the sample and a note on sample size.",
+  "misc": "All members of a species are the same if you look properly; variation is an error in the science; a sample of three is as good as a sample of thirty; the tallest is the most evolved; some differences are inherited, some come from how something is grown or lives (a simple hint is enough at this stage).",
+  "skin": "older",
+  "sticker": {
+    "emoji": "📏",
+    "label": "Variation Data"
+  },
+  "images": [
+    {
+      "file": "SCI-Y6-L018-learn.webp",
+      "slot": "learn",
+      "widget": "scene",
+      "aspect": "16:9",
+      "shows": "A single clear teaching scene for “Variation in a species” (Evolution and inheritance). A measurement enquiry (hand span, leaf length, or bean-seed length) that stays away from body-shaming measures such as weight or height contests. Show the key idea in one picture a Year 6 child can read at a glance. Faces on objects where it makes sense. No words.",
+      "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. A single clear teaching scene for the lesson idea, uncluttered, with the key objects large and obvious. A single clear teaching scene for “Variation in a species” (Evolution and inheritance). A measurement enquiry (hand span, leaf length, or bean-seed length) that stays away from body-shaming measures such as weight or height contests. Show the key idea in one picture a Year 6 child can read at a glance. Faces on objects where it makes sense. No words. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+      "hotspots": [],
+      "hotspot_notes": "No hotspots required."
+    }
+  ],
+  "lesson": 18,
+  "subject": "Science",
+  "strand": "Evolution and inheritance",
+  "subtitle": "I can describe variation within a species and I can collect a small set of data to show it.",
+  "chips": [
+    "Variation",
+    "Data",
+    "Measurement"
+  ],
+  "objects": "cookies",
+  "source": "NOVA KS2 Science V2 curriculum; lesson 018.",
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "Same species, different measurements",
+      "jeff": [
+        "Look at leaves from one oak tree. They share features, yet their lengths can differ.",
+        "Today we will measure variation and explain what a sample can tell us."
+      ],
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "What is variation?",
+          "answer": "Differences between individuals",
+          "choices": [
+            "Differences between individuals",
+            "Only changes in weather",
+            "A measuring error",
+            "A different planet"
+          ],
+          "hint": "Think about differences among living things.",
+          "explain": "Variation is normal among individuals of the same species."
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "Which is a kind way to investigate variation?",
+          "answer": "Measure fallen leaves from one tree",
+          "choices": [
+            "Rank people by body shape",
+            "Measure fallen leaves from one tree",
+            "Judge who looks best",
+            "Guess people’s weight"
+          ],
+          "hint": "Choose a safe non-personal measurement.",
+          "explain": "Leaf length is a useful, non-personal variable."
+        },
+        {
+          "type": "mcq",
+          "id": "s3",
+          "prompt": "What tool measures leaf length?",
+          "answer": "A ruler",
+          "choices": [
+            "A thermometer",
+            "A timer",
+            "A ruler",
+            "A compass"
+          ],
+          "hint": "Think about centimetres.",
+          "explain": "A ruler measures length."
+        }
+      ],
+      "parent": "A grown-up should help. Use fallen leaves from a known tree; avoid rare plants."
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "A fair measurement method",
+      "jeff": [
+        "A **species** is a kind of living thing. A **sample** is a small selection we study.",
+        "Measure the leaf blade from its base to its tip, excluding the stalk. Use centimetres and the same method each time."
+      ],
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "l-art",
+          "title": "Look at leaf variation",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y6-L018-learn.webp",
+          "alt": "Eight oak leaves vary in size and colour above a ruler. The picture illustrates variation; it is not drawn to a measurement scale.",
+          "labels": [
+            "Long leaf",
+            "Short leaf",
+            "Ruler"
+          ],
+          "targets": [
+            {
+              "id": "t0",
+              "label": "Long leaf",
+              "x_pct": 12,
+              "y_pct": 39,
+              "x": 48,
+              "y": 117,
+              "hint": "Look at the tall leaf on the left."
+            },
+            {
+              "id": "t1",
+              "label": "Short leaf",
+              "x_pct": 67,
+              "y_pct": 56,
+              "x": 268,
+              "y": 168,
+              "hint": "Find the shorter yellow leaf near the right."
+            },
+            {
+              "id": "t2",
+              "label": "Ruler",
+              "x_pct": 50,
+              "y_pct": 80,
+              "x": 200,
+              "y": 240,
+              "hint": "Find the measuring tool along the bottom."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "l1",
+          "prompt": "Why use the same measuring method?",
+          "answer": "So the lengths can be compared fairly",
+          "choices": [
+            "So every leaf becomes the same size",
+            "So the lengths can be compared fairly",
+            "So the biggest leaf wins",
+            "So we need no data"
+          ],
+          "hint": "Imagine including the stalk for just one leaf.",
+          "explain": "Consistent units and endpoints make measurements comparable."
+        },
+        {
+          "type": "mcq",
+          "id": "l2",
+          "prompt": "What is a sample?",
+          "answer": "A selection from a larger group",
+          "choices": [
+            "Every living thing on Earth",
+            "A guess with no evidence",
+            "A selection from a larger group",
+            "The longest leaf only"
+          ],
+          "hint": "Eight leaves are part of a much larger group.",
+          "explain": "A sample is a smaller group studied to learn about a larger group."
+        },
+        {
+          "type": "mcq",
+          "id": "l3",
+          "prompt": "Why might leaves of the same species differ?",
+          "answer": "Inherited features and growing conditions can affect them",
+          "choices": [
+            "They must be different species",
+            "Every difference is an error",
+            "Inherited features and growing conditions can affect them",
+            "Plants deliberately choose their lengths"
+          ],
+          "hint": "Think of light, water and inherited information.",
+          "explain": "Both inheritance and environment can influence features."
+        }
+      ],
+      "parent": "A grown-up should help. The artwork is illustrative; use the numerical data or a real ruler for measurements."
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Read the evidence",
+      "jeff": [
+        "These are example measurements for eight oak leaves. A table records each length and a bar chart makes differences easier to see.",
+        "The **range** is the largest measurement minus the smallest."
+      ],
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "e-data",
+          "title": "Explore the table and chart",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y6-L018-data.svg",
+          "alt": "Example data in centimetres: A 6, B 8, C 7, D 10, E 8, F 9, G 5, H 7. Bar chart begins at zero and shows the same values.",
+          "labels": [
+            "Largest measurement",
+            "Smallest measurement",
+            "Data table"
+          ],
+          "targets": [
+            {
+              "id": "t0",
+              "label": "Largest measurement",
+              "x_pct": 31,
+              "y_pct": 41,
+              "x": 124,
+              "y": 123,
+              "hint": "Find the bar for D, which reaches 10 cm."
+            },
+            {
+              "id": "t1",
+              "label": "Smallest measurement",
+              "x_pct": 51,
+              "y_pct": 65,
+              "x": 204,
+              "y": 195,
+              "hint": "Find the bar for G, which reaches 5 cm."
+            },
+            {
+              "id": "t2",
+              "label": "Data table",
+              "x_pct": 81,
+              "y_pct": 53,
+              "x": 324,
+              "y": 159,
+              "hint": "Look at the two-column table on the right."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "title": "Worked example",
+          "text": "Largest length = **10 cm**. Smallest length = **5 cm**. Range = 10 − 5 = **5 cm**. The sample size is eight."
+        },
+        {
+          "type": "mcq",
+          "id": "e1",
+          "prompt": "Which leaf is 10 cm long?",
+          "answer": "D",
+          "choices": [
+            "A",
+            "F",
+            "D",
+            "G"
+          ],
+          "hint": "Find the tallest bar or the table entry.",
+          "explain": "Leaf D is 10 cm long."
+        },
+        {
+          "type": "mcq",
+          "id": "e2",
+          "prompt": "What is the range of lengths?",
+          "answer": "5 cm",
+          "choices": [
+            "10 cm",
+            "5 cm",
+            "15 cm",
+            "8 cm"
+          ],
+          "hint": "Subtract the smallest value from the largest.",
+          "explain": "10 − 5 = 5 cm."
+        },
+        {
+          "type": "mcq",
+          "id": "e3",
+          "prompt": "Which two leaves both measure 8 cm?",
+          "answer": "B and E",
+          "choices": [
+            "A and C",
+            "D and F",
+            "B and E",
+            "G and H"
+          ],
+          "hint": "Read the table or compare bar heights.",
+          "explain": "B and E both measure 8 cm; variation does not mean every value must differ."
+        }
+      ],
+      "parent": "A grown-up should help. Example data are invented for teaching. The leaves are parts of one plant; variation between individuals can also be studied with leaves from several trees of the same species."
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Collect and interpret your own sample",
+      "jeff": [
+        "Choose eight to fifteen fallen leaves from the same known species, ideally several trees if available. If collecting is not possible, use our example data.",
+        "Record each measurement once. Do not choose only the largest or smallest leaves."
+      ],
+      "blocks": [
+        {
+          "type": "activity",
+          "id": "p-enquiry",
+          "title": "Leaf length investigation",
+          "jeff": "You can use the example data instead of collecting leaves.",
+          "steps": [
+            "With a grown-up, choose 8–15 fallen leaves of the same known species, or use the eight example values.",
+            "Measure each blade base to tip in cm with the same ruler. For the example, copy the values.",
+            "Make a table with leaf ID and length (cm).",
+            "Draw a bar chart with leaf ID on the horizontal axis and length (cm) on the vertical axis, starting at zero.",
+            "Find the smallest and largest values, then subtract to find the range."
+          ],
+          "finish": "Your data give evidence of variation.",
+          "parent": "Wash hands afterwards. Do not pick rare plants. Hand spans are optional and private; never compare weight, shape or worth."
+        },
+        {
+          "type": "mcq",
+          "id": "p1",
+          "prompt": "How many measurements are in the example sample?",
+          "answer": "8",
+          "choices": [
+            "5",
+            "10",
+            "8",
+            "7"
+          ],
+          "hint": "Count leaves A through H.",
+          "explain": "There are eight measured leaves."
+        },
+        {
+          "type": "mcq",
+          "id": "p2",
+          "prompt": "A sample has lengths 4, 6, 6 and 9 cm. What is its range?",
+          "answer": "5 cm",
+          "choices": [
+            "4 cm",
+            "13 cm",
+            "6 cm",
+            "5 cm"
+          ],
+          "hint": "Subtract 4 from 9.",
+          "explain": "9 − 4 = 5 cm."
+        },
+        {
+          "type": "mcq",
+          "id": "p3",
+          "prompt": "What might happen if we measure 30 more leaves?",
+          "answer": "We may find a wider range or similar results",
+          "choices": [
+            "The range must always be smaller",
+            "We may find a wider range or similar results",
+            "Every length becomes identical",
+            "The first measurements become false"
+          ],
+          "hint": "More data could include new extremes.",
+          "explain": "A larger, representative sample may improve our picture; it does not guarantee a particular range."
+        },
+        {
+          "type": "mcq",
+          "id": "p4",
+          "prompt": "Which conclusion is supported by our example?",
+          "answer": "Leaf lengths vary in this sample",
+          "choices": [
+            "Every oak leaf is 8 cm",
+            "The tallest leaf is the most evolved",
+            "Leaf lengths vary in this sample",
+            "Variation is a mistake"
+          ],
+          "hint": "Use only what the data show.",
+          "explain": "The data show lengths from 5 to 10 cm."
+        },
+        {
+          "type": "explain",
+          "id": "p5",
+          "prompt": "Explain your sample, range and one limitation. Use your data or the example.",
+          "model": "Eight oak leaves ranged from 5 cm to 10 cm, giving a range of 5 cm. This small sample may not represent all oak leaves.",
+          "parent": "Listen for evidence and a clear scientific explanation."
+        }
+      ],
+      "parent": "A grown-up should help. Optional collection is adult-supervised. No body measurements are required. Distinguish observations from possible explanations."
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Scientist’s conclusion",
+      "jeff": [
+        "Variation is normal within a species. Measurements give us evidence, and sample size affects how confidently we can generalise.",
+        "A larger leaf is not better or more evolved just because it is larger."
+      ],
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "What does variation within a species mean?",
+          "answer": "Individuals of the same species can differ",
+          "choices": [
+            "All individuals are identical",
+            "Individuals of the same species can differ",
+            "Only different species vary",
+            "The measuring tool is broken"
+          ],
+          "hint": "Think of leaves from oak trees.",
+          "explain": "Same species does not mean identical."
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "The smallest sample value is 3 cm and the largest is 11 cm. Find the range.",
+          "answer": "8 cm",
+          "choices": [
+            "14 cm",
+            "11 cm",
+            "8 cm",
+            "3 cm"
+          ],
+          "hint": "Largest minus smallest.",
+          "explain": "11 − 3 = 8 cm."
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "Why is a sample of three leaves limited?",
+          "answer": "It may miss much of the variation",
+          "choices": [
+            "Three leaves prove all lengths are equal",
+            "It may miss much of the variation",
+            "Three is always better than thirty",
+            "Only the tallest leaf matters"
+          ],
+          "hint": "Think about the leaves not measured.",
+          "explain": "A small sample can miss the spread of measurements."
+        },
+        {
+          "type": "explain",
+          "id": "x4",
+          "prompt": "Use a number and a sample-size caveat to explain variation in the example.",
+          "model": "In eight oak leaves, lengths ranged from 5 to 10 cm, a range of 5 cm. This shows variation in the sample, but more measurements would help us understand the species.",
+          "parent": "Listen for evidence and a clear scientific explanation."
+        }
+      ],
+      "parent": "A grown-up should help. Look for variation, a numerical range with units and a limit on generalisation."
+    }
+  ]
+}

@@ -1,0 +1,573 @@
+{
+  "id": "SCI-Y5-L004",
+  "year": 5,
+  "lesson": 4,
+  "subject": "Science",
+  "strand": "Living things and their habitats",
+  "title": "Life cycle of an insect",
+  "subtitle": "I can describe an insect life cycle, including a complete change of form in examples such as a butterfly or a beetle.",
+  "chips": [
+    "Insects",
+    "Life cycles",
+    "Science"
+  ],
+  "skin": "older",
+  "objects": "cookies",
+  "sticker": {
+    "emoji": "🦋",
+    "label": "Insect Cycle"
+  },
+  "phase": "going deeper",
+  "source": "NOVA KS2 Science Production Kit v2; SCI-Y5-L003",
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "A surprising transformation",
+      "jeff": [
+        "A hungry caterpillar and a flying butterfly look completely different. Could they be the same animal?"
+      ],
+      "parent": "Recall the idea of a life cycle from earlier lessons. A grown-up must supervise live kits, follow daily care and legal release instructions; never release non-native species. Photograph wild caterpillars without touching or collecting them. Wash hands after handling food plants or kit materials; caterpillar hairs can cause reactions.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "Which of these is an insect?",
+          "answer": "Butterfly",
+          "choices": [
+            "Butterfly",
+            "Frog",
+            "Dog",
+            "Snail"
+          ],
+          "hint": "An adult insect has six legs.",
+          "explain": "A butterfly is an insect."
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "What does a life cycle show?",
+          "answer": "Stages of growth and reproduction",
+          "choices": [
+            "Stages of growth and reproduction",
+            "A list of habitats",
+            "Only adult animals",
+            "The weather each day"
+          ],
+          "hint": "Think about changes through life.",
+          "explain": "A life cycle shows changes through life and the next generation."
+        },
+        {
+          "type": "explain",
+          "id": "s3",
+          "prompt": "What differences can you notice between a caterpillar and a butterfly?",
+          "model": "A caterpillar crawls and feeds. An adult butterfly has wings and can fly.",
+          "parent": "Listen for visible differences, not different species.",
+          "starter": ""
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "Four stages, one insect",
+      "jeff": [
+        "A butterfly starts as an egg. The larva, or caterpillar, hatches, eats and grows.",
+        "Next comes the pupa, called a chrysalis. Its body changes inside before the adult emerges."
+      ],
+      "parent": "Teach the four stages and the meaning of complete metamorphosis. A grown-up must supervise live kits, follow daily care and legal release instructions; never release non-native species. Photograph wild caterpillars without touching or collecting them. Wash hands after handling food plants or kit materials; caterpillar hairs can cause reactions.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "cycle",
+          "title": "Label the four stages",
+          "intro": "Follow the arrows from eggs to adult. The final arrow means a new generation.",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y5-L004-label.svg",
+          "alt": "Four butterfly stages clockwise: eggs on a leaf, caterpillar, hanging chrysalis, adult butterfly.",
+          "labels": [
+            "Egg",
+            "Larva (caterpillar)",
+            "Pupa (chrysalis)",
+            "Adult butterfly"
+          ],
+          "targets": [
+            {
+              "id": "t0",
+              "label": "Egg",
+              "x_pct": 22.5,
+              "y_pct": 25.0,
+              "x": 90,
+              "y": 75,
+              "hint": "Find the small eggs on the leaf."
+            },
+            {
+              "id": "t1",
+              "label": "Larva (caterpillar)",
+              "x_pct": 77.5,
+              "y_pct": 25.0,
+              "x": 310,
+              "y": 75,
+              "hint": "Find the long feeding caterpillar."
+            },
+            {
+              "id": "t2",
+              "label": "Pupa (chrysalis)",
+              "x_pct": 77.5,
+              "y_pct": 75.0,
+              "x": 310,
+              "y": 225,
+              "hint": "Find the hanging chrysalis."
+            },
+            {
+              "id": "t3",
+              "label": "Adult butterfly",
+              "x_pct": 22.5,
+              "y_pct": 75.0,
+              "x": 90,
+              "y": 225,
+              "hint": "Find the insect with wings."
+            }
+          ]
+        },
+        {
+          "type": "explain",
+          "id": "l0",
+          "prompt": "Why do the stages look so different?",
+          "model": "**Metamorphosis** is a change of body form during development. Complete metamorphosis includes a larva and a pupa.",
+          "parent": "Listen for change of form, not change of species.",
+          "starter": ""
+        },
+        {
+          "type": "mcq",
+          "id": "l1",
+          "prompt": "Which scientific word means caterpillar?",
+          "answer": "Larva",
+          "choices": [
+            "Larva",
+            "Pupa",
+            "Adult",
+            "Egg"
+          ],
+          "hint": "It is the feeding stage after hatching.",
+          "explain": "A caterpillar is a butterfly **larva**."
+        },
+        {
+          "type": "mcq",
+          "id": "l2",
+          "prompt": "What is happening inside a chrysalis?",
+          "answer": "The insect is developing into an adult",
+          "choices": [
+            "The insect is developing into an adult",
+            "An egg is waiting to hatch",
+            "The animal becomes a new species",
+            "Nothing is changing"
+          ],
+          "hint": "The pupa is alive and changing.",
+          "explain": "A chrysalis is a **pupa**, not an egg."
+        },
+        {
+          "type": "mcq",
+          "id": "l3",
+          "prompt": "Why does the cycle arrow lead from adult to egg?",
+          "answer": "Adults can reproduce and begin a new generation",
+          "choices": [
+            "Adults can reproduce and begin a new generation",
+            "Adults shrink into eggs",
+            "Adults change back into larvae",
+            "Every egg becomes the same adult"
+          ],
+          "hint": "The arrow links generations.",
+          "explain": "Reproduction begins a new generation."
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Watch the chrysalis",
+      "jeff": [
+        "Let us predict the next stage before revealing it. The picture shows a change over time, not an instant event."
+      ],
+      "parent": "Use a photo sequence or the animation; listen for pupa and adult. A grown-up must supervise live kits, follow daily care and legal release instructions; never release non-native species. Photograph wild caterpillars without touching or collecting them. Wash hands after handling food plants or kit materials; caterpillar hairs can cause reactions.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "predictreveal",
+          "id": "emerge",
+          "title": "What will emerge?",
+          "scene": "plants",
+          "setup_image_file": "art/SCI-Y5-L004-predict.svg",
+          "result_image_file": "art/SCI-Y5-L004-predict-result.svg",
+          "items": [
+            {
+              "q": "What emerges when this butterfly finishes developing inside its chrysalis?",
+              "choices": [
+                "An adult butterfly",
+                "A new egg",
+                "Another caterpillar",
+                "A froglet"
+              ],
+              "answer": "An adult butterfly",
+              "hint": "The pupa changes into the adult form.",
+              "why": "An **adult butterfly** emerges from the chrysalis. Its wings expand and dry before it can fly."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "id": "eord",
+          "prompt": "Put the butterfly stages in order, starting with the egg.",
+          "items": [
+            "Adult butterfly",
+            "Pupa (chrysalis)",
+            "Larva (caterpillar)",
+            "Egg"
+          ],
+          "answer": [
+            "Egg",
+            "Larva (caterpillar)",
+            "Pupa (chrysalis)",
+            "Adult butterfly"
+          ],
+          "hint": "Begin with the egg, then the feeding stage.",
+          "explain": "Egg → larva → pupa → adult."
+        },
+        {
+          "type": "explain",
+          "id": "e0",
+          "prompt": "Explain why a caterpillar and a butterfly can belong to the same species.",
+          "model": "They are different stages of the same insect. **Metamorphosis** changes its body form.",
+          "parent": "Listen for same insect and different stages.",
+          "starter": ""
+        },
+        {
+          "type": "mcq",
+          "id": "e1",
+          "prompt": "Which observation would show that a pupa developed into an adult?",
+          "answer": "Photos of a butterfly emerging from the same chrysalis",
+          "choices": [
+            "Photos of a butterfly emerging from the same chrysalis",
+            "A photo of a nearby bird",
+            "A different caterpillar on another leaf",
+            "A drawing of an egg"
+          ],
+          "hint": "Look for evidence of the change itself.",
+          "explain": "A sequence of the same chrysalis provides evidence."
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Think like an entomologist",
+      "jeff": [
+        "Scientists use precise names for each stage. Let us match them and compare a few other insects."
+      ],
+      "parent": "An entomologist studies insects. Some insects have nymphs instead of pupae. A grown-up must supervise live kits, follow daily care and legal release instructions; never release non-native species. Photograph wild caterpillars without touching or collecting them. Wash hands after handling food plants or kit materials; caterpillar hairs can cause reactions.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "match",
+          "title": "Match the everyday and scientific names",
+          "options": [
+            "Larva",
+            "Pupa",
+            "Adult"
+          ],
+          "items": [
+            {
+              "text": "Caterpillar",
+              "ans": "Larva",
+              "why": "A caterpillar is a butterfly larva."
+            },
+            {
+              "text": "Chrysalis",
+              "ans": "Pupa",
+              "why": "A chrysalis is the butterfly pupa."
+            },
+            {
+              "text": "Winged butterfly",
+              "ans": "Adult",
+              "why": "The winged butterfly is the adult stage."
+            },
+            {
+              "text": "Ladybird grub",
+              "ans": "Larva",
+              "why": "Ladybird larvae look different from adult ladybirds."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "p1",
+          "prompt": "Which stage feeds and grows before forming a chrysalis?",
+          "answer": "Larva",
+          "choices": [
+            "Larva",
+            "Egg",
+            "Pupa",
+            "Adult butterfly"
+          ],
+          "hint": "Think of the hungry caterpillar.",
+          "explain": "The **larva** feeds and grows."
+        },
+        {
+          "type": "mcq",
+          "id": "p2",
+          "prompt": "A ladybird larva looks unlike a round adult ladybird. Why?",
+          "answer": "It is an earlier stage of development",
+          "choices": [
+            "It is an earlier stage of development",
+            "It is a different species",
+            "It is a tiny adult",
+            "It has no life cycle"
+          ],
+          "hint": "Ladybirds undergo complete metamorphosis too.",
+          "explain": "Ladybird larvae change through a pupa into adults."
+        },
+        {
+          "type": "input",
+          "id": "p3",
+          "prompt": "Complete the sequence: egg, larva, ___, adult.",
+          "hint": "The stage called a chrysalis in butterflies.",
+          "answer": "pupa",
+          "inputmode": "text",
+          "explain": "The missing stage is **pupa**."
+        },
+        {
+          "type": "mcq",
+          "id": "p4",
+          "prompt": "A fly lays eggs on food. Where do the maggots come from?",
+          "answer": "They hatch from the fly eggs",
+          "choices": [
+            "They hatch from the fly eggs",
+            "They appear from nowhere",
+            "The food turns into maggots",
+            "They grow from water"
+          ],
+          "hint": "Maggots are fly larvae.",
+          "explain": "Maggots hatch from eggs."
+        },
+        {
+          "type": "mcq",
+          "id": "p5",
+          "prompt": "Grasshoppers hatch as nymphs that grow into adults without a pupa. What does this show?",
+          "answer": "Not every insect has a pupa",
+          "choices": [
+            "Not every insect has a pupa",
+            "All insects are butterflies",
+            "Nymphs are eggs",
+            "Grasshoppers are not insects"
+          ],
+          "hint": "Compare this sequence with the butterfly cycle.",
+          "explain": "Some insects develop through **nymphs**, without a pupa."
+        },
+        {
+          "type": "mcq",
+          "id": "p6",
+          "prompt": "How could you record a caterpillar changing over several days?",
+          "answer": "Take dated photographs of the same caterpillar",
+          "choices": [
+            "Take dated photographs of the same caterpillar",
+            "Photograph unrelated insects once",
+            "Guess what happens without observing",
+            "Record only the weather"
+          ],
+          "hint": "Collect evidence over time.",
+          "explain": "Dated observations show changes over time."
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Show what you know",
+      "jeff": [
+        "Time to explain the complete butterfly cycle using the scientific words."
+      ],
+      "parent": "Listen for egg, larva, pupa, adult, and reproduction. A grown-up must supervise live kits, follow daily care and legal release instructions; never release non-native species. Photograph wild caterpillars without touching or collecting them. Wash hands after handling food plants or kit materials; caterpillar hairs can cause reactions.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "What hatches from a butterfly egg?",
+          "answer": "Larva",
+          "choices": [
+            "Larva",
+            "Pupa",
+            "Adult butterfly",
+            "Nymph"
+          ],
+          "hint": "A caterpillar is the next stage.",
+          "explain": "The egg hatches into a larva."
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "Which stage comes immediately before the adult butterfly?",
+          "answer": "Pupa",
+          "choices": [
+            "Pupa",
+            "Egg",
+            "Larva",
+            "Nymph"
+          ],
+          "hint": "Think of the chrysalis.",
+          "explain": "The adult emerges from the pupa."
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "What is complete metamorphosis?",
+          "answer": "Development through egg, larva, pupa and adult",
+          "choices": [
+            "Development through egg, larva, pupa and adult",
+            "An adult getting larger only",
+            "An animal changing species",
+            "A pupa turning back into an egg"
+          ],
+          "hint": "Recall all four stages.",
+          "explain": "Complete metamorphosis includes distinct larval and pupal stages."
+        },
+        {
+          "type": "explain",
+          "id": "xs",
+          "prompt": "Say the full butterfly cycle and explain why it is a cycle.",
+          "model": "An egg hatches into a **larva**, which grows and becomes a **pupa**. An **adult** emerges. Adults reproduce, starting a new generation.",
+          "parent": "Listen for the word pupa and the idea of reproduction.",
+          "starter": "An egg hatches into…"
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "SCI-Y5-L004-label.webp",
+      "slot": "label",
+      "widget": "labeldiag",
+      "aspect": "4:3",
+      "shows": "A clear diagram of the main parts in this lesson (Living things and their habitats — Life cycle of an insect). Key idea: Egg, larva, pupa, adult — contrasted later with a simpler nymph-style change if there is time, with the butterfly as the lead example.. Spread the parts out with empty margin for circular hotspots. Faces on objects where it makes sense. No words.",
+      "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 4:3. Centre the diagram with plenty of empty margin so circular hotspots can sit on each named part. Keep the parts visually separated and obvious. A clear diagram of the main parts in this lesson (Living things and their habitats — Life cycle of an insect). Key idea: Egg, larva, pupa, adult — contrasted later with a simpler nymph-style change if there is time, with the butterfly as the lead example.. Spread the parts out with empty margin for circular hotspots. Faces on objects where it makes sense. No words. Leave clear space so circular hotspots can sit on: first part around 22% x, 50% y (left-hand main part, clearly separated); second part around 50% x, 50% y (centre part); third part around 78% x, 50% y (right-hand main part). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+      "hotspots": [
+        {
+          "id": "a",
+          "label": "first part",
+          "x_pct": 22,
+          "y_pct": 50,
+          "note": "left-hand main part, clearly separated"
+        },
+        {
+          "id": "b",
+          "label": "second part",
+          "x_pct": 50,
+          "y_pct": 50,
+          "note": "centre part"
+        },
+        {
+          "id": "c",
+          "label": "third part",
+          "x_pct": 78,
+          "y_pct": 50,
+          "note": "right-hand main part"
+        }
+      ]
+    },
+    {
+      "file": "SCI-Y5-L004-predict.webp",
+      "slot": "predict",
+      "widget": "predictreveal",
+      "aspect": "16:9",
+      "shows": "The experiment SET-UP for this lesson: Life cycle of an insect. Show the starting scene clearly, before the change, with matching characters that can appear again in the result picture. Faces: hopeful or waiting, not yet the final mood. Home experiment flavour: Optional (best with a grown-up): a reputable butterfly or ladybird kit, kept as the instructions say, then released as advised, or a hunt for a caterpillar to photograph, not to keep. Otherwise use a clear photo sequence. Make a four-stage ",
+      "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. This is the EXPERIMENT SET-UP, before the change. Leave space for a matching result picture later, same camera, same characters, same layout. The experiment SET-UP for this lesson: Life cycle of an insect. Show the starting scene clearly, before the change, with matching characters that can appear again in the result picture. Faces: hopeful or waiting, not yet the final mood. Home experiment flavour: Optional (best with a grown-up): a reputable butterfly or ladybird kit, kept as the instructions say, then released as advised, or a hunt for a caterpillar to photograph, not to keep. Otherwise use a clear photo sequence. Make a four-stage  Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+      "hotspots": [],
+      "hotspot_notes": "No hotspots. Keep set-up and result as the same scene so they can fade."
+    },
+    {
+      "file": "SCI-Y5-L004-predict-result.webp",
+      "slot": "predict-result",
+      "widget": "predictreveal",
+      "aspect": "16:9",
+      "shows": "The experiment RESULT for this lesson: Life cycle of an insect. Same camera, same characters and layout as the set-up. Show what changed (growth, a shadow appearing, a lamp lighting, layers settling, ice melting, a magnet moving, and so on) with faces that match the outcome (happy/glowing vs sad/droopy/dark).",
+      "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. This is the RESULT after the change, using the SAME camera, characters and layout as the set-up picture, so a fade looks like a time-lapse not a cut. The experiment RESULT for this lesson: Life cycle of an insect. Same camera, same characters and layout as the set-up. Show what changed (growth, a shadow appearing, a lamp lighting, layers settling, ice melting, a magnet moving, and so on) with faces that match the outcome (happy/glowing vs sad/droopy/dark). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+      "hotspots": [],
+      "hotspot_notes": "No hotspots. Keep set-up and result as the same scene so they can fade."
+    }
+  ],
+  "curriculum": {
+    "id": "SCI-Y5-L004",
+    "year": 5,
+    "n": 4,
+    "term": 1,
+    "term_name": "Autumn 1",
+    "unit": "Living things and their habitats",
+    "title": "Life cycle of an insect",
+    "objective": "I can describe an insect life cycle, including a complete change of form in examples such as a butterfly or a beetle.",
+    "desc": "Egg, larva, pupa, adult — contrasted later with a simpler nymph-style change if there is time, with the butterfly as the lead example.",
+    "vocab": "insect, egg, larva, caterpillar, pupa, chrysalis, adult, metamorphosis",
+    "ws": "Ordering stages; using scientific names alongside everyday ones; observing if a kit is used.",
+    "exp": "Optional (best with a grown-up): a reputable butterfly or ladybird kit, kept as the instructions say, then released as advised, or a hunt for a caterpillar to photograph, not to keep. Otherwise use a clear photo sequence. Make a four-stage cycle and label larva and pupa.",
+    "kit": "A photo sequence or a reputable live kit with a grown-up, paper, a pencil.",
+    "safety": "Live kits need a grown-up's daily care and a legal, kind release plan — do not start a kit you cannot finish. Do not collect rare species. Wash hands after handling caterpillars or food plants. Some people are allergic to hairs. Never release non-native species.",
+    "adult": "yes",
+    "ix": "Label the four stages. Predict-then-reveal of a chrysalis opening (animation). Practice: match everyday words to scientific ones. Exit: insect cycle with the word pupa.",
+    "misc": "The caterpillar and the butterfly are different species; the chrysalis is a resting egg; all insects have a pupa (some have nymphs — mention honestly as an extension); maggots appear from nowhere; a ladybird 'baby' looks like a small round adult.",
+    "skin": "older",
+    "sticker": "🦋 Insect Cycle",
+    "images": [
+      {
+        "file": "SCI-Y5-L004-label.webp",
+        "slot": "label",
+        "widget": "labeldiag",
+        "aspect": "4:3",
+        "shows": "A clear diagram of the main parts in this lesson (Living things and their habitats — Life cycle of an insect). Key idea: Egg, larva, pupa, adult — contrasted later with a simpler nymph-style change if there is time, with the butterfly as the lead example.. Spread the parts out with empty margin for circular hotspots. Faces on objects where it makes sense. No words.",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 4:3. Centre the diagram with plenty of empty margin so circular hotspots can sit on each named part. Keep the parts visually separated and obvious. A clear diagram of the main parts in this lesson (Living things and their habitats — Life cycle of an insect). Key idea: Egg, larva, pupa, adult — contrasted later with a simpler nymph-style change if there is time, with the butterfly as the lead example.. Spread the parts out with empty margin for circular hotspots. Faces on objects where it makes sense. No words. Leave clear space so circular hotspots can sit on: first part around 22% x, 50% y (left-hand main part, clearly separated); second part around 50% x, 50% y (centre part); third part around 78% x, 50% y (right-hand main part). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [
+          {
+            "id": "a",
+            "label": "first part",
+            "x_pct": 22,
+            "y_pct": 50,
+            "note": "left-hand main part, clearly separated"
+          },
+          {
+            "id": "b",
+            "label": "second part",
+            "x_pct": 50,
+            "y_pct": 50,
+            "note": "centre part"
+          },
+          {
+            "id": "c",
+            "label": "third part",
+            "x_pct": 78,
+            "y_pct": 50,
+            "note": "right-hand main part"
+          }
+        ]
+      },
+      {
+        "file": "SCI-Y5-L004-predict.webp",
+        "slot": "predict",
+        "widget": "predictreveal",
+        "aspect": "16:9",
+        "shows": "The experiment SET-UP for this lesson: Life cycle of an insect. Show the starting scene clearly, before the change, with matching characters that can appear again in the result picture. Faces: hopeful or waiting, not yet the final mood. Home experiment flavour: Optional (best with a grown-up): a reputable butterfly or ladybird kit, kept as the instructions say, then released as advised, or a hunt for a caterpillar to photograph, not to keep. Otherwise use a clear photo sequence. Make a four-stage ",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. This is the EXPERIMENT SET-UP, before the change. Leave space for a matching result picture later, same camera, same characters, same layout. The experiment SET-UP for this lesson: Life cycle of an insect. Show the starting scene clearly, before the change, with matching characters that can appear again in the result picture. Faces: hopeful or waiting, not yet the final mood. Home experiment flavour: Optional (best with a grown-up): a reputable butterfly or ladybird kit, kept as the instructions say, then released as advised, or a hunt for a caterpillar to photograph, not to keep. Otherwise use a clear photo sequence. Make a four-stage  Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots. Keep set-up and result as the same scene so they can fade."
+      },
+      {
+        "file": "SCI-Y5-L004-predict-result.webp",
+        "slot": "predict-result",
+        "widget": "predictreveal",
+        "aspect": "16:9",
+        "shows": "The experiment RESULT for this lesson: Life cycle of an insect. Same camera, same characters and layout as the set-up. Show what changed (growth, a shadow appearing, a lamp lighting, layers settling, ice melting, a magnet moving, and so on) with faces that match the outcome (happy/glowing vs sad/droopy/dark).",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. This is the RESULT after the change, using the SAME camera, characters and layout as the set-up picture, so a fade looks like a time-lapse not a cut. The experiment RESULT for this lesson: Life cycle of an insect. Same camera, same characters and layout as the set-up. Show what changed (growth, a shadow appearing, a lamp lighting, layers settling, ice melting, a magnet moving, and so on) with faces that match the outcome (happy/glowing vs sad/droopy/dark). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots. Keep set-up and result as the same scene so they can fade."
+      }
+    ]
+  }
+}

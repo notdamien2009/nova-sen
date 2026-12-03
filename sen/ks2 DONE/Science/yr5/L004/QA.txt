@@ -1,0 +1,9 @@
+SCI-Y5-L004 — QA
+PASS: Exact curriculum row retained; butterfly stages, complete metamorphosis, nymph exception, maggots from eggs and ladybird larva misconception covered.
+PASS: Original factory image check and build; 23 tracked items, five stages, unique ids, MCQ answers valid.
+PASS: Three planned image stems supplied as valid SVG files; four hotspots adjusted to actual four-stage diagram coordinates; setup/result share branch and background.
+PASS: Parent notes include live-kit care, legal release, no non-native release, no wild collection and handwashing.
+PASS: Engine/templates unchanged.
+FALLBACK: SVG artwork used following preceding image generation rate limit; raster artwork not regenerated this run. Generic plan hotspots corrected from three to four.
+BLOCKED: Browser harness returned ERR_BLOCKED_BY_ADMINISTRATOR on file URL; no runtime interaction, animation or responsive certification. Harness also attempted to write to missing hardcoded output directory.
+{"file": "NOVA-SCI-Y5-L004.html", "pass": false, "stages": null, "boards": null, "widgets": null, "q_ok": null, "q_total": null, "wrong_rejected": null, "progress": null, "problems": ["EXCEPTION Error('Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///tmp/y5kit/NOVA-Science-ChatGPT-Production-Kit-v2/factory/out/NOVA-SCI-Y5-L004.html\\nCall log:\\n  - navigating to \"file:///tmp/y5kit/NOVA-Science-ChatGPT-Production-Kit-v2/factory/out/NOVA-SCI-Y5-L004.html\", waiting until \"load\"\\n')"]}

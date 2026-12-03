@@ -1,0 +1,599 @@
+{
+  "id": "SCI-Y5-L002",
+  "year": 5,
+  "lesson": 2,
+  "subject": "Science",
+  "strand": "Living things and their habitats",
+  "title": "Life cycle of a mammal",
+  "subtitle": "I can describe the life cycle of a mammal and give a familiar example, such as a human, a cat or a whale.",
+  "chips": [
+    "Living things",
+    "Mammals",
+    "🔬 Science"
+  ],
+  "skin": "older",
+  "objects": "cookies",
+  "sticker": {
+    "emoji": "🐶",
+    "label": "Mammal Cycle"
+  },
+  "phase": "going deeper",
+  "source": "NOVA KS2 Science Production Kit v2; SCI-Y5-L002",
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "Meet the mammals",
+      "jeff": [
+        "A puppy and a whale calf look very different. Yet they share an important pattern as they grow."
+      ],
+      "parent": "Recall life-cycle stages. Use animal examples only; no personal family details are needed.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "Which animal is a mammal?",
+          "answer": "Cat",
+          "choices": [
+            "Goldfish",
+            "Chicken",
+            "Cat",
+            "Frog"
+          ],
+          "hint": "Think of an animal with fur.",
+          "explain": "Cats have fur and feed their young milk."
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "What does a young animal usually do before adulthood?",
+          "answer": "Grows and develops",
+          "choices": [
+            "Stops changing",
+            "Grows and develops",
+            "Becomes another species",
+            "Produces an egg every day"
+          ],
+          "hint": "Think about a puppy.",
+          "explain": "Young animals develop towards adulthood."
+        },
+        {
+          "type": "explain",
+          "id": "s3",
+          "prompt": "What do you already know about young mammals?",
+          "model": "A kitten is born alive. Its mother feeds it **milk** as it grows.",
+          "parent": "Accept prior knowledge; introduce milk as evidence."
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "From newborn to adult",
+      "jeff": [
+        "Most mammals give birth to live young. Before birth, the young develop inside their mother.",
+        "Mammal mothers make milk for their young. A juvenile is a young animal that has not yet reached adulthood."
+      ],
+      "parent": "Explain that adult mammals have hair at some stage, even whales. A few mammals lay eggs; all mammal groups produce milk for young. Keep birth discussions factual and non-graphic.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "cycle",
+          "title": "Follow a dog’s life cycle",
+          "intro": "Choose the name of each highlighted stage. The return arrow means a new generation.",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y5-L002-label.webp",
+          "alt": "A mother dog with newborn puppies, a juvenile dog and an adult dog linked by arrows.",
+          "labels": [
+            "newborn puppies nursing",
+            "juvenile puppy",
+            "adult dog"
+          ],
+          "targets": [
+            {
+              "id": "t0",
+              "label": "newborn puppies nursing",
+              "x_pct": 20,
+              "y_pct": 54,
+              "x": 80,
+              "y": 162,
+              "hint": "Look at the highlighted animal or stage."
+            },
+            {
+              "id": "t1",
+              "label": "juvenile puppy",
+              "x_pct": 49,
+              "y_pct": 45,
+              "x": 196,
+              "y": 135,
+              "hint": "Look at the highlighted animal or stage."
+            },
+            {
+              "id": "t2",
+              "label": "adult dog",
+              "x_pct": 83,
+              "y_pct": 43,
+              "x": 332,
+              "y": 129,
+              "hint": "Look at the highlighted animal or stage."
+            }
+          ]
+        },
+        {
+          "type": "explain",
+          "id": "l0",
+          "prompt": "How does the cycle continue?",
+          "model": "Most mammals develop inside the mother before birth. Newborns **nurse** (drink their mother’s milk), grow into **juveniles**, then adults. Adults can reproduce.",
+          "parent": "Listen for milk, growth and new offspring."
+        },
+        {
+          "type": "mcq",
+          "id": "l1",
+          "prompt": "What does nurse mean here?",
+          "answer": "Feed on the mother’s milk",
+          "choices": [
+            "Hatch from an egg",
+            "Grow feathers",
+            "Feed on the mother’s milk",
+            "Sleep in a nest"
+          ],
+          "hint": "Think about newborn puppies.",
+          "explain": "Nursing provides food for young mammals."
+        },
+        {
+          "type": "mcq",
+          "id": "l2",
+          "prompt": "What is a juvenile?",
+          "answer": "A young animal not yet adult",
+          "choices": [
+            "A young animal not yet adult",
+            "An elderly animal",
+            "An animal that has stopped growing forever",
+            "A newborn of a different species"
+          ],
+          "hint": "It comes before adulthood.",
+          "explain": "A **juvenile** is still developing."
+        },
+        {
+          "type": "mcq",
+          "id": "l3",
+          "prompt": "What does the curved arrow from adult to newborn mean?",
+          "answer": "Adults can produce new offspring",
+          "choices": [
+            "Puppies become a different species",
+            "Adults shrink into puppies",
+            "All adults must reproduce",
+            "Adults can produce new offspring"
+          ],
+          "hint": "Think of the next generation.",
+          "explain": "Reproduction begins a new generation."
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Different animals, similar pattern",
+      "jeff": [
+        "A dog lives on land and a whale lives in water. Both are mammals because of their shared features."
+      ],
+      "parent": "Use the picture as an observation aid before sorting. Humans are mammals too. Avoid assuming all mammal young receive the same amount of care.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "animals",
+          "title": "Observe six animals",
+          "intro": "Identify each animal before classifying it.",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y5-L002-sort.svg",
+          "alt": "Dog, whale, bat, chicken, frog and goldfish arranged in two rows.",
+          "labels": [
+            "dog",
+            "whale",
+            "bat",
+            "chicken",
+            "frog",
+            "goldfish"
+          ],
+          "targets": [
+            {
+              "id": "t0",
+              "label": "dog",
+              "x_pct": 16.7,
+              "y_pct": 26,
+              "x": 66.8,
+              "y": 78,
+              "hint": "Look at the highlighted animal or stage."
+            },
+            {
+              "id": "t1",
+              "label": "whale",
+              "x_pct": 50,
+              "y_pct": 26,
+              "x": 200,
+              "y": 78,
+              "hint": "Look at the highlighted animal or stage."
+            },
+            {
+              "id": "t2",
+              "label": "bat",
+              "x_pct": 83.3,
+              "y_pct": 26,
+              "x": 333.2,
+              "y": 78,
+              "hint": "Look at the highlighted animal or stage."
+            },
+            {
+              "id": "t3",
+              "label": "chicken",
+              "x_pct": 16.7,
+              "y_pct": 74,
+              "x": 66.8,
+              "y": 222,
+              "hint": "Look at the highlighted animal or stage."
+            },
+            {
+              "id": "t4",
+              "label": "frog",
+              "x_pct": 50,
+              "y_pct": 74,
+              "x": 200,
+              "y": 222,
+              "hint": "Look at the highlighted animal or stage."
+            },
+            {
+              "id": "t5",
+              "label": "goldfish",
+              "x_pct": 83.3,
+              "y_pct": 74,
+              "x": 333.2,
+              "y": 222,
+              "hint": "Look at the highlighted animal or stage."
+            }
+          ]
+        },
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "classify",
+          "title": "Sort the animals",
+          "options": [
+            "Mammal",
+            "Not a mammal"
+          ],
+          "items": [
+            {
+              "text": "Dog",
+              "ans": "Mammal",
+              "why": "Puppies are born alive and nurse on milk."
+            },
+            {
+              "text": "Whale",
+              "ans": "Mammal",
+              "why": "Whales breathe air and mothers feed calves milk."
+            },
+            {
+              "text": "Bat",
+              "ans": "Mammal",
+              "why": "Bats have fur and nurse their young."
+            },
+            {
+              "text": "Chicken",
+              "ans": "Not a mammal",
+              "why": "A chicken is a bird with feathers."
+            },
+            {
+              "text": "Frog",
+              "ans": "Not a mammal",
+              "why": "A frog is an amphibian and does not produce milk."
+            },
+            {
+              "text": "Goldfish",
+              "ans": "Not a mammal",
+              "why": "A goldfish is a fish and does not nurse its young."
+            }
+          ]
+        },
+        {
+          "type": "explain",
+          "id": "e0",
+          "prompt": "Compare a puppy and a whale calf.",
+          "model": "Both are born alive and nurse on **milk**. Both grow into adults, but they develop at different speeds.",
+          "parent": "Listen for a common pattern and a difference; no exact ages required."
+        },
+        {
+          "type": "mcq",
+          "id": "e1",
+          "prompt": "A whale looks like a fish. Which evidence helps identify it as a mammal?",
+          "answer": "Its mother makes milk for her calf",
+          "choices": [
+            "It swims",
+            "It has a tail",
+            "Its mother makes milk for her calf",
+            "It lives in water"
+          ],
+          "hint": "Look for a mammal feature, not its habitat.",
+          "explain": "Milk production is a defining mammal feature."
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Use the evidence",
+      "jeff": [
+        "Now use the stages and evidence to explain which animals are mammals."
+      ],
+      "parent": "Research one mammal (a pet, a farm animal or a wildlife example) with a grown-up-approved book or page. Make a cycle: young born, fed on milk, grows, adult, has young. Optional: look at a family photo of a pet as a baby and as an adult. Kit: A book or approved page, paper for a cycle, optional pet photos, a grown-up. Safety: A grown-up checks sources. No graphic veterinary videos. Be sensitive about pregnancy in the family and about families formed by adoption — this is about mammals as a group, not a child's own story unless they want it to be.",
+      "blocks": [
+        {
+          "type": "order",
+          "id": "p1",
+          "prompt": "Order a dog’s life cycle from birth.",
+          "answer": [
+            "Puppy is born",
+            "Puppy nurses on milk",
+            "Juvenile grows",
+            "Adult can reproduce"
+          ],
+          "items": [
+            "Puppy nurses on milk",
+            "Juvenile grows",
+            "Adult can reproduce",
+            "Puppy is born"
+          ],
+          "hint": "Begin with birth.",
+          "explain": "The cycle connects generations."
+        },
+        {
+          "type": "mcq",
+          "id": "p2",
+          "prompt": "A kitten grows into a cat. What happens to its species?",
+          "answer": "It stays the same species",
+          "choices": [
+            "It becomes a different mammal species",
+            "It becomes a dog",
+            "It stays the same species",
+            "It stops being a mammal"
+          ],
+          "hint": "Growth is not a change of species.",
+          "explain": "A kitten and adult cat are the same species."
+        },
+        {
+          "type": "mcq",
+          "id": "p3",
+          "prompt": "A bird drinks a little milk from a dish. Does this make it a mammal?",
+          "answer": "No, drinking milk is not the defining feature",
+          "choices": [
+            "No, drinking milk is not the defining feature",
+            "Yes, if the milk is warm",
+            "Yes, any milk drinker is a mammal",
+            "Only if it drinks every day"
+          ],
+          "hint": "Who produces milk for young?",
+          "explain": "Mammal mothers produce milk; drinking milk alone does not identify a mammal."
+        },
+        {
+          "type": "input",
+          "id": "p4",
+          "prompt": "Complete: A young animal that has not reached adulthood is a ______.",
+          "answer": "juvenile",
+          "hint": "It begins with j.",
+          "inputmode": "text",
+          "explain": "A **juvenile** is a developing young animal."
+        },
+        {
+          "type": "mcq",
+          "id": "p5",
+          "prompt": "Which statement about humans is correct?",
+          "answer": "Humans are mammals",
+          "choices": [
+            "Humans are not animals",
+            "Humans are birds",
+            "Humans are fish",
+            "Humans are mammals"
+          ],
+          "hint": "Think about hair and milk production.",
+          "explain": "Humans belong to the mammal group."
+        },
+        {
+          "type": "mcq",
+          "id": "p6",
+          "prompt": "Which statement about mammal births is most accurate?",
+          "answer": "Most mammals give birth to live young",
+          "choices": [
+            "All mammals hatch from eggs",
+            "Every mammal lays eggs",
+            "No mammal gives birth",
+            "Most mammals give birth to live young"
+          ],
+          "hint": "Most is more accurate than all.",
+          "explain": "Most mammals bear live young; platypuses and echidnas are exceptions."
+        },
+        {
+          "type": "mcq",
+          "id": "p7",
+          "prompt": "What can a young whale and a young dog both receive from their mothers?",
+          "answer": "Milk and care",
+          "choices": [
+            "Feathers",
+            "Milk and care",
+            "Eggshells",
+            "Gills"
+          ],
+          "hint": "Think about nursing.",
+          "explain": "Mammal mothers produce milk; many also protect and care for young."
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Your mammal expert check",
+      "jeff": [
+        "You have followed a mammal through its life cycle. Show me the evidence you would use to identify one."
+      ],
+      "parent": "Listen for live birth in most mammals, milk, growth and reproduction. A grown-up checks any sources used in the optional research.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "Which pair describes two mammal features?",
+          "answer": "Hair or fur and mothers producing milk",
+          "choices": [
+            "Scales and gills",
+            "Hair or fur and mothers producing milk",
+            "Six legs and antennae",
+            "Feathers and wings"
+          ],
+          "hint": "Think about a cat and its kittens.",
+          "explain": "Mammals have hair at some stage and produce milk for their young."
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "Which stage can begin the next generation?",
+          "answer": "Adult reproduction",
+          "choices": [
+            "Drinking water",
+            "Juvenile growth",
+            "Adult reproduction",
+            "Learning to walk"
+          ],
+          "hint": "A new generation needs offspring.",
+          "explain": "Adults can reproduce."
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "Why might a whale and a dog have different life-cycle lengths?",
+          "answer": "Different species develop at different rates",
+          "choices": [
+            "Different species develop at different rates",
+            "All mammal cycles last one year",
+            "Dogs do not grow",
+            "Whales are not mammals"
+          ],
+          "hint": "Shared stages do not mean identical timing.",
+          "explain": "Life-cycle timing varies among mammals."
+        },
+        {
+          "type": "explain",
+          "id": "xs",
+          "prompt": "Describe a mammal’s life cycle and name two mammal features.",
+          "model": "A puppy is born alive, nurses on **milk**, grows into a **juvenile**, then an adult that can reproduce. Dogs have **fur** and mothers make milk.",
+          "parent": "Accept a correct mammal example with the stages and two defining features."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "SCI-Y5-L002-label.webp",
+      "slot": "label",
+      "widget": "labeldiag",
+      "aspect": "4:3",
+      "shows": "A clear diagram of the main parts in this lesson (Living things and their habitats — Life cycle of a mammal). Key idea: Live young, milk, and growing to an adult that can reproduce, with a calm, factual tone.. Spread the parts out with empty margin for circular hotspots. Faces on objects where it makes sense. No words.",
+      "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 4:3. Centre the diagram with plenty of empty margin so circular hotspots can sit on each named part. Keep the parts visually separated and obvious. A clear diagram of the main parts in this lesson (Living things and their habitats — Life cycle of a mammal). Key idea: Live young, milk, and growing to an adult that can reproduce, with a calm, factual tone.. Spread the parts out with empty margin for circular hotspots. Faces on objects where it makes sense. No words. Leave clear space so circular hotspots can sit on: first part around 22% x, 50% y (left-hand main part, clearly separated); second part around 50% x, 50% y (centre part); third part around 78% x, 50% y (right-hand main part). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+      "hotspots": [
+        {
+          "id": "a",
+          "label": "first part",
+          "x_pct": 22,
+          "y_pct": 50,
+          "note": "left-hand main part, clearly separated"
+        },
+        {
+          "id": "b",
+          "label": "second part",
+          "x_pct": 50,
+          "y_pct": 50,
+          "note": "centre part"
+        },
+        {
+          "id": "c",
+          "label": "third part",
+          "x_pct": 78,
+          "y_pct": 50,
+          "note": "right-hand main part"
+        }
+      ]
+    },
+    {
+      "file": "SCI-Y5-L002-sort.webp",
+      "slot": "sort",
+      "widget": "scisort",
+      "aspect": "16:9",
+      "shows": "A set of cartoon objects for a sorting game in this lesson (Living things and their habitats — Life cycle of a mammal). Vocabulary flavour: mammal, live young, milk, juvenile, adult, gestate (optional), nurse, fur or hair. Interaction idea: Label a mammal cycle. Sort: which of these is a mammal, and how do we know? Practice: compare a dog and a whale cycle (same pattern, different times). Exit: two mammal features lin. Space the objects apart. Faces on objects where it makes sense. No category titles and no other words.",
+      "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9. Show a clear set of cartoon objects that can be sorted into groups, spaced apart on a table or in a gentle landscape. Do not draw category names or any words. A set of cartoon objects for a sorting game in this lesson (Living things and their habitats — Life cycle of a mammal). Vocabulary flavour: mammal, live young, milk, juvenile, adult, gestate (optional), nurse, fur or hair. Interaction idea: Label a mammal cycle. Sort: which of these is a mammal, and how do we know? Practice: compare a dog and a whale cycle (same pattern, different times). Exit: two mammal features lin. Space the objects apart. Faces on objects where it makes sense. No category titles and no other words. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+      "hotspots": [],
+      "hotspot_notes": "No hotspots required."
+    }
+  ],
+  "curriculum": {
+    "id": "SCI-Y5-L002",
+    "year": 5,
+    "n": 2,
+    "term": 1,
+    "term_name": "Autumn 1",
+    "unit": "Living things and their habitats",
+    "title": "Life cycle of a mammal",
+    "objective": "I can describe the life cycle of a mammal and give a familiar example, such as a human, a cat or a whale.",
+    "desc": "Live young, milk, and growing to an adult that can reproduce, with a calm, factual tone.",
+    "vocab": "mammal, live young, milk, juvenile, adult, gestate (optional), nurse, fur or hair",
+    "ws": "Comparing stages; recording a labelled cycle; using evidence from examples.",
+    "exp": "Research one mammal (a pet, a farm animal or a wildlife example) with a grown-up-approved book or page. Make a cycle: young born, fed on milk, grows, adult, has young. Optional: look at a family photo of a pet as a baby and as an adult.",
+    "kit": "A book or approved page, paper for a cycle, optional pet photos, a grown-up.",
+    "safety": "A grown-up checks sources. No graphic veterinary videos. Be sensitive about pregnancy in the family and about families formed by adoption — this is about mammals as a group, not a child's own story unless they want it to be.",
+    "adult": "yes",
+    "ix": "Label a mammal cycle. Sort: which of these is a mammal, and how do we know? Practice: compare a dog and a whale cycle (same pattern, different times). Exit: two mammal features linked to the cycle.",
+    "misc": "All mammals lay eggs (platypus and echidna can be a later curiosity, not a Y5 requirement); if it drinks milk from a carton it is a mammal; humans are not mammals; a pup or calf is a different species from the adult; mammals do not look after their young.",
+    "skin": "older",
+    "sticker": "🐶 Mammal Cycle",
+    "images": [
+      {
+        "file": "SCI-Y5-L002-label.webp",
+        "slot": "label",
+        "widget": "labeldiag",
+        "aspect": "4:3",
+        "shows": "A clear diagram of the main parts in this lesson (Living things and their habitats — Life cycle of a mammal). Key idea: Live young, milk, and growing to an adult that can reproduce, with a calm, factual tone.. Spread the parts out with empty margin for circular hotspots. Faces on objects where it makes sense. No words.",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 4:3. Centre the diagram with plenty of empty margin so circular hotspots can sit on each named part. Keep the parts visually separated and obvious. A clear diagram of the main parts in this lesson (Living things and their habitats — Life cycle of a mammal). Key idea: Live young, milk, and growing to an adult that can reproduce, with a calm, factual tone.. Spread the parts out with empty margin for circular hotspots. Faces on objects where it makes sense. No words. Leave clear space so circular hotspots can sit on: first part around 22% x, 50% y (left-hand main part, clearly separated); second part around 50% x, 50% y (centre part); third part around 78% x, 50% y (right-hand main part). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [
+          {
+            "id": "a",
+            "label": "first part",
+            "x_pct": 22,
+            "y_pct": 50,
+            "note": "left-hand main part, clearly separated"
+          },
+          {
+            "id": "b",
+            "label": "second part",
+            "x_pct": 50,
+            "y_pct": 50,
+            "note": "centre part"
+          },
+          {
+            "id": "c",
+            "label": "third part",
+            "x_pct": 78,
+            "y_pct": 50,
+            "note": "right-hand main part"
+          }
+        ]
+      },
+      {
+        "file": "SCI-Y5-L002-sort.webp",
+        "slot": "sort",
+        "widget": "scisort",
+        "aspect": "16:9",
+        "shows": "A set of cartoon objects for a sorting game in this lesson (Living things and their habitats — Life cycle of a mammal). Vocabulary flavour: mammal, live young, milk, juvenile, adult, gestate (optional), nurse, fur or hair. Interaction idea: Label a mammal cycle. Sort: which of these is a mammal, and how do we know? Practice: compare a dog and a whale cycle (same pattern, different times). Exit: two mammal features lin. Space the objects apart. Faces on objects where it makes sense. No category titles and no other words.",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9. Show a clear set of cartoon objects that can be sorted into groups, spaced apart on a table or in a gentle landscape. Do not draw category names or any words. A set of cartoon objects for a sorting game in this lesson (Living things and their habitats — Life cycle of a mammal). Vocabulary flavour: mammal, live young, milk, juvenile, adult, gestate (optional), nurse, fur or hair. Interaction idea: Label a mammal cycle. Sort: which of these is a mammal, and how do we know? Practice: compare a dog and a whale cycle (same pattern, different times). Exit: two mammal features lin. Space the objects apart. Faces on objects where it makes sense. No category titles and no other words. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots required."
+      }
+    ]
+  }
+}

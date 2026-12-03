@@ -1,0 +1,18 @@
+[
+ {
+  "id": "SCI-Y5-L020",
+  "title": "Choosing materials for a job",
+  "stages": 5,
+  "q_ok": 16,
+  "q_total": 16,
+  "wrong_rejected": 18,
+  "boards": 0,
+  "widgets": 4,
+  "problems": [],
+  "progress": "23/23 done",
+  "missing": null,
+  "errors": [],
+  "pass": true,
+  "file": "NOVA-SCI-Y5-L020.html"
+ }
+]

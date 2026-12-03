@@ -1,0 +1,521 @@
+{
+  "id": "SCI-Y5-L001",
+  "year": 5,
+  "lesson": 1,
+  "subject": "Science",
+  "strand": "Living things and their habitats",
+  "title": "What is a life cycle?",
+  "subtitle": "I can explain what a life cycle is and I can order the main stages in a simple example.",
+  "chips": [
+    "Living things",
+    "Life cycles",
+    "🔬 Science"
+  ],
+  "skin": "older",
+  "objects": "cookies",
+  "sticker": {
+    "emoji": "🔄",
+    "label": "Cycle Starter"
+  },
+  "phase": "first steps",
+  "source": "NOVA KS2 Science Production Kit v2; Year 5 curriculum row SCI-Y5-L001",
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "Think like a biologist",
+      "jeff": [
+        "A chick does not stay a chick forever. Today we will follow how living things change and how new generations begin."
+      ],
+      "parent": "Objective: I can explain what a life cycle is and I can order the main stages in a simple example. Use drawings or books; no graphic birth videos. A plant example is fine for sensitive family circumstances.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "warm",
+          "title": "Which describes a life cycle?",
+          "options": [
+            "Life cycle",
+            "Not a life cycle"
+          ],
+          "items": [
+            {
+              "text": "A chick grows into a hen and the hen produces offspring",
+              "ans": "Life cycle",
+              "why": "This describes stages across generations."
+            },
+            {
+              "text": "A fox eats a rabbit",
+              "ans": "Not a life cycle",
+              "why": "That is a feeding relationship."
+            },
+            {
+              "text": "A seed grows into a plant that produces seeds",
+              "ans": "Life cycle",
+              "why": "Plants also have life cycles."
+            },
+            {
+              "text": "A clock goes round each day",
+              "ans": "Not a life cycle",
+              "why": "A clock is not alive."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "What happens as a young animal develops?",
+          "answer": "It grows and changes",
+          "choices": [
+            "It grows and changes",
+            "It stays exactly the same",
+            "It becomes its own parent",
+            "It changes into another species"
+          ],
+          "hint": "Think of a chick becoming a hen.",
+          "explain": "Living things **grow** and develop."
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "Which word means the young produced by a parent?",
+          "answer": "offspring",
+          "choices": [
+            "offspring",
+            "habitat",
+            "predator",
+            "food chain"
+          ],
+          "hint": "A puppy is an example.",
+          "explain": "**Offspring** are the young produced by living things."
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "A cycle, not just a timeline",
+      "jeff": [
+        "A life cycle describes the stages in a living thing’s life. Reproduction makes offspring, starting the next generation.",
+        "Follow the arrows: an adult never turns back into an egg. The returning arrow connects parents to their offspring."
+      ],
+      "parent": "Teach birth or hatching, growth, adulthood and reproduction. A chicken needs a fertilised egg for a chick to develop; not all eggs hatch. Death ends an individual life, not necessarily the cycle of a species.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "wheel",
+          "title": "Follow the chicken life cycle",
+          "intro": "Name each highlighted stage. The curved arrow represents a new generation.",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y5-L001-label.webp",
+          "alt": "An egg containing a developing chick, a hatched chick and an adult hen, with arrows connecting the stages and returning to the egg.",
+          "labels": [
+            "developing chick in egg",
+            "young chick",
+            "adult hen"
+          ],
+          "targets": [
+            {
+              "id": "egg",
+              "label": "developing chick in egg",
+              "x": 56,
+              "y": 132,
+              "x_pct": 14,
+              "y_pct": 44,
+              "hint": "Look inside the shell."
+            },
+            {
+              "id": "chick",
+              "label": "young chick",
+              "x": 192,
+              "y": 138,
+              "x_pct": 48,
+              "y_pct": 46,
+              "hint": "This bird has hatched."
+            },
+            {
+              "id": "hen",
+              "label": "adult hen",
+              "x": 336,
+              "y": 126,
+              "x_pct": 84,
+              "y_pct": 42,
+              "hint": "This fully grown bird can reproduce."
+            }
+          ]
+        },
+        {
+          "type": "explain",
+          "id": "teach",
+          "prompt": "Read the wheel from the egg. What does each arrow mean?",
+          "model": "A chick develops inside a **fertilised egg**, then hatches. It grows into an adult. Adult chickens can **reproduce**, producing fertilised eggs for the next **generation**.",
+          "parent": "Listen for the direction of the arrows and the difference between an individual and a generation."
+        },
+        {
+          "type": "mcq",
+          "id": "l1",
+          "prompt": "Why does the final arrow point towards an egg?",
+          "answer": "A new generation can begin",
+          "choices": [
+            "A new generation can begin",
+            "The hen shrinks into an egg",
+            "The same chick hatches twice",
+            "All hens lay fertilised eggs every day"
+          ],
+          "hint": "The arrow links adults to offspring.",
+          "explain": "The next **generation** begins when offspring are produced."
+        },
+        {
+          "type": "mcq",
+          "id": "l2",
+          "prompt": "What is reproduction?",
+          "answer": "Producing offspring",
+          "choices": [
+            "Producing offspring",
+            "Getting larger",
+            "Finding food",
+            "Moving to a new habitat"
+          ],
+          "hint": "It is how a new generation starts.",
+          "explain": "To **reproduce** means to produce offspring."
+        },
+        {
+          "type": "mcq",
+          "id": "l3",
+          "prompt": "What is the difference between a timeline and a life-cycle wheel?",
+          "answer": "A wheel shows how stages repeat in new generations",
+          "choices": [
+            "A wheel shows how stages repeat in new generations",
+            "A timeline always shows food chains",
+            "A wheel means one animal lives forever",
+            "A wheel means everything happens in a day"
+          ],
+          "hint": "Think about the returning arrow.",
+          "explain": "A cycle repeats across **generations**, not necessarily within one day."
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Compare different living things",
+      "jeff": [
+        "A chicken hatches, but a puppy is born. Different living things have different stages, yet both can produce offspring as adults."
+      ],
+      "parent": "Compare familiar animals with a flowering plant. Keep the focus on common patterns, not detailed reproduction mechanisms.",
+      "blocks": [
+        {
+          "type": "explain",
+          "id": "ex1",
+          "prompt": "Compare a dog with a chicken. What is similar and what is different?",
+          "model": "A puppy is **born** and a chick **hatches**. Both grow into adults. Adult animals can reproduce and produce offspring.",
+          "parent": "Listen for one similarity and one difference."
+        },
+        {
+          "type": "order",
+          "id": "ex2",
+          "prompt": "Order the stages of a dog’s life cycle, starting with birth.",
+          "answer": [
+            "Puppy is born",
+            "Puppy grows",
+            "Adult dog",
+            "Adult dogs produce puppies"
+          ],
+          "items": [
+            "Adult dog",
+            "Adult dogs produce puppies",
+            "Puppy is born",
+            "Puppy grows"
+          ],
+          "hint": "Start with the youngest stage.",
+          "explain": "Birth, growth, adulthood and reproduction describe this simple example."
+        },
+        {
+          "type": "mcq",
+          "id": "e1",
+          "prompt": "Which plant stage can begin a new generation?",
+          "answer": "A new seed grows",
+          "choices": [
+            "A new seed grows",
+            "A leaf falls",
+            "A flower wilts",
+            "A stem bends"
+          ],
+          "hint": "A new plant can grow from this.",
+          "explain": "A **seed** can grow into a new plant."
+        },
+        {
+          "type": "mcq",
+          "id": "e2",
+          "prompt": "Do all animals have exactly the same named stages?",
+          "answer": "No, their stages can differ",
+          "choices": [
+            "No, their stages can differ",
+            "Yes, all hatch from eggs",
+            "Yes, all are called chicks",
+            "No, only birds have life cycles"
+          ],
+          "hint": "Compare a puppy and a chick.",
+          "explain": "Life cycles share patterns but their specific **stages** differ."
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Repair the cycle",
+      "jeff": [
+        "Your mission: put stages in order, spot missing links and explain why a life-cycle wheel keeps going."
+      ],
+      "parent": "Pick a familiar animal (a pet, a hen, a frog in a book). Draw a cycle wheel with at least four stages and arrows that return to the start. Talk about what 'cycle' means (it happens again in the next generation), not just a timeline that stops. Kit: Paper, a pencil, a plate to draw around, optional photos, a book or the on-screen examples. Keep examples age-right. No graphic birth videos required. If a family has had a bereavement or infertility worries, a grown-up may choose a plant or a story-animal example.",
+      "blocks": [
+        {
+          "type": "order",
+          "id": "p1",
+          "prompt": "Order these chicken stages from the developing egg.",
+          "answer": [
+            "Chick develops in egg",
+            "Chick hatches",
+            "Young chicken grows into an adult",
+            "Adults reproduce and fertilised eggs are produced"
+          ],
+          "items": [
+            "Young chicken grows into an adult",
+            "Adults reproduce and fertilised eggs are produced",
+            "Chick develops in egg",
+            "Chick hatches"
+          ],
+          "hint": "Hatching follows development inside the egg.",
+          "explain": "These stages connect one generation to the next."
+        },
+        {
+          "type": "mcq",
+          "id": "p2",
+          "prompt": "A wheel shows egg → chick → adult. Which link is missing?",
+          "answer": "Adult reproduction leads to new fertilised eggs",
+          "choices": [
+            "Adult reproduction leads to new fertilised eggs",
+            "The chick eats the adult",
+            "The adult becomes a chick again",
+            "The egg eats food"
+          ],
+          "hint": "The next generation needs a starting point.",
+          "explain": "**Reproduction** links the adult to the next generation."
+        },
+        {
+          "type": "mcq",
+          "id": "p3",
+          "prompt": "Which arrow repairs a wheel where the chick points back to the egg?",
+          "answer": "Egg → chick",
+          "choices": [
+            "Egg → chick",
+            "Chick → egg",
+            "Adult → chick",
+            "Egg → adult"
+          ],
+          "hint": "Which stage happens before hatching?",
+          "explain": "An egg containing a developing chick comes before a hatched chick."
+        },
+        {
+          "type": "input",
+          "id": "p4",
+          "prompt": "Complete: a group of offspring born around the same period belongs to a new ______.",
+          "hint": "The word begins with g.",
+          "answer": "generation",
+          "inputmode": "text",
+          "explain": "A **generation** is a group of living things at a similar step in a family line."
+        },
+        {
+          "type": "mcq",
+          "id": "p5",
+          "prompt": "A hen dies. What may happen to the life cycle of chickens?",
+          "answer": "It continues through surviving offspring that reproduce",
+          "choices": [
+            "It continues through surviving offspring that reproduce",
+            "Every chicken dies at once",
+            "The hen hatches again",
+            "Death cannot occur in a life cycle"
+          ],
+          "hint": "Think about different individuals.",
+          "explain": "An individual life ends at **death**, but the cycle can continue through other generations."
+        },
+        {
+          "type": "mcq",
+          "id": "p6",
+          "prompt": "Which diagram best records a life cycle?",
+          "answer": "Stages joined by arrows that return to the beginning of the next generation",
+          "choices": [
+            "Stages joined by arrows that return to the beginning of the next generation",
+            "A list of foods eaten by a fox",
+            "A map of animal habitats",
+            "A tally of how many animals live nearby"
+          ],
+          "hint": "Show the order and the repeated pattern.",
+          "explain": "A **cycle diagram** shows stages and their links."
+        },
+        {
+          "type": "mcq",
+          "id": "p7",
+          "prompt": "How long does a life cycle take?",
+          "answer": "It depends on the living thing",
+          "choices": [
+            "It depends on the living thing",
+            "Exactly one day for every species",
+            "Exactly one year for every species",
+            "Only a few minutes"
+          ],
+          "hint": "Compare a tree with an insect.",
+          "explain": "Life-cycle durations vary between species."
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Show what you know",
+      "jeff": [
+        "One final check: can you explain the stages and why the next generation matters?"
+      ],
+      "parent": "Listen for growth, reproduction and offspring. A child can use a plant or story animal instead of a sensitive example.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "What does a life cycle describe?",
+          "answer": "Stages in the life of a living thing, repeated across generations",
+          "choices": [
+            "Stages in the life of a living thing, repeated across generations",
+            "Which animal eats which",
+            "Where an animal sleeps",
+            "How fast an animal moves"
+          ],
+          "hint": "Think growth and reproduction.",
+          "explain": "A **life cycle** shows life stages and how generations continue."
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "Which statement about an adult animal is correct?",
+          "answer": "It may reproduce and produce offspring",
+          "choices": [
+            "It may reproduce and produce offspring",
+            "It must always reproduce",
+            "It returns to its own birth",
+            "Its species has no further generations"
+          ],
+          "hint": "Not every adult produces young.",
+          "explain": "An adult may **reproduce**; not every individual does."
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "Why is a life cycle drawn with a returning arrow?",
+          "answer": "Offspring can begin the next generation",
+          "choices": [
+            "Offspring can begin the next generation",
+            "Animals never die",
+            "All stages happen simultaneously",
+            "Adults become their own offspring"
+          ],
+          "hint": "The arrow joins two generations.",
+          "explain": "The cycle continues in the **next generation**."
+        },
+        {
+          "type": "explain",
+          "id": "xs",
+          "prompt": "Explain a life cycle aloud using one example.",
+          "model": "A life cycle is the sequence of **stages** in a living thing’s life. A chick hatches, grows into an adult, and adult chickens can reproduce. Their **offspring** begin the next **generation**.",
+          "parent": "Listen for correctly ordered stages and reproduction, not an adult turning into its own egg."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "SCI-Y5-L001-label.webp",
+      "slot": "label",
+      "widget": "labeldiag",
+      "aspect": "4:3",
+      "shows": "A clear diagram of the main parts in this lesson (Living things and their habitats — What is a life cycle?). Key idea: A clear definition and a first cycle wheel, ready for mammal, amphibian, insect and bird comparisons.. Spread the parts out with empty margin for circular hotspots. Faces on objects where it makes sense. No words.",
+      "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 4:3. Centre the diagram with plenty of empty margin so circular hotspots can sit on each named part. Keep the parts visually separated and obvious. A clear diagram of the main parts in this lesson (Living things and their habitats — What is a life cycle?). Key idea: A clear definition and a first cycle wheel, ready for mammal, amphibian, insect and bird comparisons.. Spread the parts out with empty margin for circular hotspots. Faces on objects where it makes sense. No words. Leave clear space so circular hotspots can sit on: first part around 22% x, 50% y (left-hand main part, clearly separated); second part around 50% x, 50% y (centre part); third part around 78% x, 50% y (right-hand main part). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+      "hotspots": [
+        {
+          "id": "a",
+          "label": "first part",
+          "x_pct": 22,
+          "y_pct": 50,
+          "note": "left-hand main part, clearly separated"
+        },
+        {
+          "id": "b",
+          "label": "second part",
+          "x_pct": 50,
+          "y_pct": 50,
+          "note": "centre part"
+        },
+        {
+          "id": "c",
+          "label": "third part",
+          "x_pct": 78,
+          "y_pct": 50,
+          "note": "right-hand main part"
+        }
+      ]
+    }
+  ],
+  "curriculum": {
+    "id": "SCI-Y5-L001",
+    "year": 5,
+    "n": 1,
+    "term": 1,
+    "term_name": "Autumn 1",
+    "unit": "Living things and their habitats",
+    "title": "What is a life cycle?",
+    "objective": "I can explain what a life cycle is and I can order the main stages in a simple example.",
+    "desc": "A clear definition and a first cycle wheel, ready for mammal, amphibian, insect and bird comparisons.",
+    "vocab": "life cycle, stage, birth, growth, reproduce, adult, offspring, generation",
+    "ws": "Recording a process as a cycle diagram; using precise scientific language.",
+    "exp": "Pick a familiar animal (a pet, a hen, a frog in a book). Draw a cycle wheel with at least four stages and arrows that return to the start. Talk about what 'cycle' means (it happens again in the next generation), not just a timeline that stops.",
+    "kit": "Paper, a pencil, a plate to draw around, optional photos, a book or the on-screen examples.",
+    "safety": "Keep examples age-right. No graphic birth videos required. If a family has had a bereavement or infertility worries, a grown-up may choose a plant or a story-animal example.",
+    "adult": "no",
+    "ix": "Learn: a cycle vs a straight timeline. Label a simple wheel. Practice: repair a cycle with a missing stage or a one-way arrow. Exit: 'a life cycle goes on in the next generation'.",
+    "misc": "A life cycle is the same as a food chain; once an animal is an adult the cycle stops; every animal has the same four named stages; a cycle cannot include death; plants do not have life cycles; 'cycle' means it happens in one day.",
+    "skin": "older",
+    "sticker": "🔄 Cycle Starter",
+    "images": [
+      {
+        "file": "SCI-Y5-L001-label.webp",
+        "slot": "label",
+        "widget": "labeldiag",
+        "aspect": "4:3",
+        "shows": "A clear diagram of the main parts in this lesson (Living things and their habitats — What is a life cycle?). Key idea: A clear definition and a first cycle wheel, ready for mammal, amphibian, insect and bird comparisons.. Spread the parts out with empty margin for circular hotspots. Faces on objects where it makes sense. No words.",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 4:3. Centre the diagram with plenty of empty margin so circular hotspots can sit on each named part. Keep the parts visually separated and obvious. A clear diagram of the main parts in this lesson (Living things and their habitats — What is a life cycle?). Key idea: A clear definition and a first cycle wheel, ready for mammal, amphibian, insect and bird comparisons.. Spread the parts out with empty margin for circular hotspots. Faces on objects where it makes sense. No words. Leave clear space so circular hotspots can sit on: first part around 22% x, 50% y (left-hand main part, clearly separated); second part around 50% x, 50% y (centre part); third part around 78% x, 50% y (right-hand main part). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [
+          {
+            "id": "a",
+            "label": "first part",
+            "x_pct": 22,
+            "y_pct": 50,
+            "note": "left-hand main part, clearly separated"
+          },
+          {
+            "id": "b",
+            "label": "second part",
+            "x_pct": 50,
+            "y_pct": 50,
+            "note": "centre part"
+          },
+          {
+            "id": "c",
+            "label": "third part",
+            "x_pct": 78,
+            "y_pct": 50,
+            "note": "right-hand main part"
+          }
+        ]
+      }
+    ]
+  }
+}

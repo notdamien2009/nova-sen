@@ -1,0 +1,418 @@
+{
+  "id": "SCI-Y5-L028",
+  "year": 5,
+  "lesson": 28,
+  "subject": "Science",
+  "strand": "Earth and space",
+  "title": "The apparent movement of the Sun",
+  "subtitle": "I can use the Earth’s rotation to explain the apparent movement of the Sun across the sky, and I can link this to changing shadows.",
+  "chips": [
+    "Earth and space",
+    "Shadows",
+    "🔬 Science"
+  ],
+  "skin": "older",
+  "objects": "cookies",
+  "sticker": {
+    "emoji": "☀️",
+    "label": "Apparent Path"
+  },
+  "source": "NOVA KS2 Science production kit v2",
+  "curriculum": {
+    "id": "SCI-Y5-L028",
+    "year": 5,
+    "n": 28,
+    "term": 5,
+    "term_name": "Summer 1",
+    "unit": "Earth and space",
+    "title": "The apparent movement of the Sun",
+    "objective": "I can use the Earth’s rotation to explain the apparent movement of the Sun across the sky, and I can link this to changing shadows.",
+    "desc": "A sundial or shadow-stick revisit from Year 3, now with the correct explanation.",
+    "vocab": "apparent, movement, sky, shadow, rotation, sunrise, sunset, sundial",
+    "ws": "Observing over time; explaining an appearance with a hidden movement; recording shadow positions.",
+    "exp": "On a sunny day, repeat a safe shadow-stick or sundial (morning and afternoon marks) without looking at the Sun. Then replay the globe-and-lamp model and show why the Sun seems to travel. If it is cloudy, use the on-screen time-lapse and still run the model.",
+    "kit": "A stick or a sundial, chalk, a sunny safe spot or the on-screen time-lapse, the lamp-and-globe model, a grown-up, sun hats.",
+    "safety": "NEVER look at the Sun. Outdoor safety and sun protection. A grown-up chooses the spot, away from roads. The 'Sun path' is an appearance.",
+    "adult": "yes",
+    "ix": "Time-lapse of shadows plus the rotation model overlaid. Practice: fix Jeff's diary ('the Sun ran from the east door to the west fence'). Exit: 'apparent' in a child-friendly sentence.",
+    "misc": "The Sun really travels over the houses; morning and afternoon shadows prove the Sun is small and close; the apparent path means scientists are guessing; shadows change because trees grow during the day; sunrise is the Earth starting to orbit.",
+    "skin": "older",
+    "sticker": "☀️ Apparent Path",
+    "images": [
+      {
+        "file": "SCI-Y5-L028-predict.webp",
+        "slot": "predict",
+        "widget": "predictreveal",
+        "aspect": "16:9",
+        "shows": "The experiment SET-UP for this lesson: The apparent movement of the Sun. Show the starting scene clearly, before the change, with matching characters that can appear again in the result picture. Faces: hopeful or waiting, not yet the final mood. Home experiment flavour: On a sunny day, repeat a safe shadow-stick or sundial (morning and afternoon marks) without looking at the Sun. Then replay the globe-and-lamp model and show why the Sun seems to travel. If it is cloudy, use the on-screen time-lapse and sti",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Never show a character looking at the Sun. The Sun may have a friendly face but is not for staring at. Aspect ratio 16:9, wide landscape. This is the EXPERIMENT SET-UP, before the change. Leave space for a matching result picture later, same camera, same characters, same layout. The experiment SET-UP for this lesson: The apparent movement of the Sun. Show the starting scene clearly, before the change, with matching characters that can appear again in the result picture. Faces: hopeful or waiting, not yet the final mood. Home experiment flavour: On a sunny day, repeat a safe shadow-stick or sundial (morning and afternoon marks) without looking at the Sun. Then replay the globe-and-lamp model and show why the Sun seems to travel. If it is cloudy, use the on-screen time-lapse and sti Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots. Keep set-up and result as the same scene so they can fade."
+      },
+      {
+        "file": "SCI-Y5-L028-predict-result.webp",
+        "slot": "predict-result",
+        "widget": "predictreveal",
+        "aspect": "16:9",
+        "shows": "The experiment RESULT for this lesson: The apparent movement of the Sun. Same camera, same characters and layout as the set-up. Show what changed (growth, a shadow appearing, a lamp lighting, layers settling, ice melting, a magnet moving, and so on) with faces that match the outcome (happy/glowing vs sad/droopy/dark).",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Never show a character looking at the Sun. The Sun may have a friendly face but is not for staring at. Aspect ratio 16:9, wide landscape. This is the RESULT after the change, using the SAME camera, characters and layout as the set-up picture, so a fade looks like a time-lapse not a cut. The experiment RESULT for this lesson: The apparent movement of the Sun. Same camera, same characters and layout as the set-up. Show what changed (growth, a shadow appearing, a lamp lighting, layers settling, ice melting, a magnet moving, and so on) with faces that match the outcome (happy/glowing vs sad/droopy/dark). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots. Keep set-up and result as the same scene so they can fade."
+      }
+    ]
+  },
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "A moving shadow",
+      "jeff": [
+        "Yesterday we learned why Earth has day and night. Today we use shadows as evidence of the changing direction of sunlight."
+      ],
+      "parent": "Never look directly at the Sun. A grown-up chooses a safe sunny spot away from roads; use sun protection. Use the screen model on cloudy days.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "q02",
+          "prompt": "What causes day and night?",
+          "answer": "Earth rotating",
+          "choices": [
+            "Clouds moving",
+            "The Sun going out",
+            "Earth orbiting once a day",
+            "Earth rotating"
+          ],
+          "explain": "Earth rotates on its axis.",
+          "hint": "Think of a spinning globe."
+        },
+        {
+          "type": "mcq",
+          "id": "q03",
+          "prompt": "What produces a shadow?",
+          "answer": "An object blocking light",
+          "choices": [
+            "An object making light",
+            "An object blocking light",
+            "A change of colour",
+            "Wind blowing"
+          ],
+          "explain": "An opaque object blocks light.",
+          "hint": "Think of a stick in sunlight."
+        },
+        {
+          "type": "explain",
+          "id": "q04",
+          "prompt": "What might happen to a stick shadow during a sunny day?",
+          "model": "Its direction and length may change even though the stick stays still.",
+          "parent": "Listen for rotation, apparent movement and the direction of light.",
+          "starter": "This happens because…"
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "Appearance versus reality",
+      "jeff": [
+        "Apparent means how something seems to us. Earth rotates from west to east, so the Sun appears to move from east towards west across the sky. As the direction of sunlight changes, shadows change direction and length."
+      ],
+      "parent": "Never look directly at the Sun. A grown-up chooses a safe sunny spot away from roads; use sun protection. Use the screen model on cloudy days.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "q05",
+          "prompt": "What does apparent mean?",
+          "answer": "How something seems",
+          "choices": [
+            "How heavy it is",
+            "A guess with no evidence",
+            "A type of shadow",
+            "How something seems"
+          ],
+          "explain": "Apparent describes how something looks from our viewpoint.",
+          "hint": "Think of looking out of a moving train."
+        },
+        {
+          "type": "mcq",
+          "id": "q06",
+          "prompt": "Why does the Sun appear to cross the sky?",
+          "answer": "Earth rotates",
+          "choices": [
+            "The Moon pulls the Sun",
+            "Earth rotates",
+            "Earth stops spinning",
+            "The Sun orbits Earth daily"
+          ],
+          "explain": "Our viewpoint changes as Earth turns.",
+          "hint": "Recall day and night."
+        },
+        {
+          "type": "mcq",
+          "id": "q07",
+          "prompt": "Where does a shadow point?",
+          "answer": "Away from the light source",
+          "choices": [
+            "Towards the light source",
+            "Away from the light source",
+            "Always east",
+            "Always north"
+          ],
+          "explain": "The object blocks light on the opposite side.",
+          "hint": "Think of the dark region behind the stick."
+        },
+        {
+          "type": "explain",
+          "id": "q08",
+          "prompt": "Explain why a stationary stick can cast a moving shadow.",
+          "model": "Earth rotates, changing the apparent direction of sunlight, so the shadow changes direction.",
+          "parent": "Listen for rotation, apparent movement and the direction of light.",
+          "starter": "This happens because…"
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Observe the shadow",
+      "jeff": [
+        "Keep a stick upright in the same position. With an adult, mark the shadow tip in chalk in the morning and afternoon, recording the times. Around solar noon the Sun is usually highest and the shadow shortest. Never look at the Sun."
+      ],
+      "parent": "Never look directly at the Sun. A grown-up chooses a safe sunny spot away from roads; use sun protection. Use the screen model on cloudy days.",
+      "blocks": [
+        {
+          "type": "widget",
+          "id": "q01",
+          "widget": "predictreveal",
+          "title": "Shadow-stick time-lapse",
+          "kicker": "Predict then reveal",
+          "intro": "The stick stays fixed on the patio. The morning shadow points away from the light.",
+          "prompt": "Predict what you will observe later in the afternoon.",
+          "scene": "earth",
+          "setup_image_file": "art/SCI-Y5-L028-predict.webp",
+          "result_image_file": "art/SCI-Y5-L028-predict-result.webp",
+          "items": [
+            {
+              "q": "What changes as the direction of sunlight changes?",
+              "choices": [
+                "The direction of the shadow",
+                "The stick grows",
+                "The stick moves across the patio"
+              ],
+              "answer": "The direction of the shadow",
+              "why": "The shadow points away from the incoming sunlight. Earth rotates, changing the apparent direction of the Sun.",
+              "hint": "Compare where the light reaches the stick."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "q09",
+          "prompt": "What should remain the same for both observations?",
+          "answer": "The stick position and height",
+          "choices": [
+            "The time of day",
+            "The shadow direction",
+            "The stick position and height",
+            "The shadow length"
+          ],
+          "explain": "Keeping the stick fixed makes the observations comparable.",
+          "hint": "Change only the time."
+        },
+        {
+          "type": "mcq",
+          "id": "q10",
+          "prompt": "When the Sun appears higher, what usually happens to the shadow on level ground?",
+          "answer": "It becomes shorter",
+          "choices": [
+            "It becomes longer",
+            "It becomes brighter than sunlight",
+            "It always disappears",
+            "It becomes shorter"
+          ],
+          "explain": "Higher light makes a shorter shadow.",
+          "hint": "Imagine light almost overhead."
+        },
+        {
+          "type": "explain",
+          "id": "q11",
+          "prompt": "How could you use chalk to record the change?",
+          "model": "Mark the shadow tip and write the time beside each mark without moving the stick.",
+          "parent": "Listen for rotation, apparent movement and the direction of light.",
+          "starter": "This happens because…"
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Correct Jeff’s diary",
+      "jeff": [
+        "Jeff wrote: The Sun ran from the east door to the west fence! It looked that way, but Earth was turning. Use the model to explain his observations."
+      ],
+      "parent": "Never look directly at the Sun. A grown-up chooses a safe sunny spot away from roads; use sun protection. Use the screen model on cloudy days.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "q12",
+          "prompt": "Which diary correction is best?",
+          "answer": "The Sun appeared to move because Earth rotated",
+          "choices": [
+            "The Sun appeared to move because Earth rotated",
+            "The fence moved around the Sun",
+            "The stick grew towards the Sun",
+            "The Sun ran around the fence"
+          ],
+          "explain": "Earth rotation explains the apparent movement.",
+          "hint": "Separate appearance from cause."
+        },
+        {
+          "type": "mcq",
+          "id": "q13",
+          "prompt": "Which observation would support a changing shadow direction?",
+          "answer": "Chalk marks in different positions at different times",
+          "choices": [
+            "Two identical marks at the same time",
+            "Chalk marks in different positions at different times",
+            "A taller stick the next day",
+            "A different colour stick"
+          ],
+          "explain": "Repeated timed observations show changes.",
+          "hint": "Keep the stick fixed."
+        },
+        {
+          "type": "mcq",
+          "id": "q14",
+          "prompt": "Why is looking directly at the Sun unsafe?",
+          "answer": "It can damage your eyes",
+          "choices": [
+            "It stops shadows",
+            "It can damage your eyes",
+            "It makes the stick move",
+            "It changes the time"
+          ],
+          "explain": "Direct sunlight can injure eyes.",
+          "hint": "Observe shadows instead."
+        },
+        {
+          "type": "mcq",
+          "id": "q15",
+          "prompt": "Which direction does Earth rotate?",
+          "answer": "West to east",
+          "choices": [
+            "North to south",
+            "East to west",
+            "It does not rotate",
+            "West to east"
+          ],
+          "explain": "Earth rotates eastwards.",
+          "hint": "The apparent daily Sun path is opposite."
+        },
+        {
+          "type": "mcq",
+          "id": "q16",
+          "prompt": "What causes sunrise?",
+          "answer": "Our location turns towards sunlight",
+          "choices": [
+            "The Sun switches on",
+            "The Moon stops moving",
+            "Earth starts its yearly orbit",
+            "Our location turns towards sunlight"
+          ],
+          "explain": "Earth rotation brings a location into daylight.",
+          "hint": "Think of the globe and lamp."
+        },
+        {
+          "type": "explain",
+          "id": "q17",
+          "prompt": "Jeff says the changing shadow proves the Sun is close to the stick. Correct him.",
+          "model": "The shadow shows changing light direction, not the distance to the Sun.",
+          "parent": "Listen for rotation, apparent movement and the direction of light.",
+          "starter": "This happens because…"
+        },
+        {
+          "type": "mcq",
+          "id": "q18",
+          "prompt": "What can you do if it is cloudy?",
+          "answer": "Use the on-screen model",
+          "choices": [
+            "Use the on-screen model",
+            "Invent observations",
+            "Stare at the Sun through clouds",
+            "Move the stick randomly"
+          ],
+          "explain": "The model demonstrates the pattern safely.",
+          "hint": "Use a simulation."
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Apparent Path scientist",
+      "jeff": [
+        "You can explain the daily Sun path using Earth rotation, and interpret a shadow without looking at the Sun."
+      ],
+      "parent": "Never look directly at the Sun. A grown-up chooses a safe sunny spot away from roads; use sun protection. Use the screen model on cloudy days.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "q19",
+          "prompt": "What is the main cause of the apparent daily Sun movement?",
+          "answer": "Earth rotating on its axis",
+          "choices": [
+            "The Sun circling Earth every day",
+            "Trees growing",
+            "Earth orbiting every day",
+            "Earth rotating on its axis"
+          ],
+          "explain": "Our viewpoint changes as Earth rotates.",
+          "hint": "Think of one daily turn."
+        },
+        {
+          "type": "mcq",
+          "id": "q20",
+          "prompt": "If sunlight comes from the left, where is the stick shadow?",
+          "answer": "To the right",
+          "choices": [
+            "On top of the Sun",
+            "To the left",
+            "To the right",
+            "Always directly below"
+          ],
+          "explain": "Shadows extend away from light.",
+          "hint": "Think of blocked rays."
+        },
+        {
+          "type": "mcq",
+          "id": "q21",
+          "prompt": "Which is a safe way to study the Sun’s apparent path?",
+          "answer": "Record a stick shadow with an adult",
+          "choices": [
+            "Look through sunglasses at the Sun",
+            "Look at the Sun through binoculars",
+            "Record a stick shadow with an adult",
+            "Stare at the Sun"
+          ],
+          "explain": "Use indirect shadow observations.",
+          "hint": "Never look directly at the Sun."
+        },
+        {
+          "type": "explain",
+          "id": "q22",
+          "prompt": "Use apparent in a science sentence.",
+          "model": "The apparent movement of the Sun is how it seems to travel across the sky as Earth rotates.",
+          "parent": "Listen for rotation, apparent movement and the direction of light.",
+          "starter": "This happens because…"
+        },
+        {
+          "type": "explain",
+          "id": "q23",
+          "prompt": "Explain why a shadow changes during a day.",
+          "model": "Earth rotates, so the apparent direction and height of the Sun change, changing the shadow direction and length.",
+          "parent": "Listen for rotation, apparent movement and the direction of light.",
+          "starter": "This happens because…"
+        }
+      ]
+    }
+  ]
+}

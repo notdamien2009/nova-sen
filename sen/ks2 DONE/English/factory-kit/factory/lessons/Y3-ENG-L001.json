@@ -1,0 +1,953 @@
+{
+ "id": "Y3-ENG-L001",
+ "year": 3,
+ "lesson": 1,
+ "subject": "English",
+ "strand": "Grammar, Vocab & Punctuation",
+ "title": "Choosing 'a' or 'an'",
+ "subtitle": "When does **a** become **an**? Your ears know!",
+ "chips": [
+  "First steps",
+  "a · an",
+  "✏️ Grammar"
+ ],
+ "skin": "younger",
+ "objects": "cookies",
+ "sticker": {
+  "emoji": "🍎",
+  "label": "A-or-An Ace"
+ },
+ "phase": "first steps",
+ "source": "NEW KS2 English build (Dec 2026). All passages and sentences are original NOVA writing.",
+ "stages": [
+  {
+   "key": "start",
+   "label": "Start",
+   "title": "Hello from Jeff",
+   "jeff": [
+    "Hello, word wizards — today two tiny words get a big job! 🍪"
+   ],
+   "parent": "Vowels are a, e, i, o, u. Today’s rule is about the first sound of the next word.",
+   "blocks": [
+    {
+     "type": "widget",
+     "widget": "classify",
+     "id": "vstart",
+     "title": "Vowel or consonant?",
+     "kicker": "🍪 Warm-up game",
+     "jeff": "Vowels are **a e i o u**.",
+     "options": [
+      "vowel",
+      "consonant"
+     ],
+     "items": [
+      {
+       "text": "a",
+       "ans": "vowel",
+       "why": "**a** is a vowel."
+      },
+      {
+       "text": "b",
+       "ans": "consonant",
+       "why": "**b** is a consonant."
+      },
+      {
+       "text": "e",
+       "ans": "vowel",
+       "why": "**e** is a vowel."
+      },
+      {
+       "text": "t",
+       "ans": "consonant",
+       "why": "**t** is a consonant."
+      },
+      {
+       "text": "o",
+       "ans": "vowel",
+       "why": "**o** is a vowel."
+      },
+      {
+       "text": "u",
+       "ans": "vowel",
+       "why": "a, e, i, o, u — the five vowels!"
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "id": "s1",
+     "prompt": "Which letter is a **vowel**?",
+     "hint": "a, e, i, o, u",
+     "explain": "**e** is a vowel.",
+     "answer": "e",
+     "choices": [
+      "e",
+      "k",
+      "s"
+     ],
+     "label": "Warm-up 1 of 2"
+    },
+    {
+     "type": "mcq",
+     "id": "s2",
+     "prompt": "Say it: “**a apple**”. How does it sound?",
+     "hint": "Say it slowly.",
+     "explain": "Clunky! Let’s fix it.",
+     "answer": "Clunky",
+     "choices": [
+      "Clunky",
+      "Perfect"
+     ],
+     "shuffle": false,
+     "label": "Warm-up 2 of 2"
+    }
+   ]
+  },
+  {
+   "key": "learn",
+   "label": "Learn",
+   "title": "Learn — a or an?",
+   "jeff": [
+    "Press ▶ and listen to the next word."
+   ],
+   "parent": "Say each phrase aloud together. Hearing “a apple” feel awkward is the key.",
+   "blocks": [
+    {
+     "type": "board",
+     "id": "learnboard",
+     "title": "a or an?",
+     "concepts": [
+      {
+       "title": "Consonant sound → a",
+       "scene": {
+        "type": "sentence",
+        "words": [
+         "a",
+         "cake"
+        ]
+       },
+       "beats": [
+        {
+         "say": "Look at the little word **a** in front of cake.",
+         "mood": "point",
+         "do": [
+          {
+           "hl": 0
+          }
+         ]
+        },
+        {
+         "say": "Now listen to the next word.",
+         "mood": "think",
+         "do": [
+          {
+           "hl": 1
+          }
+         ],
+         "predict": {
+          "q": "**cake** starts with…",
+          "choices": [
+           "a consonant sound",
+           "a vowel sound"
+          ],
+          "answer": "a consonant sound"
+         }
+        },
+        {
+         "say": "Consonant sound, so we say **a cake**!",
+         "mood": "celebrate",
+         "do": [
+          {
+           "tag": {
+            "i": 1,
+            "text": "consonant sound",
+            "color": "b"
+           }
+          }
+         ],
+         "write": "a cake"
+        }
+       ],
+       "keyWords": "**consonant** b, c, d, f…",
+       "remember": "Consonant sound → **a**"
+      },
+      {
+       "title": "Vowel sound → an",
+       "scene": {
+        "type": "sentence",
+        "words": [
+         "a",
+         "apple"
+        ]
+       },
+       "beats": [
+        {
+         "say": "Say **a apple** — my mouth gets stuck!",
+         "mood": "think",
+         "do": [
+          {
+           "hl": 0
+          }
+         ],
+         "predict": {
+          "q": "**apple** starts with…",
+          "choices": [
+           "a vowel sound",
+           "a consonant sound"
+          ],
+          "answer": "a vowel sound"
+         }
+        },
+        {
+         "say": "Vowel sound, so **a** turns into **an**.",
+         "mood": "point",
+         "do": [
+          {
+           "strike": 0
+          },
+          {
+           "swap": {
+            "i": 0,
+            "text": "an"
+           }
+          },
+          {
+           "tag": {
+            "i": 1,
+            "text": "vowel sound",
+            "color": "o"
+           }
+          }
+         ],
+         "write": "an apple"
+        },
+        {
+         "say": "**an apple** — smooth as custard!",
+         "mood": "celebrate"
+        }
+       ],
+       "keyWords": "**vowel** a e i o u",
+       "remember": "Vowel sound → **an**"
+      },
+      {
+       "title": "Only the next word counts",
+       "scene": {
+        "type": "sentence",
+        "words": [
+         "a",
+         "big",
+         "egg"
+        ]
+       },
+       "beats": [
+        {
+         "say": "Which word decides: big or egg?",
+         "mood": "think",
+         "do": [
+          {
+           "hl": 1
+          }
+         ],
+         "predict": {
+          "q": "Which is right?",
+          "choices": [
+           "a big egg",
+           "an big egg"
+          ],
+          "answer": "a big egg"
+         }
+        },
+        {
+         "say": "Only the word straight after counts — **a big egg**.",
+         "mood": "point",
+         "do": [
+          {
+           "tag": {
+            "i": 1,
+            "text": "next word",
+            "color": "y"
+           }
+          }
+         ]
+        },
+        {
+         "say": "Swap in **enormous** and it changes to **an**!",
+         "mood": "celebrate",
+         "do": [
+          {
+           "swap": {
+            "i": 1,
+            "text": "enormous",
+            "color": "o"
+           }
+          },
+          {
+           "swap": {
+            "i": 0,
+            "text": "an"
+           }
+          }
+         ],
+         "write": "an enormous egg"
+        }
+       ],
+       "keyWords": "**next word** the word straight after",
+       "remember": "Check the very next word"
+      }
+     ]
+    },
+    {
+     "type": "widget",
+     "widget": "gapfill",
+     "id": "gf",
+     "title": "a or an?",
+     "kicker": "✍️ Interactive gap-fill",
+     "intro": "Say it aloud, then tap.",
+     "items": [
+      {
+       "text": "Jeff ate ___ orange.",
+       "ans": "an",
+       "why": "**an orange**"
+      },
+      {
+       "text": "There is ___ dog here!",
+       "ans": "a",
+       "why": "**a dog**"
+      },
+      {
+       "text": "I want ___ ice lolly.",
+       "ans": "an",
+       "why": "**an ice lolly**"
+      },
+      {
+       "text": "Mum made ___ pizza.",
+       "ans": "a",
+       "why": "**a pizza**"
+      },
+      {
+       "text": "We saw ___ elephant.",
+       "ans": "an",
+       "why": "**an elephant**"
+      }
+     ],
+     "opts": [
+      "a",
+      "an"
+     ]
+    },
+    {
+     "type": "mcq",
+     "id": "lc1",
+     "prompt": "**a owl** or **an owl**?",
+     "hint": "Say both.",
+     "explain": "**an owl**",
+     "answer": "an owl",
+     "choices": [
+      "an owl",
+      "a owl"
+     ],
+     "shuffle": false,
+     "label": "Check 1 of 3"
+    },
+    {
+     "type": "mcq",
+     "id": "lc2",
+     "prompt": "___ tiger",
+     "hint": "tiger starts with t.",
+     "explain": "**a tiger**",
+     "answer": "a",
+     "choices": [
+      "a",
+      "an"
+     ],
+     "shuffle": false,
+     "label": "Check 2 of 3"
+    },
+    {
+     "type": "mcq",
+     "id": "lc3",
+     "prompt": "___ insect",
+     "hint": "insect starts with i.",
+     "explain": "**an insect**",
+     "answer": "an",
+     "choices": [
+      "a",
+      "an"
+     ],
+     "shuffle": false,
+     "label": "Check 3 of 3"
+    }
+   ]
+  },
+  {
+   "key": "examples",
+   "label": "Examples",
+   "title": "Examples — watch me",
+   "jeff": [
+    "Watch me fix my mistakes!"
+   ],
+   "parent": "Ask: which word did Jeff look at to decide?",
+   "blocks": [
+    {
+     "type": "board",
+     "id": "exboard",
+     "title": "Worked examples",
+     "concepts": [
+      {
+       "title": "Fix the mistake",
+       "scene": {
+        "type": "sentence",
+        "words": [
+         "a",
+         "egg",
+         "and",
+         "an",
+         "banana"
+        ]
+       },
+       "beats": [
+        {
+         "say": "Two mistakes are hiding in my breakfast!",
+         "mood": "point"
+        },
+        {
+         "say": "First, look at **a egg**.",
+         "mood": "think",
+         "do": [
+          {
+           "hl": 1
+          }
+         ],
+         "predict": {
+          "q": "**a egg** should be…",
+          "choices": [
+           "an egg",
+           "a egg"
+          ],
+          "answer": "an egg"
+         }
+        },
+        {
+         "say": "Egg starts with a vowel sound, so **an egg**.",
+         "mood": "point",
+         "do": [
+          {
+           "strike": 0
+          },
+          {
+           "swap": {
+            "i": 0,
+            "text": "an"
+           }
+          }
+         ]
+        },
+        {
+         "say": "Now look at **an banana**.",
+         "mood": "think",
+         "do": [
+          {
+           "hl": 4
+          }
+         ],
+         "predict": {
+          "q": "**an banana** should be…",
+          "choices": [
+           "a banana",
+           "an banana"
+          ],
+          "answer": "a banana"
+         }
+        },
+        {
+         "say": "Fixed — **an egg and a banana**!",
+         "mood": "celebrate",
+         "do": [
+          {
+           "strike": 3
+          },
+          {
+           "swap": {
+            "i": 3,
+            "text": "a"
+           }
+          }
+         ],
+         "write": "an egg · a banana"
+        }
+       ],
+       "keyWords": "**fix** change to the right word",
+       "remember": "Check each a/an"
+      },
+      {
+       "title": "Describing words",
+       "scene": {
+        "type": "sentence",
+        "words": [
+         "a",
+         "cake"
+        ]
+       },
+       "beats": [
+        {
+         "say": "**a cake** — consonant sound.",
+         "mood": "point",
+         "do": [
+          {
+           "hl": 1
+          }
+         ]
+        },
+        {
+         "say": "Let me add the word **amazing**.",
+         "mood": "think",
+         "do": [
+          {
+           "insert": {
+            "at": 1,
+            "text": "amazing",
+            "color": "o"
+           }
+          }
+         ],
+         "predict": {
+          "q": "___ amazing cake",
+          "choices": [
+           "an",
+           "a"
+          ],
+          "answer": "an"
+         }
+        },
+        {
+         "say": "Now the next word is amazing, so **an**!",
+         "mood": "celebrate",
+         "do": [
+          {
+           "strike": 0
+          },
+          {
+           "swap": {
+            "i": 0,
+            "text": "an"
+           }
+          }
+         ],
+         "write": "an amazing cake"
+        }
+       ],
+       "keyWords": "**adjective** a describing word",
+       "remember": "New word? Check again!"
+      }
+     ]
+    },
+    {
+     "type": "sort",
+     "id": "exs",
+     "prompt": "Drag each word: **a** or **an**?",
+     "hint": "Say “an apple”, “a carrot”…",
+     "explain": "an apple, an igloo, an octopus · a carrot, a rabbit, a lemon",
+     "bins": [
+      {
+       "id": "a",
+       "label": "a …"
+      },
+      {
+       "id": "an",
+       "label": "an …"
+      }
+     ],
+     "tiles": [
+      {
+       "text": "apple",
+       "bin": "an"
+      },
+      {
+       "text": "carrot",
+       "bin": "a"
+      },
+      {
+       "text": "igloo",
+       "bin": "an"
+      },
+      {
+       "text": "rabbit",
+       "bin": "a"
+      },
+      {
+       "text": "octopus",
+       "bin": "an"
+      },
+      {
+       "text": "lemon",
+       "bin": "a"
+      }
+     ],
+     "label": "Try it 1 of 3"
+    },
+    {
+     "type": "widget",
+     "widget": "sentbuild",
+     "id": "sb",
+     "title": "Build the sentence",
+     "kicker": "🧱 Sentence builder",
+     "intro": "Tap the words in order.",
+     "jeff": "One tile is a trick!",
+     "items": [
+      {
+       "words": [
+        "Jeff",
+        "ate",
+        "an",
+        "enormous",
+        "cookie."
+       ],
+       "why": "**an enormous** cookie",
+       "extra": [
+        "a"
+       ]
+      },
+      {
+       "words": [
+        "I",
+        "saw",
+        "a",
+        "huge",
+        "octopus."
+       ],
+       "why": "**a huge** octopus",
+       "extra": [
+        "an"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "id": "e1",
+     "prompt": "___ ugly duckling",
+     "hint": "ugly starts with u.",
+     "explain": "**an ugly duckling**",
+     "answer": "an",
+     "choices": [
+      "an",
+      "a"
+     ],
+     "shuffle": false,
+     "label": "Try it 2 of 3"
+    },
+    {
+     "type": "mcq",
+     "id": "e2",
+     "prompt": "___ silly hat",
+     "hint": "silly starts with s.",
+     "explain": "**a silly hat**",
+     "answer": "a",
+     "choices": [
+      "a",
+      "an"
+     ],
+     "shuffle": false,
+     "label": "Try it 3 of 3"
+    }
+   ]
+  },
+  {
+   "key": "practice",
+   "label": "Practice",
+   "title": "Practice — read and fix",
+   "jeff": [
+    "Read the story first, detective!"
+   ],
+   "parent": "Let your child read aloud or tap 🔊. One question shows at a time.",
+   "blocks": [
+    {
+     "type": "widget",
+     "widget": "reader",
+     "id": "read",
+     "title": "The Runaway Egg",
+     "kicker": "📚 Reading detective",
+     "intro": "Read, then answer.",
+     "ptitle": "The Runaway Egg",
+     "paras": [
+      "On Monday, Jeff found **an** egg in his bakery.",
+      "It was big and speckled. It was humming a little tune!",
+      "Jeff grabbed **a** whisk and **an** apron. “Stop, egg!” he cried.",
+      "Jeff ran after it in his fluffy slippers.",
+      "The egg rolled under a table, past an old oven and out of the back door.",
+      "Outside, a goose was waiting by the gate. She looked very cross.",
+      "Jeff gave the egg back to her. The goose honked once. Jeff decided that meant “thank you”."
+     ],
+     "qs": [
+      {
+       "skill": "retrieve",
+       "q": "What was the egg doing?",
+       "choices": [
+        "humming a tune",
+        "sitting in a box",
+        "cracking open"
+       ],
+       "ans": "humming a tune",
+       "why": "It was **humming a little tune**.",
+       "para": 2
+      },
+      {
+       "skill": "retrieve",
+       "q": "What did Jeff grab?",
+       "choices": [
+        "a whisk and an apron",
+        "a broom and a bucket",
+        "an egg cup"
+       ],
+       "ans": "a whisk and an apron",
+       "why": "**a whisk and an apron**",
+       "para": 3
+      },
+      {
+       "skill": "infer",
+       "q": "Why was the goose cross?",
+       "choices": [
+        "Her egg had rolled away",
+        "It was raining",
+        "She was hungry"
+       ],
+       "ans": "Her egg had rolled away",
+       "why": "It was **her** egg!",
+       "hint": "Who did Jeff give the egg to?",
+       "para": 7
+      },
+      {
+       "skill": "vocab",
+       "q": "**speckled** means…",
+       "choices": [
+        "covered in tiny spots",
+        "very heavy",
+        "shiny gold"
+       ],
+       "ans": "covered in tiny spots",
+       "why": "Tiny spots, like a bird’s egg.",
+       "hint": "Tap the dotted word.",
+       "para": 2
+      }
+     ],
+     "glossary": {
+      "speckled": "covered in tiny spots"
+     }
+    },
+    {
+     "type": "widget",
+     "widget": "spotfix",
+     "id": "spot",
+     "title": "Spot the mistake",
+     "kicker": "🕵️ Spot the mistake",
+     "intro": "Tap the wrong word.",
+     "items": [
+      {
+       "words": [
+        "Jeff",
+        "baked",
+        "a",
+        "apple",
+        "pie."
+       ],
+       "need": [
+        2
+       ],
+       "fix": "an",
+       "why": "**an apple**",
+       "kind": "fix"
+      },
+      {
+       "words": [
+        "An",
+        "goose",
+        "honked."
+       ],
+       "need": [
+        0
+       ],
+       "fix": "A",
+       "why": "**A goose**",
+       "kind": "fix"
+      },
+      {
+       "words": [
+        "I",
+        "found",
+        "a",
+        "egg!"
+       ],
+       "need": [
+        2
+       ],
+       "fix": "an",
+       "why": "**an egg**",
+       "kind": "fix"
+      },
+      {
+       "words": [
+        "She",
+        "ate",
+        "an",
+        "big",
+        "bun."
+       ],
+       "need": [
+        2
+       ],
+       "fix": "a",
+       "why": "**a big** bun",
+       "kind": "fix"
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "id": "p1",
+     "prompt": "I need ___ new pencil.",
+     "hint": "new starts with n.",
+     "explain": "**a new pencil**",
+     "answer": "a",
+     "choices": [
+      "a",
+      "an"
+     ],
+     "shuffle": false,
+     "label": "Practice 1 of 5"
+    },
+    {
+     "type": "mcq",
+     "id": "p2",
+     "prompt": "There is ___ insect on my sandwich!",
+     "hint": "insect starts with i.",
+     "explain": "**an insect** — yuck!",
+     "answer": "an",
+     "choices": [
+      "a",
+      "an"
+     ],
+     "shuffle": false,
+     "label": "Practice 2 of 5"
+    },
+    {
+     "type": "order",
+     "id": "p3",
+     "prompt": "Put the words in order.",
+     "hint": "Start with who.",
+     "explain": "Jeff ate an apricot.",
+     "answer": [
+      "Jeff",
+      "ate",
+      "an",
+      "apricot."
+     ],
+     "items": [
+      "an",
+      "apricot.",
+      "Jeff",
+      "ate"
+     ],
+     "label": "Practice 3 of 5"
+    },
+    {
+     "type": "mcq",
+     "id": "p4",
+     "prompt": "Which is right?",
+     "hint": "Check each next word.",
+     "explain": "**an ostrich and a camel**",
+     "answer": "an ostrich and a camel",
+     "choices": [
+      "an ostrich and a camel",
+      "a ostrich and an camel"
+     ],
+     "label": "Practice 4 of 5"
+    },
+    {
+     "type": "input",
+     "id": "p5",
+     "prompt": "Type **a** or **an**: ___ elf",
+     "hint": "elf starts with e.",
+     "explain": "**an elf**",
+     "answer": "an",
+     "inputmode": "text",
+     "label": "Practice 5 of 5"
+    }
+   ]
+  },
+  {
+   "key": "exit",
+   "label": "Exit",
+   "title": "Exit — show what stuck",
+   "jeff": [
+    "Last check — say each one aloud!"
+   ],
+   "parent": "If unsure, say both versions aloud and pick the smoother one.",
+   "blocks": [
+    {
+     "type": "mcq",
+     "id": "x1",
+     "prompt": "**a orange** or **an orange**?",
+     "hint": "Say both.",
+     "explain": "**an orange**",
+     "answer": "an orange",
+     "choices": [
+      "an orange",
+      "a orange"
+     ],
+     "shuffle": false,
+     "label": "Exit 1 of 4"
+    },
+    {
+     "type": "mcq",
+     "id": "x2",
+     "prompt": "Grandad has ___ allotment.",
+     "hint": "allotment starts with a.",
+     "explain": "**an allotment**",
+     "answer": "an",
+     "choices": [
+      "a",
+      "an"
+     ],
+     "shuffle": false,
+     "label": "Exit 2 of 4"
+    },
+    {
+     "type": "mcq",
+     "id": "x3",
+     "prompt": "Tom rode ___ horse.",
+     "hint": "You hear the h.",
+     "explain": "**a horse**",
+     "answer": "a",
+     "choices": [
+      "a",
+      "an"
+     ],
+     "shuffle": false,
+     "label": "Exit 3 of 4"
+    },
+    {
+     "type": "mcq",
+     "id": "x5",
+     "prompt": "Which word needs **an**?",
+     "hint": "Find the vowel sound.",
+     "explain": "**an umpire**",
+     "answer": "umpire",
+     "choices": [
+      "umpire",
+      "table",
+      "sock"
+     ],
+     "label": "Exit 4 of 4"
+    },
+    {
+     "type": "explain",
+     "id": "say",
+     "prompt": "Finish it aloud: “I use **an** when…”",
+     "model": "I use **an** before a **vowel sound** — **an apple**. I use **a** before a **consonant sound** — **a cake**.",
+     "parent": "Listen for “vowel sound”.",
+     "starter": "I use an when…"
+    }
+   ]
+  }
+ ]
+}

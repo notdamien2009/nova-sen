@@ -1,0 +1,453 @@
+{
+  "id": "SCI-Y6-L015",
+  "year": 6,
+  "n": 15,
+  "term": 3,
+  "term_name": "Spring 1",
+  "unit": "Evolution and inheritance",
+  "title": "Living things have changed over time",
+  "objective": "I can recognise that living things have changed over time, and I can give a simple, evidence-based example.",
+  "desc": "The long view: life on Earth has a history, and what lives here now is not a complete copy of the deep past.",
+  "vocab": "evolution, evolve, time, million, change, extinct, evidence, species (simple)",
+  "ws": "Using a timeline; thinking about scale of time; using evidence rather than a story alone.",
+  "exp": "Make a deep-time washing-line with a grown-up: a few labelled pegs (for example early life, first land plants, dinosaurs, first flowering plants, first humans — keep the number small and the order right, without pretending to be a complete history). Walk the line and notice how much of the line is 'before humans'. Use a reputable children's timeline, not a random meme.",
+  "kit": "A string, pegs, labels, a reputable timeline to copy carefully, a grown-up, a long hall or garden.",
+  "safety": "This is science from the National Curriculum. Families may also hold religious or cultural views — stay respectful, do not mock, and do not require a child to give up a family belief in a debate. Teach the scientific idea and the evidence calmly. A grown-up should be nearby. Avoid 'humans came from the monkey at the zoo' language.",
+  "adult": "yes",
+  "ix": "Interactive deep-time line. Practice: what do we mean by 'changed over time'? Exit: a careful one-sentence claim plus 'we will look at the evidence next'. Parent notes on respectful tone.",
+  "misc": "Nothing has changed since the first animals appeared; dinosaurs and humans lived as neighbours in every storybook sense; a million years is about a thousand years; evolution means an individual animal changes shape in its lifetime; talking about evolution is automatically rude; science and every family worldview must fight in this lesson.",
+  "skin": "older",
+  "sticker": {
+    "emoji": "⏳",
+    "label": "Deep Time"
+  },
+  "images": [
+    {
+      "file": "SCI-Y6-L015-learn.webp",
+      "slot": "learn",
+      "widget": "scene",
+      "aspect": "16:9",
+      "shows": "A single clear teaching scene for “Living things have changed over time” (Evolution and inheritance). The long view: life on Earth has a history, and what lives here now is not a complete copy of the deep past. Show the key idea in one picture a Year 6 child can read at a glance. Faces on objects where it makes sense. No words.",
+      "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. A single clear teaching scene for the lesson idea, uncluttered, with the key objects large and obvious. A single clear teaching scene for “Living things have changed over time” (Evolution and inheritance). The long view: life on Earth has a history, and what lives here now is not a complete copy of the deep past. Show the key idea in one picture a Year 6 child can read at a glance. Faces on objects where it makes sense. No words. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+      "hotspots": [],
+      "hotspot_notes": "No hotspots required."
+    }
+  ],
+  "lesson": 15,
+  "subject": "Science",
+  "strand": "Evolution and inheritance",
+  "subtitle": "I can recognise that living things have changed over time, and I can give a simple, evidence-based example.",
+  "chips": [
+    "Deep time",
+    "Evidence",
+    "Evolution"
+  ],
+  "objects": "cookies",
+  "source": "NOVA KS2 Science V2 curriculum; lesson 015.",
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "Earth has a long story",
+      "jeff": [
+        "Imagine a history book with millions of pages. Living things on Earth have not always looked like those we see today.",
+        "A **million** is one thousand thousands. Scientists use evidence to investigate changes over very long times."
+      ],
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "How many years are in a million years?",
+          "answer": "1,000,000",
+          "choices": [
+            "1,000",
+            "1,000,000",
+            "100,000",
+            "10,000"
+          ],
+          "hint": "A million is a thousand thousands.",
+          "explain": "A million is 1,000,000."
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "Which can help us learn about ancient life?",
+          "answer": "Fossils in rocks",
+          "choices": [
+            "A fictional dragon story",
+            "Fossils in rocks",
+            "A guess alone",
+            "A modern calendar"
+          ],
+          "hint": "Look for physical evidence.",
+          "explain": "Fossils preserve evidence of earlier living things."
+        },
+        {
+          "type": "mcq",
+          "id": "s3",
+          "prompt": "Were all living species the same throughout Earth’s history?",
+          "answer": "No, living things have changed over time",
+          "choices": [
+            "Yes, none ever changed",
+            "No, living things have changed over time",
+            "Only plants changed",
+            "Only living things today exist in evidence"
+          ],
+          "hint": "Think about fossils of extinct animals.",
+          "explain": "Evidence shows that living things have changed over time."
+        }
+      ],
+      "parent": "This is science from the National Curriculum. Families may also hold religious or cultural views — stay respectful, do not mock, and do not require a child to give up a family belief in a debate. Teach the scientific idea and the evidence calmly. A grown-up should be nearby. Avoid 'humans came from the monkey at the zoo' language. Listen for the distinction between evidence and imagination."
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "Three snapshots of deep time",
+      "jeff": [
+        "Early life was microscopic; much later, land plants and dinosaurs appeared. Flowering plants appeared during the time of dinosaurs.",
+        "**Evolution** is change in inherited features of groups of living things across generations. An individual growing older is not evolution."
+      ],
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "l-pic",
+          "title": "Explore three broad time periods",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y6-L015-learn.webp",
+          "alt": "Ancient marine life, prehistoric dinosaurs, and a modern flowering landscape with birds. The panels are illustrative, not to scale.",
+          "labels": [
+            "Ancient marine life",
+            "Age of dinosaurs",
+            "Modern landscape"
+          ],
+          "targets": [
+            {
+              "id": "sea",
+              "label": "Ancient marine life",
+              "x_pct": 18,
+              "y_pct": 72,
+              "x": 72,
+              "y": 216,
+              "hint": "Look at the underwater panel."
+            },
+            {
+              "id": "dino",
+              "label": "Age of dinosaurs",
+              "x_pct": 47,
+              "y_pct": 65,
+              "x": 188,
+              "y": 195,
+              "hint": "Find the large land dinosaurs."
+            },
+            {
+              "id": "modern",
+              "label": "Modern landscape",
+              "x_pct": 86,
+              "y_pct": 63,
+              "x": 344,
+              "y": 189,
+              "hint": "Find the birds and flowers on the right."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "l1",
+          "prompt": "What does evolution describe?",
+          "answer": "Inherited changes in groups across generations",
+          "choices": [
+            "A child growing taller",
+            "Inherited changes in groups across generations",
+            "A single animal changing its mind",
+            "A leaf falling in autumn"
+          ],
+          "hint": "Think about many generations.",
+          "explain": "Evolution involves inherited changes across generations."
+        },
+        {
+          "type": "mcq",
+          "id": "l2",
+          "prompt": "What does extinct mean?",
+          "answer": "No living members of that species remain",
+          "choices": [
+            "An animal is asleep",
+            "No living members of that species remain",
+            "A species has moved house",
+            "A species is growing quickly"
+          ],
+          "hint": "Think of non-bird dinosaurs such as Triceratops.",
+          "explain": "An extinct species has no living members."
+        },
+        {
+          "type": "mcq",
+          "id": "l3",
+          "prompt": "What is a species, in simple terms?",
+          "answer": "A group of similar living things that can usually reproduce together",
+          "choices": [
+            "Every animal on Earth",
+            "A group of similar living things that can usually reproduce together",
+            "Any object in a habitat",
+            "A single fossil"
+          ],
+          "hint": "Think of a group of similar organisms.",
+          "explain": "Species are groups of living things; this is a simplified definition."
+        },
+        {
+          "type": "explain",
+          "id": "l4",
+          "prompt": "Explain why a fossil of a trilobite matters.",
+          "model": "It is **evidence** that a kind of animal lived long ago. Trilobites are now extinct.",
+          "parent": "Listen for the scientific idea in the model answer, in the learner’s own words."
+        }
+      ],
+      "parent": "This is science from the National Curriculum. Families may also hold religious or cultural views — stay respectful, do not mock, and do not require a child to give up a family belief in a debate. Teach the scientific idea and the evidence calmly. A grown-up should be nearby. Avoid 'humans came from the monkey at the zoo' language. The illustration combines broad periods; animals pictured need not have lived together. Modern birds are living dinosaurs; other dinosaur groups became extinct."
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Put milestones in order",
+      "jeff": [
+        "The dates are approximate: early life over 3,500 million years ago; land plants about 470 million; first dinosaurs about 230 million.",
+        "Flowering plants appeared about 130 million years ago, and modern humans about 300,000 years ago. This is a selection, not a complete history."
+      ],
+      "blocks": [
+        {
+          "type": "order",
+          "id": "e-time",
+          "prompt": "Build the timeline from earliest to latest.",
+          "items": [
+            "First flowering plants",
+            "Early life",
+            "First modern humans",
+            "First dinosaurs",
+            "First land plants"
+          ],
+          "answer": [
+            "Early life",
+            "First land plants",
+            "First dinosaurs",
+            "First flowering plants",
+            "First modern humans"
+          ],
+          "hint": "Early microscopic life comes first; modern humans come last.",
+          "explain": "Early life → land plants → dinosaurs → flowering plants → modern humans."
+        },
+        {
+          "type": "mcq",
+          "id": "e1",
+          "prompt": "Which appeared first?",
+          "answer": "Land plants",
+          "choices": [
+            "First modern humans",
+            "Land plants",
+            "First flowering plants",
+            "First dinosaurs"
+          ],
+          "hint": "Compare the approximate dates.",
+          "explain": "Land plants appeared hundreds of millions of years before modern humans."
+        },
+        {
+          "type": "mcq",
+          "id": "e2",
+          "prompt": "When did flowering plants appear?",
+          "answer": "During the age of dinosaurs",
+          "choices": [
+            "Before all early life",
+            "During the age of dinosaurs",
+            "After modern humans appeared",
+            "Only yesterday"
+          ],
+          "hint": "Compare 130 million and 230 million years ago.",
+          "explain": "Flowering plants appeared while dinosaurs lived."
+        },
+        {
+          "type": "mcq",
+          "id": "e3",
+          "prompt": "Did modern humans live alongside Triceratops?",
+          "answer": "No, they appeared much later",
+          "choices": [
+            "Yes, they lived together",
+            "No, they appeared much later",
+            "Yes, they appeared first",
+            "They appeared at exactly the same time"
+          ],
+          "hint": "Triceratops disappeared around 66 million years ago.",
+          "explain": "Modern humans appeared much later."
+        }
+      ],
+      "parent": "This is science from the National Curriculum. Families may also hold religious or cultural views — stay respectful, do not mock, and do not require a child to give up a family belief in a debate. Teach the scientific idea and the evidence calmly. A grown-up should be nearby. Avoid 'humans came from the monkey at the zoo' language. Use a trusted children’s timeline to check approximate dates. Dates are illustrative and may be refined as evidence changes."
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Think like a scientist",
+      "jeff": [
+        "A timeline shows order. Equal spaces only show equal time if the timeline has a consistent scale.",
+        "With a grown-up, use a 3.5 metre string: each metre represents 1,000 million years. Place the milestones by measuring back from today."
+      ],
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "p-sort",
+          "title": "Evolution or individual growth?",
+          "prompt": "Choose the best group.",
+          "options": [
+            "Change across generations",
+            "Change within one lifetime"
+          ],
+          "items": [
+            {
+              "text": "A puppy grows into an adult dog.",
+              "ans": "Change within one lifetime",
+              "why": "Growth is within one lifetime."
+            },
+            {
+              "text": "Inherited features of a population change over many generations.",
+              "ans": "Change across generations",
+              "why": "This is evolution."
+            },
+            {
+              "text": "A tadpole becomes a frog.",
+              "ans": "Change within one lifetime",
+              "why": "This is development, not evolution."
+            },
+            {
+              "text": "Over many generations, inherited differences become common in a population.",
+              "ans": "Change across generations",
+              "why": "This is evolution."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "p1",
+          "prompt": "On the 3.5 metre timeline, where does modern human history begin?",
+          "answer": "About 0.3 mm from today",
+          "choices": [
+            "About 3 metres from today",
+            "About 0.3 mm from today",
+            "Exactly halfway",
+            "At the earliest end"
+          ],
+          "hint": "300,000 years is 0.3 million years.",
+          "explain": "On this scale 1 mm = 1 million years, so 0.3 mm represents 300,000 years."
+        },
+        {
+          "type": "mcq",
+          "id": "p2",
+          "prompt": "What should we use to decide which fossils are older?",
+          "answer": "Scientific evidence about rocks and fossils",
+          "choices": [
+            "Which drawing is prettiest",
+            "Scientific evidence about rocks and fossils",
+            "Which story sounds exciting",
+            "Which animal is largest"
+          ],
+          "hint": "Evidence, not appearance.",
+          "explain": "Scientists examine rocks and fossils to investigate their ages."
+        },
+        {
+          "type": "mcq",
+          "id": "p3",
+          "prompt": "If two events are equally spaced on an unscaled timeline, what can we conclude?",
+          "answer": "Only their order, not equal time gaps",
+          "choices": [
+            "The gaps must be equal",
+            "Only their order, not equal time gaps",
+            "They happened on the same day",
+            "The earliest event is always one million years ago"
+          ],
+          "hint": "Check whether a scale is given.",
+          "explain": "An unscaled timeline shows sequence, not exact durations."
+        },
+        {
+          "type": "mcq",
+          "id": "p4",
+          "prompt": "Which claim is supported by fossils of extinct animals?",
+          "answer": "Some species that once lived no longer exist",
+          "choices": [
+            "Every species still lives today",
+            "Some species that once lived no longer exist",
+            "Every ancient animal lived with humans",
+            "Fossils prove every ancient detail"
+          ],
+          "hint": "Think about the meaning of extinct.",
+          "explain": "Fossils provide evidence of past life, including extinct species."
+        },
+        {
+          "type": "input",
+          "id": "p5",
+          "prompt": "Complete the sentence: A species with no living members is _____.",
+          "answer": "extinct",
+          "inputmode": "text",
+          "hint": "It begins with ex.",
+          "explain": "Extinct means no living members remain."
+        }
+      ],
+      "parent": "This is science from the National Curriculum. Families may also hold religious or cultural views — stay respectful, do not mock, and do not require a child to give up a family belief in a debate. Teach the scientific idea and the evidence calmly. A grown-up should be nearby. Avoid 'humans came from the monkey at the zoo' language. Optional washing-line activity: grown-up handles string and pegs, keeps walkways clear, and marks early life at the far end, land plants at 47 cm, dinosaurs at 23 cm, flowers at 13 cm and modern humans at 0.3 mm from today. Use paper labels. Do not stretch string across a walkway."
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "What the evidence tells us",
+      "jeff": [
+        "Earth’s history is much longer than human history. Scientists investigate how living things have changed using evidence.",
+        "Next time we will look more closely at fossils and what they can tell us."
+      ],
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "Which statement best describes evolution?",
+          "answer": "Groups of living things change across generations",
+          "choices": [
+            "Every individual changes into a new species",
+            "Groups of living things change across generations",
+            "All animals appeared at the same time",
+            "Evolution means getting older"
+          ],
+          "hint": "Think about inherited features.",
+          "explain": "Evolution is change across generations."
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "What is the best reason to accept a scientific claim?",
+          "answer": "It is supported by evidence",
+          "choices": [
+            "It is the funniest story",
+            "It is supported by evidence",
+            "It is written in large letters",
+            "It is the first idea we hear"
+          ],
+          "hint": "Evidence is key.",
+          "explain": "Science uses evidence to support or question claims."
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "Which is a careful claim about ancient life?",
+          "answer": "Some organisms lived long ago and are now extinct",
+          "choices": [
+            "We know every detail of ancient life",
+            "Some organisms lived long ago and are now extinct",
+            "All animals lived with modern humans",
+            "All ancient plants were identical"
+          ],
+          "hint": "Use only what evidence supports.",
+          "explain": "Fossils can show that some species once lived but are now extinct."
+        },
+        {
+          "type": "explain",
+          "id": "x4",
+          "prompt": "Say one scientific claim about how life has changed, and give evidence.",
+          "model": "Living things have changed over time. Fossils of **extinct** trilobites are evidence that different animals lived long ago.",
+          "parent": "Listen for the scientific idea in the model answer, in the learner’s own words."
+        }
+      ],
+      "parent": "This is science from the National Curriculum. Families may also hold religious or cultural views — stay respectful, do not mock, and do not require a child to give up a family belief in a debate. Teach the scientific idea and the evidence calmly. A grown-up should be nearby. Avoid 'humans came from the monkey at the zoo' language. Listen for a claim and evidence. Respect family beliefs while explaining the scientific model calmly."
+    }
+  ]
+}

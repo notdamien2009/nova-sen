@@ -1,0 +1,18 @@
+[
+ {
+  "id": "SCI-Y5-L025",
+  "title": "Earth moves around the Sun",
+  "stages": 5,
+  "q_ok": 16,
+  "q_total": 16,
+  "wrong_rejected": 17,
+  "boards": 0,
+  "widgets": 1,
+  "problems": [],
+  "progress": "23/23 done",
+  "missing": null,
+  "errors": [],
+  "pass": true,
+  "file": "NOVA-SCI-Y5-L025.html"
+ }
+]

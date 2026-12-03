@@ -1,0 +1,6 @@
+SCI-Y3-L005 — QA
+PASS: supplied image checker (3/3), factory build (23 tracked items), static unique IDs and answer validation.
+PASS: shared templates and engines byte-identical to kit.
+NOT VERIFIED: browser interaction, progress, screenshots, responsive layout, narration and animation. Chrome absent; installed Chromium blocks file and localhost navigation by administrator policy. No browser test pass claimed.
+Artwork: generated label WebP; matching setup/result custom SVG fallback after image generation returned unrelated graphic. Diagram is simplified; celery stalk is a leaf stalk with water-carrying tubes, as parent notes explain.
+Safety: adult handles knife and glass; protect surfaces from dye; do not drink dyed water.

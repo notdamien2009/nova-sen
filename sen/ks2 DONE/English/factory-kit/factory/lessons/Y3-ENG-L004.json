@@ -1,0 +1,1019 @@
+{
+ "id": "Y3-ENG-L004",
+ "year": 3,
+ "lesson": 4,
+ "subject": "English",
+ "strand": "Writing — Spelling",
+ "title": "Adding vowel suffixes: the three checks",
+ "subtitle": "Three quick checks — then spell like a pro!",
+ "chips": [
+  "Guided practice",
+  "admitted · happened",
+  "🔤 Spelling"
+ ],
+ "skin": "younger",
+ "objects": "cookies",
+ "sticker": {
+  "emoji": "🔁",
+  "label": "Double Detective"
+ },
+ "phase": "guided practice",
+ "source": "NEW KS2 English build (Dec 2026). All passages and sentences are original NOVA writing.",
+ "stages": [
+  {
+   "key": "start",
+   "label": "Start",
+   "title": "Hello from Jeff",
+   "jeff": [
+    "Welcome back — today we learn three magic checks! 🥁"
+   ],
+   "parent": "Three checks: vowel ending? Loud beat at the end? One vowel + one consonant at the end? All yes → double.",
+   "blocks": [
+    {
+     "type": "widget",
+     "widget": "classify",
+     "id": "beat",
+     "title": "Where is the loud beat?",
+     "kicker": "🍪 Warm-up game",
+     "jeff": "Clap each word!",
+     "options": [
+      "at the END",
+      "at the START"
+     ],
+     "items": [
+      {
+       "text": "begin",
+       "ans": "at the END",
+       "why": "be-**GIN**"
+      },
+      {
+       "text": "garden",
+       "ans": "at the START",
+       "why": "**GAR**-den"
+      },
+      {
+       "text": "admit",
+       "ans": "at the END",
+       "why": "ad-**MIT**"
+      },
+      {
+       "text": "happen",
+       "ans": "at the START",
+       "why": "**HAP**-pen"
+      },
+      {
+       "text": "open",
+       "ans": "at the START",
+       "why": "**O**-pen"
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "id": "s1",
+     "prompt": "**begin** + **ing**",
+     "hint": "be-GIN",
+     "explain": "**beginning**",
+     "answer": "beginning",
+     "choices": [
+      "beginning",
+      "begining"
+     ],
+     "shuffle": false,
+     "label": "Warm-up 1 of 2"
+    },
+    {
+     "type": "mcq",
+     "id": "s2",
+     "prompt": "Which word just adds **-ed**?",
+     "hint": "Loud beat at the start?",
+     "explain": "**gardened**",
+     "answer": "garden",
+     "choices": [
+      "garden",
+      "admit",
+      "forget"
+     ],
+     "label": "Warm-up 2 of 2"
+    }
+   ]
+  },
+  {
+   "key": "learn",
+   "label": "Learn",
+   "title": "Learn — three checks",
+   "jeff": [
+    "Press ▶ — three yeses means double!"
+   ],
+   "parent": "Check 1: vowel ending? Check 2: loud beat at the end? Check 3: one vowel + one consonant?",
+   "blocks": [
+    {
+     "type": "board",
+     "id": "learnboard",
+     "title": "Three checks",
+     "concepts": [
+      {
+       "title": "Three yeses",
+       "scene": {
+        "type": "sentence",
+        "words": [
+         "admit",
+         "+",
+         "ed"
+        ]
+       },
+       "beats": [
+        {
+         "say": "Check 1 — does **-ed** start with a vowel?",
+         "mood": "point",
+         "do": [
+          {
+           "hl": 2
+          }
+         ],
+         "predict": {
+          "q": "Vowel start?",
+          "choices": [
+           "Yes",
+           "No"
+          ],
+          "answer": "Yes"
+         }
+        },
+        {
+         "say": "Check 2 — clap it: ad-**MIT**.",
+         "mood": "think",
+         "do": [
+          {
+           "split": {
+            "i": 0,
+            "parts": [
+             "ad",
+             "mit"
+            ],
+            "colors": [
+             "w",
+             "y"
+            ]
+           }
+          }
+         ],
+         "predict": {
+          "q": "Loud beat at the end?",
+          "choices": [
+           "Yes",
+           "No"
+          ],
+          "answer": "Yes"
+         }
+        },
+        {
+         "say": "Check 3 — it ends **i** + **t**, so yes!",
+         "mood": "point",
+         "do": [
+          {
+           "tag": {
+            "i": 1,
+            "text": "i + t ✓",
+            "color": "g"
+           }
+          }
+         ]
+        },
+        {
+         "say": "Three yeses — **admitted**!",
+         "mood": "celebrate",
+         "do": [
+          {
+           "swap": {
+            "i": 1,
+            "text": "mitt",
+            "color": "o"
+           }
+          },
+          {
+           "join": {
+            "i": 0,
+            "n": 4,
+            "text": "admitted"
+           }
+          }
+         ],
+         "write": "admit → admitted"
+        }
+       ],
+       "keyWords": "**3 checks** vowel? beat? one + one?",
+       "remember": "Three yeses → **double**"
+      },
+      {
+       "title": "Check 2 says no",
+       "scene": {
+        "type": "sentence",
+        "words": [
+         "happen",
+         "+",
+         "ed"
+        ]
+       },
+       "beats": [
+        {
+         "say": "Clap it: **HAP**-pen.",
+         "mood": "think",
+         "do": [
+          {
+           "split": {
+            "i": 0,
+            "parts": [
+             "hap",
+             "pen"
+            ],
+            "colors": [
+             "y",
+             "w"
+            ]
+           }
+          }
+         ],
+         "predict": {
+          "q": "Loud beat at the end?",
+          "choices": [
+           "No",
+           "Yes"
+          ],
+          "answer": "No"
+         }
+        },
+        {
+         "say": "One no is enough — **happened**!",
+         "mood": "celebrate",
+         "do": [
+          {
+           "join": {
+            "i": 0,
+            "n": 4,
+            "text": "happened"
+           }
+          }
+         ],
+         "write": "happen → happened"
+        }
+       ],
+       "keyWords": "**quiet beat** unstressed",
+       "remember": "Any no → just add"
+      },
+      {
+       "title": "Check 3 says no",
+       "scene": {
+        "type": "sentence",
+        "words": [
+         "appear",
+         "+",
+         "ing"
+        ]
+       },
+       "beats": [
+        {
+         "say": "Clap it: ap-**PEAR** — loud beat at the end.",
+         "mood": "think",
+         "do": [
+          {
+           "split": {
+            "i": 0,
+            "parts": [
+             "ap",
+             "pear"
+            ],
+            "colors": [
+             "w",
+             "y"
+            ]
+           }
+          }
+         ]
+        },
+        {
+         "say": "But look — **e** and **a** are two vowels!",
+         "mood": "point",
+         "do": [
+          {
+           "tag": {
+            "i": 1,
+            "text": "two vowels",
+            "color": "p"
+           }
+          }
+         ],
+         "predict": {
+          "q": "Double?",
+          "choices": [
+           "No",
+           "Yes"
+          ],
+          "answer": "No"
+         }
+        },
+        {
+         "say": "Just add — **appearing**!",
+         "mood": "celebrate",
+         "do": [
+          {
+           "join": {
+            "i": 0,
+            "n": 4,
+            "text": "appearing"
+           }
+          }
+         ],
+         "write": "appear → appearing"
+        }
+       ],
+       "keyWords": "**vowels** a e i o u",
+       "remember": "Two vowels → just add"
+      }
+     ]
+    },
+    {
+     "type": "widget",
+     "widget": "gapfill",
+     "id": "gf",
+     "title": "Pick the right spelling",
+     "kicker": "✍️ Interactive gap-fill",
+     "intro": "Do the checks, then tap.",
+     "items": [
+      {
+       "text": "Jeff ___ he ate it.",
+       "ans": "admitted",
+       "why": "ad-**MIT** → admitted",
+       "opts": [
+        "admitted",
+        "admited"
+       ]
+      },
+      {
+       "text": "Something odd ___.",
+       "ans": "happened",
+       "why": "**HAP**-pen → happened",
+       "opts": [
+        "happened",
+        "happenned"
+       ]
+      },
+      {
+       "text": "The shop is ___ now.",
+       "ans": "opening",
+       "why": "**O**-pen → opening",
+       "opts": [
+        "opening",
+        "openning"
+       ]
+      },
+      {
+       "text": "A rainbow ___.",
+       "ans": "appeared",
+       "why": "Two vowels → appeared",
+       "opts": [
+        "appeared",
+        "appearred"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "id": "lc1",
+     "prompt": "**regret** + **ing**",
+     "hint": "re-GRET",
+     "explain": "**regretting**",
+     "answer": "regretting",
+     "choices": [
+      "regretting",
+      "regreting"
+     ],
+     "shuffle": false,
+     "label": "Check 1 of 3"
+    },
+    {
+     "type": "mcq",
+     "id": "lc2",
+     "prompt": "**offer** + **ed**",
+     "hint": "OF-fer",
+     "explain": "**offered**",
+     "answer": "offered",
+     "choices": [
+      "offered",
+      "offerred"
+     ],
+     "shuffle": false,
+     "label": "Check 2 of 3"
+    },
+    {
+     "type": "mcq",
+     "id": "lc3",
+     "prompt": "Why doesn’t **appear** double?",
+     "hint": "Look before the r.",
+     "explain": "Check 3: two vowels",
+     "answer": "two vowels: ea",
+     "choices": [
+      "two vowels: ea",
+      "quiet last beat",
+      "-ing has no vowel"
+     ],
+     "label": "Check 3 of 3"
+    }
+   ]
+  },
+  {
+   "key": "examples",
+   "label": "Examples",
+   "title": "Examples — watch me",
+   "jeff": [
+    "Watch me do all three checks!"
+   ],
+   "parent": "Ask your child to say the three checks with Jeff.",
+   "blocks": [
+    {
+     "type": "board",
+     "id": "exboard",
+     "title": "Worked examples",
+     "concepts": [
+      {
+       "title": "occurred",
+       "scene": {
+        "type": "sentence",
+        "words": [
+         "occur",
+         "+",
+         "ed"
+        ]
+       },
+       "beats": [
+        {
+         "say": "Clap it: oc-**CUR** — it ends **u** + **r**.",
+         "mood": "think",
+         "do": [
+          {
+           "split": {
+            "i": 0,
+            "parts": [
+             "oc",
+             "cur"
+            ],
+            "colors": [
+             "w",
+             "y"
+            ]
+           }
+          }
+         ],
+         "predict": {
+          "q": "Which is right?",
+          "choices": [
+           "occurred",
+           "occured"
+          ],
+          "answer": "occurred"
+         }
+        },
+        {
+         "say": "Three yeses — **occurred** has two r’s!",
+         "mood": "celebrate",
+         "do": [
+          {
+           "swap": {
+            "i": 1,
+            "text": "curr",
+            "color": "o"
+           }
+          },
+          {
+           "join": {
+            "i": 0,
+            "n": 4,
+            "text": "occurred"
+           }
+          }
+         ],
+         "write": "occur → occurred"
+        }
+       ],
+       "keyWords": "**occur** to happen",
+       "remember": "Three yeses → double"
+      },
+      {
+       "title": "entered",
+       "scene": {
+        "type": "sentence",
+        "words": [
+         "enter",
+         "+",
+         "ed"
+        ]
+       },
+       "beats": [
+        {
+         "say": "Clap it: **EN**-ter.",
+         "mood": "think",
+         "do": [
+          {
+           "split": {
+            "i": 0,
+            "parts": [
+             "en",
+             "ter"
+            ],
+            "colors": [
+             "y",
+             "w"
+            ]
+           }
+          }
+         ],
+         "predict": {
+          "q": "Which is right?",
+          "choices": [
+           "entered",
+           "enterred"
+          ],
+          "answer": "entered"
+         }
+        },
+        {
+         "say": "Just add — I **entered** a cake contest and lost to a goose!",
+         "mood": "celebrate",
+         "do": [
+          {
+           "join": {
+            "i": 0,
+            "n": 4,
+            "text": "entered"
+           }
+          }
+         ],
+         "write": "enter → entered"
+        }
+       ],
+       "keyWords": "**stress** the loud beat",
+       "remember": "Check 2 says no → just add"
+      }
+     ]
+    },
+    {
+     "type": "sort",
+     "id": "exs",
+     "prompt": "Adding **-ed**: double or just add?",
+     "hint": "Do the three checks.",
+     "explain": "Double: admit, regret, occur · Just add: happen, offer, appear",
+     "bins": [
+      {
+       "id": "dbl",
+       "label": "Double it 🔁"
+      },
+      {
+       "id": "add",
+       "label": "Just add ➕"
+      }
+     ],
+     "tiles": [
+      {
+       "text": "admit",
+       "bin": "dbl"
+      },
+      {
+       "text": "regret",
+       "bin": "dbl"
+      },
+      {
+       "text": "occur",
+       "bin": "dbl"
+      },
+      {
+       "text": "happen",
+       "bin": "add"
+      },
+      {
+       "text": "offer",
+       "bin": "add"
+      },
+      {
+       "text": "appear",
+       "bin": "add"
+      }
+     ],
+     "label": "Try it 1 of 3"
+    },
+    {
+     "type": "widget",
+     "widget": "sentbuild",
+     "id": "sb",
+     "title": "Build the sentence",
+     "kicker": "🧱 Sentence builder",
+     "intro": "Tap the words in order.",
+     "jeff": "Leave the misspelt tile!",
+     "items": [
+      {
+       "words": [
+        "Something",
+        "odd",
+        "occurred",
+        "today."
+       ],
+       "why": "**occurred**",
+       "extra": [
+        "occured"
+       ]
+      },
+      {
+       "words": [
+        "Jeff",
+        "opened",
+        "the",
+        "oven."
+       ],
+       "why": "**opened**",
+       "extra": [
+        "openned"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "id": "e1",
+     "prompt": "**upset** + **ing**",
+     "hint": "up-SET",
+     "explain": "**upsetting**",
+     "answer": "upsetting",
+     "choices": [
+      "upsetting",
+      "upseting"
+     ],
+     "shuffle": false,
+     "label": "Try it 2 of 3"
+    },
+    {
+     "type": "mcq",
+     "id": "e2",
+     "prompt": "**visit** + **or**",
+     "hint": "VIS-it",
+     "explain": "**visitor**",
+     "answer": "visitor",
+     "choices": [
+      "visitor",
+      "visittor"
+     ],
+     "shuffle": false,
+     "label": "Try it 3 of 3"
+    }
+   ]
+  },
+  {
+   "key": "practice",
+   "label": "Practice",
+   "title": "Practice — read and fix",
+   "jeff": [
+    "Read the news report, detective!"
+   ],
+   "parent": "A news report tells who, what, when and where.",
+   "blocks": [
+    {
+     "type": "widget",
+     "widget": "reader",
+     "id": "read",
+     "title": "The Missing Muffins",
+     "kicker": "📚 Reading detective",
+     "intro": "Read, then answer.",
+     "ptitle": "The Missing Muffins",
+     "paras": [
+      "Something strange **occurred** at Jeff’s bakery last night.",
+      "When Jeff **opened** the shop at seven o’clock, twelve blueberry muffins had vanished! Only a trail of crumbs was left.",
+      "“I forgot to lock the window,” Jeff **admitted**. He followed a trail of crumbs up a tall oak tree.",
+      "At the top sat a squirrel with purple cheeks. It **appeared** to be smiling.",
+      "It had blue crumbs on its whiskers.",
+      "Jeff is now **offering** a muffin to anyone who can teach squirrels good manners."
+     ],
+     "qs": [
+      {
+       "skill": "retrieve",
+       "q": "How many muffins vanished?",
+       "choices": [
+        "twelve",
+        "two",
+        "twenty"
+       ],
+       "ans": "twelve",
+       "why": "**twelve** blueberry muffins",
+       "para": 2
+      },
+      {
+       "skill": "infer",
+       "q": "Why were the squirrel’s cheeks purple?",
+       "choices": [
+        "It ate the muffins",
+        "It was cold",
+        "It was angry"
+       ],
+       "ans": "It ate the muffins",
+       "why": "Blueberries are purple!",
+       "hint": "What colour are blueberries?",
+       "para": 4
+      },
+      {
+       "skill": "vocab",
+       "q": "**vanished** means…",
+       "choices": [
+        "disappeared",
+        "burned",
+        "grew"
+       ],
+       "ans": "disappeared",
+       "why": "Gone — disappeared!",
+       "para": 2
+      },
+      {
+       "skill": "predict",
+       "q": "What will Jeff do tonight?",
+       "choices": [
+        "Lock the window",
+        "Leave muffins out",
+        "Buy a squirrel"
+       ],
+       "ans": "Lock the window",
+       "why": "He forgot to lock it last night.",
+       "hint": "What did Jeff forget?",
+       "para": 3
+      }
+     ],
+     "glossary": {
+      "trail": "a line of marks to follow"
+     }
+    },
+    {
+     "type": "widget",
+     "widget": "punctap",
+     "id": "stops",
+     "title": "Full stops",
+     "kicker": "👆 Punctuation tap",
+     "intro": "Tap where the full stops go.",
+     "items": [
+      {
+       "words": [
+        "Jeff",
+        "began",
+        "to",
+        "panic",
+        "The",
+        "oven",
+        "was",
+        "smoking"
+       ],
+       "need": [
+        3,
+        7
+       ],
+       "why": "Two sentences, two full stops.",
+       "kind": "mark",
+       "mark": "."
+      },
+      {
+       "words": [
+        "The",
+        "squirrel",
+        "admitted",
+        "nothing",
+        "It",
+        "just",
+        "smiled"
+       ],
+       "need": [
+        3,
+        6
+       ],
+       "why": "Two sentences, two full stops.",
+       "kind": "mark",
+       "mark": "."
+      }
+     ]
+    },
+    {
+     "type": "widget",
+     "widget": "spotfix",
+     "id": "spot",
+     "title": "Spot the spelling mistake",
+     "kicker": "🕵️ Spot the mistake",
+     "intro": "Tap the misspelt word.",
+     "items": [
+      {
+       "words": [
+        "Something",
+        "odd",
+        "occured."
+       ],
+       "need": [
+        2
+       ],
+       "fix": "occurred",
+       "why": "oc-**CUR** → occurred",
+       "kind": "fix"
+      },
+      {
+       "words": [
+        "Jeff",
+        "admited",
+        "it."
+       ],
+       "need": [
+        1
+       ],
+       "fix": "admitted",
+       "why": "ad-**MIT** → admitted",
+       "kind": "fix"
+      },
+      {
+       "words": [
+        "The",
+        "door",
+        "openned!"
+       ],
+       "need": [
+        2
+       ],
+       "fix": "opened",
+       "why": "**O**-pen → opened",
+       "kind": "fix"
+      },
+      {
+       "words": [
+        "What",
+        "happenned",
+        "next?"
+       ],
+       "need": [
+        1
+       ],
+       "fix": "happened",
+       "why": "**HAP**-pen → happened",
+       "kind": "fix"
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "id": "p1",
+     "prompt": "I ___ telling that joke.",
+     "hint": "re-GRET",
+     "explain": "**regretted**",
+     "answer": "regretted",
+     "choices": [
+      "regretted",
+      "regreted"
+     ],
+     "shuffle": false,
+     "label": "Practice 1 of 5"
+    },
+    {
+     "type": "order",
+     "id": "p2",
+     "prompt": "Put the checks in order.",
+     "hint": "Ending, beat, letters.",
+     "explain": "Ending, beat, letters — double!",
+     "answer": [
+      "vowel ending?",
+      "loud beat at the end?",
+      "one vowel + one consonant?",
+      "double!"
+     ],
+     "items": [
+      "one vowel + one consonant?",
+      "double!",
+      "vowel ending?",
+      "loud beat at the end?"
+     ],
+     "label": "Practice 2 of 5"
+    },
+    {
+     "type": "input",
+     "id": "p3",
+     "prompt": "Type **occur** + **ing**.",
+     "hint": "oc-CUR: double the r.",
+     "explain": "**occurring**",
+     "answer": "occurring",
+     "inputmode": "text",
+     "label": "Practice 3 of 5"
+    },
+    {
+     "type": "mcq",
+     "id": "p4",
+     "prompt": "Which is spelt **wrong**?",
+     "hint": "Clap OF-fer.",
+     "explain": "**offered** has one r",
+     "answer": "offerred",
+     "choices": [
+      "offerred",
+      "opened",
+      "admitted"
+     ],
+     "label": "Practice 4 of 5"
+    },
+    {
+     "type": "mcq",
+     "id": "p5",
+     "prompt": "**garden** + **er**",
+     "hint": "GAR-den",
+     "explain": "**gardener**",
+     "answer": "gardener",
+     "choices": [
+      "gardener",
+      "gardenner"
+     ],
+     "shuffle": false,
+     "label": "Practice 5 of 5"
+    }
+   ]
+  },
+  {
+   "key": "exit",
+   "label": "Exit",
+   "title": "Exit — show what stuck",
+   "jeff": [
+    "Last check — three checks every time!"
+   ],
+   "parent": "Revisit if needed: admitted, occurred (double) · happened, offered (just add).",
+   "blocks": [
+    {
+     "type": "mcq",
+     "id": "x1",
+     "prompt": "**admit** + **ing**",
+     "hint": "ad-MIT",
+     "explain": "**admitting**",
+     "answer": "admitting",
+     "choices": [
+      "admitting",
+      "admiting"
+     ],
+     "shuffle": false,
+     "label": "Exit 1 of 5"
+    },
+    {
+     "type": "mcq",
+     "id": "x2",
+     "prompt": "**open** + **er**",
+     "hint": "O-pen",
+     "explain": "**opener**",
+     "answer": "opener",
+     "choices": [
+      "opener",
+      "openner"
+     ],
+     "shuffle": false,
+     "label": "Exit 2 of 5"
+    },
+    {
+     "type": "mcq",
+     "id": "x3",
+     "prompt": "**occur** + **ed**",
+     "hint": "oc-CUR",
+     "explain": "**occurred**",
+     "answer": "occurred",
+     "choices": [
+      "occurred",
+      "occured"
+     ],
+     "shuffle": false,
+     "label": "Exit 3 of 5"
+    },
+    {
+     "type": "mcq",
+     "id": "x4",
+     "prompt": "Which does **NOT** double?",
+     "hint": "Loud beat at the start?",
+     "explain": "**happened**",
+     "answer": "happen",
+     "choices": [
+      "happen",
+      "regret",
+      "admit"
+     ],
+     "label": "Exit 4 of 5"
+    },
+    {
+     "type": "input",
+     "id": "x5",
+     "prompt": "Type **regret** + **ed**.",
+     "hint": "re-GRET: double the t.",
+     "explain": "**regretted**",
+     "answer": "regretted",
+     "inputmode": "text",
+     "label": "Exit 5 of 5"
+    },
+    {
+     "type": "explain",
+     "id": "say",
+     "prompt": "Finish it aloud: “My three checks are…”",
+     "model": "Does the **ending start with a vowel**? Is the **loud beat at the end**? Does it end **one vowel + one consonant**? All yes → **double**!",
+     "parent": "Listen for all three checks.",
+     "starter": "My three checks are…"
+    }
+   ]
+  }
+ ]
+}

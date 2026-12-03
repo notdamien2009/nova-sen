@@ -1,0 +1,581 @@
+{
+  "id": "SCI-Y3-L017",
+  "year": 3,
+  "lesson": 17,
+  "subject": "Science",
+  "strand": "Animals including humans",
+  "title": "Bones and muscles working together",
+  "subtitle": "I can explain how bones and muscles work together to support, protect and move the body.",
+  "chips": [
+    "Skeleton",
+    "Movement",
+    "🔬 Science"
+  ],
+  "skin": "younger",
+  "objects": "cookies",
+  "sticker": {
+    "emoji": "🏃",
+    "label": "Team Body"
+  },
+  "source": "NOVA KS2 Science production kit v2",
+  "curriculum_plan": {
+    "id": "SCI-Y3-L017",
+    "year": 3,
+    "n": 17,
+    "term": 3,
+    "term_name": "Spring 1",
+    "unit": "Animals including humans",
+    "title": "Bones and muscles working together",
+    "objective": "I can explain how bones and muscles work together to support, protect and move the body.",
+    "desc": "A short synthesis lesson that pulls the animal unit together and applies it to everyday movement.",
+    "vocab": "skeleton, muscle, joint, support, protect, movement, work together",
+    "ws": "Reporting findings with a simple explanation; using evidence from earlier lessons.",
+    "exp": "Choose three everyday moves (walk, pick up a cup, nod). For each, say which body parts you can feel working. Optional: build a walking model with card and rubber bands, or take a slow-motion video of a step to watch later.",
+    "kit": "Your body, paper for a three-move table, optional card and rubber bands, optional device camera with a grown-up.",
+    "safety": "No painful stretching or comparisons of strength. Care with rubber bands and scissors. Do not share videos without a grown-up's permission.",
+    "adult": "no",
+    "ix": "Board: a move played in slow motion with bones then muscles lighting up. Sort jobs: support / protect / move. Practice: fix Jeff's mixed-up explanation. Exit: unit recap quiz and sticker.",
+    "misc": "Bones and muscles are separate systems that never meet; joints are gaps with nothing there; you need muscles or bones, not both; sitting still means muscles are doing nothing (posture uses muscles too).",
+    "skin": "younger",
+    "sticker": "🏃 Team Body",
+    "images": [
+      {
+        "file": "SCI-Y3-L017-sort.webp",
+        "slot": "sort",
+        "widget": "scisort",
+        "aspect": "16:9",
+        "shows": "A set of cartoon objects for a sorting game in this lesson (Animals including humans — Bones and muscles working together). Vocabulary flavour: skeleton, muscle, joint, support, protect, movement, work together. Interaction idea: Board: a move played in slow motion with bones then muscles lighting up. Sort jobs: support / protect / move. Practice: fix Jeff's mixed-up explanation. Exit: unit recap quiz and s. Space the objects apart. Faces on objects where it makes sense. No category titles and no other words.",
+        "prompt": "A bright children's-book cartoon illustration, clean flat vector style, bold outlines, soft mint (#E7F7F4) and cream background, teal accents (#0F8F83), leaf green (#29d17a), sun yellow (#ffd34d), terracotta pots (#c9844a). Give friendly faces (simple oval eyes and a clear smile or sad/wilted mouth, optional rosy cheeks) to objects where it makes sense: plants, the Sun, lamps, torches, pots, watering cans, bulbs, cells (batteries), switches, magnets, musical instruments, friendly planets. Happy faces when things are healthy, lit, complete or working; sad or droopy faces when things are in the dark, wilted, empty or broken. No text, no letters, no written labels, no people, no watermarks, no photorealism. Never show a character looking at the Sun. The Sun may have a friendly face but is not for staring at. Aspect ratio 16:9. Show a clear set of cartoon objects that can be sorted into groups, spaced apart on a table or in a gentle landscape. Do not draw category names or any words. A set of cartoon objects for a sorting game in this lesson (Animals including humans — Bones and muscles working together). Vocabulary flavour: skeleton, muscle, joint, support, protect, movement, work together. Interaction idea: Board: a move played in slow motion with bones then muscles lighting up. Sort jobs: support / protect / move. Practice: fix Jeff's mixed-up explanation. Exit: unit recap quiz and s. Space the objects apart. Faces on objects where it makes sense. No category titles and no other words. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots required."
+      }
+    ]
+  },
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "Your body is a team",
+      "jeff": [
+        "Try lifting your hand. What is working under your skin?"
+      ],
+      "parent": "Try a gentle movement while sitting. No painful stretching or comparisons of strength. Care with rubber bands and scissors. Do not share videos without a grown-up's permission.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "What makes up your skeleton?",
+          "answer": "bones",
+          "choices": [
+            "bones",
+            "skin",
+            "hair"
+          ],
+          "hint": "Think of the hard parts inside.",
+          "explain": "Your **skeleton** is made of bones.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "Where can your arm bend?",
+          "answer": "at the elbow joint",
+          "choices": [
+            "at the elbow joint",
+            "in the middle of a bone",
+            "only at the fingers"
+          ],
+          "hint": "Feel where the arm bends.",
+          "explain": "A **joint** is where bones meet.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "s3",
+          "prompt": "What pulls on bones to move them?",
+          "answer": "muscles",
+          "choices": [
+            "muscles",
+            "skin",
+            "blood"
+          ],
+          "hint": "Think about the soft tissue that tightens.",
+          "explain": "**Muscles** pull on bones.",
+          "shuffle": true
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "Support, protect and move",
+      "jeff": [
+        "Your bones and muscles are teammates, not rival football clubs!"
+      ],
+      "parent": "Use the picture to distinguish structures and functions. Some structures have more than one job. No painful stretching or comparisons of strength. Care with rubber bands and scissors. Do not share videos without a grown-up's permission.",
+      "blocks": [
+        {
+          "type": "board",
+          "id": "team",
+          "title": "How a step happens",
+          "concepts": [
+            {
+              "title": "One step, three partners",
+              "keyWords": "**Bones, muscles, joints**",
+              "remember": "Muscles contract and pull bones at joints.",
+              "watch": "Muscles pull, not push. Bones do not bend like rubber.",
+              "scene": {
+                "type": "cards",
+                "items": [
+                  "Bones",
+                  "Muscles",
+                  "Joint",
+                  "Step"
+                ],
+                "hidden": true
+              },
+              "beats": [
+                {
+                  "say": "Your leg bones support your weight when you stand.",
+                  "write": "Bones give **support**.",
+                  "do": [
+                    {
+                      "show": 0
+                    }
+                  ]
+                },
+                {
+                  "say": "Muscles tighten and shorten, pulling on bones.",
+                  "write": "Muscles **contract**.",
+                  "do": [
+                    {
+                      "show": 1
+                    },
+                    {
+                      "ring": 1
+                    }
+                  ]
+                },
+                {
+                  "say": "The knee joint lets the bones move past each other.",
+                  "write": "A joint is where bones meet.",
+                  "do": [
+                    {
+                      "show": 2
+                    }
+                  ]
+                },
+                {
+                  "say": "What will happen when the muscles pull across the knee?",
+                  "write": "Predict the movement.",
+                  "predict": {
+                    "q": "What moves when the muscle pulls?",
+                    "choices": [
+                      "bones at the joint",
+                      "the bone bends in its middle",
+                      "nothing"
+                    ],
+                    "answer": "bones at the joint"
+                  },
+                  "do": []
+                },
+                {
+                  "say": "The bones move at the knee, helping you take a step.",
+                  "write": "Bones + muscles + joints = movement.",
+                  "do": [
+                    {
+                      "show": 3
+                    },
+                    {
+                      "arrow": [
+                        2,
+                        "bend"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "say": "Even when sitting still, some muscles help hold you upright.",
+                  "write": "Muscles also help maintain posture.",
+                  "do": [
+                    {
+                      "ring": 0
+                    },
+                    {
+                      "ring": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "art",
+          "title": "Meet the body team",
+          "diagram": "skeleton",
+          "image_file": "art/SCI-Y3-L017-sort.webp",
+          "alt": "Six cartoon body structures: skull, ribcage, spine, legs, muscle attached to bones, and bent arm.",
+          "prompt": "Name each highlighted body structure.",
+          "labels": [
+            "skull",
+            "ribcage",
+            "spine",
+            "leg bones",
+            "muscle and bones",
+            "bent arm"
+          ],
+          "targets": [
+            {
+              "id": "part0",
+              "label": "skull",
+              "x": 180,
+              "y": 100,
+              "x_pct": 18,
+              "y_pct": 23,
+              "hint": "Look at the highlighted structure."
+            },
+            {
+              "id": "part1",
+              "label": "ribcage",
+              "x": 180,
+              "y": 100,
+              "x_pct": 49,
+              "y_pct": 23,
+              "hint": "Look at the highlighted structure."
+            },
+            {
+              "id": "part2",
+              "label": "spine",
+              "x": 180,
+              "y": 100,
+              "x_pct": 80,
+              "y_pct": 24,
+              "hint": "Look at the highlighted structure."
+            },
+            {
+              "id": "part3",
+              "label": "leg bones",
+              "x": 180,
+              "y": 100,
+              "x_pct": 18,
+              "y_pct": 73,
+              "hint": "Look at the highlighted structure."
+            },
+            {
+              "id": "part4",
+              "label": "muscle and bones",
+              "x": 180,
+              "y": 100,
+              "x_pct": 48,
+              "y_pct": 73,
+              "hint": "Look at the highlighted structure."
+            },
+            {
+              "id": "part5",
+              "label": "bent arm",
+              "x": 180,
+              "y": 100,
+              "x_pct": 80,
+              "y_pct": 72,
+              "hint": "Look at the highlighted structure."
+            }
+          ]
+        },
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "lsort",
+          "title": "Sort the jobs",
+          "prompt": "Choose the main job described.",
+          "options": [
+            "support",
+            "protect",
+            "move"
+          ],
+          "items": [
+            {
+              "text": "Skull shields the brain",
+              "ans": "protect",
+              "why": "Hard skull bones protect the brain."
+            },
+            {
+              "text": "Leg bones hold your weight",
+              "ans": "support",
+              "why": "Bones give the body a firm frame."
+            },
+            {
+              "text": "Muscles pull the arm bones",
+              "ans": "move",
+              "why": "Muscles and joints help the arm move."
+            },
+            {
+              "text": "Ribs shield the heart",
+              "ans": "protect",
+              "why": "The ribcage helps protect the heart."
+            },
+            {
+              "text": "Spine helps hold the body upright",
+              "ans": "support",
+              "why": "The spine helps support the body."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "l1",
+          "prompt": "How do muscles move bones?",
+          "answer": "they shorten and pull",
+          "choices": [
+            "they shorten and pull",
+            "they push bones apart",
+            "they turn into bones"
+          ],
+          "hint": "Think of a muscle contracting.",
+          "explain": "A muscle **contracts** and pulls on a bone.",
+          "shuffle": true
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Everyday movement",
+      "jeff": [
+        "Let us investigate three moves you already know how to do."
+      ],
+      "parent": "Use an empty lightweight cup. Move gently; no strength comparison. No painful stretching or comparisons of strength. Care with rubber bands and scissors. Do not share videos without a grown-up's permission.",
+      "blocks": [
+        {
+          "type": "explain",
+          "id": "e0",
+          "prompt": "How do bones and muscles help you pick up a cup?",
+          "model": "Arm bones give a firm shape. Muscles pull on them at joints, bending the arm.",
+          "starter": "I think…",
+          "parent": "Listen for a body part, its job and a reason."
+        },
+        {
+          "type": "activity",
+          "id": "moves",
+          "title": "Three-move investigation",
+          "steps": [
+            "Walk a few safe steps; notice your knees bending.",
+            "Lift an empty lightweight cup; notice your elbow bending.",
+            "Gently nod; notice your neck moving.",
+            "Draw or write a table: move, body part, what moved."
+          ],
+          "finish": "You observed three examples of body parts working together."
+        },
+        {
+          "type": "mcq",
+          "id": "e1",
+          "prompt": "Which body parts let you nod?",
+          "answer": "neck bones, joints and muscles",
+          "choices": [
+            "neck bones, joints and muscles",
+            "skull alone",
+            "teeth and tongue"
+          ],
+          "hint": "Think about the moving neck.",
+          "explain": "Neck muscles pull on bones at joints.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "e2",
+          "prompt": "Why do some muscles work while you sit still?",
+          "answer": "to help hold you upright",
+          "choices": [
+            "to help hold you upright",
+            "to make your bones disappear",
+            "to stop every joint working"
+          ],
+          "hint": "Think about posture.",
+          "explain": "Muscles help maintain **posture**, even without a big movement.",
+          "shuffle": true
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Fix Jeff’s mix-ups",
+      "jeff": [
+        "Jeff has mixed up some body facts; can you repair them?"
+      ],
+      "parent": "Ask the child to explain how evidence from the three moves supports each answer. No painful stretching or comparisons of strength. Care with rubber bands and scissors. Do not share videos without a grown-up's permission.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "p1",
+          "prompt": "Jeff says bones and muscles never meet. What is true?",
+          "answer": "muscles attach to bones through tendons",
+          "choices": [
+            "muscles attach to bones through tendons",
+            "muscles float away from bones",
+            "bones pull muscles like ropes"
+          ],
+          "hint": "Think about how a pull reaches a bone.",
+          "explain": "**Tendons** connect muscles to bones.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "p2",
+          "prompt": "Jeff says joints are empty holes. What is true?",
+          "answer": "joints are places where bones meet",
+          "choices": [
+            "joints are places where bones meet",
+            "joints are missing bones",
+            "joints are muscles only"
+          ],
+          "hint": "Think about your elbow.",
+          "explain": "A **joint** is where bones meet.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "p3",
+          "prompt": "What would be difficult if leg bones could not support you?",
+          "answer": "standing upright",
+          "choices": [
+            "standing upright",
+            "hearing a sound",
+            "smelling food"
+          ],
+          "hint": "Think about your body weight.",
+          "explain": "Leg bones support your weight.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "p4",
+          "prompt": "Which structure protects the lungs?",
+          "answer": "ribcage",
+          "choices": [
+            "ribcage",
+            "finger bones",
+            "ankle joint"
+          ],
+          "hint": "Look at the chest.",
+          "explain": "The **ribcage** helps protect the lungs.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "p5",
+          "prompt": "What happens when your elbow bends?",
+          "answer": "muscles pull bones at the joint",
+          "choices": [
+            "muscles pull bones at the joint",
+            "arm bones bend in the middle",
+            "the skull moves the elbow"
+          ],
+          "hint": "Think of the elbow hinge.",
+          "explain": "Muscles pull on bones, which move at the joint.",
+          "shuffle": true
+        },
+        {
+          "type": "input",
+          "id": "p6",
+          "prompt": "Where two bones meet is a _____.",
+          "answer": "joint",
+          "hint": "Your elbow is an example.",
+          "explain": "A **joint** is where bones meet.",
+          "inputmode": "text"
+        },
+        {
+          "type": "mcq",
+          "id": "p7",
+          "prompt": "Which observation supports the idea that joints allow movement?",
+          "answer": "my knee bends as I walk",
+          "choices": [
+            "my knee bends as I walk",
+            "my hair is brown",
+            "my shoes are blue"
+          ],
+          "hint": "Choose evidence about movement.",
+          "explain": "A bending knee is evidence of movement at a joint.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "p8",
+          "prompt": "Which animal has a hard skeleton outside its body?",
+          "answer": "crab",
+          "choices": [
+            "crab",
+            "human",
+            "earthworm"
+          ],
+          "hint": "Recall the animal skeleton sort.",
+          "explain": "A crab has an **exoskeleton**.",
+          "shuffle": true
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Team Body challenge",
+      "jeff": [
+        "You can now explain how your body works as a team."
+      ],
+      "parent": "Listen for support, protection and movement, with an example of each. No painful stretching or comparisons of strength. Care with rubber bands and scissors. Do not share videos without a grown-up's permission.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "Which is a job of the skeleton?",
+          "answer": "support and protect the body",
+          "choices": [
+            "support and protect the body",
+            "make food from sunlight",
+            "pump blood around the body"
+          ],
+          "hint": "Think of your spine and skull.",
+          "explain": "Bones **support** and **protect**.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "Which three work together for a step?",
+          "answer": "bones, muscles and joints",
+          "choices": [
+            "bones, muscles and joints",
+            "hair, nails and teeth",
+            "skin, eyes and ears"
+          ],
+          "hint": "Recall the board sequence.",
+          "explain": "Muscles pull bones at **joints**.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "Which food group helps build and repair muscles?",
+          "answer": "protein foods",
+          "choices": [
+            "protein foods",
+            "water only",
+            "sweets only"
+          ],
+          "hint": "Recall the earlier nutrition lesson.",
+          "explain": "Protein foods help the body grow and repair.",
+          "shuffle": true
+        },
+        {
+          "type": "explain",
+          "id": "x4",
+          "prompt": "Explain how your body supports, protects and moves.",
+          "model": "Bones support my body. My skull protects my brain. Muscles pull on bones at joints to move me.",
+          "starter": "I think…",
+          "parent": "Listen for a body part, its job and a reason."
+        }
+      ]
+    }
+  ]
+}

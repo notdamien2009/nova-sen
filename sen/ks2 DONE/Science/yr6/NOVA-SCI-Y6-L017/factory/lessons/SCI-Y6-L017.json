@@ -1,0 +1,472 @@
+{
+  "id": "SCI-Y6-L017",
+  "year": 6,
+  "n": 17,
+  "term": 3,
+  "term_name": "Spring 1",
+  "unit": "Evolution and inheritance",
+  "title": "Offspring of the same kind, but not identical",
+  "objective": "I can recognise that living things produce offspring of the same kind, but that offspring normally vary and are not identical to their parents.",
+  "desc": "The inheritance idea, taught with great care about families, adoption, fostering, donor conception and blended families.",
+  "vocab": "offspring, inherit, variation, identical, parent, kind, species, feature",
+  "ws": "Identifying similarities and differences; using examples as evidence; using careful language about families.",
+  "exp": "Compare two apples of the same kind, two puppies in a photo, or leaves from the same tree: same kind, not identical. If the family wants to, look at a family photo for a feature that sometimes runs in families (hair, a smile) — this is optional and must include the truth that not every family is genetically related, and that this does not make the family less real. Identical twins can be a careful example of unusually similar offspring, not a rule.",
+  "kit": "Apples or leaves, animal-litter photos, optional family photos with permission, a grown-up.",
+  "safety": "A grown-up should be present. Do not require family photos. Be excellent on adoption, fostering, step-families, donor conception, and children who do not look like their parents. Never use 'real parent' to mean only a genetic parent. Do not 'spot the odd one out' in a class photo. Avoid talking about attractiveness.",
+  "adult": "yes",
+  "ix": "Sort: same kind / not identical. Practice: finish the statutory sentence with an example. Parent notes on family language. Exit: offspring are the same kind, and they usually vary.",
+  "misc": "Children are photocopies of one parent; if you do not look like your parents you do not belong; variation means a mistake; identical twins break the idea so the idea is false; plants do not have offspring; 'kind' means 'kindness'; every feature is chosen by the child.",
+  "skin": "older",
+  "sticker": {
+    "emoji": "👪",
+    "label": "Same Kind, Different"
+  },
+  "images": [
+    {
+      "file": "SCI-Y6-L017-sort.webp",
+      "slot": "sort",
+      "widget": "scisort",
+      "aspect": "16:9",
+      "shows": "A set of cartoon objects for a sorting game in this lesson (Evolution and inheritance — Offspring of the same kind, but not identical). Vocabulary flavour: offspring, inherit, variation, identical, parent, kind, species, feature. Interaction idea: Sort: same kind / not identical. Practice: finish the statutory sentence with an example. Parent notes on family language. Exit: offspring are the same kind, and they usually vary.. Space the objects apart. Faces on objects where it makes sense. No category titles and no other words.",
+      "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9. Show a clear set of cartoon objects that can be sorted into groups, spaced apart on a table or in a gentle landscape. Do not draw category names or any words. A set of cartoon objects for a sorting game in this lesson (Evolution and inheritance — Offspring of the same kind, but not identical). Vocabulary flavour: offspring, inherit, variation, identical, parent, kind, species, feature. Interaction idea: Sort: same kind / not identical. Practice: finish the statutory sentence with an example. Parent notes on family language. Exit: offspring are the same kind, and they usually vary.. Space the objects apart. Faces on objects where it makes sense. No category titles and no other words. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+      "hotspots": [],
+      "hotspot_notes": "No hotspots required."
+    }
+  ],
+  "lesson": 17,
+  "subject": "Science",
+  "strand": "Evolution and inheritance",
+  "subtitle": "I can recognise that living things produce offspring of the same kind, but that offspring normally vary and are not identical to their parents.",
+  "chips": [
+    "Inheritance",
+    "Variation",
+    "Offspring"
+  ],
+  "objects": "cookies",
+  "source": "NOVA KS2 Science V2 curriculum; lesson 017.",
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "Same kind, different features",
+      "jeff": [
+        "Two puppies can have different markings and still both be dogs. Let’s investigate the similarities and differences.",
+        "A young living thing produced by a parent is called **offspring**."
+      ],
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "Which is offspring of a dog?",
+          "answer": "A puppy",
+          "choices": [
+            "A kitten",
+            "A puppy",
+            "An oak seedling",
+            "A chick"
+          ],
+          "hint": "Think of a young dog.",
+          "explain": "A puppy is a dog’s offspring."
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "Which pair shows variation within one kind?",
+          "answer": "Two dogs with different coat colours",
+          "choices": [
+            "A dog and an oak tree",
+            "A fish and a bird",
+            "Two dogs with different coat colours",
+            "A rock and a leaf"
+          ],
+          "hint": "Look for the same kind with a difference.",
+          "explain": "**Variation** means differences between individuals."
+        },
+        {
+          "type": "mcq",
+          "id": "s3",
+          "prompt": "What does identical mean?",
+          "answer": "Exactly the same",
+          "choices": [
+            "From the same habitat",
+            "Exactly the same",
+            "The same age",
+            "A different kind"
+          ],
+          "hint": "Think of matching every feature.",
+          "explain": "Identical means exactly the same in the feature being compared."
+        }
+      ],
+      "parent": "A grown-up should be present. No family photos or personal disclosures are required. Introduce offspring and variation; avoid judging appearance."
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "How offspring resemble their parents",
+      "jeff": [
+        "Offspring receive inherited information from their biological parent or parents. It helps shape features such as a puppy’s coat pattern.",
+        "Offspring are the same kind, or **species**, as their parents, but usually vary. Environment can also affect features."
+      ],
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "l-pic",
+          "title": "Spot the shared kinds",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y6-L017-sort.webp",
+          "alt": "Two puppies with different coat markings, two differently sized oak leaves and two apples with different colours and sizes.",
+          "labels": [
+            "Puppies",
+            "Oak leaves",
+            "Apples"
+          ],
+          "targets": [
+            {
+              "id": "dogs",
+              "label": "Puppies",
+              "x_pct": 50,
+              "y_pct": 25,
+              "x": 200,
+              "y": 75,
+              "hint": "Look at the top pair."
+            },
+            {
+              "id": "leaves",
+              "label": "Oak leaves",
+              "x_pct": 24,
+              "y_pct": 72,
+              "x": 96,
+              "y": 216,
+              "hint": "Look at the bottom left."
+            },
+            {
+              "id": "apples",
+              "label": "Apples",
+              "x_pct": 73,
+              "y_pct": 75,
+              "x": 292,
+              "y": 225,
+              "hint": "Look at the bottom right."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "l1",
+          "prompt": "What do the two puppies share?",
+          "answer": "Both are dogs",
+          "choices": [
+            "Both have exactly the same markings",
+            "Both are dogs",
+            "Both are plants",
+            "Both have identical features"
+          ],
+          "hint": "Compare their overall kind.",
+          "explain": "Different markings do not make them different species."
+        },
+        {
+          "type": "mcq",
+          "id": "l2",
+          "prompt": "What do plants produce?",
+          "answer": "Offspring, for example seedlings from seeds",
+          "choices": [
+            "Only leaves, never offspring",
+            "Only animals",
+            "Offspring, for example seedlings from seeds",
+            "Only rocks"
+          ],
+          "hint": "Think of an acorn growing.",
+          "explain": "Plants reproduce too. A seed can grow into a new plant."
+        },
+        {
+          "type": "mcq",
+          "id": "l3",
+          "prompt": "Which feature can be inherited?",
+          "answer": "A puppy’s natural coat pattern",
+          "choices": [
+            "A trick it learned",
+            "Mud on its paws",
+            "A puppy’s natural coat pattern",
+            "Its collar colour"
+          ],
+          "hint": "Look for a feature influenced by inherited information.",
+          "explain": "A natural coat pattern can be inherited; a collar is not."
+        },
+        {
+          "type": "explain",
+          "id": "l4",
+          "prompt": "Describe one similarity and one difference between the pictured puppies.",
+          "model": "Both are dogs with ears and four legs; their coat colours and markings differ. This shows **variation**.",
+          "parent": "Listen for a clear example and the scientific distinction, without asking about personal family history."
+        }
+      ],
+      "parent": "A grown-up should be present. No family photos or personal disclosures are required. Leaves and apples illustrate variation, not individual offspring themselves. Biological inheritance describes features, not who belongs in a family."
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Evidence of variation",
+      "jeff": [
+        "Imagine two apple seedlings from the same tree. Both are apple trees, but they may grow differently.",
+        "Even identical twins can develop differences as they grow. Unusually similar offspring do not make the general rule false."
+      ],
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "e-sort",
+          "title": "Same kind or different kind?",
+          "prompt": "Choose the best group for each statement.",
+          "options": [
+            "Same kind",
+            "Different kinds"
+          ],
+          "items": [
+            {
+              "text": "Two oak seedlings with different heights",
+              "ans": "Same kind",
+              "why": "Both are oak seedlings."
+            },
+            {
+              "text": "A puppy and a kitten",
+              "ans": "Different kinds",
+              "why": "Dogs and cats are different species."
+            },
+            {
+              "text": "Two Labrador puppies with different coat shades",
+              "ans": "Same kind",
+              "why": "Both are dogs."
+            },
+            {
+              "text": "An oak seedling and a sunflower seedling",
+              "ans": "Different kinds",
+              "why": "These are different plant species."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "e1",
+          "prompt": "Two leaves from one oak tree have different sizes. What does this show?",
+          "answer": "Variation in leaf size",
+          "choices": [
+            "Variation in leaf size",
+            "The tree has changed species",
+            "One leaf is a mistake",
+            "One leaf must be an animal"
+          ],
+          "hint": "Compare their sizes.",
+          "explain": "Living things and their parts can vary."
+        },
+        {
+          "type": "mcq",
+          "id": "e2",
+          "prompt": "Which statement about identical twins is accurate?",
+          "answer": "They can be unusually similar and may still develop differences",
+          "choices": [
+            "They must have every feature different",
+            "They can be unusually similar and may still develop differences",
+            "They prove offspring never vary",
+            "They must choose all their features"
+          ],
+          "hint": "Usually does not mean always.",
+          "explain": "Identical twins are an example of unusually similar offspring."
+        },
+        {
+          "type": "mcq",
+          "id": "e3",
+          "prompt": "Does a child need to resemble a parent to belong in a family?",
+          "answer": "No, family belonging does not depend on resemblance",
+          "choices": [
+            "Yes, always",
+            "Only if their hair matches",
+            "No, family belonging does not depend on resemblance",
+            "Only if their height matches"
+          ],
+          "hint": "Family is not defined by appearance.",
+          "explain": "Adoptive, foster, step and other families are real families."
+        }
+      ],
+      "parent": "A grown-up should be present. No family photos or personal disclosures are required. Use fictional or animal examples. Adoption, fostering, stepfamilies and donor conception do not make a family less real."
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Compare like a scientist",
+      "jeff": [
+        "Compare two apples or two fallen leaves from the same tree. Notice a shared feature, then a difference.",
+        "We can describe what we observe, but appearance alone cannot prove how a feature was inherited."
+      ],
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "p-sort",
+          "title": "Sort the evidence",
+          "prompt": "Choose the best group for each statement.",
+          "options": [
+            "Evidence of variation",
+            "Evidence of similarity"
+          ],
+          "items": [
+            {
+              "text": "Two apples have different widths",
+              "ans": "Evidence of variation",
+              "why": "Different widths are variation."
+            },
+            {
+              "text": "Both puppies have paws",
+              "ans": "Evidence of similarity",
+              "why": "A shared feature."
+            },
+            {
+              "text": "Two oak leaves have different lengths",
+              "ans": "Evidence of variation",
+              "why": "Different lengths are variation."
+            },
+            {
+              "text": "Both seedlings are oaks",
+              "ans": "Evidence of similarity",
+              "why": "They are the same kind."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "p1",
+          "prompt": "Which is the most careful observation?",
+          "answer": "One leaf measures 8 cm and the other 10 cm",
+          "choices": [
+            "One leaf is better",
+            "One leaf measures 8 cm and the other 10 cm",
+            "One leaf is a mistake",
+            "The leaves chose their size"
+          ],
+          "hint": "Use a measurable feature.",
+          "explain": "Measurements provide evidence of variation."
+        },
+        {
+          "type": "mcq",
+          "id": "p2",
+          "prompt": "Two puppies learn different tricks. Are the tricks inherited?",
+          "answer": "No, the tricks are learned",
+          "choices": [
+            "Yes, all features are inherited",
+            "Yes, tricks are coat colours",
+            "No, the tricks are learned",
+            "No, puppies cannot learn"
+          ],
+          "hint": "Think about training.",
+          "explain": "Learned skills are not inherited in the same way as natural features."
+        },
+        {
+          "type": "mcq",
+          "id": "p3",
+          "prompt": "Which conclusion is supported by comparing two apples of the same variety?",
+          "answer": "They can share features and differ in size",
+          "choices": [
+            "They must be identical",
+            "They can share features and differ in size",
+            "All apple trees have identical offspring",
+            "They are different species if their sizes differ"
+          ],
+          "hint": "Compare kind and size separately.",
+          "explain": "Variation does not mean a mistake or a different species."
+        },
+        {
+          "type": "mcq",
+          "id": "p4",
+          "prompt": "Which is a fair way to compare leaf lengths?",
+          "answer": "Measure both from base to tip with the same ruler",
+          "choices": [
+            "Use different units without converting",
+            "Guess both lengths",
+            "Measure both from base to tip with the same ruler",
+            "Measure one leaf’s width instead"
+          ],
+          "hint": "Keep the measuring method the same.",
+          "explain": "Consistent measurements allow a useful comparison."
+        },
+        {
+          "type": "input",
+          "id": "p5",
+          "prompt": "Complete: Differences between individuals are called ____.",
+          "answer": "variation",
+          "inputmode": "text",
+          "hint": "The word begins with v.",
+          "explain": "**Variation** means differences between individuals."
+        },
+        {
+          "type": "explain",
+          "id": "p6",
+          "prompt": "Compare two apples, leaves or the pictured puppies. Describe two similarities and one difference.",
+          "model": "Both puppies have four legs and tails. Their coat markings differ. They are the same kind but not identical.",
+          "parent": "Listen for a clear example and the scientific distinction, without asking about personal family history."
+        }
+      ],
+      "parent": "A grown-up should be present. No family photos or personal disclosures are required. Optional home enquiry: use apples or fallen leaves; measure lengths or widths using the same ruler. Do not require family photos, discuss attractiveness or invite children to identify an odd one out."
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "What have we discovered?",
+      "jeff": [
+        "Offspring are the same kind as their parents, but normally show variation. Not every feature is inherited or chosen.",
+        "Excellent evidence detectives describe similarities and differences without judging them."
+      ],
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "Which statement about offspring is generally true?",
+          "answer": "They are the same kind as their parents but usually vary",
+          "choices": [
+            "They are copies of one parent",
+            "They are always a different species",
+            "They are the same kind as their parents but usually vary",
+            "Plants never produce offspring"
+          ],
+          "hint": "Think of the puppies.",
+          "explain": "Offspring usually resemble parents without being identical."
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "What is inheritance in science?",
+          "answer": "Passing biological information from parent to offspring",
+          "choices": [
+            "Choosing every feature",
+            "Passing biological information from parent to offspring",
+            "Learning a new game",
+            "Measuring a leaf"
+          ],
+          "hint": "Think of natural features.",
+          "explain": "Inherited information influences features."
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "Which statement is correct?",
+          "answer": "Variation is normal among living things",
+          "choices": [
+            "Variation is always a mistake",
+            "All offspring are identical",
+            "Variation is normal among living things",
+            "Only animals vary"
+          ],
+          "hint": "Think of plants and animals.",
+          "explain": "Variation is a normal part of living things."
+        },
+        {
+          "type": "explain",
+          "id": "x4",
+          "prompt": "Finish the idea: Living things produce offspring of the same kind, but… Give an example.",
+          "model": "Living things produce offspring of the same kind, but they usually vary and are not identical to their parents. For example, puppies can have different coat markings.",
+          "parent": "Listen for a clear example and the scientific distinction, without asking about personal family history."
+        }
+      ],
+      "parent": "A grown-up should be present. No family photos or personal disclosures are required. Listen for same kind, usually vary, and an example. Respect all families; never use real parent to mean only a genetic parent."
+    }
+  ]
+}

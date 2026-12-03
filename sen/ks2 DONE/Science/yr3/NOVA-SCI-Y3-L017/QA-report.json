@@ -1,0 +1,16 @@
+{
+  "id": "SCI-Y3-L017",
+  "build": "pass",
+  "image_check": "pass",
+  "stages": 5,
+  "tracked": 23,
+  "unique_ids": true,
+  "mcq_answers_valid": true,
+  "sort_answers_valid": true,
+  "art_embedded": true,
+  "browser_qa": "blocked: Chrome channel missing; installed Chromium rejects both file and localhost navigation with ERR_BLOCKED_BY_ADMINISTRATOR",
+  "browser_pass": false,
+  "notes": [
+    "Original engine and templates unchanged. Sorting artwork displayed using labeldiag because scisort does not render images. Board uses existing animated cards to illustrate the movement sequence rather than anatomical slow-motion animation. Responsive layout, audio and full interaction not verified."
+  ]
+}

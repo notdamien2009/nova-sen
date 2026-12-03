@@ -1,0 +1,5 @@
+SCI-Y3-L015 — Muscles for movement
+PASS: source curriculum copied, five stages, 23 tracked blocks, image check and factory build. Shared engine unchanged.
+Artwork: paired SVG fallback, same pivot/attachment coordinates, shortened red muscle and rotated forearm. Generated setup was not used because the generated result was unrelated and a matched pair is needed. Label hotspots checked against SVG coordinates; not screenshot-verified.
+Safety: optional gentle arm observation, injury adaptation, adult scissors/fastener, supervised rubber bands; string alternative. No body-size comparisons.
+Browser QA: BLOCKED. Supplied Chrome distribution missing; installed Chromium blocks both file and localhost navigation by administrator policy. Interactions, 100% progression, responsive rendering and audio unverified. Not GOLD-approved.

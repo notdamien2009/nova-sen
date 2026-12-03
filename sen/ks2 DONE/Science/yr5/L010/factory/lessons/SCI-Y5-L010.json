@@ -1,0 +1,518 @@
+{
+  "id": "SCI-Y5-L010",
+  "year": 5,
+  "lesson": 10,
+  "subject": "Science",
+  "strand": "Animals including humans",
+  "title": "Puberty: changes in growing up",
+  "subtitle": "I can describe, in a calm and accurate way, that children's bodies and feelings change as they grow into adulthood, and I know that puberty is a normal part of this.",
+  "chips": [
+    "Growing up",
+    "Health and care",
+    "Science"
+  ],
+  "skin": "older",
+  "objects": "cookies",
+  "sticker": {
+    "emoji": "🌱",
+    "label": "Growing Up"
+  },
+  "source": "NOVA KS2 Science production kit v2",
+  "images": [
+    {
+      "file": "SCI-Y5-L010-sort.webp",
+      "slot": "sort",
+      "widget": "scisort",
+      "aspect": "16:9",
+      "shows": "A modest, non-explicit set of everyday cartoon objects only (for example a calendar, a flannel, a toothbrush, a clean shirt, a water bottle, a bed, a pair of trainers). No bodies, no nudity, no sexualised images, no jokes about bodies. Space the objects apart. No words. Suitable for a parent-led KS2 lesson: Puberty: changes in growing up.",
+      "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Respectful and non-explicit, suitable for a parent-led KS2 science lesson. No nudity, no sexualised images, no faces on genitals or breasts. Keep any human figure simple, clothed or as a modest outline. Aspect ratio 16:9. Show a clear set of cartoon objects that can be sorted into groups, spaced apart on a table or in a gentle landscape. Do not draw category names or any words. A modest, non-explicit set of everyday cartoon objects only (for example a calendar, a flannel, a toothbrush, a clean shirt, a water bottle, a bed, a pair of trainers). No bodies, no nudity, no sexualised images, no jokes about bodies. Space the objects apart. No words. Suitable for a parent-led KS2 lesson: Puberty: changes in growing up. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+      "hotspots": [],
+      "hotspot_notes": "No hotspots required."
+    }
+  ],
+  "curriculum": {
+    "id": "SCI-Y5-L010",
+    "year": 5,
+    "n": 10,
+    "term": 2,
+    "term_name": "Autumn 2",
+    "unit": "Animals including humans",
+    "title": "Puberty: changes in growing up",
+    "objective": "I can describe, in a calm and accurate way, that children's bodies and feelings change as they grow into adulthood, and I know that puberty is a normal part of this.",
+    "desc": "Statutory content: changes experienced in puberty. Taught with a parent or trusted adult, modestly and kindly, with a chance to ask questions later in private.",
+    "vocab": "puberty, adolescent, grow, change, hormones (optional, simple), hygiene, period (simple, factual), voice, hair, feelings",
+    "ws": "Reporting facts in a careful, respectful way; identifying changes; knowing where to ask a trusted adult.",
+    "exp": "This is a talk-through lesson with a parent or trusted adult, using the on-screen simple, non-graphic information. Together, list changes that can happen (growth, hair, sweat, skin, voice, body shape, periods for many girls, wet dreams for many boys, changing feelings and friendships). Practise a hygiene habit (deodorant if used in the family, clean clothes, washing). Agree who the child can ask if they have a question later.",
+    "kit": "A trusted adult, the lesson screen, optional hygiene items the family already uses, a question-box scrap of paper for private questions.",
+    "safety": "A parent or trusted adult MUST be present. Use accurate, modest language and no graphic images or jokes about bodies. Children develop at different times — never compare classmates or siblings. Include trans, delayed puberty and 'not yet' as reasons a body might not match a textbook, without forcing a long debate. Periods: simple and practical (blood leaves the body, pads or other products, tell a trusted adult). Do not require children to discuss their own bodies in a group. Offer a private follow-up.",
+    "adult": "yes",
+    "ix": "Start: Jeff is nervous and kind — growing up is normal. Learn: a simple, optional-to-revisit information board. Sort: physical change / feeling change / hygiene habit. Practice: who can I ask? Exit: a 'trusted adult' named by the family and a calm sticker. Parent notes are essential.",
+    "misc": "Puberty happens on one birthday for everyone; if it has not started you are broken; only girls or only boys change; talking about periods is dirty; mood changes mean you are 'being difficult'; you must share every change in class; products and hygiene are only for one gender; science lessons replace a trusted adult.",
+    "skin": "older",
+    "sticker": "🌱 Growing Up",
+    "images": [
+      {
+        "file": "SCI-Y5-L010-sort.webp",
+        "slot": "sort",
+        "widget": "scisort",
+        "aspect": "16:9",
+        "shows": "A modest, non-explicit set of everyday cartoon objects only (for example a calendar, a flannel, a toothbrush, a clean shirt, a water bottle, a bed, a pair of trainers). No bodies, no nudity, no sexualised images, no jokes about bodies. Space the objects apart. No words. Suitable for a parent-led KS2 lesson: Puberty: changes in growing up.",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Respectful and non-explicit, suitable for a parent-led KS2 science lesson. No nudity, no sexualised images, no faces on genitals or breasts. Keep any human figure simple, clothed or as a modest outline. Aspect ratio 16:9. Show a clear set of cartoon objects that can be sorted into groups, spaced apart on a table or in a gentle landscape. Do not draw category names or any words. A modest, non-explicit set of everyday cartoon objects only (for example a calendar, a flannel, a toothbrush, a clean shirt, a water bottle, a bed, a pair of trainers). No bodies, no nudity, no sexualised images, no jokes about bodies. Space the objects apart. No words. Suitable for a parent-led KS2 lesson: Puberty: changes in growing up. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots required."
+      }
+    ]
+  },
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "Growing up is normal",
+      "jeff": [
+        "Growing up brings changes to our bodies and feelings. We can learn about them calmly, with a trusted adult beside us."
+      ],
+      "parent": "A parent or trusted adult MUST be present. No personal disclosures or comparisons. Agree that questions can be asked privately or the lesson paused.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "What does growing up involve?",
+          "answer": "Changes over time",
+          "choices": [
+            "No changes after childhood",
+            "One sudden change",
+            "Only getting taller",
+            "Changes over time"
+          ],
+          "hint": "Think about skills, bodies and feelings.",
+          "explain": "Growing up involves physical and emotional development."
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "When should everyone begin puberty?",
+          "answer": "At different times",
+          "choices": [
+            "At the start of Year 5",
+            "On the same birthday",
+            "In the same month as friends",
+            "At different times"
+          ],
+          "hint": "Bodies develop at their own pace.",
+          "explain": "Puberty starts at different ages."
+        },
+        {
+          "type": "mcq",
+          "id": "s3",
+          "prompt": "How can a learner ask a sensitive question?",
+          "answer": "Privately with a trusted adult",
+          "choices": [
+            "By guessing from rumours",
+            "Privately with a trusted adult",
+            "By comparing classmates",
+            "Only in front of a group"
+          ],
+          "hint": "Think about privacy.",
+          "explain": "Private questions are welcome."
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "What changes during puberty?",
+      "jeff": [
+        "**Puberty** is a stage of development towards adulthood. Hormones are chemical messages in the body that help bring about changes.",
+        "Growth, hair, sweat, skin, voice and body shape may change. Feelings and friendships can change too."
+      ],
+      "parent": "A parent or trusted adult MUST be present. No personal disclosures or comparisons. Read the explanations together. Some trans children and children with delayed puberty may experience changes differently; not yet is not a failure. A clinician can help with concerns.",
+      "blocks": [
+        {
+          "type": "explain",
+          "id": "l1",
+          "prompt": "What kinds of physical changes can happen?",
+          "model": "Growth spurts, more body hair and sweat, oilier skin, changes in body shape and a deeper voice can happen. Not everyone experiences the same changes at the same time.",
+          "parent": "Listen for accurate, respectful science. No personal disclosure.",
+          "starter": ""
+        },
+        {
+          "type": "explain",
+          "id": "l2",
+          "prompt": "What are periods and wet dreams?",
+          "model": "For many girls, periods begin: blood and tissue from the womb leave through the vagina. Pads or other period products can help. For many boys, semen may leave the penis during sleep (a wet dream). Both can be normal. Ask a trusted adult privately if needed.",
+          "parent": "Listen for accurate, respectful science. No personal disclosure.",
+          "starter": ""
+        },
+        {
+          "type": "explain",
+          "id": "l3",
+          "prompt": "What might change about feelings?",
+          "model": "Feelings may become stronger or change quickly. Friendships and interests may change. This does not mean someone is being difficult.",
+          "parent": "Listen for accurate, respectful science. No personal disclosure.",
+          "starter": ""
+        },
+        {
+          "type": "mcq",
+          "id": "l4",
+          "prompt": "What helps signal changes during puberty?",
+          "answer": "Hormones",
+          "choices": [
+            "Exercise alone",
+            "Toothpaste",
+            "Calendar dates",
+            "Hormones"
+          ],
+          "hint": "Think of chemical messages.",
+          "explain": "**Hormones** are chemical messages that help regulate development."
+        },
+        {
+          "type": "mcq",
+          "id": "l5",
+          "prompt": "What does adolescent mean?",
+          "answer": "A young person developing towards adulthood",
+          "choices": [
+            "A newborn baby",
+            "A person of exactly ten years",
+            "A young person developing towards adulthood",
+            "An adult past retirement"
+          ],
+          "hint": "Think of the stage between childhood and adulthood.",
+          "explain": "An **adolescent** is a young person developing towards adulthood."
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Changes and care",
+      "jeff": [
+        "A change is something that happens as we develop. A hygiene habit is something we do to care for our bodies."
+      ],
+      "parent": "A parent or trusted adult MUST be present. No personal disclosures or comparisons. Use the picture to discuss washing and clean clothing. Avoid suggesting products are mandatory or gender-specific.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "objects",
+          "title": "Explore everyday care objects",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y5-L010-sort.webp",
+          "alt": "Calendar, flannel, toothbrush, shirt, water bottle, bed and trainers.",
+          "labels": [
+            "Flannel",
+            "Toothbrush",
+            "Clean shirt",
+            "Water bottle",
+            "Bed",
+            "Trainers",
+            "Calendar"
+          ],
+          "targets": [
+            {
+              "id": "obj0",
+              "label": "Flannel",
+              "x_pct": 39,
+              "y_pct": 22,
+              "x": 156,
+              "y": 66,
+              "hint": "Look at the highlighted object."
+            },
+            {
+              "id": "obj1",
+              "label": "Toothbrush",
+              "x_pct": 64,
+              "y_pct": 20,
+              "x": 256,
+              "y": 60,
+              "hint": "Look at the highlighted object."
+            },
+            {
+              "id": "obj2",
+              "label": "Clean shirt",
+              "x_pct": 86,
+              "y_pct": 23,
+              "x": 344,
+              "y": 69,
+              "hint": "Look at the highlighted object."
+            },
+            {
+              "id": "obj3",
+              "label": "Water bottle",
+              "x_pct": 12,
+              "y_pct": 70,
+              "x": 48,
+              "y": 210,
+              "hint": "Look at the highlighted object."
+            },
+            {
+              "id": "obj4",
+              "label": "Bed",
+              "x_pct": 43,
+              "y_pct": 73,
+              "x": 172,
+              "y": 219,
+              "hint": "Look at the highlighted object."
+            },
+            {
+              "id": "obj5",
+              "label": "Trainers",
+              "x_pct": 82,
+              "y_pct": 76,
+              "x": 328,
+              "y": 228,
+              "hint": "Look at the highlighted object."
+            },
+            {
+              "id": "obj6",
+              "label": "Calendar",
+              "x_pct": 14,
+              "y_pct": 22,
+              "x": 56,
+              "y": 66,
+              "hint": "Look at the highlighted object."
+            }
+          ]
+        },
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "e1",
+          "title": "Classify the examples",
+          "options": [
+            "Physical change",
+            "Feeling change",
+            "Hygiene habit"
+          ],
+          "items": [
+            {
+              "text": "Growing more body hair",
+              "ans": "Physical change",
+              "why": "Hair growth is a body change."
+            },
+            {
+              "text": "Feeling more sensitive",
+              "ans": "Feeling change",
+              "why": "Emotions may change."
+            },
+            {
+              "text": "Washing regularly",
+              "ans": "Hygiene habit",
+              "why": "Washing helps remove sweat and dirt."
+            },
+            {
+              "text": "Voice becoming deeper",
+              "ans": "Physical change",
+              "why": "The voice can change during puberty."
+            },
+            {
+              "text": "Putting on clean clothes",
+              "ans": "Hygiene habit",
+              "why": "Clean clothing supports hygiene."
+            },
+            {
+              "text": "Feeling differently about friendships",
+              "ans": "Feeling change",
+              "why": "Relationships and feelings can change."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "e2",
+          "prompt": "Why might washing regularly become especially helpful?",
+          "answer": "Sweat and skin oil may increase",
+          "choices": [
+            "Only adults need hygiene",
+            "Puberty removes all sweat",
+            "Sweat and skin oil may increase",
+            "Washing stops puberty"
+          ],
+          "hint": "Think about sweat and skin.",
+          "explain": "Washing helps care for skin as sweat and oil production change."
+        },
+        {
+          "type": "mcq",
+          "id": "e3",
+          "prompt": "Which statement about period products is accurate?",
+          "answer": "They help manage menstrual bleeding",
+          "choices": [
+            "They help manage menstrual bleeding",
+            "They are needed by every person",
+            "They stop all body changes",
+            "They cause puberty to begin"
+          ],
+          "hint": "Think about what pads do.",
+          "explain": "Pads and other products help manage menstrual bleeding."
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Care, respect and reliable facts",
+      "jeff": [
+        "Let’s practise using respectful scientific language and choosing sensible ways to look after ourselves. No one needs to share personal details."
+      ],
+      "parent": "A parent or trusted adult MUST be present. No personal disclosures or comparisons. Use family-approved hygiene items; discuss a private question box. Do not require the learner to demonstrate personal care or disclose their body changes.",
+      "blocks": [
+        {
+          "type": "activity",
+          "id": "p0",
+          "title": "Plan a care routine with your adult",
+          "steps": [
+            "Choose an everyday care item, such as a flannel or clean shirt.",
+            "Discuss when and why it is useful.",
+            "Practise a safe habit such as washing hands or preparing clean clothes.",
+            "Agree how to ask a private question later; use a scrap of paper if helpful."
+          ],
+          "finish": "Care routine discussed."
+        },
+        {
+          "type": "mcq",
+          "id": "p1",
+          "prompt": "Two fictional children begin puberty at different ages. What does this show?",
+          "answer": "Development varies between people",
+          "choices": [
+            "Development varies between people",
+            "Everyone starts together",
+            "One must be wrong",
+            "Age alone tells us every change"
+          ],
+          "hint": "Recall that timing varies.",
+          "explain": "Different timing can be normal; concerns can be discussed with a clinician."
+        },
+        {
+          "type": "mcq",
+          "id": "p2",
+          "prompt": "Which is a physical change?",
+          "answer": "A growth spurt",
+          "choices": [
+            "Asking a question",
+            "A growth spurt",
+            "Washing a shirt",
+            "Feeling worried"
+          ],
+          "hint": "Think about changes in the body.",
+          "explain": "A growth spurt is a physical change."
+        },
+        {
+          "type": "mcq",
+          "id": "p3",
+          "prompt": "Which is a feeling change?",
+          "answer": "Feeling more easily upset",
+          "choices": [
+            "Feeling more easily upset",
+            "Growing taller",
+            "Brushing teeth",
+            "Sweating more"
+          ],
+          "hint": "Look for an emotion.",
+          "explain": "Feelings may change during adolescence."
+        },
+        {
+          "type": "mcq",
+          "id": "p4",
+          "prompt": "What should a child do if a period starts unexpectedly?",
+          "answer": "Ask a trusted adult for help and a period product",
+          "choices": [
+            "Keep every question secret",
+            "Ask a trusted adult for help and a period product",
+            "Wait for a particular birthday",
+            "Assume it is always an injury"
+          ],
+          "hint": "Think about practical support.",
+          "explain": "Periods can be normal; a trusted adult can help with products and questions."
+        },
+        {
+          "type": "mcq",
+          "id": "p5",
+          "prompt": "What is a wet dream?",
+          "answer": "Semen leaving the body during sleep",
+          "choices": [
+            "Semen leaving the body during sleep",
+            "A sign that puberty has ended",
+            "A type of skin change",
+            "A daily hygiene product"
+          ],
+          "hint": "Think of a normal change during sleep.",
+          "explain": "Wet dreams may occur during puberty and are normal."
+        },
+        {
+          "type": "mcq",
+          "id": "p6",
+          "prompt": "Which is a reliable way to learn about unfamiliar body changes?",
+          "answer": "Ask a trusted adult or healthcare professional",
+          "choices": [
+            "Rely on rumours",
+            "Assume every online claim is true",
+            "Compare everyone’s body",
+            "Ask a trusted adult or healthcare professional"
+          ],
+          "hint": "Choose a reliable source.",
+          "explain": "Trusted adults and healthcare professionals can help answer questions."
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "What will you remember?",
+      "jeff": [
+        "You have learned that puberty is normal and varies between people. Keep questions private if you wish, and ask a trusted adult."
+      ],
+      "parent": "A parent or trusted adult MUST be present. No personal disclosures or comparisons. Agree privately on a trusted adult; do not record their name in the lesson.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "What is puberty?",
+          "answer": "A stage of development towards adulthood",
+          "choices": [
+            "A stage before birth",
+            "A hygiene product",
+            "A stage of development towards adulthood",
+            "A single birthday"
+          ],
+          "hint": "Think about growing up.",
+          "explain": "**Puberty** is a normal stage of development."
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "Who can benefit from hygiene habits?",
+          "answer": "Everyone",
+          "choices": [
+            "Everyone",
+            "Only girls",
+            "Only adults",
+            "Only boys"
+          ],
+          "hint": "Care is for everyone.",
+          "explain": "Hygiene helps everyone care for their body."
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "What is true about puberty and feelings?",
+          "answer": "Feelings can change and support is available",
+          "choices": [
+            "Feelings can change and support is available",
+            "Changes always mean bad behaviour",
+            "Questions are never allowed",
+            "Everyone feels exactly the same"
+          ],
+          "hint": "Think about kindness and support.",
+          "explain": "Emotional changes can happen and support is available."
+        },
+        {
+          "type": "explain",
+          "id": "x4",
+          "prompt": "Explain puberty and one way to care for yourself. Privately agree who you can ask for help.",
+          "model": "Puberty is a normal stage of development involving physical and emotional changes. Regular washing and clean clothes help with hygiene. I can ask a trusted adult privately.",
+          "parent": "Listen for accurate, respectful science. No personal disclosure.",
+          "starter": ""
+        }
+      ]
+    }
+  ]
+}

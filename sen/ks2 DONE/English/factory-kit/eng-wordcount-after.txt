@@ -1,0 +1,5 @@
+lesson | passage words | longest para | longest Jeff line | Jeff lines >1 sentence | avg widget instruction words | longest board line | board lines >1 sentence | all on-screen words
+Y3-ENG-L001 | 84 | 17 | 11 | 0 | 3.3 | 10 | 0 | 1118
+Y3-ENG-L002 | 87 | 16 | 9 | 0 | 3.7 | 9 | 0 | 1110
+Y3-ENG-L003 | 84 | 18 | 8 | 0 | 3.1 | 9 | 0 | 967
+Y3-ENG-L004 | 82 | 20 | 8 | 0 | 3.5 | 12 | 0 | 1022

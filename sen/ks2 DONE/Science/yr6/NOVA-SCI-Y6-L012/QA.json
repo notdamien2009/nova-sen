@@ -1,0 +1,16 @@
+{
+  "id": "SCI-Y6-L012",
+  "title": "Diet and the body",
+  "stages": 5,
+  "q_ok": 16,
+  "q_total": 16,
+  "wrong_rejected": 20,
+  "boards": 0,
+  "widgets": 4,
+  "problems": [],
+  "progress": "23/23 done",
+  "missing": 23,
+  "errors": [],
+  "pass": true,
+  "test_mode": "Inline HTML with memory-only storage, browser policy blocks file and HTTP navigation; persistence not verified."
+}

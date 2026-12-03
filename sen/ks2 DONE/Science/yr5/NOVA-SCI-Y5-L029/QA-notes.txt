@@ -1,0 +1,1 @@
+Factory build and browser harness passed: 23/23 completion, 16/16 questions, diary row creation and mocked storage write. Harness uses direct HTML with mocked storage. Real persistence, CSV download, narration, responsive layout and normal-motion visuals not verified. Illustrations cropped from a matched generated panel pair; overhead viewpoint is not the observer viewpoint.

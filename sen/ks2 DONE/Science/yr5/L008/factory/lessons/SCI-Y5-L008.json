@@ -1,0 +1,484 @@
+{
+  "id": "SCI-Y5-L008",
+  "year": 5,
+  "lesson": 8,
+  "subject": "Science",
+  "strand": "Animals including humans",
+  "title": "Human life stages: baby to child",
+  "subtitle": "I can describe early human life stages and put them in order on a timeline.",
+  "chips": [
+    "Life stages",
+    "Development",
+    "Science"
+  ],
+  "skin": "older",
+  "objects": "cookies",
+  "sticker": {
+    "emoji": "👶",
+    "label": "Stage Starter"
+  },
+  "source": "NOVA KS2 Science production kit v2",
+  "images": [
+    {
+      "file": "SCI-Y5-L008-sort.webp",
+      "slot": "sort",
+      "widget": "scisort",
+      "aspect": "16:9",
+      "shows": "A set of cartoon objects for a sorting game in this lesson (Animals including humans — Human life stages: baby to child). Vocabulary flavour: life stage, baby, toddler, child, grow, develop, timeline, milestone (optional). Interaction idea: Timeline builder widget. Sort needs of a baby vs a child. Practice: order stages and match a need to a stage. Parent notes. Exit: a kind, accurate early-life timeline.. Space the objects apart. Faces on objects where it makes sense. No category titles and no other words.",
+      "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9. Show a clear set of cartoon objects that can be sorted into groups, spaced apart on a table or in a gentle landscape. Do not draw category names or any words. A set of cartoon objects for a sorting game in this lesson (Animals including humans — Human life stages: baby to child). Vocabulary flavour: life stage, baby, toddler, child, grow, develop, timeline, milestone (optional). Interaction idea: Timeline builder widget. Sort needs of a baby vs a child. Practice: order stages and match a need to a stage. Parent notes. Exit: a kind, accurate early-life timeline.. Space the objects apart. Faces on objects where it makes sense. No category titles and no other words. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+      "hotspots": [],
+      "hotspot_notes": "No hotspots required."
+    }
+  ],
+  "curriculum": {
+    "id": "SCI-Y5-L008",
+    "year": 5,
+    "n": 8,
+    "term": 2,
+    "term_name": "Autumn 2",
+    "unit": "Animals including humans",
+    "title": "Human life stages: baby to child",
+    "objective": "I can describe early human life stages and put them in order on a timeline.",
+    "desc": "A respectful timeline from baby to child, using growth and changing needs, not body-shaming or measurements of the child unless a parent already does this kindly.",
+    "vocab": "life stage, baby, toddler, child, grow, develop, timeline, milestone (optional)",
+    "ws": "Ordering stages; presenting information on a timeline; using evidence such as photos or stories.",
+    "exp": "With a grown-up, make a timeline: baby, toddler, child. Add one thing that usually changes (food, movement, talking, needing a grown-up). Family photos are optional and only if everyone is happy to use them. Families look different — include adopted, blended, looked-after and all kinds of families in the language of the lesson.",
+    "kit": "A long strip of paper, photos only with permission, a pencil, a grown-up.",
+    "safety": "Do not weigh or measure the child for this lesson. Do not compare siblings' milestones in a competitive way. Be sensitive to loss, prematurity, disability and different family structures. A grown-up should be nearby.",
+    "adult": "yes",
+    "ix": "Timeline builder widget. Sort needs of a baby vs a child. Practice: order stages and match a need to a stage. Parent notes. Exit: a kind, accurate early-life timeline.",
+    "misc": "Every baby does the same thing on the same day; a slower walker is 'behind' as a person; only one kind of family raises children; growth is only height; babies are small adults; timelines must use the child's own baby photos.",
+    "skin": "older",
+    "sticker": "👶 Stage Starter",
+    "images": [
+      {
+        "file": "SCI-Y5-L008-sort.webp",
+        "slot": "sort",
+        "widget": "scisort",
+        "aspect": "16:9",
+        "shows": "A set of cartoon objects for a sorting game in this lesson (Animals including humans — Human life stages: baby to child). Vocabulary flavour: life stage, baby, toddler, child, grow, develop, timeline, milestone (optional). Interaction idea: Timeline builder widget. Sort needs of a baby vs a child. Practice: order stages and match a need to a stage. Parent notes. Exit: a kind, accurate early-life timeline.. Space the objects apart. Faces on objects where it makes sense. No category titles and no other words.",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9. Show a clear set of cartoon objects that can be sorted into groups, spaced apart on a table or in a gentle landscape. Do not draw category names or any words. A set of cartoon objects for a sorting game in this lesson (Animals including humans — Human life stages: baby to child). Vocabulary flavour: life stage, baby, toddler, child, grow, develop, timeline, milestone (optional). Interaction idea: Timeline builder widget. Sort needs of a baby vs a child. Practice: order stages and match a need to a stage. Parent notes. Exit: a kind, accurate early-life timeline.. Space the objects apart. Faces on objects where it makes sense. No category titles and no other words. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots required."
+      }
+    ]
+  },
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "Growing and developing",
+      "jeff": [
+        "Have you noticed how a baby needs different kinds of help from an older child? Today we will explore early human life stages."
+      ],
+      "parent": "Use fictional examples if preferred. All family structures are welcome. Keep a grown-up nearby. No weighing, measuring or competitive comparisons; personal photos and stories are optional.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "Which comes first in an early human life timeline?",
+          "answer": "Baby",
+          "choices": [
+            "Baby",
+            "Toddler",
+            "Child",
+            "Teenager"
+          ],
+          "hint": "Think of the earliest stage.",
+          "explain": "A **baby** is at an early stage of human life."
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "What does development mean?",
+          "answer": "Changes in skills and abilities over time",
+          "choices": [
+            "Changes in skills and abilities over time",
+            "Only getting taller",
+            "Everyone learning on the same date",
+            "Only changing clothes"
+          ],
+          "hint": "Think about learning new skills.",
+          "explain": "Development includes changes in movement, communication and thinking."
+        },
+        {
+          "type": "mcq",
+          "id": "s3",
+          "prompt": "What do babies and children both need?",
+          "answer": "Care and safe surroundings",
+          "choices": [
+            "Care and safe surroundings",
+            "Exactly the same toys",
+            "Exactly the same food",
+            "The same bedtime"
+          ],
+          "hint": "Think of needs that continue as we grow.",
+          "explain": "Everyone needs care, safety and suitable nourishment."
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "Three stages, many paths",
+      "jeff": [
+        "Growth means the body increases in size. Development includes changes in movement, communication, learning and other abilities.",
+        "A baby becomes a toddler, then a child. The timing of new skills varies, and everyone deserves equal respect."
+      ],
+      "parent": "Discuss typical changes, not universal milestones. The picture is an object identification exercise, not a guide to safe infant sleep. Keep a grown-up nearby. No weighing, measuring or competitive comparisons; personal photos and stories are optional.",
+      "blocks": [
+        {
+          "type": "order",
+          "id": "l1",
+          "prompt": "Build an early-life timeline.",
+          "items": [
+            "Child",
+            "Baby",
+            "Toddler"
+          ],
+          "answer": [
+            "Baby",
+            "Toddler",
+            "Child"
+          ],
+          "hint": "Start with the youngest stage."
+        },
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "objects",
+          "title": "Explore objects used at different stages",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y5-L008-sort.webp",
+          "alt": "Six objects: bottle, nappy, cot, backpack, notebook and bicycle helmet.",
+          "labels": [
+            "bottle",
+            "nappy",
+            "backpack",
+            "notebook"
+          ],
+          "targets": [
+            {
+              "id": "bottle",
+              "label": "bottle",
+              "x_pct": 17,
+              "y_pct": 25,
+              "x": 68,
+              "y": 75,
+              "hint": "Find the milk container."
+            },
+            {
+              "id": "nappy",
+              "label": "nappy",
+              "x_pct": 45,
+              "y_pct": 27,
+              "x": 180,
+              "y": 81,
+              "hint": "Find the item with the bear design."
+            },
+            {
+              "id": "backpack",
+              "label": "backpack",
+              "x_pct": 17,
+              "y_pct": 72,
+              "x": 68,
+              "y": 216,
+              "hint": "Find the bag with the star."
+            },
+            {
+              "id": "notebook",
+              "label": "notebook",
+              "x_pct": 48,
+              "y_pct": 72,
+              "x": 192,
+              "y": 216,
+              "hint": "Find the pages and pencil."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "l2",
+          "prompt": "What is a milestone?",
+          "answer": "A notable step in development",
+          "choices": [
+            "A notable step in development",
+            "A rule for every birthday",
+            "A competition between children",
+            "A measurement of worth"
+          ],
+          "hint": "Think of learning a new skill.",
+          "explain": "A **milestone** is a notable step, not a deadline."
+        },
+        {
+          "type": "mcq",
+          "id": "l3",
+          "prompt": "Which is an example of development rather than just physical growth?",
+          "answer": "Learning a new way to communicate",
+          "choices": [
+            "Learning a new way to communicate",
+            "Getting taller",
+            "Growing longer feet",
+            "Increasing in body size"
+          ],
+          "hint": "Think of a skill.",
+          "explain": "Communication skills are part of development."
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Changing needs",
+      "jeff": [
+        "A baby relies on adults for feeding and care. A toddler may start exploring and practising new ways to move and communicate.",
+        "Older children often gain more independence, but people can need different support at any age."
+      ],
+      "parent": "Avoid implying that walking, speaking or independence is required for a particular age. Keep a grown-up nearby. No weighing, measuring or competitive comparisons; personal photos and stories are optional.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "e1",
+          "title": "Match the typical example",
+          "options": [
+            "Often a baby",
+            "Often a school-age child",
+            "Both"
+          ],
+          "items": [
+            {
+              "text": "Relies on an adult for all milk feeds",
+              "ans": "Often a baby",
+              "why": "Young babies need breast milk or infant formula and adult feeding support."
+            },
+            {
+              "text": "Uses a notebook for a learning task",
+              "ans": "Often a school-age child",
+              "why": "Older children may use learning materials."
+            },
+            {
+              "text": "Needs safe surroundings and kindness",
+              "ans": "Both",
+              "why": "Safety and kindness matter at every age."
+            },
+            {
+              "text": "Needs suitable food and rest",
+              "ans": "Both",
+              "why": "The kind of food and amount of rest may change."
+            }
+          ]
+        },
+        {
+          "type": "explain",
+          "id": "e2",
+          "prompt": "Explain one way needs change from baby to child.",
+          "model": "Babies usually need adults to feed them milk. As children develop, they can eat a wider range of suitable foods, sometimes with support.",
+          "parent": "Listen for a change in needs, not a judgement about ability.",
+          "starter": ""
+        },
+        {
+          "type": "mcq",
+          "id": "e3",
+          "prompt": "Two toddlers learn to walk at different times. What can we conclude?",
+          "answer": "Development can happen at different rates",
+          "choices": [
+            "Development can happen at different rates",
+            "The later walker is less valuable",
+            "All toddlers must walk on one date",
+            "The earlier walker is better at everything"
+          ],
+          "hint": "People develop differently.",
+          "explain": "Different timelines do not change anyone’s worth."
+        },
+        {
+          "type": "mcq",
+          "id": "e4",
+          "prompt": "Which evidence could help build a fictional timeline?",
+          "answer": "A story describing events in order",
+          "choices": [
+            "A story describing events in order",
+            "A guess about someone’s weight",
+            "A competition result",
+            "A list of favourite colours"
+          ],
+          "hint": "Look for evidence of changes over time.",
+          "explain": "Stories or agreed photos can provide timeline evidence."
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Make sense of a timeline",
+      "jeff": [
+        "Scientists can use stories or observations as evidence. We can describe changes without needing private information or comparing people."
+      ],
+      "parent": "Provide paper and pencil. Use fictional examples or photos only with permission; respect loss, prematurity, disability and different family structures. Keep a grown-up nearby. No weighing, measuring or competitive comparisons; personal photos and stories are optional.",
+      "blocks": [
+        {
+          "type": "activity",
+          "id": "timeline",
+          "title": "Make your own fictional timeline",
+          "steps": [
+            "Draw a long line on paper with three spaces.",
+            "Write baby, toddler and child from left to right.",
+            "Add one typical change in food, movement, communication or support under each stage.",
+            "Tell a grown-up why people may develop at different rates."
+          ],
+          "finish": "Timeline complete! You used order and evidence."
+        },
+        {
+          "type": "order",
+          "id": "p1",
+          "prompt": "Put these fictional life-stage captions in order.",
+          "items": [
+            "A school-age child explores a new subject",
+            "A baby is fed milk by a carer",
+            "A toddler explores toys with support"
+          ],
+          "answer": [
+            "A baby is fed milk by a carer",
+            "A toddler explores toys with support",
+            "A school-age child explores a new subject"
+          ],
+          "hint": "Use the named life stages."
+        },
+        {
+          "type": "mcq",
+          "id": "p2",
+          "prompt": "Which statement about a baby is accurate?",
+          "answer": "A baby needs care suited to early development",
+          "choices": [
+            "A baby needs care suited to early development",
+            "A baby is simply a smaller adult",
+            "A baby has all adult skills",
+            "Every baby develops at exactly the same rate"
+          ],
+          "hint": "Think about changing abilities and needs.",
+          "explain": "Babies are developing, not miniature adults."
+        },
+        {
+          "type": "mcq",
+          "id": "p3",
+          "prompt": "Which is an example of growth?",
+          "answer": "A body increases in size",
+          "choices": [
+            "A body increases in size",
+            "Learning a new word",
+            "Solving a puzzle",
+            "Learning a new gesture"
+          ],
+          "hint": "Growth describes physical size.",
+          "explain": "**Growth** includes increases in body size."
+        },
+        {
+          "type": "mcq",
+          "id": "p4",
+          "prompt": "Who can provide care in a family?",
+          "answer": "Different trusted adults in different families",
+          "choices": [
+            "Different trusted adults in different families",
+            "Only one type of family",
+            "Only biological parents",
+            "Only adults with the same surname"
+          ],
+          "hint": "Families can look different.",
+          "explain": "Children can be cared for in many kinds of families."
+        },
+        {
+          "type": "input",
+          "id": "p5",
+          "prompt": "What is the word for a line showing events in time order?",
+          "answer": "timeline",
+          "inputmode": "text",
+          "hint": "It joins time and line.",
+          "explain": "A timeline presents events in chronological order."
+        },
+        {
+          "type": "mcq",
+          "id": "p6",
+          "prompt": "Do you need your own baby photos to complete a timeline?",
+          "answer": "No, fictional examples can be used",
+          "choices": [
+            "No, fictional examples can be used",
+            "Yes, always",
+            "Only if you have three photos",
+            "Yes, and they must be shared online"
+          ],
+          "hint": "You can use fictional evidence.",
+          "explain": "Personal photos are optional and require permission."
+        },
+        {
+          "type": "explain",
+          "id": "p7",
+          "prompt": "Describe how communication may change as a child develops.",
+          "model": "A baby may communicate through sounds or gestures. Later, a child may use more gestures, words, signs or other communication tools.",
+          "parent": "Accept different communication methods and avoid rigid expectations.",
+          "starter": ""
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Your early-life timeline",
+      "jeff": [
+        "Great work! You can now describe early life stages in order, with kindness and respect for different development paths."
+      ],
+      "parent": "Listen for stage order, one changing need and respectful language. Keep a grown-up nearby. No weighing, measuring or competitive comparisons; personal photos and stories are optional.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "Which is the correct early-life order?",
+          "answer": "Baby, toddler, child",
+          "choices": [
+            "Baby, toddler, child",
+            "Toddler, child, baby",
+            "Child, baby, toddler",
+            "Baby, child, toddler"
+          ],
+          "hint": "Start at birth.",
+          "explain": "The usual early stages are baby, toddler, then child."
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "Which sentence is scientifically accurate and kind?",
+          "answer": "People develop at different rates",
+          "choices": [
+            "People develop at different rates",
+            "Everyone reaches milestones on the same day",
+            "Slower development makes someone less important",
+            "All children need identical support"
+          ],
+          "hint": "Think of individual differences.",
+          "explain": "Development varies and everyone deserves respect."
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "Which need continues through all three stages?",
+          "answer": "Suitable food, care and safety",
+          "choices": [
+            "Suitable food, care and safety",
+            "Being fed only milk",
+            "Wearing nappies",
+            "Using school notebooks"
+          ],
+          "hint": "Find the underlying need, not the object.",
+          "explain": "Basic needs continue even as the way they are met changes."
+        },
+        {
+          "type": "explain",
+          "id": "x4",
+          "prompt": "Explain the baby-to-child timeline and one changing need.",
+          "model": "A **baby** grows into a **toddler**, then a **child**. Feeding and communication may change as development continues. People develop at different rates.",
+          "parent": "Listen for correct order, a typical change and no judgement about individuals.",
+          "starter": ""
+        }
+      ]
+    }
+  ]
+}

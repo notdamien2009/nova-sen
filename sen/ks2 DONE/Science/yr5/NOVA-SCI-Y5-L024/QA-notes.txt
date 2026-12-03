@@ -1,0 +1,1 @@
+Factory build and adapted browser harness passed; orbit model step and play/pause tested separately. Orbit model is a lesson-specific post-build extension; rerun apply-orbit-model.py after rebuilding JSON. Mobile layout, narration and persistent progress unverified. Model not to scale.

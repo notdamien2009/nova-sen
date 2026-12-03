@@ -1,0 +1,464 @@
+{
+  "id": "SCI-Y6-L014",
+  "year": 6,
+  "n": 14,
+  "term": 3,
+  "term_name": "Spring 1",
+  "unit": "Animals including humans",
+  "title": "Medicines, harmful substances and lifestyle",
+  "objective": "I can recognise the impact of medicines, harmful substances and lifestyle on the way the body functions, and I can use accurate, calm language about risk and helpful use.",
+  "desc": "A careful statutory lesson: medicines can help when used properly; some substances and habits can harm the heart, lungs and other organs. No scare tactics, no glamorising, parent present.",
+  "vocab": "medicine, dose, lifestyle, tobacco, nicotine, alcohol, risk, helpful, harmful, trusted adult",
+  "ws": "Using evidence to support or question a claim; discussing degree of trust in a source (advert vs health advice); reporting findings carefully.",
+  "exp": "With a parent or trusted adult, sort cards: medicines used as directed; medicines used wrongly; tobacco and nicotine, including vapes; alcohol; everyday lifestyle choices (sleep, activity, getting help when we need it). Look at one age-right, reputable information source, not a shock video. Agree who the child can talk to if they are worried about themselves or someone else.",
+  "kit": "A trusted adult, sort cards (on-screen is enough), a reputable age-right source, a named trusted person.",
+  "safety": "A parent or trusted adult MUST be present. No graphic images, no tasting demos, no using household medicines as props to swallow, and no opening medicine cabinets for a treasure hunt. Be very sensitive about addiction or smoking in the family, and about a child's own medicines (asthma, ADHD, diabetes) — prescribed medicines taken as directed are not a shame story. Vaping is not harmless water vapour — stay factual. Do not ask children to report on their family's private habits in a written piece that would be shared. Include where to get help, calmly (a trusted adult; a grown-up can add NHS or other local help if needed).",
+  "adult": "yes",
+  "ix": "Start: Jeff is serious and kind. Sort: helpful use / harmful use / need a trusted adult. Practice: fix a misleading advert claim. Exit: lifestyle and substances can affect how the body functions, and I know who I can ask. Parent notes are essential.",
+  "misc": "All medicines are always harmful; if something is natural it is safe; one cigarette or one vape cannot matter in any way, so they are harmless; prescribed medicine means you are weak; shock videos are the best evidence; children should police their parents; energy drinks are a fun unofficial test (do not experiment).",
+  "skin": "older",
+  "sticker": {
+    "emoji": "🛡️",
+    "label": "Lifestyle Choices"
+  },
+  "images": [
+    {
+      "file": "SCI-Y6-L014-sort.webp",
+      "slot": "sort",
+      "widget": "scisort",
+      "aspect": "16:9",
+      "shows": "A modest, non-explicit set of everyday cartoon objects only (for example a calendar, a flannel, a toothbrush, a clean shirt, a water bottle, a bed, a pair of trainers). No bodies, no nudity, no sexualised images, no jokes about bodies. Space the objects apart. No words. Suitable for a parent-led KS2 lesson: Medicines, harmful substances and lifestyle.",
+      "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Respectful and non-explicit, suitable for a parent-led KS2 science lesson. No nudity, no sexualised images, no faces on genitals or breasts. Keep any human figure simple, clothed or as a modest outline. Aspect ratio 16:9. Show a clear set of cartoon objects that can be sorted into groups, spaced apart on a table or in a gentle landscape. Do not draw category names or any words. A modest, non-explicit set of everyday cartoon objects only (for example a calendar, a flannel, a toothbrush, a clean shirt, a water bottle, a bed, a pair of trainers). No bodies, no nudity, no sexualised images, no jokes about bodies. Space the objects apart. No words. Suitable for a parent-led KS2 lesson: Medicines, harmful substances and lifestyle. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+      "hotspots": [],
+      "hotspot_notes": "No hotspots required."
+    }
+  ],
+  "lesson": 14,
+  "subject": "Science",
+  "strand": "Animals including humans",
+  "subtitle": "I can recognise the impact of medicines, harmful substances and lifestyle on the way the body functions, and I can use accurate, calm language about risk and helpful use.",
+  "chips": [
+    "Medicine",
+    "Risk",
+    "Evidence"
+  ],
+  "objects": "cookies",
+  "source": "NOVA KS2 Science V2 curriculum; lesson 014.",
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "The body and everyday choices",
+      "jeff": [
+        "Today we are learning how substances and habits affect the body. A parent or trusted adult must be with you. We will use fictional examples, not anyone’s private experiences.",
+        "A substance is something made of matter. A **medicine** can help prevent or treat illness when used as directed. The amount taken is called the **dose**."
+      ],
+      "parent": "A parent or trusted adult MUST be present. No graphic images, no tasting demos, no using household medicines as props to swallow, and no opening medicine cabinets for a treasure hunt. Be very sensitive about addiction or smoking in the family, and about a child's own medicines (asthma, ADHD, diabetes) — prescribed medicines taken as directed are not a shame story. Vaping is not harmless water vapour — stay factual. Do not ask children to report on their family's private habits in a written piece that would be shared. Include where to get help, calmly (a trusted adult; a grown-up can add NHS or other local help if needed).",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "What is a medicine?",
+          "answer": "A substance used to prevent or treat illness",
+          "choices": [
+            "A source of sleep",
+            "A kind of blood cell",
+            "A type of exercise",
+            "A substance used to prevent or treat illness"
+          ],
+          "hint": "Think about health care.",
+          "explain": "Medicines can help the body when used correctly."
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "What does dose mean?",
+          "answer": "The amount of medicine taken",
+          "choices": [
+            "The time someone sleeps",
+            "The amount of medicine taken",
+            "The name of an organ",
+            "The colour of the packet"
+          ],
+          "hint": "It describes an amount.",
+          "explain": "A dose is the amount taken at one time."
+        },
+        {
+          "type": "mcq",
+          "id": "s3",
+          "prompt": "What does lifestyle include?",
+          "answer": "Everyday habits such as sleep and activity",
+          "choices": [
+            "Only inherited features",
+            "Only the name of a medicine",
+            "Everyday habits such as sleep and activity",
+            "Only the clothes someone wears"
+          ],
+          "hint": "Think of daily routines.",
+          "explain": "Lifestyle includes everyday habits that can affect health."
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "Helpful use and harmful effects",
+      "jeff": [
+        "A prescribed inhaler can help someone breathe more easily. Taking prescribed medicine as directed is not a sign of weakness. Medicines used wrongly can cause harm; ask an adult or health professional if unsure.",
+        "Tobacco smoke can damage lungs and blood vessels. Nicotine is addictive, meaning it can make stopping difficult. Vaping is not harmless water vapour; it can expose the body to nicotine and other substances. Alcohol can affect the brain, reactions and liver.",
+        "Regular suitable activity, sleep, hydration and getting help when needed can support the heart, muscles and brain. Risk means the chance of harm; it does not mean harm is certain."
+      ],
+      "parent": "A parent or trusted adult MUST be present. No graphic images, no tasting demos, no using household medicines as props to swallow, and no opening medicine cabinets for a treasure hunt. Be very sensitive about addiction or smoking in the family, and about a child's own medicines (asthma, ADHD, diabetes) — prescribed medicines taken as directed are not a shame story. Vaping is not harmless water vapour — stay factual. Do not ask children to report on their family's private habits in a written piece that would be shared. Include where to get help, calmly (a trusted adult; a grown-up can add NHS or other local help if needed).",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "l-habits",
+          "title": "Find everyday habits that support the body",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y6-L014-sort.svg",
+          "alt": "Illustration of bed, water bottle, calendar, trainers and toothbrush",
+          "labels": [
+            "bed",
+            "water bottle",
+            "trainers"
+          ],
+          "targets": [
+            {
+              "id": "bed",
+              "label": "bed",
+              "x_pct": 17,
+              "y_pct": 28,
+              "x": 68,
+              "y": 84,
+              "hint": "Find the bed for restful sleep."
+            },
+            {
+              "id": "water bottle",
+              "label": "water bottle",
+              "x_pct": 43,
+              "y_pct": 30,
+              "x": 172,
+              "y": 90,
+              "hint": "Find the bottle for hydration."
+            },
+            {
+              "id": "trainers",
+              "label": "trainers",
+              "x_pct": 20,
+              "y_pct": 77,
+              "x": 80,
+              "y": 231,
+              "hint": "Find the shoes for suitable movement."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "l1",
+          "prompt": "Why can prescribed medicine be helpful?",
+          "answer": "It can treat or manage a health condition",
+          "choices": [
+            "It guarantees nobody gets ill",
+            "It makes all people react identically",
+            "It can treat or manage a health condition",
+            "It replaces every healthy habit"
+          ],
+          "hint": "Think of an inhaler.",
+          "explain": "Medicines can help manage particular conditions."
+        },
+        {
+          "type": "mcq",
+          "id": "l2",
+          "prompt": "Which substance in tobacco can cause dependence?",
+          "answer": "Nicotine",
+          "choices": [
+            "Nicotine",
+            "Oxygen",
+            "Water",
+            "Calcium"
+          ],
+          "hint": "Look for the addictive substance.",
+          "explain": "Nicotine can make stopping difficult."
+        },
+        {
+          "type": "mcq",
+          "id": "l3",
+          "prompt": "Which statement about vaping is accurate?",
+          "answer": "Vape aerosol can contain nicotine and other substances",
+          "choices": [
+            "It makes lungs stronger",
+            "Vape aerosol can contain nicotine and other substances",
+            "It contains only harmless water",
+            "It is the same as breathing clean air"
+          ],
+          "hint": "Aerosol is not simply water vapour.",
+          "explain": "Vaping is not harmless, especially for children."
+        },
+        {
+          "type": "mcq",
+          "id": "l4",
+          "prompt": "Which organs can alcohol affect?",
+          "answer": "Brain and liver",
+          "choices": [
+            "Only fingernails",
+            "Only teeth",
+            "Brain and liver",
+            "Only hair"
+          ],
+          "hint": "Think of reactions and processing substances.",
+          "explain": "Alcohol affects brain function and can harm the liver."
+        },
+        {
+          "type": "mcq",
+          "id": "l5",
+          "prompt": "What does risk mean?",
+          "answer": "The chance of harm",
+          "choices": [
+            "The chance of harm",
+            "Proof that harm always happens",
+            "Proof that a substance is safe",
+            "The colour of a warning sign"
+          ],
+          "hint": "Chance is not certainty.",
+          "explain": "Risk describes how likely harm may be."
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Sort the fictional scenarios",
+      "jeff": [
+        "Imagine these fictional choices. Some are helpful, some can cause harm, and some require a trusted adult to help decide. There is no need to discuss anyone’s private habits."
+      ],
+      "parent": "A parent or trusted adult MUST be present. No graphic images, no tasting demos, no using household medicines as props to swallow, and no opening medicine cabinets for a treasure hunt. Be very sensitive about addiction or smoking in the family, and about a child's own medicines (asthma, ADHD, diabetes) — prescribed medicines taken as directed are not a shame story. Vaping is not harmless water vapour — stay factual. Do not ask children to report on their family's private habits in a written piece that would be shared. Include where to get help, calmly (a trusted adult; a grown-up can add NHS or other local help if needed).",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "e-sort",
+          "title": "Helpful, harmful or ask for help",
+          "prompt": "Choose the best category for each fictional example.",
+          "options": [
+            "Helpful use or habit",
+            "Harmful use or habit",
+            "Ask a trusted adult"
+          ],
+          "items": [
+            {
+              "text": "A patient uses their prescribed medicine exactly as directed.",
+              "ans": "Helpful use or habit",
+              "why": "Correct use can help manage health."
+            },
+            {
+              "text": "A child finds an unknown tablet.",
+              "ans": "Ask a trusted adult",
+              "why": "Do not touch or take it; tell an adult."
+            },
+            {
+              "text": "Tobacco smoke is breathed into the lungs.",
+              "ans": "Harmful use or habit",
+              "why": "Smoke can damage lungs and blood vessels."
+            },
+            {
+              "text": "A learner gets enough sleep and takes suitable activity.",
+              "ans": "Helpful use or habit",
+              "why": "These habits support body function."
+            },
+            {
+              "text": "Someone is worried about a medicine side effect.",
+              "ans": "Ask a trusted adult",
+              "why": "An adult can help contact a pharmacist or doctor."
+            },
+            {
+              "text": "A child drinks alcohol.",
+              "ans": "Harmful use or habit",
+              "why": "Alcohol affects brain function and can harm the body."
+            }
+          ],
+          "image_file": "art/SCI-Y6-L014-sort.svg",
+          "alt": "Bed, water bottle, calendar, trainers and toothbrush"
+        },
+        {
+          "type": "mcq",
+          "id": "e1",
+          "prompt": "Why does natural not automatically mean safe?",
+          "answer": "Natural substances can also cause harm",
+          "choices": [
+            "Natural substances have no dose",
+            "Natural substances are always medicines",
+            "Natural substances never affect organs",
+            "Natural substances can also cause harm"
+          ],
+          "hint": "Safety depends on what it is and how it is used.",
+          "explain": "Natural origin does not prove safety."
+        },
+        {
+          "type": "mcq",
+          "id": "e2",
+          "prompt": "If someone is worried about an adult’s smoking, what is their role?",
+          "answer": "Talk to a trusted adult if they are worried",
+          "choices": [
+            "Keep every worry secret",
+            "Be responsible for changing the adult",
+            "Decide the adult’s treatment",
+            "Talk to a trusted adult if they are worried"
+          ],
+          "hint": "Children are not responsible for policing adults.",
+          "explain": "A trusted adult can listen and help; addiction is a health issue."
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Check the claim, not the person",
+      "jeff": [
+        "An advertisement may aim to sell something. Health information from a reputable source, such as the NHS, aims to explain evidence and risk. A dramatic video does not automatically provide reliable evidence.",
+        "With your adult, use an age-appropriate reputable health source to check a claim. Do not handle, taste or test medicines, tobacco, alcohol, vapes or energy drinks."
+      ],
+      "parent": "A parent or trusted adult MUST be present. No graphic images, no tasting demos, no using household medicines as props to swallow, and no opening medicine cabinets for a treasure hunt. Be very sensitive about addiction or smoking in the family, and about a child's own medicines (asthma, ADHD, diabetes) — prescribed medicines taken as directed are not a shame story. Vaping is not harmless water vapour — stay factual. Do not ask children to report on their family's private habits in a written piece that would be shared. Include where to get help, calmly (a trusted adult; a grown-up can add NHS or other local help if needed).",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "p1",
+          "prompt": "A fictional advert claims that anything natural is safe. What is the best correction?",
+          "answer": "Natural does not guarantee safe; check reliable evidence",
+          "choices": [
+            "All natural substances are dangerous",
+            "A colourful advert proves safety",
+            "All natural substances are harmless",
+            "Natural does not guarantee safe; check reliable evidence"
+          ],
+          "hint": "Check the claim against evidence.",
+          "explain": "The source and evidence matter, not the word natural."
+        },
+        {
+          "type": "mcq",
+          "id": "p2",
+          "prompt": "Which source is best for checking a health claim with an adult?",
+          "answer": "An NHS health information page",
+          "choices": [
+            "A dramatic video with no sources",
+            "An anonymous promotional comment",
+            "An NHS health information page",
+            "An advert with no evidence"
+          ],
+          "hint": "Look for accountable health information.",
+          "explain": "Reputable health advice is more reliable than unsupported marketing."
+        },
+        {
+          "type": "mcq",
+          "id": "p3",
+          "prompt": "What is a scientifically careful statement about a single exposure?",
+          "answer": "It can carry risk; harm is not certain",
+          "choices": [
+            "It proves every future outcome",
+            "It always causes the same lasting harm",
+            "It can carry risk; harm is not certain",
+            "It is guaranteed harmless"
+          ],
+          "hint": "Risk is about chance.",
+          "explain": "Avoid both false reassurance and exaggeration."
+        },
+        {
+          "type": "mcq",
+          "id": "p4",
+          "prompt": "Why is sleep important?",
+          "answer": "It supports recovery and brain function",
+          "choices": [
+            "It supports recovery and brain function",
+            "It stops all circulation",
+            "It replaces oxygen",
+            "It removes every risk"
+          ],
+          "hint": "Think of the body recovering.",
+          "explain": "Sleep helps the body and brain function."
+        },
+        {
+          "type": "activity",
+          "id": "p-act",
+          "title": "Evidence detective: parent-led card enquiry",
+          "steps": [
+            "With your trusted adult, review the fictional sort cards above.",
+            "Choose one claim, such as vaping is harmless water vapour, and find an age-appropriate reputable health information source together.",
+            "Write the corrected claim and name the source. Explain why the source is more trustworthy than an advert.",
+            "Privately agree who you can talk to if worried. You do not need to record their name or anyone’s personal habits."
+          ],
+          "finish": "Share your evidence-based correction with your adult.",
+          "parent": "A parent or trusted adult MUST be present. No graphic images, no tasting demos, no using household medicines as props to swallow, and no opening medicine cabinets for a treasure hunt. Be very sensitive about addiction or smoking in the family, and about a child's own medicines (asthma, ADHD, diabetes) — prescribed medicines taken as directed are not a shame story. Vaping is not harmless water vapour — stay factual. Do not ask children to report on their family's private habits in a written piece that would be shared. Include where to get help, calmly (a trusted adult; a grown-up can add NHS or other local help if needed)."
+        },
+        {
+          "type": "explain",
+          "id": "p5",
+          "prompt": "Correct the claim: prescribed medicines are always harmful.",
+          "model": "Prescribed medicines can help manage conditions when taken as directed. Incorrect use can cause harm; ask a trusted adult or health professional if unsure.",
+          "starter": "My evidence shows…",
+          "parent": "Accept equivalent explanations using evidence and the causal link."
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Explain the science and know where to turn",
+      "jeff": [
+        "We can talk about health without judging people. Medicines may help when used correctly; harmful substances can affect organs; everyday habits can support body function. Trusted adults can help with worries."
+      ],
+      "parent": "A parent or trusted adult MUST be present. No graphic images, no tasting demos, no using household medicines as props to swallow, and no opening medicine cabinets for a treasure hunt. Be very sensitive about addiction or smoking in the family, and about a child's own medicines (asthma, ADHD, diabetes) — prescribed medicines taken as directed are not a shame story. Vaping is not harmless water vapour — stay factual. Do not ask children to report on their family's private habits in a written piece that would be shared. Include where to get help, calmly (a trusted adult; a grown-up can add NHS or other local help if needed).",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "Which statement best describes medicine?",
+          "answer": "Helpful when appropriate and used as directed",
+          "choices": [
+            "Always harmful",
+            "Always safe in any amount",
+            "Helpful when appropriate and used as directed",
+            "Only needed by weak people"
+          ],
+          "hint": "Consider helpful use and risk.",
+          "explain": "Appropriate medicines can support health; correct use matters."
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "Which choice can support heart and muscle health?",
+          "answer": "Regular suitable activity",
+          "choices": [
+            "Regular suitable activity",
+            "Judging people by their appearance",
+            "Relying on adverts alone",
+            "Ignoring health concerns"
+          ],
+          "hint": "Recall everyday habits.",
+          "explain": "Suitable regular movement supports health."
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "If you find an unknown substance or feel worried, who should you tell?",
+          "answer": "A trusted adult",
+          "choices": [
+            "An anonymous advert",
+            "A trusted adult",
+            "A stranger online",
+            "Nobody"
+          ],
+          "hint": "Choose someone who can help safely.",
+          "explain": "A trusted adult can help you get suitable advice."
+        },
+        {
+          "type": "explain",
+          "id": "x4",
+          "prompt": "Explain one helpful use of medicine, one risk from a harmful substance, and one lifestyle habit that supports the body.",
+          "model": "A prescribed inhaler can help someone breathe; tobacco smoke can damage lungs and blood vessels; enough sleep supports recovery and brain function. If worried, ask a trusted adult.",
+          "starter": "My evidence shows…",
+          "parent": "Accept equivalent explanations using evidence and the causal link."
+        }
+      ]
+    }
+  ]
+}

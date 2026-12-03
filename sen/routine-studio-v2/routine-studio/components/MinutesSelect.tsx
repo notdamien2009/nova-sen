@@ -1,0 +1,2 @@
+import {COPY} from "../lib/copy";
+import {MINUTES} from "../lib/routine";interface MinutesSelectProps{value:number;onChange:(m:number)=>void;label:string}export default function MinutesSelect({value,onChange,label}:MinutesSelectProps){return <label className="minutes-select">{COPY.minutesLabel}<select aria-label={`${COPY.minutesFor} ${label}`} value={value} onChange={e=>onChange(Number(e.target.value))}>{MINUTES.map(m=><option key={m} value={m}>{m||COPY.minutesOff}</option>)}</select></label>;}

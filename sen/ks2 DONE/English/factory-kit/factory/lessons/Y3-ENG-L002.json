@@ -1,0 +1,954 @@
+{
+ "id": "Y3-ENG-L002",
+ "year": 3,
+ "lesson": 2,
+ "subject": "English",
+ "strand": "Grammar, Vocab & Punctuation",
+ "title": "Choosing 'a' or 'an': trust your ears",
+ "subtitle": "Silent h and sneaky u — your ears beat your eyes!",
+ "chips": [
+  "Applying it",
+  "an hour · a unicorn",
+  "✏️ Grammar"
+ ],
+ "skin": "younger",
+ "objects": "cookies",
+ "sticker": {
+  "emoji": "🦄",
+  "label": "Sound Sleuth"
+ },
+ "phase": "applying it",
+ "source": "NEW KS2 English build (Dec 2026). All passages and sentences are original NOVA writing.",
+ "stages": [
+  {
+   "key": "start",
+   "label": "Start",
+   "title": "Hello from Jeff",
+   "jeff": [
+    "Welcome back — today the words try to trick us! 😈"
+   ],
+   "parent": "Recap: vowel sound → an, consonant sound → a. Today: words where the letter and the sound don’t match.",
+   "blocks": [
+    {
+     "type": "widget",
+     "widget": "punctap",
+     "id": "caps",
+     "title": "Capital letters",
+     "kicker": "🍪 Warm-up: punctuation tap",
+     "intro": "Tap words that need a capital.",
+     "items": [
+      {
+       "words": [
+        "an",
+        "owl",
+        "lives",
+        "with",
+        "jeff."
+       ],
+       "need": [
+        0,
+        4
+       ],
+       "why": "**An** starts it. **Jeff** is a name.",
+       "kind": "cap"
+      },
+      {
+       "words": [
+        "on",
+        "monday",
+        "sam",
+        "saw",
+        "an",
+        "eagle."
+       ],
+       "need": [
+        0,
+        1,
+        3
+       ],
+       "why": "**On**, **Monday**, **Sam**",
+       "kind": "cap"
+      },
+      {
+       "words": [
+        "my",
+        "friend",
+        "ali",
+        "has",
+        "an",
+        "ant."
+       ],
+       "need": [
+        0,
+        2
+       ],
+       "why": "**My**, **Ali**",
+       "kind": "cap"
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "id": "s1",
+     "prompt": "**an elephant** or **a elephant**?",
+     "hint": "Say both.",
+     "explain": "**an elephant**",
+     "answer": "an elephant",
+     "choices": [
+      "an elephant",
+      "a elephant"
+     ],
+     "shuffle": false,
+     "label": "Warm-up 1 of 2"
+    },
+    {
+     "type": "mcq",
+     "id": "s2",
+     "prompt": "Which word needs **a**?",
+     "hint": "Find the consonant sound.",
+     "explain": "**a robot**",
+     "answer": "robot",
+     "choices": [
+      "robot",
+      "ant",
+      "owl"
+     ],
+     "label": "Warm-up 2 of 2"
+    }
+   ]
+  },
+  {
+   "key": "learn",
+   "label": "Learn",
+   "title": "Learn — trust your ears",
+   "jeff": [
+    "Press ▶ — your ears are the boss today!"
+   ],
+   "parent": "The rule is about sounds, not letters. Say every word aloud together.",
+   "blocks": [
+    {
+     "type": "board",
+     "id": "learnboard",
+     "title": "Trust your ears",
+     "concepts": [
+      {
+       "title": "The silent h",
+       "scene": {
+        "type": "sentence",
+        "words": [
+         "a",
+         "hour"
+        ]
+       },
+       "beats": [
+        {
+         "say": "**hour** starts with the letter h.",
+         "mood": "point",
+         "do": [
+          {
+           "hl": 1
+          }
+         ]
+        },
+        {
+         "say": "Say it aloud: “our”.",
+         "mood": "think",
+         "predict": {
+          "q": "Do you hear the h?",
+          "choices": [
+           "No — it’s silent",
+           "Yes"
+          ],
+          "answer": "No — it’s silent"
+         }
+        },
+        {
+         "say": "Silent h means a vowel sound, so **an hour**!",
+         "mood": "celebrate",
+         "do": [
+          {
+           "strike": 0
+          },
+          {
+           "swap": {
+            "i": 0,
+            "text": "an"
+           }
+          },
+          {
+           "tag": {
+            "i": 1,
+            "text": "silent h",
+            "color": "o"
+           }
+          }
+         ],
+         "write": "an hour"
+        }
+       ],
+       "keyWords": "**silent letter** written, not said",
+       "remember": "Listen to the sound, not the letter"
+      },
+      {
+       "title": "The u that says “you”",
+       "scene": {
+        "type": "sentence",
+        "words": [
+         "an",
+         "unicorn"
+        ]
+       },
+       "beats": [
+        {
+         "say": "**unicorn** starts with the letter u.",
+         "mood": "point",
+         "do": [
+          {
+           "hl": 1
+          }
+         ]
+        },
+        {
+         "say": "Say it slowly: “yoo-nicorn”.",
+         "mood": "think",
+         "predict": {
+          "q": "“yoo” is…",
+          "choices": [
+           "a consonant sound",
+           "a vowel sound"
+          ],
+          "answer": "a consonant sound"
+         }
+        },
+        {
+         "say": "So it’s **a unicorn** — sneaky!",
+         "mood": "celebrate",
+         "do": [
+          {
+           "strike": 0
+          },
+          {
+           "swap": {
+            "i": 0,
+            "text": "a"
+           }
+          },
+          {
+           "tag": {
+            "i": 1,
+            "text": "“yoo” sound",
+            "color": "b"
+           }
+          }
+         ],
+         "write": "a unicorn"
+        }
+       ],
+       "keyWords": "**“yoo”** like the word you",
+       "remember": "“yoo” → **a**"
+      },
+      {
+       "title": "One-eyed monster",
+       "scene": {
+        "type": "sentence",
+        "words": [
+         "___",
+         "one-eyed",
+         "monster"
+        ]
+       },
+       "beats": [
+        {
+         "say": "We say **one** like “wun”.",
+         "mood": "think",
+         "do": [
+          {
+           "hl": 1
+          }
+         ],
+         "predict": {
+          "q": "___ one-eyed monster",
+          "choices": [
+           "a",
+           "an"
+          ],
+          "answer": "a"
+         }
+        },
+        {
+         "say": "“w” is a consonant sound, so **a**!",
+         "mood": "celebrate",
+         "do": [
+          {
+           "swap": {
+            "i": 0,
+            "text": "a"
+           }
+          },
+          {
+           "tag": {
+            "i": 1,
+            "text": "“w” sound",
+            "color": "b"
+           }
+          }
+         ],
+         "write": "a one-eyed monster"
+        }
+       ],
+       "keyWords": "**sound** what you hear",
+       "remember": "Ears beat eyes!"
+      }
+     ]
+    },
+    {
+     "type": "widget",
+     "widget": "gapfill",
+     "id": "gf",
+     "title": "Trust your ears",
+     "kicker": "✍️ Interactive gap-fill",
+     "intro": "Say it aloud, then tap.",
+     "items": [
+      {
+       "text": "We waited ___ hour.",
+       "ans": "an",
+       "why": "Silent h → **an hour**"
+      },
+      {
+       "text": "Jeff rode ___ unicorn.",
+       "ans": "a",
+       "why": "“yoo” → **a unicorn**"
+      },
+      {
+       "text": "It was ___ honest answer.",
+       "ans": "an",
+       "why": "Silent h → **an honest** answer"
+      },
+      {
+       "text": "Mo wears ___ uniform.",
+       "ans": "a",
+       "why": "“yoo” → **a uniform**"
+      },
+      {
+       "text": "I need ___ umbrella.",
+       "ans": "an",
+       "why": "“um” → **an umbrella**"
+      }
+     ],
+     "opts": [
+      "a",
+      "an"
+     ]
+    },
+    {
+     "type": "mcq",
+     "id": "lc1",
+     "prompt": "**a hour** or **an hour**?",
+     "hint": "Is the h silent?",
+     "explain": "**an hour**",
+     "answer": "an hour",
+     "choices": [
+      "an hour",
+      "a hour"
+     ],
+     "shuffle": false,
+     "label": "Check 1 of 3"
+    },
+    {
+     "type": "mcq",
+     "id": "lc2",
+     "prompt": "**an unicorn** or **a unicorn**?",
+     "hint": "Say “yoo-nicorn”.",
+     "explain": "**a unicorn**",
+     "answer": "a unicorn",
+     "choices": [
+      "a unicorn",
+      "an unicorn"
+     ],
+     "shuffle": false,
+     "label": "Check 2 of 3"
+    },
+    {
+     "type": "mcq",
+     "id": "lc3",
+     "prompt": "___ honest boy",
+     "hint": "The h is silent.",
+     "explain": "**an honest** boy",
+     "answer": "an",
+     "choices": [
+      "an",
+      "a"
+     ],
+     "shuffle": false,
+     "label": "Check 3 of 3"
+    }
+   ]
+  },
+  {
+   "key": "examples",
+   "label": "Examples",
+   "title": "Examples — watch me",
+   "jeff": [
+    "Watch me listen for the h!"
+   ],
+   "parent": "Ask: why is it “an hour” but “a huge cake”?",
+   "blocks": [
+    {
+     "type": "board",
+     "id": "exboard",
+     "title": "Worked examples",
+     "concepts": [
+      {
+       "title": "Hear the h?",
+       "scene": {
+        "type": "sentence",
+        "words": [
+         "a",
+         "hour",
+         "and",
+         "an",
+         "huge",
+         "cake"
+        ]
+       },
+       "beats": [
+        {
+         "say": "Two mistakes that look the same!",
+         "mood": "point"
+        },
+        {
+         "say": "First, look at **a hour**.",
+         "mood": "think",
+         "do": [
+          {
+           "hl": 1
+          }
+         ],
+         "predict": {
+          "q": "**a hour** should be…",
+          "choices": [
+           "an hour",
+           "a hour"
+          ],
+          "answer": "an hour"
+         }
+        },
+        {
+         "say": "Silent h, so **an hour**.",
+         "mood": "point",
+         "do": [
+          {
+           "strike": 0
+          },
+          {
+           "swap": {
+            "i": 0,
+            "text": "an"
+           }
+          }
+         ]
+        },
+        {
+         "say": "Now say **huge** — I hear the h!",
+         "mood": "think",
+         "do": [
+          {
+           "hl": 4
+          }
+         ],
+         "predict": {
+          "q": "**an huge cake** should be…",
+          "choices": [
+           "a huge cake",
+           "an huge cake"
+          ],
+          "answer": "a huge cake"
+         }
+        },
+        {
+         "say": "Fixed — **an hour** and **a huge cake**!",
+         "mood": "celebrate",
+         "do": [
+          {
+           "strike": 3
+          },
+          {
+           "swap": {
+            "i": 3,
+            "text": "a"
+           }
+          }
+         ],
+         "write": "an hour · a huge cake"
+        }
+       ],
+       "keyWords": "**silent h** hour, honest",
+       "remember": "Can you hear the h?"
+      },
+      {
+       "title": "A wise owl",
+       "scene": {
+        "type": "sentence",
+        "words": [
+         "an",
+         "owl"
+        ]
+       },
+       "beats": [
+        {
+         "say": "**an owl** — vowel sound.",
+         "mood": "point",
+         "do": [
+          {
+           "hl": 1
+          }
+         ]
+        },
+        {
+         "say": "Let me add the word **wise**.",
+         "mood": "think",
+         "do": [
+          {
+           "insert": {
+            "at": 1,
+            "text": "wise",
+            "color": "o"
+           }
+          }
+         ],
+         "predict": {
+          "q": "___ wise owl",
+          "choices": [
+           "a",
+           "an"
+          ],
+          "answer": "a"
+         }
+        },
+        {
+         "say": "Wise starts with w, so **a wise owl**!",
+         "mood": "celebrate",
+         "do": [
+          {
+           "strike": 0
+          },
+          {
+           "swap": {
+            "i": 0,
+            "text": "a"
+           }
+          }
+         ],
+         "write": "a wise owl"
+        }
+       ],
+       "keyWords": "**adjective** describing word",
+       "remember": "New next word? Check again"
+      }
+     ]
+    },
+    {
+     "type": "sort",
+     "id": "exs",
+     "prompt": "Drag each word: **a** or **an**?",
+     "hint": "Listen to the first sound.",
+     "explain": "an hour, an umbrella, an honest · a unicorn, a hat, a uniform",
+     "bins": [
+      {
+       "id": "a",
+       "label": "a …"
+      },
+      {
+       "id": "an",
+       "label": "an …"
+      }
+     ],
+     "tiles": [
+      {
+       "text": "hour",
+       "bin": "an"
+      },
+      {
+       "text": "unicorn",
+       "bin": "a"
+      },
+      {
+       "text": "umbrella",
+       "bin": "an"
+      },
+      {
+       "text": "hat",
+       "bin": "a"
+      },
+      {
+       "text": "honest",
+       "bin": "an"
+      },
+      {
+       "text": "uniform",
+       "bin": "a"
+      }
+     ],
+     "label": "Try it 1 of 3"
+    },
+    {
+     "type": "widget",
+     "widget": "sentbuild",
+     "id": "sb",
+     "title": "Build the sentence",
+     "kicker": "🧱 Sentence builder",
+     "intro": "Tap the words in order.",
+     "items": [
+      {
+       "words": [
+        "It",
+        "took",
+        "an",
+        "hour",
+        "to",
+        "find",
+        "a",
+        "unicorn."
+       ],
+       "why": "**an hour**, **a unicorn**"
+      },
+      {
+       "words": [
+        "A",
+        "wise",
+        "owl",
+        "saw",
+        "an",
+        "ant."
+       ],
+       "why": "**A wise owl**, **an ant**",
+       "extra": [
+        "An"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "id": "e1",
+     "prompt": "___ honest mistake",
+     "hint": "Silent h.",
+     "explain": "**an honest mistake**",
+     "answer": "an",
+     "choices": [
+      "an",
+      "a"
+     ],
+     "shuffle": false,
+     "label": "Try it 2 of 3"
+    },
+    {
+     "type": "mcq",
+     "id": "e2",
+     "prompt": "___ huge hippo",
+     "hint": "Can you hear the h?",
+     "explain": "**a huge hippo**",
+     "answer": "a",
+     "choices": [
+      "a",
+      "an"
+     ],
+     "shuffle": false,
+     "label": "Try it 3 of 3"
+    }
+   ]
+  },
+  {
+   "key": "practice",
+   "label": "Practice",
+   "title": "Practice — read and fix",
+   "jeff": [
+    "Read the story, then be a word detective!"
+   ],
+   "parent": "Ask “how do you know?” after the clue question.",
+   "blocks": [
+    {
+     "type": "widget",
+     "widget": "reader",
+     "id": "read",
+     "title": "Sparkle Gets a Job",
+     "kicker": "📚 Reading detective",
+     "intro": "Read, then answer.",
+     "ptitle": "Sparkle Gets a Job",
+     "paras": [
+      "Every day, a unicorn called Sparkle trotted past Jeff’s bakery.",
+      "One morning she sighed. “I want **a** job,” she said. “**A** useful job!”",
+      "Jeff thought for **an** hour. Then he had an idea.",
+      "“You can decorate my cakes!” he said. Sparkle was so excited that her mane turned pink.",
+      "Her horn was perfect for making holes in doughnuts.",
+      "By lunchtime she had made a hundred doughnuts, a giant trifle and a wobbly jelly.",
+      "“That is an honest day’s work,” said Jeff. He brushed glitter off his moustache."
+     ],
+     "qs": [
+      {
+       "skill": "retrieve",
+       "q": "What did Sparkle want?",
+       "choices": [
+        "a useful job",
+        "a new horn",
+        "a doughnut"
+       ],
+       "ans": "a useful job",
+       "why": "“**A useful job!**”",
+       "para": 2
+      },
+      {
+       "skill": "retrieve",
+       "q": "How long did Jeff think?",
+       "choices": [
+        "an hour",
+        "a minute",
+        "all day"
+       ],
+       "ans": "an hour",
+       "why": "He thought for **an hour**.",
+       "para": 3
+      },
+      {
+       "skill": "infer",
+       "q": "How did Sparkle feel about the job?",
+       "choices": [
+        "excited",
+        "bored",
+        "scared"
+       ],
+       "ans": "excited",
+       "why": "Her mane turned pink!",
+       "hint": "What happened to her mane?",
+       "para": 4
+      },
+      {
+       "skill": "grammar",
+       "q": "Why **a useful job**, not **an useful job**?",
+       "choices": [
+        "useful starts with a “yoo” sound",
+        "job starts with j",
+        "useful is short"
+       ],
+       "ans": "useful starts with a “yoo” sound",
+       "why": "“yoo” → **a**",
+       "para": 2
+      }
+     ],
+     "glossary": {
+      "trotted": "walked with quick little steps"
+     }
+    },
+    {
+     "type": "widget",
+     "widget": "spotfix",
+     "id": "spot",
+     "title": "Spot the mistake",
+     "kicker": "🕵️ Spot the mistake",
+     "intro": "Tap the wrong word.",
+     "items": [
+      {
+       "words": [
+        "We",
+        "waited",
+        "a",
+        "hour."
+       ],
+       "need": [
+        2
+       ],
+       "fix": "an",
+       "why": "**an hour**",
+       "kind": "fix"
+      },
+      {
+       "words": [
+        "An",
+        "unicorn",
+        "ate",
+        "my",
+        "homework!"
+       ],
+       "need": [
+        0
+       ],
+       "fix": "A",
+       "why": "**A unicorn**",
+       "kind": "fix"
+      },
+      {
+       "words": [
+        "That",
+        "is",
+        "a",
+        "honest",
+        "answer."
+       ],
+       "need": [
+        2
+       ],
+       "fix": "an",
+       "why": "**an honest** answer",
+       "kind": "fix"
+      },
+      {
+       "words": [
+        "Jeff",
+        "wore",
+        "an",
+        "huge",
+        "hat."
+       ],
+       "need": [
+        2
+       ],
+       "fix": "a",
+       "why": "**a huge** hat",
+       "kind": "fix"
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "id": "p1",
+     "prompt": "Which is right?",
+     "hint": "Silent h… and “yoo”.",
+     "explain": "**an hour**, **a unicorn**",
+     "answer": "an hour for a unicorn",
+     "choices": [
+      "an hour for a unicorn",
+      "a hour for an unicorn"
+     ],
+     "label": "Practice 1 of 4"
+    },
+    {
+     "type": "mcq",
+     "id": "p2",
+     "prompt": "Mia gave ___ honest reply.",
+     "hint": "Silent h.",
+     "explain": "**an honest** reply",
+     "answer": "an",
+     "choices": [
+      "an",
+      "a"
+     ],
+     "shuffle": false,
+     "label": "Practice 2 of 4"
+    },
+    {
+     "type": "input",
+     "id": "p4",
+     "prompt": "Type **a** or **an**: ___ old sock",
+     "hint": "old starts with o.",
+     "explain": "**an old sock**",
+     "answer": "an",
+     "inputmode": "text",
+     "label": "Practice 3 of 4"
+    },
+    {
+     "type": "mcq",
+     "id": "p5",
+     "prompt": "Fix **an useful tool**.",
+     "hint": "Say “yoo-sful”.",
+     "explain": "**a useful tool**",
+     "answer": "a useful tool",
+     "choices": [
+      "a useful tool",
+      "an useful tool"
+     ],
+     "shuffle": false,
+     "label": "Practice 4 of 4"
+    }
+   ]
+  },
+  {
+   "key": "exit",
+   "label": "Exit",
+   "title": "Exit — show what stuck",
+   "jeff": [
+    "Last check — ears on!"
+   ],
+   "parent": "Tricky words: hour, honest (an) · unicorn, uniform, useful, one (a).",
+   "blocks": [
+    {
+     "type": "mcq",
+     "id": "x1",
+     "prompt": "The film lasted ___ hour.",
+     "hint": "Silent h.",
+     "explain": "**an hour**",
+     "answer": "an",
+     "choices": [
+      "an",
+      "a"
+     ],
+     "shuffle": false,
+     "label": "Exit 1 of 5"
+    },
+    {
+     "type": "mcq",
+     "id": "x2",
+     "prompt": "Jeff drew ___ unicorn.",
+     "hint": "“yoo” sound.",
+     "explain": "**a unicorn**",
+     "answer": "a",
+     "choices": [
+      "a",
+      "an"
+     ],
+     "shuffle": false,
+     "label": "Exit 2 of 5"
+    },
+    {
+     "type": "mcq",
+     "id": "x3",
+     "prompt": "**a huge egg** or **an huge egg**?",
+     "hint": "Can you hear the h?",
+     "explain": "**a huge egg**",
+     "answer": "a huge egg",
+     "choices": [
+      "a huge egg",
+      "an huge egg"
+     ],
+     "shuffle": false,
+     "label": "Exit 3 of 5"
+    },
+    {
+     "type": "mcq",
+     "id": "x4",
+     "prompt": "**an old owl** or **a old owl**?",
+     "hint": "old starts with o.",
+     "explain": "**an old owl**",
+     "answer": "an old owl",
+     "choices": [
+      "an old owl",
+      "a old owl"
+     ],
+     "shuffle": false,
+     "label": "Exit 4 of 5"
+    },
+    {
+     "type": "mcq",
+     "id": "x5",
+     "prompt": "Why **an hour**?",
+     "hint": "Say it aloud.",
+     "explain": "Silent h → **an**",
+     "answer": "The h is silent",
+     "choices": [
+      "The h is silent",
+      "hour is long",
+      "h is a vowel"
+     ],
+     "label": "Exit 5 of 5"
+    },
+    {
+     "type": "explain",
+     "id": "say",
+     "prompt": "Finish it aloud: “To pick a or an, I…”",
+     "model": "I **say the next word** and listen to its first **sound**. Vowel sound → **an hour**. Consonant sound → **a unicorn**.",
+     "parent": "Listen for “sound”, not “letter”.",
+     "starter": "To pick a or an, I…"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,491 @@
+{
+  "id": "SCI-Y5-L024",
+  "year": 5,
+  "lesson": 24,
+  "subject": "Science",
+  "strand": "Earth and space",
+  "title": "The solar system and the planets",
+  "subtitle": "I can name the planets of the solar system and describe their movement, in simple terms, as orbiting the Sun.",
+  "chips": [
+    "Earth and space",
+    "Orbits",
+    "🔬 Science"
+  ],
+  "skin": "older",
+  "objects": "cookies",
+  "sticker": {
+    "emoji": "🪐",
+    "label": "Planet Orbiter"
+  },
+  "source": "NOVA KS2 Science production kit v2",
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "Our family of planets",
+      "jeff": [
+        "The solar system includes the Sun, eight planets and other objects such as moons. A planet travels around the Sun along a path called an orbit."
+      ],
+      "parent": "Ask the learner to name any planets they already know. Never look directly at the Sun. An adult supervises any outdoor scale walk. Models are not to scale.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "q01",
+          "prompt": "Which object is a star?",
+          "answer": "Sun",
+          "choices": [
+            "Sun",
+            "Earth",
+            "Moon",
+            "Mars"
+          ],
+          "hint": "A star produces its own light.",
+          "explain": "The Sun is our nearest star."
+        },
+        {
+          "type": "mcq",
+          "id": "q02",
+          "prompt": "Which planet is our home?",
+          "answer": "Earth",
+          "choices": [
+            "Earth",
+            "Venus",
+            "Mercury",
+            "Neptune"
+          ],
+          "hint": "Think of our blue and green world.",
+          "explain": "Earth is the third planet from the Sun."
+        },
+        {
+          "type": "explain",
+          "id": "q03",
+          "prompt": "What do you already know about how planets move?",
+          "model": "Planets travel around the Sun along paths called orbits.",
+          "parent": "Use this to identify misconceptions; revisit at the end.",
+          "starter": "My evidence is…"
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "Meet the eight planets",
+      "jeff": [
+        "From the Sun outwards: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. The first four are rocky planets; the outer four are giant planets. Jupiter is the largest."
+      ],
+      "parent": "Use a memory phrase if useful, but focus on orbital motion. Never look directly at the Sun. An adult supervises any outdoor scale walk. Models are not to scale.",
+      "blocks": [
+        {
+          "type": "widget",
+          "id": "q04",
+          "widget": "labeldiag",
+          "title": "Star, planet or moon?",
+          "diagram": "earth",
+          "image_file": "art/SCI-Y5-L024-label.webp",
+          "alt": "Sun, Earth and Moon shown separately; sizes and distances not to scale.",
+          "labels": [
+            "Star",
+            "Planet",
+            "Natural satellite"
+          ],
+          "targets": [
+            {
+              "id": "sun",
+              "label": "Star",
+              "x_pct": 21,
+              "y_pct": 48,
+              "hint": "The Sun produces light."
+            },
+            {
+              "id": "earth",
+              "label": "Planet",
+              "x_pct": 58,
+              "y_pct": 50,
+              "hint": "Earth orbits the Sun."
+            },
+            {
+              "id": "moon",
+              "label": "Natural satellite",
+              "x_pct": 86,
+              "y_pct": 50,
+              "hint": "The Moon orbits Earth."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "id": "q05",
+          "prompt": "Order the four inner planets, nearest the Sun first.",
+          "hint": "Mercury starts the list.",
+          "items": [
+            "Mars",
+            "Earth",
+            "Mercury",
+            "Venus"
+          ],
+          "answer": [
+            "Mercury",
+            "Venus",
+            "Earth",
+            "Mars"
+          ]
+        },
+        {
+          "type": "order",
+          "id": "q06",
+          "prompt": "Order the four outer planets, nearest the Sun first.",
+          "hint": "Jupiter is just beyond Mars in the planet order.",
+          "items": [
+            "Neptune",
+            "Saturn",
+            "Jupiter",
+            "Uranus"
+          ],
+          "answer": [
+            "Jupiter",
+            "Saturn",
+            "Uranus",
+            "Neptune"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "q07",
+          "prompt": "Which is the largest planet?",
+          "answer": "Jupiter",
+          "choices": [
+            "Jupiter",
+            "Earth",
+            "Mercury",
+            "Mars"
+          ],
+          "hint": "It is the first of the giant planets.",
+          "explain": "Jupiter is the largest planet in the solar system."
+        },
+        {
+          "type": "mcq",
+          "id": "q08",
+          "prompt": "What is an orbit?",
+          "answer": "A path an object follows around another object",
+          "choices": [
+            "A path an object follows around another object",
+            "A planet’s surface",
+            "A straight line away from the Sun",
+            "A type of star"
+          ],
+          "hint": "Think of travelling around.",
+          "explain": "Planets follow orbits around the Sun."
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Watch the planets move",
+      "jeff": [
+        "Planets do not stay in a line. Each follows its own orbit, and different planets take different times to travel around the Sun."
+      ],
+      "parent": "Use the digital model or move labelled balls around a stationary Sun. The model simplifies sizes, distances and speeds. Never look directly at the Sun. An adult supervises any outdoor scale walk. Models are not to scale.",
+      "blocks": [
+        {
+          "type": "widget",
+          "id": "q09",
+          "widget": "scisort",
+          "title": "What orbits what?",
+          "options": [
+            "Orbits the Sun directly",
+            "Orbits Earth"
+          ],
+          "items": [
+            {
+              "text": "Mercury",
+              "ans": "Orbits the Sun directly",
+              "why": "Mercury travels around the Sun."
+            },
+            {
+              "text": "Moon",
+              "ans": "Orbits Earth",
+              "why": "The Moon travels around Earth, and both travel around the Sun."
+            },
+            {
+              "text": "Earth",
+              "ans": "Orbits the Sun directly",
+              "why": "Earth travels around the Sun."
+            },
+            {
+              "text": "Neptune",
+              "ans": "Orbits the Sun directly",
+              "why": "Neptune travels around the Sun."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "q10",
+          "prompt": "What happens to the planets after a picture shows them lined up?",
+          "answer": "They continue moving along their separate orbits",
+          "choices": [
+            "They continue moving along their separate orbits",
+            "They remain in a line forever",
+            "They move together as one object",
+            "They stop moving"
+          ],
+          "hint": "A picture freezes a moment in time.",
+          "explain": "Planets keep moving at different orbital speeds."
+        },
+        {
+          "type": "mcq",
+          "id": "q11",
+          "prompt": "Why can a small solar-system mobile not show everything accurately?",
+          "answer": "The real sizes and distances are enormously different",
+          "choices": [
+            "The real sizes and distances are enormously different",
+            "Planets are all equal in size",
+            "The Sun is smaller than Earth",
+            "Space has no distance"
+          ],
+          "hint": "Think of the huge gaps between planets.",
+          "explain": "Models usually simplify both distances and sizes."
+        },
+        {
+          "type": "explain",
+          "id": "q12",
+          "prompt": "Describe how you would model Earth orbiting the Sun.",
+          "model": "Keep a model Sun in the middle and move a model Earth around it repeatedly. Explain that the sizes, distances and speeds are simplified.",
+          "parent": "Ask the learner to show a complete orbit, not merely spin Earth.",
+          "starter": "My evidence is…"
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Planet explorer",
+      "jeff": [
+        "Use the order, the orbit idea and the limits of our model to solve these questions."
+      ],
+      "parent": "Encourage recall before looking back at the planet list. Never look directly at the Sun. An adult supervises any outdoor scale walk. Models are not to scale.",
+      "blocks": [
+        {
+          "type": "order",
+          "id": "q13",
+          "prompt": "Place all eight planets in order from the Sun.",
+          "hint": "Begin Mercury, Venus, Earth, Mars.",
+          "items": [
+            "Neptune",
+            "Uranus",
+            "Saturn",
+            "Jupiter",
+            "Mars",
+            "Earth",
+            "Venus",
+            "Mercury"
+          ],
+          "answer": [
+            "Mercury",
+            "Venus",
+            "Earth",
+            "Mars",
+            "Jupiter",
+            "Saturn",
+            "Uranus",
+            "Neptune"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "q14",
+          "prompt": "Which planet comes immediately after Earth?",
+          "answer": "Mars",
+          "choices": [
+            "Mars",
+            "Venus",
+            "Jupiter",
+            "Saturn"
+          ],
+          "hint": "Earth is third.",
+          "explain": "Mars is the fourth planet."
+        },
+        {
+          "type": "mcq",
+          "id": "q15",
+          "prompt": "Which planet lies between Jupiter and Uranus?",
+          "answer": "Saturn",
+          "choices": [
+            "Saturn",
+            "Neptune",
+            "Earth",
+            "Mercury"
+          ],
+          "hint": "Think of the outer four.",
+          "explain": "The outer planets are Jupiter, Saturn, Uranus and Neptune."
+        },
+        {
+          "type": "mcq",
+          "id": "q16",
+          "prompt": "Which planet is furthest from the Sun?",
+          "answer": "Neptune",
+          "choices": [
+            "Neptune",
+            "Saturn",
+            "Uranus",
+            "Venus"
+          ],
+          "hint": "It is eighth.",
+          "explain": "Neptune is the outermost of the eight planets."
+        },
+        {
+          "type": "mcq",
+          "id": "q17",
+          "prompt": "What is Pluto classified as?",
+          "answer": "A dwarf planet",
+          "choices": [
+            "A dwarf planet",
+            "A star",
+            "Earth’s moon",
+            "One of the eight planets"
+          ],
+          "hint": "It has its own classification.",
+          "explain": "Pluto is a dwarf planet."
+        },
+        {
+          "type": "input",
+          "id": "q18",
+          "prompt": "What is the name for the path a planet follows around the Sun?",
+          "hint": "It begins with o.",
+          "answer": "orbit",
+          "inputmode": "text"
+        },
+        {
+          "type": "mcq",
+          "id": "q19",
+          "prompt": "Which group contains only rocky planets?",
+          "answer": "Mercury, Venus, Earth, Mars",
+          "choices": [
+            "Mercury, Venus, Earth, Mars",
+            "Jupiter, Saturn, Uranus, Neptune",
+            "Earth, Jupiter, Saturn, Mars",
+            "Sun, Earth, Moon, Neptune"
+          ],
+          "hint": "The four nearest the Sun are rocky.",
+          "explain": "The inner four are rocky planets."
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Your space mission",
+      "jeff": [
+        "You can now name the eight planets and explain how they move around the Sun."
+      ],
+      "parent": "Listen for the distinction between a planet orbiting the Sun and a moon orbiting a planet. Never look directly at the Sun. An adult supervises any outdoor scale walk. Models are not to scale.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "q20",
+          "prompt": "What do all eight planets orbit?",
+          "answer": "The Sun",
+          "choices": [
+            "The Sun",
+            "Earth",
+            "The Moon",
+            "Jupiter"
+          ],
+          "hint": "Our star is at the centre of the solar system model.",
+          "explain": "All eight planets orbit the Sun."
+        },
+        {
+          "type": "mcq",
+          "id": "q21",
+          "prompt": "Which pair gives the nearest and furthest planets, respectively?",
+          "answer": "Mercury and Neptune",
+          "choices": [
+            "Mercury and Neptune",
+            "Venus and Uranus",
+            "Earth and Saturn",
+            "Mars and Jupiter"
+          ],
+          "hint": "Think first and eighth.",
+          "explain": "Mercury is nearest and Neptune is furthest."
+        },
+        {
+          "type": "mcq",
+          "id": "q22",
+          "prompt": "Which statement describes a solar system model accurately?",
+          "answer": "It shows orbital paths but may not show true scale",
+          "choices": [
+            "It shows orbital paths but may not show true scale",
+            "It proves planets never move",
+            "It always shows exact distances",
+            "It shows all planets are equally large"
+          ],
+          "hint": "A model is a simplified representation.",
+          "explain": "Models help explain movement, but scale can be misleading."
+        },
+        {
+          "type": "explain",
+          "id": "q23",
+          "prompt": "Explain how planets move and why a drawing of them in a row is limited.",
+          "model": "The eight planets orbit the Sun along separate paths. They move at different speeds and do not remain lined up. A drawing in a row helps show order but not the true positions, sizes or distances.",
+          "parent": "Accept equivalent wording.",
+          "starter": "My evidence is…"
+        }
+      ]
+    }
+  ],
+  "curriculum": {
+    "id": "SCI-Y5-L024",
+    "year": 5,
+    "n": 24,
+    "term": 5,
+    "term_name": "Summer 1",
+    "unit": "Earth and space",
+    "title": "The solar system and the planets",
+    "objective": "I can name the planets of the solar system and describe their movement, in simple terms, as orbiting the Sun.",
+    "desc": "A sense of the solar system as a family of planets moving around the Sun, with a careful word about scale.",
+    "vocab": "solar system, planet, orbit, Sun, Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune, dwarf planet (optional)",
+    "ws": "Researching and presenting information; using a model; discussing the limits of a model (scale).",
+    "exp": "Make a string-and-label model or a floor model of the Sun and eight planets in order. If you have space, try a very rough scale walk with a grown-up (a peppercorn Earth a long way from a big-ball Sun) — or use the on-screen scale view and talk about why a bedroom mobile cannot be to scale. Learn a memory phrase if it helps, but the science is the orbit idea, not just a list.",
+    "kit": "String, labels or fruit/play-dough balls, a large space or the on-screen model, a grown-up.",
+    "safety": "Do not look at the Sun. Watch trips on a scale walk (roads, edges). Play-dough stays off the floor if a pet might eat it. Pluto can be mentioned as a dwarf planet — stay factual and kind about the change.",
+    "adult": "yes",
+    "ix": "Interactive solar-system order and orbit animation. Practice: name and order, then 'what is orbiting what?'. Exit: planets move around the Sun. Parent note: lists of facts should not replace the motion idea.",
+    "misc": "The solar system is only the Sun and the Moon; all planets are like Earth; the planets are in a straight line and stay there; Pluto must still be called a planet or the science is 'wrong'; the Sun orbits Earth; stars in the night sky are all nearby planets; a bedroom mobile is to scale.",
+    "skin": "older",
+    "sticker": "🪐 Planet Orbiter",
+    "images": [
+      {
+        "file": "SCI-Y5-L024-label.webp",
+        "slot": "label",
+        "widget": "labeldiag",
+        "aspect": "4:3",
+        "shows": "Spherical Sun, Earth and Moon in space, clearly different sizes, Sun with a friendly face (not for staring), Earth with simple land and sea, smaller Moon. Plenty of dark-sky margin for hotspots.",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Never show a character looking at the Sun. The Sun may have a friendly face but is not for staring at. Aspect ratio 4:3. Centre the diagram with plenty of empty margin so circular hotspots can sit on each named part. Keep the parts visually separated and obvious. Spherical Sun, Earth and Moon in space, clearly different sizes, Sun with a friendly face (not for staring), Earth with simple land and sea, smaller Moon. Plenty of dark-sky margin for hotspots. Leave clear space so circular hotspots can sit on: first part around 22% x, 50% y (left-hand main part, clearly separated); second part around 50% x, 50% y (centre part); third part around 78% x, 50% y (right-hand main part). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [
+          {
+            "id": "a",
+            "label": "first part",
+            "x_pct": 22,
+            "y_pct": 50,
+            "note": "left-hand main part, clearly separated"
+          },
+          {
+            "id": "b",
+            "label": "second part",
+            "x_pct": 50,
+            "y_pct": 50,
+            "note": "centre part"
+          },
+          {
+            "id": "c",
+            "label": "third part",
+            "x_pct": 78,
+            "y_pct": 50,
+            "note": "right-hand main part"
+          }
+        ]
+      }
+    ]
+  }
+}

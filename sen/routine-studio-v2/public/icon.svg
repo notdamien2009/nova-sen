@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="gsr-bg" x1="10" y1="0" x2="40" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7380F0"/>
+      <stop offset="55%" stop-color="#4F5BD5"/>
+      <stop offset="100%" stop-color="#3A43B8"/>
+    </linearGradient>
+    <linearGradient id="gsr-steps" x1="8" y1="14" x2="36" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE7A0"/>
+      <stop offset="42%" stop-color="#F5C14A"/>
+      <stop offset="100%" stop-color="#C47C0E"/>
+    </linearGradient>
+    <linearGradient id="gsr-sun" x1="30" y1="4" x2="40" y2="16" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF4"/>
+      <stop offset="100%" stop-color="#FFD056"/>
+    </linearGradient>
+    <clipPath id="gsr-clip">
+      <rect width="48" height="48" rx="14"/>
+    </clipPath>
+  </defs>
+  <rect width="48" height="48" rx="14" fill="url(#gsr-bg)"/>
+  <rect x="3.75" y="3.75" width="40.5" height="40.5" rx="11.5" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="1"/>
+  <g clip-path="url(#gsr-clip)">
+    <path fill="#2A3290" fill-opacity=".28" d="M 9.2 39.6 H 39.6 A 4 3 0 0 1 39.6 42.4 H 9.2 A 4 3 0 0 1 9.2 39.6 Z"/>
+    <path fill="url(#gsr-steps)" d="
+      M 10.15 41.25
+      L 37.85 41.25
+      A 3.4 3.4 0 0 0 41.25 37.85
+      L 41.25 17.4
+      A 3.4 3.4 0 0 0 37.85 14
+      L 32 14
+      A 2.15 2.15 0 0 0 29.85 16.15
+      L 29.85 20.1
+      A 2.15 2.15 0 0 1 27.7 22.25
+      L 20.4 22.25
+      A 2.15 2.15 0 0 0 18.25 24.4
+      L 18.25 28.35
+      A 2.15 2.15 0 0 1 16.1 30.5
+      L 10.15 30.5
+      A 3.4 3.4 0 0 0 6.75 33.9
+      L 6.75 37.85
+      A 3.4 3.4 0 0 0 10.15 41.25
+      Z"/>
+    <path fill="none" stroke="#FFF6C8" stroke-opacity=".85" stroke-width="1.7" stroke-linecap="round" d="M 32.3 14.85 H 37.6"/>
+    <path fill="none" stroke="#FFF6C8" stroke-opacity=".7" stroke-width="1.7" stroke-linecap="round" d="M 20.6 23.1 H 27.5"/>
+    <path fill="none" stroke="#FFF6C8" stroke-opacity=".55" stroke-width="1.7" stroke-linecap="round" d="M 10.3 31.35 H 16"/>
+
+    <g transform="translate(35.2 9.55)">
+      <g fill="url(#gsr-sun)">
+        <rect x="-0.7" y="-6.05" width="1.4" height="2.55" rx="0.7" transform="rotate(0)"/>
+        <rect x="-0.7" y="-6.05" width="1.4" height="2.55" rx="0.7" transform="rotate(45)"/>
+        <rect x="-0.7" y="-6.05" width="1.4" height="2.55" rx="0.7" transform="rotate(90)"/>
+        <rect x="-0.7" y="-6.05" width="1.4" height="2.55" rx="0.7" transform="rotate(135)"/>
+        <rect x="-0.7" y="-6.05" width="1.4" height="2.55" rx="0.7" transform="rotate(180)"/>
+        <rect x="-0.7" y="-6.05" width="1.4" height="2.55" rx="0.7" transform="rotate(225)"/>
+        <rect x="-0.7" y="-6.05" width="1.4" height="2.55" rx="0.7" transform="rotate(270)"/>
+        <rect x="-0.7" y="-6.05" width="1.4" height="2.55" rx="0.7" transform="rotate(315)"/>
+      </g>
+      <circle r="3.35" fill="url(#gsr-sun)"/>
+      <circle cx="-0.85" cy="-0.95" r="1.1" fill="#fff" fill-opacity=".65"/>
+    </g>
+
+  </g>
+</svg>

@@ -1,0 +1,542 @@
+{
+  "id": "SCI-Y5-L005",
+  "year": 5,
+  "lesson": 5,
+  "subject": "Science",
+  "strand": "Living things and their habitats",
+  "title": "Life cycle of a bird",
+  "subtitle": "I can describe the life cycle of a bird, including egg, hatchling or chick, and adult.",
+  "chips": [
+    "Birds",
+    "Life cycles",
+    "Science"
+  ],
+  "skin": "older",
+  "objects": "cookies",
+  "sticker": {
+    "emoji": "🐤",
+    "label": "Bird Cycle"
+  },
+  "phase": "going deeper",
+  "source": "NOVA KS2 Science Production Kit v2",
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "Meet the birds",
+      "jeff": [
+        "A robin begins life inside an egg. Today we will investigate how birds grow and how adults care for their young."
+      ],
+      "parent": "Recall L001 and L002. It is illegal and harmful to disturb many wild nests. Watch from indoors or a path. Do not 'rescue' chicks unless a wildlife charity has advised it. Wash hands after handling a cooking egg. No raw-egg tasting.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "warm",
+          "title": "Bird or mammal?",
+          "options": [
+            "Bird",
+            "Mammal"
+          ],
+          "items": [
+            {
+              "text": "Robin",
+              "ans": "Bird",
+              "why": "A robin has feathers."
+            },
+            {
+              "text": "Bat",
+              "ans": "Mammal",
+              "why": "Bats have fur and feed young milk."
+            },
+            {
+              "text": "Penguin",
+              "ans": "Bird",
+              "why": "Penguins have feathers even though they cannot fly."
+            },
+            {
+              "text": "Dog",
+              "ans": "Mammal",
+              "why": "Dogs feed their young milk."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "What covers a robin’s body?",
+          "answer": "Feathers",
+          "choices": [
+            "Feathers",
+            "Fur",
+            "Scales only",
+            "Shell"
+          ],
+          "hint": "Think about its wings.",
+          "explain": "Birds have **feathers**."
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "Where does a robin develop before hatching?",
+          "answer": "Inside a fertilised egg",
+          "choices": [
+            "Inside a fertilised egg",
+            "Inside a nest twig",
+            "Inside an adult’s wing",
+            "Inside a seed"
+          ],
+          "hint": "Think of the shell.",
+          "explain": "A developing chick grows inside a fertilised egg."
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "From egg to adult",
+      "jeff": [
+        "Adult robins incubate eggs, keeping them warm while the chicks develop. Hatching means breaking out of the shell.",
+        "Chicks grow feathers. A fledgling has left the nest but may still need its parents before becoming independent."
+      ],
+      "parent": "Explain that the diagram simplifies the cycle; fledging occurs between chick and adult. The chick illustration is stylised. It is illegal and harmful to disturb many wild nests. Watch from indoors or a path. Do not 'rescue' chicks unless a wildlife charity has advised it. Wash hands after handling a cooking egg. No raw-egg tasting.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "cycle",
+          "title": "Label the robin cycle",
+          "intro": "Follow the arrows. The return arrow represents a new generation.",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y5-L005-label.webp",
+          "alt": "Nest of eggs, young robin and adult robin linked by arrows.",
+          "labels": [
+            "Egg",
+            "Chick",
+            "Adult"
+          ],
+          "targets": [
+            {
+              "id": "t0",
+              "label": "Egg",
+              "x_pct": 19,
+              "y_pct": 43,
+              "x": 76,
+              "y": 129,
+              "hint": "Find the eggs inside the nest."
+            },
+            {
+              "id": "t1",
+              "label": "Chick",
+              "x_pct": 50,
+              "y_pct": 43,
+              "x": 200,
+              "y": 129,
+              "hint": "Find the young bird in the middle."
+            },
+            {
+              "id": "t2",
+              "label": "Adult",
+              "x_pct": 84,
+              "y_pct": 43,
+              "x": 336,
+              "y": 129,
+              "hint": "Find the fully grown robin."
+            }
+          ]
+        },
+        {
+          "type": "explain",
+          "id": "teach",
+          "prompt": "What happens between hatching and adulthood?",
+          "model": "A **chick** grows feathers and becomes a **fledgling** when it leaves the nest. It continues growing towards adulthood.",
+          "parent": "Listen for growth and fledging.",
+          "starter": ""
+        },
+        {
+          "type": "mcq",
+          "id": "l1",
+          "prompt": "What does incubate mean?",
+          "answer": "Keep eggs warm while young develop",
+          "choices": [
+            "Keep eggs warm while young develop",
+            "Teach a chick to fly",
+            "Build a new nest",
+            "Break an egg open"
+          ],
+          "hint": "Think of warmth.",
+          "explain": "Incubation keeps eggs at suitable temperatures for development."
+        },
+        {
+          "type": "mcq",
+          "id": "l2",
+          "prompt": "What is a fledgling?",
+          "answer": "A young bird that has left the nest",
+          "choices": [
+            "A young bird that has left the nest",
+            "An unhatched egg",
+            "A fully grown bird",
+            "A bird’s nest"
+          ],
+          "hint": "Think of a young bird leaving its nest.",
+          "explain": "A **fledgling** may still depend on its parents."
+        },
+        {
+          "type": "mcq",
+          "id": "l3",
+          "prompt": "Why does the arrow return from adult to egg?",
+          "answer": "Adults can reproduce and start a new generation",
+          "choices": [
+            "Adults can reproduce and start a new generation",
+            "Adults turn back into eggs",
+            "Chicks shrink",
+            "Nests grow into birds"
+          ],
+          "hint": "Think of offspring.",
+          "explain": "Reproduction starts the next generation."
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "How parents help",
+      "jeff": [
+        "Robins bring food to their chicks and protect them. A fledgling on the ground may still be cared for by nearby parents."
+      ],
+      "parent": "Use a book or distant observation. Do not approach nests. It is illegal and harmful to disturb many wild nests. Watch from indoors or a path. Do not 'rescue' chicks unless a wildlife charity has advised it. Wash hands after handling a cooking egg. No raw-egg tasting.",
+      "blocks": [
+        {
+          "type": "explain",
+          "id": "ex1",
+          "prompt": "How does a robin care for its young?",
+          "model": "Adults **incubate** eggs and bring food to chicks after hatching.",
+          "parent": "Listen for warmth and feeding.",
+          "starter": ""
+        },
+        {
+          "type": "order",
+          "id": "ex2",
+          "prompt": "Order these robin stages.",
+          "items": [
+            "Fledgling leaves nest",
+            "Adult bird",
+            "Fertilised egg",
+            "Chick hatches"
+          ],
+          "answer": [
+            "Fertilised egg",
+            "Chick hatches",
+            "Fledgling leaves nest",
+            "Adult bird"
+          ],
+          "hint": "Start before hatching.",
+          "explain": "Egg, chick, fledgling, adult."
+        },
+        {
+          "type": "mcq",
+          "id": "e1",
+          "prompt": "How is a robin different from a dog at the start of life?",
+          "answer": "A robin hatches from an egg; a puppy is born live",
+          "choices": [
+            "A robin hatches from an egg; a puppy is born live",
+            "Both hatch from shelled eggs",
+            "A puppy grows from a seed",
+            "A robin drinks its mother’s milk"
+          ],
+          "hint": "Recall the mammal lesson.",
+          "explain": "Robins hatch; dogs give birth to live young."
+        },
+        {
+          "type": "mcq",
+          "id": "e2",
+          "prompt": "A robin carries food to its nest. What might this show?",
+          "answer": "It is feeding its young",
+          "choices": [
+            "It is feeding its young",
+            "It is incubating an egg with food",
+            "It is changing into a mammal",
+            "It is growing a shell"
+          ],
+          "hint": "Think about hungry chicks.",
+          "explain": "This observation is evidence consistent with feeding young."
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Investigate bird life cycles",
+      "jeff": [
+        "Use evidence from books or observations to explain a bird’s life cycle. Never disturb a nest to collect evidence."
+      ],
+      "parent": "If it is nesting season, watch a bird from a distance (binoculars help) and never touch a nest. Or research a hen, a robin or a duck with a book. Draw the cycle. Optional: look at a clean, unfertilised cooking egg as a model of a shell — a grown-up can say this shop egg would not have become a chick. Kit: Binoculars or a window view, or a book, optional cooking egg, paper, a grown-up. It is illegal and harmful to disturb many wild nests. Watch from indoors or a path. Do not 'rescue' chicks unless a wildlife charity has advised it. Wash hands after handling a cooking egg. No raw-egg tasting.",
+      "blocks": [
+        {
+          "type": "order",
+          "id": "p1",
+          "prompt": "Order the events in a nesting robin’s life.",
+          "items": [
+            "Chick hatches",
+            "Young bird leaves nest",
+            "Egg is laid",
+            "Egg is incubated"
+          ],
+          "answer": [
+            "Egg is laid",
+            "Egg is incubated",
+            "Chick hatches",
+            "Young bird leaves nest"
+          ],
+          "hint": "Start when the egg is laid.",
+          "explain": "Incubation happens before hatching."
+        },
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "p2",
+          "title": "Observe without disturbing",
+          "options": [
+            "Safe observation",
+            "Do not do this"
+          ],
+          "items": [
+            {
+              "text": "Watch from a window",
+              "ans": "Safe observation",
+              "why": "Distance protects wild birds."
+            },
+            {
+              "text": "Move an egg to see it",
+              "ans": "Do not do this",
+              "why": "Disturbing nests can harm birds."
+            },
+            {
+              "text": "Read a bird guide",
+              "ans": "Safe observation",
+              "why": "Research can supply evidence."
+            },
+            {
+              "text": "Pick up a healthy fledgling",
+              "ans": "Do not do this",
+              "why": "Its parents may still be feeding it."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "p3",
+          "prompt": "Why would an unfertilised shop egg not become a chick?",
+          "answer": "It has no developing embryo",
+          "choices": [
+            "It has no developing embryo",
+            "Its shell is too hard",
+            "It has been taken out of a nest",
+            "All shop eggs are too small"
+          ],
+          "hint": "A chick must begin developing first.",
+          "explain": "An **unfertilised** egg cannot develop into a chick."
+        },
+        {
+          "type": "input",
+          "id": "p4",
+          "prompt": "Complete the word for keeping eggs warm: ___.",
+          "answer": "incubate",
+          "inputmode": "text",
+          "hint": "It begins with inc.",
+          "explain": "To **incubate** is to keep eggs warm during development."
+        },
+        {
+          "type": "mcq",
+          "id": "p5",
+          "prompt": "Is a nest usually a robin’s home throughout the year?",
+          "answer": "No, it is mainly used for breeding",
+          "choices": [
+            "No, it is mainly used for breeding",
+            "Yes, every bird sleeps in its nest every night",
+            "Yes, nests are permanent houses",
+            "No, robins never use nests"
+          ],
+          "hint": "Think of eggs and chicks.",
+          "explain": "Robins use nests mainly to raise young."
+        },
+        {
+          "type": "mcq",
+          "id": "p6",
+          "prompt": "You see a healthy fledgling on the ground. What should you do?",
+          "answer": "Leave it alone and watch from a distance",
+          "choices": [
+            "Leave it alone and watch from a distance",
+            "Take it home",
+            "Put it in a different nest",
+            "Feed it bread"
+          ],
+          "hint": "Its parents may be nearby.",
+          "explain": "Do not handle it; ask a wildlife charity for advice if concerned."
+        },
+        {
+          "type": "mcq",
+          "id": "p7",
+          "prompt": "Which evidence best shows a chick developing over time?",
+          "answer": "A dated photo sequence of the same chick",
+          "choices": [
+            "A dated photo sequence of the same chick",
+            "A single photo of an adult",
+            "A drawing of a bat",
+            "A list of garden plants"
+          ],
+          "hint": "Look for change across dates.",
+          "explain": "A sequence shows development over time."
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Explain the cycle",
+      "jeff": [
+        "Now describe the cycle of a robin and explain how adult birds help their young."
+      ],
+      "parent": "Listen for egg, incubation, hatching, fledgling, adult and reproduction. It is illegal and harmful to disturb many wild nests. Watch from indoors or a path. Do not 'rescue' chicks unless a wildlife charity has advised it. Wash hands after handling a cooking egg. No raw-egg tasting.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "What happens when a chick hatches?",
+          "answer": "It breaks out of its egg",
+          "choices": [
+            "It breaks out of its egg",
+            "It lays an egg",
+            "It leaves the nest for the first time",
+            "It becomes an adult immediately"
+          ],
+          "hint": "Think of the shell.",
+          "explain": "Hatching is emerging from the egg."
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "Which pair describes two ways robins care for young?",
+          "answer": "Incubating eggs and feeding chicks",
+          "choices": [
+            "Incubating eggs and feeding chicks",
+            "Moving nests and hiding eggs from parents",
+            "Flying and shedding feathers",
+            "Drinking water and laying unfertilised eggs"
+          ],
+          "hint": "Think before and after hatching.",
+          "explain": "Warmth and food support development."
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "What is true about a young fledgling?",
+          "answer": "It may still be fed by its parents",
+          "choices": [
+            "It may still be fed by its parents",
+            "It must always be rescued",
+            "It is already ready to reproduce",
+            "It has not yet hatched"
+          ],
+          "hint": "Leaving a nest is not the same as independence.",
+          "explain": "Fledglings can still need parental care."
+        },
+        {
+          "type": "explain",
+          "id": "xs",
+          "prompt": "Describe a robin’s life cycle in your own words.",
+          "model": "A fertilised **egg** is incubated. A **chick** hatches, grows and becomes a **fledgling**. It develops into an adult that may reproduce.",
+          "parent": "Listen for the stages in order and a new generation.",
+          "starter": ""
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "SCI-Y5-L005-label.webp",
+      "slot": "label",
+      "widget": "labeldiag",
+      "aspect": "4:3",
+      "shows": "A clear diagram of the main parts in this lesson (Living things and their habitats — Life cycle of a bird). Key idea: A bird cycle with a look at eggs and nests as places of care, not as toys.. Spread the parts out with empty margin for circular hotspots. Faces on objects where it makes sense. No words.",
+      "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 4:3. Centre the diagram with plenty of empty margin so circular hotspots can sit on each named part. Keep the parts visually separated and obvious. A clear diagram of the main parts in this lesson (Living things and their habitats — Life cycle of a bird). Key idea: A bird cycle with a look at eggs and nests as places of care, not as toys.. Spread the parts out with empty margin for circular hotspots. Faces on objects where it makes sense. No words. Leave clear space so circular hotspots can sit on: first part around 22% x, 50% y (left-hand main part, clearly separated); second part around 50% x, 50% y (centre part); third part around 78% x, 50% y (right-hand main part). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+      "hotspots": [
+        {
+          "id": "a",
+          "label": "first part",
+          "x_pct": 22,
+          "y_pct": 50,
+          "note": "left-hand main part, clearly separated"
+        },
+        {
+          "id": "b",
+          "label": "second part",
+          "x_pct": 50,
+          "y_pct": 50,
+          "note": "centre part"
+        },
+        {
+          "id": "c",
+          "label": "third part",
+          "x_pct": 78,
+          "y_pct": 50,
+          "note": "right-hand main part"
+        }
+      ]
+    }
+  ],
+  "curriculum": {
+    "id": "SCI-Y5-L005",
+    "year": 5,
+    "n": 5,
+    "term": 1,
+    "term_name": "Autumn 1",
+    "unit": "Living things and their habitats",
+    "title": "Life cycle of a bird",
+    "objective": "I can describe the life cycle of a bird, including egg, hatchling or chick, and adult.",
+    "desc": "A bird cycle with a look at eggs and nests as places of care, not as toys.",
+    "vocab": "bird, egg, hatch, chick, nest, incubate, fledgling, adult",
+    "ws": "Ordering stages; using evidence from observation or research; labelled cycle.",
+    "exp": "If it is nesting season, watch a bird from a distance (binoculars help) and never touch a nest. Or research a hen, a robin or a duck with a book. Draw the cycle. Optional: look at a clean, unfertilised cooking egg as a model of a shell — a grown-up can say this shop egg would not have become a chick.",
+    "kit": "Binoculars or a window view, or a book, optional cooking egg, paper, a grown-up.",
+    "safety": "It is illegal and harmful to disturb many wild nests. Watch from indoors or a path. Do not 'rescue' chicks unless a wildlife charity has advised it. Wash hands after handling a cooking egg. No raw-egg tasting.",
+    "adult": "yes",
+    "ix": "Label a bird cycle. Compare an egg with a mammal's live young (from L002). Practice: order stages and name two ways adults care for chicks. Exit: bird cycle in their own words.",
+    "misc": "All eggs you buy would have become chicks; a nest is a bird's house all year; if you touch a chick the parents will always abandon it (avoid this myth and still teach 'do not touch'); bats are birds; a penguin is a fish or a mammal; birds do not look after their young.",
+    "skin": "older",
+    "sticker": "🐤 Bird Cycle",
+    "images": [
+      {
+        "file": "SCI-Y5-L005-label.webp",
+        "slot": "label",
+        "widget": "labeldiag",
+        "aspect": "4:3",
+        "shows": "A clear diagram of the main parts in this lesson (Living things and their habitats — Life cycle of a bird). Key idea: A bird cycle with a look at eggs and nests as places of care, not as toys.. Spread the parts out with empty margin for circular hotspots. Faces on objects where it makes sense. No words.",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 4:3. Centre the diagram with plenty of empty margin so circular hotspots can sit on each named part. Keep the parts visually separated and obvious. A clear diagram of the main parts in this lesson (Living things and their habitats — Life cycle of a bird). Key idea: A bird cycle with a look at eggs and nests as places of care, not as toys.. Spread the parts out with empty margin for circular hotspots. Faces on objects where it makes sense. No words. Leave clear space so circular hotspots can sit on: first part around 22% x, 50% y (left-hand main part, clearly separated); second part around 50% x, 50% y (centre part); third part around 78% x, 50% y (right-hand main part). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [
+          {
+            "id": "a",
+            "label": "first part",
+            "x_pct": 22,
+            "y_pct": 50,
+            "note": "left-hand main part, clearly separated"
+          },
+          {
+            "id": "b",
+            "label": "second part",
+            "x_pct": 50,
+            "y_pct": 50,
+            "note": "centre part"
+          },
+          {
+            "id": "c",
+            "label": "third part",
+            "x_pct": 78,
+            "y_pct": 50,
+            "note": "right-hand main part"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "SCI-Y6-L013",
+  "title": "Exercise and the body",
+  "stages": 5,
+  "q_ok": 17,
+  "q_total": 17,
+  "wrong_rejected": 20,
+  "boards": 0,
+  "widgets": 3,
+  "problems": [],
+  "progress": "24/24 done",
+  "missing": 24,
+  "errors": [],
+  "pass": true,
+  "test_mode": "Inline HTML with memory-only storage, browser policy blocks file and HTTP navigation; persistence not verified."
+}

@@ -1,0 +1,531 @@
+{
+  "id": "SCI-Y5-L020",
+  "year": 5,
+  "lesson": 20,
+  "subject": "Science",
+  "strand": "Properties and changes of materials",
+  "title": "Choosing materials for a job",
+  "subtitle": "I can give reasons, based on evidence from comparative and fair tests, for the particular uses of everyday materials, including metals, wood and plastic.",
+  "chips": [
+    "Materials",
+    "Evidence",
+    "🔬 Science"
+  ],
+  "skin": "older",
+  "objects": "cookies",
+  "sticker": {
+    "emoji": "🛠️",
+    "label": "Materials for a Job"
+  },
+  "phase": "going deeper",
+  "source": "NOVA KS2 Science production kit v2",
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "Materials detectives",
+      "jeff": [
+        "A good material earns its job through evidence. Let’s investigate what makes metal, wood and plastic useful."
+      ],
+      "parent": "Distinguish materials from properties; recall previous tests L013–L015. Warm water only, adult in control; no hob, oven or flames. Check wood for splinters. Never handle or cut real electrical cables.",
+      "blocks": [
+        {
+          "type": "widget",
+          "id": "q01",
+          "widget": "scisort",
+          "title": "Material or property?",
+          "options": [
+            "material",
+            "property"
+          ],
+          "items": [
+            {
+              "text": "wood",
+              "ans": "material",
+              "why": "Wood is a material."
+            },
+            {
+              "text": "flexibility",
+              "ans": "property",
+              "why": "Flexibility describes how easily something bends."
+            },
+            {
+              "text": "plastic",
+              "ans": "material",
+              "why": "Plastic is a family of materials."
+            },
+            {
+              "text": "thermal conductivity",
+              "ans": "property",
+              "why": "This describes how readily heat transfers through a material."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "q02",
+          "prompt": "Which is a property of a material?",
+          "answer": "Electrical conductivity",
+          "choices": [
+            "Electrical conductivity",
+            "A spoon",
+            "A bench",
+            "A window"
+          ],
+          "hint": "A property describes how a material behaves.",
+          "explain": "**Electrical conductivity** describes how easily electric current flows."
+        },
+        {
+          "type": "mcq",
+          "id": "q03",
+          "prompt": "What makes a reason scientific?",
+          "answer": "Evidence from a suitable test",
+          "choices": [
+            "Evidence from a suitable test",
+            "My favourite colour",
+            "A popular brand",
+            "A guess alone"
+          ],
+          "hint": "Look for an observation or measurement.",
+          "explain": "A reason links a relevant **property** to evidence and the job."
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "Match the property to the job",
+      "jeff": [
+        "Metal, wood and plastic have different properties. Even materials in the same group can behave differently."
+      ],
+      "parent": "Use the illustration to identify materials, then discuss evidence and limits. Warm water only, adult in control; no hob, oven or flames. Check wood for splinters. Never handle or cut real electrical cables.",
+      "blocks": [
+        {
+          "type": "widget",
+          "id": "q04",
+          "widget": "labeldiag",
+          "title": "Identify the materials",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y5-L020-learn.webp",
+          "alt": "Three spoons, a wooden bench and an illustrated cable cross-section.",
+          "prompt": "Name the highlighted material.",
+          "labels": [
+            "metal",
+            "wood",
+            "plastic"
+          ],
+          "targets": [
+            {
+              "id": "metal",
+              "label": "metal",
+              "x_pct": 12,
+              "y_pct": 27,
+              "hint": "The shiny silver spoon."
+            },
+            {
+              "id": "wood",
+              "label": "wood",
+              "x_pct": 27,
+              "y_pct": 27,
+              "hint": "Look for the brown grain."
+            },
+            {
+              "id": "plastic",
+              "label": "plastic",
+              "x_pct": 43,
+              "y_pct": 27,
+              "hint": "The blue moulded spoon."
+            }
+          ]
+        },
+        {
+          "type": "explain",
+          "id": "q05",
+          "prompt": "Why might a wooden spoon be useful for stirring warm food?",
+          "model": "Wood usually transfers heat more slowly than metal. A suitable wooden handle can stay cooler. A fair test can compare handle temperatures.",
+          "parent": "Listen for heat transfer, a suitable property and a comparative test.",
+          "starter": "I would choose… because…"
+        },
+        {
+          "type": "mcq",
+          "id": "q06",
+          "prompt": "What property makes copper useful inside a wire?",
+          "answer": "It conducts electricity well",
+          "choices": [
+            "It conducts electricity well",
+            "It is transparent",
+            "It absorbs water",
+            "It is a good electrical insulator"
+          ],
+          "hint": "The inside needs to carry current.",
+          "explain": "Copper is a good **electrical conductor**. The outer plastic is usually an insulator."
+        },
+        {
+          "type": "mcq",
+          "id": "q07",
+          "prompt": "Why use suitable plastic around a wire?",
+          "answer": "It is an electrical insulator",
+          "choices": [
+            "It is an electrical insulator",
+            "It makes electricity",
+            "It conducts better than copper",
+            "It always resists every temperature"
+          ],
+          "hint": "The covering should limit current passing through it.",
+          "explain": "Many plastics are electrical **insulators**; suitable insulation helps protect users."
+        },
+        {
+          "type": "widget",
+          "id": "q08",
+          "widget": "fairtest",
+          "title": "Design a fair spoon test",
+          "question": "Which spoon material transfers heat to its handle fastest?",
+          "change": {
+            "options": [
+              "spoon material",
+              "water temperature",
+              "time in water"
+            ],
+            "answer": "spoon material",
+            "hint": "Change the material only.",
+            "why": "Compare similar-sized spoons made of different materials."
+          },
+          "measure": {
+            "options": [
+              "handle temperature after two minutes",
+              "colour of the handle",
+              "length of the spoon"
+            ],
+            "answer": "handle temperature after two minutes",
+            "hint": "Measure the result you want to compare.",
+            "why": "A thermometer gives numerical evidence."
+          },
+          "same": {
+            "options": [
+              "starting temperature, depth and time",
+              "material of every spoon",
+              "final handle temperature"
+            ],
+            "answer": "starting temperature, depth and time",
+            "hint": "Keep other conditions equal.",
+            "why": "Equal conditions make the comparison fair."
+          }
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Use test evidence",
+      "jeff": [
+        "Imagine these sample results from a fair comparison. They are example data, not measurements we have actually taken."
+      ],
+      "parent": "Discuss the illustrative temperatures and how to use earlier real results instead when available. Warm water only, adult in control; no hob, oven or flames. Check wood for splinters. Never handle or cut real electrical cables.",
+      "blocks": [
+        {
+          "type": "explain",
+          "id": "q09",
+          "prompt": "Example data: all handles start at 20°C. After two minutes: metal 34°C, wood 23°C, plastic 24°C. Which stayed coolest?",
+          "model": "The wooden handle stayed coolest at **23°C**. It warmed by 3°C, compared with 14°C for metal and 4°C for plastic. This supports choosing that wooden handle for this job.",
+          "parent": "Listen for a numerical comparison and a limited conclusion about the tested samples.",
+          "starter": "I would choose… because…"
+        },
+        {
+          "type": "mcq",
+          "id": "q10",
+          "prompt": "Which result best supports the choice of wood for a cooler handle?",
+          "answer": "Wood warmed by 3°C; metal by 14°C",
+          "choices": [
+            "Wood warmed by 3°C; metal by 14°C",
+            "Both started at 20°C",
+            "Metal was shiny",
+            "Plastic was blue"
+          ],
+          "hint": "Compare the temperature increases.",
+          "explain": "A smaller rise supports the choice of wood for this specific test."
+        },
+        {
+          "type": "widget",
+          "id": "q11",
+          "widget": "scisort",
+          "title": "Evidence cards",
+          "options": [
+            "metal",
+            "wood",
+            "plastic"
+          ],
+          "items": [
+            {
+              "text": "Copper sample conducts current in a low-voltage test",
+              "ans": "metal",
+              "why": "Copper is a metal; conductivity suits a wire core."
+            },
+            {
+              "text": "Timber sample is rigid and supports a load",
+              "ans": "wood",
+              "why": "Suitable timber can support weight in a bench."
+            },
+            {
+              "text": "Tested polymer covering does not conduct current",
+              "ans": "plastic",
+              "why": "A suitable plastic can insulate a wire."
+            },
+            {
+              "text": "Steel sample resists bending under a load",
+              "ans": "metal",
+              "why": "Suitable steel can support a structure."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "q12",
+          "prompt": "Why might a wooden outdoor bench need treatment?",
+          "answer": "Moisture can damage some wood",
+          "choices": [
+            "Moisture can damage some wood",
+            "Wood never supports weight",
+            "All wood dissolves immediately",
+            "Wood always conducts electricity well"
+          ],
+          "hint": "Think about weather over time.",
+          "explain": "Suitable treated wood can be used outdoors, but maintenance may be needed."
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Make an evidence-based choice",
+      "jeff": [
+        "Your job is to recommend a material, give evidence and notice a possible drawback."
+      ],
+      "parent": "Use notes from earlier tests, or the example evidence. Adult may conduct the optional warm-water test with a thermometer. Warm water only, adult in control; no hob, oven or flames. Check wood for splinters. Never handle or cut real electrical cables.",
+      "blocks": [
+        {
+          "type": "sort",
+          "id": "q13",
+          "prompt": "Match each evidence card to its most suitable material for the stated job.",
+          "hint": "Match the named tested sample to the job.",
+          "explain": "Different properties suit different jobs.",
+          "bins": [
+            {
+              "id": "metal",
+              "label": "Metal"
+            },
+            {
+              "id": "wood",
+              "label": "Wood"
+            },
+            {
+              "id": "plastic",
+              "label": "Plastic"
+            }
+          ],
+          "tiles": [
+            {
+              "text": "Copper core conducts current",
+              "bin": "metal"
+            },
+            {
+              "text": "Steel bracket supports a heavy load",
+              "bin": "metal"
+            },
+            {
+              "text": "Tested timber handle warms slowly",
+              "bin": "wood"
+            },
+            {
+              "text": "Treated timber seat supports weight",
+              "bin": "wood"
+            },
+            {
+              "text": "Polymer sleeve insulates a wire",
+              "bin": "plastic"
+            },
+            {
+              "text": "Clear acrylic sheet transmits light",
+              "bin": "plastic"
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "id": "q14",
+          "prompt": "Put the steps for an evidence-based recommendation in order.",
+          "hint": "Start with the job, then test and use the evidence.",
+          "items": [
+            "Compare the results",
+            "Identify the job",
+            "Recommend a material with a reason",
+            "Choose a relevant property to test"
+          ],
+          "answer": [
+            "Identify the job",
+            "Choose a relevant property to test",
+            "Compare the results",
+            "Recommend a material with a reason"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "q15",
+          "prompt": "A metal bench is strong but heavy. What does this show?",
+          "answer": "A useful material can have drawbacks",
+          "choices": [
+            "A useful material can have drawbacks",
+            "Metal is always best",
+            "Heavy objects cannot be strong",
+            "Evidence is unnecessary"
+          ],
+          "hint": "Consider more than one property.",
+          "explain": "Strength may help while weight makes transport harder. Some metals can also corrode."
+        },
+        {
+          "type": "mcq",
+          "id": "q16",
+          "prompt": "One plastic spoon stayed cool. What can you conclude?",
+          "answer": "That sample stayed cool under these conditions",
+          "choices": [
+            "That sample stayed cool under these conditions",
+            "All plastics are identical",
+            "Every plastic is safe in an oven",
+            "Plastic is always worse than metal"
+          ],
+          "hint": "Keep the conclusion within the evidence.",
+          "explain": "Plastics vary; one test cannot prove a claim about every plastic."
+        },
+        {
+          "type": "mcq",
+          "id": "q17",
+          "prompt": "A clear acrylic sample lets light through. What job could suit it?",
+          "answer": "A suitable transparent panel",
+          "choices": [
+            "A suitable transparent panel",
+            "An opaque blackout cover",
+            "A copper wire core",
+            "A heat source"
+          ],
+          "hint": "The job needs light to pass through.",
+          "explain": "Transparency can make suitable acrylic useful for a panel; scratch resistance and strength also matter."
+        },
+        {
+          "type": "mcq",
+          "id": "q18",
+          "prompt": "Which choice best checks whether a result is reliable?",
+          "answer": "Repeat the test under the same conditions",
+          "choices": [
+            "Repeat the test under the same conditions",
+            "Change the water temperature every time",
+            "Choose the result you prefer",
+            "Test a different property each time"
+          ],
+          "hint": "Look for a consistent result.",
+          "explain": "Repeats help reveal variation; compare several suitable samples before generalising."
+        },
+        {
+          "type": "input",
+          "id": "q19",
+          "prompt": "Information from observations or measurements that supports a claim is called what?",
+          "hint": "It begins with e.",
+          "answer": "evidence",
+          "inputmode": "text"
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Defend your recommendation",
+      "jeff": [
+        "Three materials, three jobs. Use a property and evidence in each reason, not just a favourite."
+      ],
+      "parent": "Listen for relevant properties, evidence and limits rather than preferences. Warm water only, adult in control; no hob, oven or flames. Check wood for splinters. Never handle or cut real electrical cables.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "q20",
+          "prompt": "A tested copper sample carries current. Which job suits it?",
+          "answer": "Wire core",
+          "choices": [
+            "Wire core",
+            "Electrical insulation",
+            "Transparent panel",
+            "Cool wooden handle"
+          ],
+          "hint": "Match conductivity to the job.",
+          "explain": "Copper conducts electricity, making it suitable for a wire core."
+        },
+        {
+          "type": "mcq",
+          "id": "q21",
+          "prompt": "A tested timber sample supports a load and transfers heat slowly. Which use matches the heat result?",
+          "answer": "Spoon handle",
+          "choices": [
+            "Spoon handle",
+            "Wire core",
+            "Transparent window",
+            "Electrical contact"
+          ],
+          "hint": "Choose the job where slower heat transfer matters.",
+          "explain": "A suitable wooden handle transfers heat slowly."
+        },
+        {
+          "type": "mcq",
+          "id": "q22",
+          "prompt": "A tested plastic sleeve does not conduct current. Which use matches this evidence?",
+          "answer": "Wire insulation",
+          "choices": [
+            "Wire insulation",
+            "Wire core",
+            "Metal bracket",
+            "Heat conductor"
+          ],
+          "hint": "Choose a covering that limits current flow.",
+          "explain": "A suitable plastic insulator helps protect the conducting wire."
+        },
+        {
+          "type": "explain",
+          "id": "q23",
+          "prompt": "Give three recommendations: metal, wood and plastic. Include evidence for each and one possible drawback.",
+          "model": "I would choose copper for a wire core because its conductivity test showed it carries current. I would choose the tested wood for a spoon handle because it warmed by only 3°C. I would choose the tested plastic for wire insulation because it did not conduct in the test. Wood may need care against moisture; plastic types vary.",
+          "parent": "Accept other suitable examples supported by actual or clearly identified example test evidence.",
+          "starter": "I would choose… because…"
+        }
+      ]
+    }
+  ],
+  "curriculum": {
+    "id": "SCI-Y5-L020",
+    "year": 5,
+    "n": 20,
+    "term": 4,
+    "term_name": "Spring 2",
+    "unit": "Properties and changes of materials",
+    "title": "Choosing materials for a job",
+    "objective": "I can give reasons, based on evidence from comparative and fair tests, for the particular uses of everyday materials, including metals, wood and plastic.",
+    "desc": "Uses of materials, argued from evidence, not from 'we just always use metal'.",
+    "vocab": "use, evidence, metal, wood, plastic, property, reason, fair test",
+    "ws": "Using results as evidence; writing a reasoned explanation; thinking about how much we can trust a test.",
+    "exp": "Pick a real job: a cooking spoon, a window, a playground bench, or a wire. For each of metal, wood and plastic, say which properties help or hinder, using tests or observations from L013–L015. Optional: a short fair test (which spoon handle stays cooler in warm water?). Write a 'because' reason.",
+    "kit": "Notes from earlier tests, optional warm-water spoon test with a grown-up, paper for a reasoned paragraph.",
+    "safety": "Warm water only, grown-up in control. Do not 'test' by putting plastic in a hot oven or on a hob. No open flames. Watch for splinters on wood.",
+    "adult": "yes",
+    "ix": "Evidence-cards to drag under metal / wood / plastic for a given job. Practice: write or complete a 'I would choose X because…' with a property and a test. Exit: three materials, three reasoned uses.",
+    "misc": "Plastic is always cheap and worse; metal is always best; wood cannot be used outdoors; a reason is 'because I like it'; one test on one spoon tells you about every plastic in the world; uses never have downsides (weight, rust, cost) worth mentioning.",
+    "skin": "older",
+    "sticker": "🛠️ Materials for a Job",
+    "images": [
+      {
+        "file": "SCI-Y5-L020-learn.webp",
+        "slot": "learn",
+        "widget": "scene",
+        "aspect": "16:9",
+        "shows": "A single clear teaching scene for “Choosing materials for a job” (Properties and changes of materials). Uses of materials, argued from evidence, not from 'we just always use metal'. Show the key idea in one picture a Year 5 child can read at a glance. Faces on objects where it makes sense. No words.",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. A single clear teaching scene for the lesson idea, uncluttered, with the key objects large and obvious. A single clear teaching scene for “Choosing materials for a job” (Properties and changes of materials). Uses of materials, argued from evidence, not from 'we just always use metal'. Show the key idea in one picture a Year 5 child can read at a glance. Faces on objects where it makes sense. No words. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots required."
+      }
+    ]
+  }
+}

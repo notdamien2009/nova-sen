@@ -1,0 +1,946 @@
+{
+ "id": "Y3-ENG-L003",
+ "year": 3,
+ "lesson": 3,
+ "subject": "English",
+ "strand": "Writing — Spelling",
+ "title": "Adding vowel suffixes to longer words",
+ "subtitle": "Clap it, check it, double it! 🥁",
+ "chips": [
+  "First steps",
+  "-ing · -ed · -er",
+  "🔤 Spelling"
+ ],
+ "skin": "younger",
+ "objects": "cookies",
+ "sticker": {
+  "emoji": "🥁",
+  "label": "Beat Speller"
+ },
+ "phase": "first steps",
+ "source": "NEW KS2 English build (Dec 2026). All passages and sentences are original NOVA writing.",
+ "stages": [
+  {
+   "key": "start",
+   "label": "Start",
+   "title": "Hello from Jeff",
+   "jeff": [
+    "Today every word has a beat — get clapping! 🥁"
+   ],
+   "parent": "Recap: hop → hopping. Today: longer words, where the loud beat decides.",
+   "blocks": [
+    {
+     "type": "widget",
+     "widget": "classify",
+     "id": "vstart",
+     "title": "Vowel start?",
+     "kicker": "🍪 Warm-up game",
+     "jeff": "A **suffix** is an ending.",
+     "options": [
+      "vowel start",
+      "consonant start"
+     ],
+     "items": [
+      {
+       "text": "-ing",
+       "ans": "vowel start",
+       "why": "**-ing** starts with i"
+      },
+      {
+       "text": "-ful",
+       "ans": "consonant start",
+       "why": "**-ful** starts with f"
+      },
+      {
+       "text": "-ed",
+       "ans": "vowel start",
+       "why": "**-ed** starts with e"
+      },
+      {
+       "text": "-ly",
+       "ans": "consonant start",
+       "why": "**-ly** starts with l"
+      },
+      {
+       "text": "-er",
+       "ans": "vowel start",
+       "why": "**-er** starts with e"
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "id": "s1",
+     "prompt": "**jump** + **ing**",
+     "hint": "Just add.",
+     "explain": "**jumping**",
+     "answer": "jumping",
+     "choices": [
+      "jumping",
+      "jumpping"
+     ],
+     "shuffle": false,
+     "label": "Warm-up 1 of 2"
+    },
+    {
+     "type": "mcq",
+     "id": "s2",
+     "prompt": "**hop** + **ed**",
+     "hint": "Double the p.",
+     "explain": "**hopped**",
+     "answer": "hopped",
+     "choices": [
+      "hopped",
+      "hoped"
+     ],
+     "shuffle": false,
+     "label": "Warm-up 2 of 2"
+    }
+   ]
+  },
+  {
+   "key": "learn",
+   "label": "Learn",
+   "title": "Learn — double or not?",
+   "jeff": [
+    "Press ▶ and clap along!"
+   ],
+   "parent": "Clap each word together: be-GIN, GAR-den. The loud beat is the key.",
+   "blocks": [
+    {
+     "type": "board",
+     "id": "learnboard",
+     "title": "Double or not?",
+     "concepts": [
+      {
+       "title": "Short words",
+       "scene": {
+        "type": "sentence",
+        "words": [
+         "hop",
+         "+",
+         "ing"
+        ]
+       },
+       "beats": [
+        {
+         "say": "Remember **hop** + **ing**?",
+         "mood": "point",
+         "do": [
+          {
+           "hl": 0
+          }
+         ],
+         "predict": {
+          "q": "**hop** + **ing** =",
+          "choices": [
+           "hopping",
+           "hoping"
+          ],
+          "answer": "hopping"
+         }
+        },
+        {
+         "say": "We double the p to make **hopping**!",
+         "mood": "celebrate",
+         "do": [
+          {
+           "swap": {
+            "i": 0,
+            "text": "hopp",
+            "color": "o"
+           }
+          },
+          {
+           "join": {
+            "i": 0,
+            "n": 3,
+            "text": "hopping"
+           }
+          }
+         ],
+         "write": "hop → hopping"
+        }
+       ],
+       "keyWords": "**suffix** an ending",
+       "remember": "Short word → double"
+      },
+      {
+       "title": "Loud beat at the end",
+       "scene": {
+        "type": "sentence",
+        "words": [
+         "begin",
+         "+",
+         "ing"
+        ]
+       },
+       "beats": [
+        {
+         "say": "Clap **begin** with me: be-**GIN**!",
+         "mood": "point",
+         "do": [
+          {
+           "split": {
+            "i": 0,
+            "parts": [
+             "be",
+             "gin"
+            ],
+            "colors": [
+             "w",
+             "y"
+            ]
+           }
+          },
+          {
+           "tag": {
+            "i": 1,
+            "text": "loud beat",
+            "color": "y"
+           }
+          }
+         ]
+        },
+        {
+         "say": "The loud beat is at the end.",
+         "mood": "think",
+         "predict": {
+          "q": "**begin** + **ing** =",
+          "choices": [
+           "beginning",
+           "begining"
+          ],
+          "answer": "beginning"
+         }
+        },
+        {
+         "say": "Double the n — **beginning**!",
+         "mood": "celebrate",
+         "do": [
+          {
+           "swap": {
+            "i": 1,
+            "text": "ginn",
+            "color": "o"
+           }
+          },
+          {
+           "join": {
+            "i": 0,
+            "n": 4,
+            "text": "beginning"
+           }
+          }
+         ],
+         "write": "begin → beginning"
+        }
+       ],
+       "keyWords": "**syllable** a beat in a word",
+       "remember": "Loud beat at the end → **double**"
+      },
+      {
+       "title": "Loud beat at the start",
+       "scene": {
+        "type": "sentence",
+        "words": [
+         "garden",
+         "+",
+         "ing"
+        ]
+       },
+       "beats": [
+        {
+         "say": "Clap **garden**: **GAR**-den.",
+         "mood": "point",
+         "do": [
+          {
+           "split": {
+            "i": 0,
+            "parts": [
+             "gar",
+             "den"
+            ],
+            "colors": [
+             "y",
+             "w"
+            ]
+           }
+          },
+          {
+           "tag": {
+            "i": 0,
+            "text": "loud beat",
+            "color": "y"
+           }
+          }
+         ]
+        },
+        {
+         "say": "The loud beat is at the start.",
+         "mood": "think",
+         "predict": {
+          "q": "**garden** + **ing** =",
+          "choices": [
+           "gardening",
+           "gardenning"
+          ],
+          "answer": "gardening"
+         }
+        },
+        {
+         "say": "No double — just add **ing**!",
+         "mood": "celebrate",
+         "do": [
+          {
+           "join": {
+            "i": 0,
+            "n": 4,
+            "text": "gardening"
+           }
+          }
+         ],
+         "write": "garden → gardening"
+        }
+       ],
+       "keyWords": "**stress** the loud beat",
+       "remember": "Loud beat at the start → **just add**"
+      }
+     ]
+    },
+    {
+     "type": "widget",
+     "widget": "classify",
+     "id": "dbl",
+     "title": "Double or just add?",
+     "kicker": "🥁 Clap and sort",
+     "jeff": "Clap each one first!",
+     "options": [
+      "double",
+      "just add"
+     ],
+     "items": [
+      {
+       "text": "begin + ing",
+       "ans": "double",
+       "why": "be-**GIN** → beginning"
+      },
+      {
+       "text": "garden + er",
+       "ans": "just add",
+       "why": "**GAR**-den → gardener"
+      },
+      {
+       "text": "forget + ing",
+       "ans": "double",
+       "why": "for-**GET** → forgetting"
+      },
+      {
+       "text": "limit + ed",
+       "ans": "just add",
+       "why": "**LIM**-it → limited"
+      },
+      {
+       "text": "prefer + ed",
+       "ans": "double",
+       "why": "pre-**FER** → preferred"
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "id": "lc1",
+     "prompt": "**forget** + **ing**",
+     "hint": "for-GET",
+     "explain": "**forgetting**",
+     "answer": "forgetting",
+     "choices": [
+      "forgetting",
+      "forgeting"
+     ],
+     "shuffle": false,
+     "label": "Check 1 of 3"
+    },
+    {
+     "type": "mcq",
+     "id": "lc2",
+     "prompt": "**prefer** + **ed**",
+     "hint": "pre-FER",
+     "explain": "**preferred**",
+     "answer": "preferred",
+     "choices": [
+      "preferred",
+      "prefered"
+     ],
+     "shuffle": false,
+     "label": "Check 2 of 3"
+    },
+    {
+     "type": "mcq",
+     "id": "lc3",
+     "prompt": "Clap **garden**. Where is the loud beat?",
+     "hint": "GAR-den",
+     "explain": "At the start!",
+     "answer": "at the start",
+     "choices": [
+      "at the start",
+      "at the end"
+     ],
+     "shuffle": false,
+     "label": "Check 3 of 3"
+    }
+   ]
+  },
+  {
+   "key": "examples",
+   "label": "Examples",
+   "title": "Examples — watch me",
+   "jeff": [
+    "Watch me clap, check and spell!"
+   ],
+   "parent": "Notice Jeff claps first every time.",
+   "blocks": [
+    {
+     "type": "board",
+     "id": "exboard",
+     "title": "Worked examples",
+     "concepts": [
+      {
+       "title": "forgotten",
+       "scene": {
+        "type": "sentence",
+        "words": [
+         "forgot",
+         "+",
+         "en"
+        ]
+       },
+       "beats": [
+        {
+         "say": "Clap it: for-**GOT**.",
+         "mood": "point",
+         "do": [
+          {
+           "split": {
+            "i": 0,
+            "parts": [
+             "for",
+             "got"
+            ],
+            "colors": [
+             "w",
+             "y"
+            ]
+           }
+          },
+          {
+           "tag": {
+            "i": 1,
+            "text": "loud beat",
+            "color": "y"
+           }
+          }
+         ],
+         "predict": {
+          "q": "Which is right?",
+          "choices": [
+           "forgotten",
+           "forgoten"
+          ],
+          "answer": "forgotten"
+         }
+        },
+        {
+         "say": "Double the t — I’ve **forgotten** my rolling pin again!",
+         "mood": "celebrate",
+         "do": [
+          {
+           "swap": {
+            "i": 1,
+            "text": "gott",
+            "color": "o"
+           }
+          },
+          {
+           "join": {
+            "i": 0,
+            "n": 4,
+            "text": "forgotten"
+           }
+          }
+         ],
+         "write": "forgot → forgotten"
+        }
+       ],
+       "keyWords": "**-en** a vowel ending",
+       "remember": "Clap → check → spell"
+      },
+      {
+       "title": "limited",
+       "scene": {
+        "type": "sentence",
+        "words": [
+         "limit",
+         "+",
+         "ed"
+        ]
+       },
+       "beats": [
+        {
+         "say": "Clap it: **LIM**-it.",
+         "mood": "point",
+         "do": [
+          {
+           "split": {
+            "i": 0,
+            "parts": [
+             "lim",
+             "it"
+            ],
+            "colors": [
+             "y",
+             "w"
+            ]
+           }
+          },
+          {
+           "tag": {
+            "i": 0,
+            "text": "loud beat",
+            "color": "y"
+           }
+          }
+         ],
+         "predict": {
+          "q": "Which is right?",
+          "choices": [
+           "limited",
+           "limitted"
+          ],
+          "answer": "limited"
+         }
+        },
+        {
+         "say": "Just add — cookies are **limited** to three!",
+         "mood": "celebrate",
+         "do": [
+          {
+           "join": {
+            "i": 0,
+            "n": 4,
+            "text": "limited"
+           }
+          }
+         ],
+         "write": "limit → limited"
+        }
+       ],
+       "keyWords": "**unstressed** a quiet beat",
+       "remember": "Quiet last beat → just add"
+      }
+     ]
+    },
+    {
+     "type": "sort",
+     "id": "exs",
+     "prompt": "Adding **-ing**: double or just add?",
+     "hint": "Clap each word.",
+     "explain": "Double: begin, forget, prefer · Just add: garden, limit, visit",
+     "bins": [
+      {
+       "id": "dbl",
+       "label": "Double it 🔁"
+      },
+      {
+       "id": "add",
+       "label": "Just add ➕"
+      }
+     ],
+     "tiles": [
+      {
+       "text": "begin",
+       "bin": "dbl"
+      },
+      {
+       "text": "forget",
+       "bin": "dbl"
+      },
+      {
+       "text": "prefer",
+       "bin": "dbl"
+      },
+      {
+       "text": "garden",
+       "bin": "add"
+      },
+      {
+       "text": "limit",
+       "bin": "add"
+      },
+      {
+       "text": "visit",
+       "bin": "add"
+      }
+     ],
+     "label": "Try it 1 of 3"
+    },
+    {
+     "type": "widget",
+     "widget": "sentbuild",
+     "id": "sb",
+     "title": "Build the sentence",
+     "kicker": "🧱 Sentence builder",
+     "intro": "Tap the words in order.",
+     "jeff": "Leave the misspelt tile!",
+     "items": [
+      {
+       "words": [
+        "I",
+        "am",
+        "beginning",
+        "to",
+        "like",
+        "gardening."
+       ],
+       "why": "**beginning**, **gardening**",
+       "extra": [
+        "begining"
+       ]
+      },
+      {
+       "words": [
+        "Jeff",
+        "has",
+        "forgotten",
+        "his",
+        "hat."
+       ],
+       "why": "**forgotten**",
+       "extra": [
+        "forgoten"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "id": "e1",
+     "prompt": "**visit** + **ed**",
+     "hint": "VIS-it",
+     "explain": "**visited**",
+     "answer": "visited",
+     "choices": [
+      "visited",
+      "visitted"
+     ],
+     "shuffle": false,
+     "label": "Try it 2 of 3"
+    },
+    {
+     "type": "mcq",
+     "id": "e2",
+     "prompt": "Which is spelt right?",
+     "hint": "be-GIN + er",
+     "explain": "**beginner**",
+     "answer": "beginner",
+     "choices": [
+      "beginner",
+      "beginer",
+      "begginer"
+     ],
+     "label": "Try it 3 of 3"
+    }
+   ]
+  },
+  {
+   "key": "practice",
+   "label": "Practice",
+   "title": "Practice — read and fix",
+   "jeff": [
+    "Read Jeff’s diary, then hunt for spellings!"
+   ],
+   "parent": "A diary uses I and my, with days as headings.",
+   "blocks": [
+    {
+     "type": "widget",
+     "widget": "reader",
+     "id": "read",
+     "title": "Jeff’s Gardening Diary",
+     "kicker": "📚 Reading detective",
+     "intro": "Read, then answer.",
+     "ptitle": "Jeff’s Gardening Diary",
+     "paras": [
+      "**Monday:** I am a **beginner** at gardening. How hard can it be?",
+      "I planted forty carrot seeds. Then I sang to them and told them a joke about a pea.",
+      "**Wednesday:** Disaster! I had **forgotten** to shut the gate.",
+      "A rabbit visited my garden and nibbled the lettuce. I think he **preferred** my lettuce to his own.",
+      "**Friday:** My carrots are **beginning** to grow! Tiny green shoots are popping up.",
+      "The rabbit and I are now friends. He only eats one lettuce a day."
+     ],
+     "qs": [
+      {
+       "skill": "retrieve",
+       "q": "How many seeds did Jeff plant?",
+       "choices": [
+        "forty",
+        "four",
+        "fourteen"
+       ],
+       "ans": "forty",
+       "why": "**forty** carrot seeds",
+       "para": 2
+      },
+      {
+       "skill": "infer",
+       "q": "“How hard can it be?” Jeff thinks gardening is…",
+       "choices": [
+        "easy",
+        "very hard",
+        "boring"
+       ],
+       "ans": "easy",
+       "why": "He thinks it’s easy — then disaster!",
+       "hint": "Is he really asking?",
+       "para": 1
+      },
+      {
+       "skill": "vocab",
+       "q": "**shoots** means…",
+       "choices": [
+        "little new stems",
+        "kicks at a goal",
+        "photos"
+       ],
+       "ans": "little new stems",
+       "why": "Tiny green **shoots** grow up.",
+       "hint": "What is tiny and green?",
+       "para": 5
+      },
+      {
+       "skill": "spell",
+       "q": "Which word doubled its last letter?",
+       "choices": [
+        "preferred",
+        "visited",
+        "nibbled"
+       ],
+       "ans": "preferred",
+       "why": "pre-**FER** → preferred",
+       "hint": "Clap each word.",
+       "para": 4
+      }
+     ],
+     "glossary": {
+      "disaster": "something that goes very wrong"
+     }
+    },
+    {
+     "type": "widget",
+     "widget": "spotfix",
+     "id": "spot",
+     "title": "Spot the spelling mistake",
+     "kicker": "🕵️ Spot the mistake",
+     "intro": "Tap the misspelt word.",
+     "items": [
+      {
+       "words": [
+        "Jeff",
+        "is",
+        "begining",
+        "a",
+        "hobby."
+       ],
+       "need": [
+        2
+       ],
+       "fix": "beginning",
+       "why": "be-**GIN** → beginning",
+       "kind": "fix"
+      },
+      {
+       "words": [
+        "I",
+        "have",
+        "forgoten",
+        "my",
+        "lunch!"
+       ],
+       "need": [
+        2
+       ],
+       "fix": "forgotten",
+       "why": "for-**GOT** → forgotten",
+       "kind": "fix"
+      },
+      {
+       "words": [
+        "We",
+        "are",
+        "gardenning",
+        "today."
+       ],
+       "need": [
+        2
+       ],
+       "fix": "gardening",
+       "why": "**GAR**-den → gardening",
+       "kind": "fix"
+      },
+      {
+       "words": [
+        "She",
+        "prefered",
+        "the",
+        "red",
+        "one."
+       ],
+       "need": [
+        1
+       ],
+       "fix": "preferred",
+       "why": "pre-**FER** → preferred",
+       "kind": "fix"
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "id": "p1",
+     "prompt": "Jeff ___ cake to biscuits.",
+     "hint": "pre-FER",
+     "explain": "**preferred**",
+     "answer": "preferred",
+     "choices": [
+      "preferred",
+      "prefered"
+     ],
+     "shuffle": false,
+     "label": "Practice 1 of 4"
+    },
+    {
+     "type": "mcq",
+     "id": "p2",
+     "prompt": "Careful — **-ful** starts with f! **forget** + **ful**",
+     "hint": "Only vowel endings double.",
+     "explain": "**forgetful**",
+     "answer": "forgetful",
+     "choices": [
+      "forgetful",
+      "forgettful"
+     ],
+     "shuffle": false,
+     "label": "Practice 2 of 4"
+    },
+    {
+     "type": "input",
+     "id": "p3",
+     "prompt": "Type **begin** + **ing**.",
+     "hint": "be-GIN: double the n.",
+     "explain": "**beginning**",
+     "answer": "beginning",
+     "inputmode": "text",
+     "label": "Practice 3 of 4"
+    },
+    {
+     "type": "mcq",
+     "id": "p4",
+     "prompt": "Why double the t in **forgetting**?",
+     "hint": "Clap for-GET.",
+     "explain": "for-**GET** → double",
+     "answer": "Loud beat at the end",
+     "choices": [
+      "Loud beat at the end",
+      "All words double",
+      "t is a vowel"
+     ],
+     "label": "Practice 4 of 4"
+    }
+   ]
+  },
+  {
+   "key": "exit",
+   "label": "Exit",
+   "title": "Exit — show what stuck",
+   "jeff": [
+    "Last check — clap, check, spell!"
+   ],
+   "parent": "If unsure, clap the word together and find the loud beat.",
+   "blocks": [
+    {
+     "type": "mcq",
+     "id": "x1",
+     "prompt": "**begin** + **er**",
+     "hint": "be-GIN",
+     "explain": "**beginner**",
+     "answer": "beginner",
+     "choices": [
+      "beginner",
+      "beginer"
+     ],
+     "shuffle": false,
+     "label": "Exit 1 of 5"
+    },
+    {
+     "type": "mcq",
+     "id": "x2",
+     "prompt": "**limit** + **ed**",
+     "hint": "LIM-it",
+     "explain": "**limited**",
+     "answer": "limited",
+     "choices": [
+      "limited",
+      "limitted"
+     ],
+     "shuffle": false,
+     "label": "Exit 2 of 5"
+    },
+    {
+     "type": "mcq",
+     "id": "x3",
+     "prompt": "**forgot** + **en**",
+     "hint": "for-GOT",
+     "explain": "**forgotten**",
+     "answer": "forgotten",
+     "choices": [
+      "forgotten",
+      "forgoten"
+     ],
+     "shuffle": false,
+     "label": "Exit 3 of 5"
+    },
+    {
+     "type": "mcq",
+     "id": "x4",
+     "prompt": "Which one doubles before **-ing**?",
+     "hint": "Loud beat at the end?",
+     "explain": "**beginning**",
+     "answer": "begin",
+     "choices": [
+      "begin",
+      "garden",
+      "visit"
+     ],
+     "label": "Exit 4 of 5"
+    },
+    {
+     "type": "input",
+     "id": "x5",
+     "prompt": "Type **prefer** + **ed**.",
+     "hint": "pre-FER: double the r.",
+     "explain": "**preferred**",
+     "answer": "preferred",
+     "inputmode": "text",
+     "label": "Exit 5 of 5"
+    },
+    {
+     "type": "explain",
+     "id": "say",
+     "prompt": "Finish it aloud: “I double the last letter when…”",
+     "model": "I double it when the **loud beat is at the end** — **begin → beginning**. If the loud beat is at the start, I **just add** — **garden → gardening**.",
+     "parent": "Listen for “loud beat at the end”.",
+     "starter": "I double the last letter when…"
+    }
+   ]
+  }
+ ]
+}

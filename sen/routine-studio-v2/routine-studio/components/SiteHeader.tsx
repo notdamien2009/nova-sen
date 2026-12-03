@@ -1,0 +1,2 @@
+interface SiteHeaderProps{title:string;tagline:string}
+export default function SiteHeader({title,tagline}:SiteHeaderProps){return <header className="site-header"><div className="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><rect x="9" y="10" width="30" height="8" rx="4" fill="currentColor"/><rect x="9" y="20" width="23" height="8" rx="4" fill="currentColor" opacity=".75"/><rect x="9" y="30" width="16" height="8" rx="4" fill="currentColor" opacity=".5"/></svg></div><div><h1>{title}</h1><p>{tagline}</p></div></header>}

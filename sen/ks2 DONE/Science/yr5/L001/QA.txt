@@ -1,0 +1,5 @@
+Image checker: PASS
+Factory build: PASS, 23 tracked items, 5 stages.
+Browser harness: BLOCKED by environment Chromium navigation policy (ERR_BLOCKED_BY_ADMINISTRATOR); interaction, responsive layout and audio not verified.
+Original engine and templates unchanged.
+Art: generated chicken life cycle, hotspots adjusted to actual image; visual browser alignment not verified.

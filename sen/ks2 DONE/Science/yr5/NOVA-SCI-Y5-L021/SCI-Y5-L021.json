@@ -1,0 +1,514 @@
+{
+  "id": "SCI-Y5-L021",
+  "year": 5,
+  "lesson": 21,
+  "subject": "Science",
+  "strand": "Properties and changes of materials",
+  "title": "Reversible changes",
+  "subtitle": "I can demonstrate and explain that dissolving, mixing and changes of state are reversible changes.",
+  "chips": [
+    "Reversible changes",
+    "Materials",
+    "🔬 Science"
+  ],
+  "skin": "older",
+  "objects": "cookies",
+  "sticker": {
+    "emoji": "♻️",
+    "label": "Reversible Pro"
+  },
+  "source": "NOVA KS2 Science production kit v2",
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "Can we undo it?",
+      "jeff": [
+        "Today we are change detectives. A reversible change is one we can undo, even if it takes time."
+      ],
+      "parent": "Ask for a prediction and a reason, not just a guess. Use labelled dishes; do not taste experiment materials. A grown-up handles warming, glass and any hob; no child uses heat. Check chocolate allergies; never refreeze melted ice cream to eat.",
+      "blocks": [
+        {
+          "type": "widget",
+          "id": "q01",
+          "widget": "scisort",
+          "title": "First predictions",
+          "options": [
+            "reversible",
+            "not sure yet"
+          ],
+          "items": [
+            {
+              "text": "Ice melts into water",
+              "ans": "reversible",
+              "why": "Freeze the water to recover ice."
+            },
+            {
+              "text": "An unknown liquid changes colour",
+              "ans": "not sure yet",
+              "why": "Colour alone is not enough evidence."
+            },
+            {
+              "text": "Dry pasta and rice are mixed",
+              "ans": "reversible",
+              "why": "Use a suitable sieve to separate the mixture."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "q02",
+          "prompt": "What does reversible mean?",
+          "answer": "The change can be undone",
+          "choices": [
+            "The change can be undone",
+            "It happens quickly",
+            "It is always safe",
+            "It happens without water"
+          ],
+          "hint": "Think about getting the original material back.",
+          "explain": "A **reversible** change can be undone."
+        },
+        {
+          "type": "mcq",
+          "id": "q03",
+          "prompt": "Salt seems to disappear in water. What should we investigate?",
+          "answer": "Whether salt can be recovered",
+          "choices": [
+            "Whether salt can be recovered",
+            "Whether the salt became water",
+            "Whether the water is safe to drink",
+            "Whether salt changed into air"
+          ],
+          "hint": "Can we recover the original salt?",
+          "explain": "Dissolved salt remains in the solution."
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "Three kinds of reversible change",
+      "jeff": [
+        "We can reverse a change of state, recover a dissolved solid, or separate suitable mixtures. Let us test each idea."
+      ],
+      "parent": "Observe the before and after images; discuss melting and freezing. Use plastic containers for freezing. Use labelled dishes; do not taste experiment materials. A grown-up handles warming, glass and any hob; no child uses heat. Check chocolate allergies; never refreeze melted ice cream to eat.",
+      "blocks": [
+        {
+          "type": "widget",
+          "id": "q04",
+          "widget": "predictreveal",
+          "title": "Watch the ice change",
+          "scene": "earth",
+          "setup_image_file": "art/SCI-Y5-L021-predict.webp",
+          "result_image_file": "art/SCI-Y5-L021-predict-result.webp",
+          "items": [
+            {
+              "q": "What will happen to the ice in the left bowl when it warms at room temperature?",
+              "choices": [
+                "It melts into liquid water",
+                "It becomes salt",
+                "It stays solid forever"
+              ],
+              "answer": "It melts into liquid water",
+              "why": "Ice **melts** into liquid water. Cooling it in a freezer reverses the change.",
+              "hint": "Ice is solid water."
+            }
+          ]
+        },
+        {
+          "type": "explain",
+          "id": "q05",
+          "prompt": "Explain the reverse of melting.",
+          "model": "When ice gains heat it **melts** into liquid water. When the water is cooled enough it **freezes** into solid ice. It is still water.",
+          "parent": "Listen for solid, liquid and freezing.",
+          "starter": "I can explain that…"
+        },
+        {
+          "type": "explain",
+          "id": "q06",
+          "prompt": "How can we recover salt from salt water?",
+          "model": "Salt **dissolves** in water to form a solution. Leave a labelled shallow dish in a safe place so water can **evaporate**. Salt crystals remain.",
+          "parent": "Let evaporation happen naturally; no heating needed. Do not taste crystals.",
+          "starter": "I can explain that…"
+        },
+        {
+          "type": "explain",
+          "id": "q07",
+          "prompt": "How can a sieve reverse mixing rice and pasta?",
+          "model": "Both solids remain in the mixture. Choose holes that let rice through but keep larger pasta pieces. We can **recover** both solids.",
+          "parent": "Use dry materials and a sieve with suitable openings.",
+          "starter": "I can explain that…"
+        },
+        {
+          "type": "mcq",
+          "id": "q08",
+          "prompt": "Which is a change of state?",
+          "answer": "Chocolate melting",
+          "choices": [
+            "Chocolate melting",
+            "Mixing dry rice and pasta",
+            "Dissolving salt in water",
+            "Mixing two paint colours"
+          ],
+          "hint": "Look for a solid becoming liquid.",
+          "explain": "Melting changes a solid into a liquid. Gently melted chocolate can set again; it is not a new material."
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Evidence before and after",
+      "jeff": [
+        "Draw or photograph the starting material, the change and the reverse. The final evidence tells us whether we recovered it."
+      ],
+      "parent": "Use a sieve, salt, labelled shallow dish and camera or paper. Adult supervises the optional chocolate example. Use labelled dishes; do not taste experiment materials. A grown-up handles warming, glass and any hob; no child uses heat. Check chocolate allergies; never refreeze melted ice cream to eat.",
+      "blocks": [
+        {
+          "type": "widget",
+          "id": "q09",
+          "widget": "labeldiag",
+          "title": "Identify the evidence materials",
+          "diagram": "earth",
+          "image_file": "art/SCI-Y5-L021-sort.webp",
+          "alt": "Three panels showing ice, water and a dry pasta and rice mixture.",
+          "labels": [
+            "ice",
+            "water",
+            "dry mixture"
+          ],
+          "targets": [
+            {
+              "id": "ice",
+              "label": "ice",
+              "x_pct": 17,
+              "y_pct": 48,
+              "hint": "Look for solid cubes."
+            },
+            {
+              "id": "water",
+              "label": "water",
+              "x_pct": 50,
+              "y_pct": 48,
+              "hint": "Look for the tall glass."
+            },
+            {
+              "id": "mix",
+              "label": "dry mixture",
+              "x_pct": 83,
+              "y_pct": 48,
+              "hint": "Look for two solid foods."
+            }
+          ]
+        },
+        {
+          "type": "widget",
+          "id": "q10",
+          "widget": "scisort",
+          "title": "Can we reverse it?",
+          "options": [
+            "reversible",
+            "not sure yet"
+          ],
+          "items": [
+            {
+              "text": "Salt dissolved in water",
+              "ans": "reversible",
+              "why": "Water can evaporate and salt remains."
+            },
+            {
+              "text": "Gently melted chocolate",
+              "ans": "reversible",
+              "why": "It can set again when cooled."
+            },
+            {
+              "text": "A mystery material becomes a hard lump",
+              "ans": "not sure yet",
+              "why": "Investigate the material; appearance alone cannot prove reversibility."
+            },
+            {
+              "text": "Water frozen into ice",
+              "ans": "reversible",
+              "why": "Warm it and it melts."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "q11",
+          "prompt": "Which evidence best shows salt was recovered?",
+          "answer": "Salt crystals remain after evaporation",
+          "choices": [
+            "Salt crystals remain after evaporation",
+            "The dish was warm",
+            "The water looked clear",
+            "The dish was labelled"
+          ],
+          "hint": "Look for the original solid.",
+          "explain": "Crystals remaining are evidence that dissolved salt was still present."
+        },
+        {
+          "type": "mcq",
+          "id": "q12",
+          "prompt": "What should you record for a reversible pair?",
+          "answer": "Before, after the change, and after reversal",
+          "choices": [
+            "Before, after the change, and after reversal",
+            "Only the first stage",
+            "Only the colour of the container",
+            "Only your prediction"
+          ],
+          "hint": "Record both directions.",
+          "explain": "Observations at each stage help demonstrate that the change can be undone."
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Choose the reverse process",
+      "jeff": [
+        "Now match each change to its reverse. Remember that being slow does not make a change irreversible."
+      ],
+      "parent": "Listen for process names and evidence; distinguish dissolving from melting. Use labelled dishes; do not taste experiment materials. A grown-up handles warming, glass and any hob; no child uses heat. Check chocolate allergies; never refreeze melted ice cream to eat.",
+      "blocks": [
+        {
+          "type": "sort",
+          "id": "q13",
+          "prompt": "Match the change to its reverse.",
+          "hint": "Think about how to recover the starting material.",
+          "explain": "Each method reverses the particular change.",
+          "bins": [
+            {
+              "id": "freeze",
+              "label": "Freeze or cool to set"
+            },
+            {
+              "id": "evap",
+              "label": "Evaporate water"
+            },
+            {
+              "id": "sieve",
+              "label": "Sieve"
+            }
+          ],
+          "tiles": [
+            {
+              "text": "Melted ice",
+              "bin": "freeze"
+            },
+            {
+              "text": "Gently melted chocolate",
+              "bin": "freeze"
+            },
+            {
+              "text": "Salt solution",
+              "bin": "evap"
+            },
+            {
+              "text": "Dry pasta mixed with rice",
+              "bin": "sieve"
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "id": "q14",
+          "prompt": "Put the salt recovery demonstration in order.",
+          "hint": "Start with separate salt and water.",
+          "items": [
+            "Observe the salt crystals left behind",
+            "Stir salt into water",
+            "Leave water to evaporate naturally",
+            "Record the starting salt and water"
+          ],
+          "answer": [
+            "Record the starting salt and water",
+            "Stir salt into water",
+            "Leave water to evaporate naturally",
+            "Observe the salt crystals left behind"
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "q15",
+          "prompt": "If evaporation takes several days, is salt dissolving still reversible?",
+          "answer": "Yes, because salt can be recovered",
+          "choices": [
+            "Yes, because salt can be recovered",
+            "No, it must be immediate",
+            "No, waiting changes salt into water",
+            "Only if it is safe to eat"
+          ],
+          "hint": "Time is not the test.",
+          "explain": "Reversibility depends on whether the change can be undone, not speed."
+        },
+        {
+          "type": "mcq",
+          "id": "q16",
+          "prompt": "Why is mixing two paint colours not a change of state?",
+          "answer": "The paints remain in the same state",
+          "choices": [
+            "The paints remain in the same state",
+            "All mixing is freezing",
+            "The paints become a gas",
+            "Mixing always creates solids"
+          ],
+          "hint": "A change of state involves solid, liquid or gas.",
+          "explain": "Mixing is not itself a change of state; not every mixture is easy to separate."
+        },
+        {
+          "type": "mcq",
+          "id": "q17",
+          "prompt": "Does reversible mean safe?",
+          "answer": "No, safety must be checked separately",
+          "choices": [
+            "No, safety must be checked separately",
+            "Yes, always",
+            "Only for hot liquids",
+            "Only for foods"
+          ],
+          "hint": "Consider hazards separately.",
+          "explain": "Even reversible changes may involve heat or contamination."
+        },
+        {
+          "type": "mcq",
+          "id": "q18",
+          "prompt": "Which statement about changes is correct?",
+          "answer": "Some changes cannot be undone by waiting",
+          "choices": [
+            "Some changes cannot be undone by waiting",
+            "Every change reverses with time",
+            "Every mixture is easy to separate",
+            "All colour changes are reversible"
+          ],
+          "hint": "Evidence is needed.",
+          "explain": "Not every change is reversible."
+        },
+        {
+          "type": "input",
+          "id": "q19",
+          "prompt": "What process turns liquid water into solid ice?",
+          "hint": "It begins with f.",
+          "answer": "freezing",
+          "inputmode": "text"
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Show what you know",
+      "jeff": [
+        "Three examples, three reverse processes. Explain how the evidence shows the original materials can be recovered."
+      ],
+      "parent": "Check the statutory trio: dissolving, mixing and changes of state. Use labelled dishes; do not taste experiment materials. A grown-up handles warming, glass and any hob; no child uses heat. Check chocolate allergies; never refreeze melted ice cream to eat.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "q20",
+          "prompt": "How can dissolved salt be recovered?",
+          "answer": "Evaporate the water",
+          "choices": [
+            "Evaporate the water",
+            "Freeze the salt solution",
+            "Use a sieve alone",
+            "Add more salt"
+          ],
+          "hint": "Water leaves as water vapour.",
+          "explain": "Evaporation leaves salt behind."
+        },
+        {
+          "type": "mcq",
+          "id": "q21",
+          "prompt": "How can dry rice be separated from larger pasta pieces?",
+          "answer": "Use a suitable sieve",
+          "choices": [
+            "Use a suitable sieve",
+            "Dissolve both solids",
+            "Freeze the mixture",
+            "Melt both solids"
+          ],
+          "hint": "Compare the sizes of the pieces.",
+          "explain": "A sieve with suitable holes separates the solids."
+        },
+        {
+          "type": "mcq",
+          "id": "q22",
+          "prompt": "Which process reverses freezing?",
+          "answer": "Melting",
+          "choices": [
+            "Melting",
+            "Mixing",
+            "Dissolving",
+            "Sieving"
+          ],
+          "hint": "Think solid to liquid.",
+          "explain": "Melting turns solid water back into liquid water."
+        },
+        {
+          "type": "explain",
+          "id": "q23",
+          "prompt": "Explain one example each of reversible dissolving, mixing and a change of state.",
+          "model": "Salt dissolves in water and can be recovered by evaporation. Rice and pasta can be mixed and separated using a sieve. Ice melts and the water can be frozen again. Each example shows a change that can be undone.",
+          "parent": "Listen for the original materials and a correct reverse process for all three.",
+          "starter": "I can explain that…"
+        }
+      ]
+    }
+  ],
+  "curriculum": {
+    "id": "SCI-Y5-L021",
+    "year": 5,
+    "n": 21,
+    "term": 4,
+    "term_name": "Spring 2",
+    "unit": "Properties and changes of materials",
+    "title": "Reversible changes",
+    "objective": "I can demonstrate and explain that dissolving, mixing and changes of state are reversible changes.",
+    "desc": "A circus of changes that can be undone: ice, salt water, mixed rice and beans, melting chocolate (grown-up).",
+    "vocab": "reversible, change of state, dissolve, mix, melt, freeze, evaporate, recover",
+    "ws": "Demonstrating a change and its reverse; recording before / after; using accurate language.",
+    "exp": "Do two or three reversible pairs with a grown-up: freeze and melt water; dissolve salt and evaporate it back; mix then sieve dry pasta and rice; optional grown-up melt-and-set of chocolate. Photograph or draw before and after both ways.",
+    "kit": "Ice or a freezer, salt, a dish, dry mixes and a sieve, optional chocolate and a grown-up, a camera or paper.",
+    "safety": "All previous heat, tasting and hob rules. Allergies if chocolate is used. Do not refreeze melted ice cream to eat. Label dishes. A grown-up handles any warming.",
+    "adult": "yes",
+    "ix": "Predict-then-reveal pairs. Sort reversible vs 'not sure yet'. Practice: name the reverse process for each change. Exit: the statutory trio (dissolving, mixing, changes of state).",
+    "misc": "Reversible means easy, not 'can be undone'; if it takes a long time it is not reversible; mixing paint is a change of state; once chocolate has melted it is a new material; reversible and 'safe' are the same; every change is reversible if you wait.",
+    "skin": "older",
+    "sticker": "♻️ Reversible Pro",
+    "images": [
+      {
+        "file": "SCI-Y5-L021-predict.webp",
+        "slot": "predict",
+        "widget": "predictreveal",
+        "aspect": "16:9",
+        "shows": "The experiment SET-UP for this lesson: Reversible changes. Show the starting scene clearly, before the change, with matching characters that can appear again in the result picture. Faces: hopeful or waiting, not yet the final mood. Home experiment flavour: Do two or three reversible pairs with a grown-up: freeze and melt water; dissolve salt and evaporate it back; mix then sieve dry pasta and rice; optional grown-up melt-and-set of chocolate. Photograph or draw before and after both ways.",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. This is the EXPERIMENT SET-UP, before the change. Leave space for a matching result picture later, same camera, same characters, same layout. The experiment SET-UP for this lesson: Reversible changes. Show the starting scene clearly, before the change, with matching characters that can appear again in the result picture. Faces: hopeful or waiting, not yet the final mood. Home experiment flavour: Do two or three reversible pairs with a grown-up: freeze and melt water; dissolve salt and evaporate it back; mix then sieve dry pasta and rice; optional grown-up melt-and-set of chocolate. Photograph or draw before and after both ways. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots. Keep set-up and result as the same scene so they can fade."
+      },
+      {
+        "file": "SCI-Y5-L021-predict-result.webp",
+        "slot": "predict-result",
+        "widget": "predictreveal",
+        "aspect": "16:9",
+        "shows": "The experiment RESULT for this lesson: Reversible changes. Same camera, same characters and layout as the set-up. Show what changed (growth, a shadow appearing, a lamp lighting, layers settling, ice melting, a magnet moving, and so on) with faces that match the outcome (happy/glowing vs sad/droopy/dark).",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. This is the RESULT after the change, using the SAME camera, characters and layout as the set-up picture, so a fade looks like a time-lapse not a cut. The experiment RESULT for this lesson: Reversible changes. Same camera, same characters and layout as the set-up. Show what changed (growth, a shadow appearing, a lamp lighting, layers settling, ice melting, a magnet moving, and so on) with faces that match the outcome (happy/glowing vs sad/droopy/dark). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots. Keep set-up and result as the same scene so they can fade."
+      },
+      {
+        "file": "SCI-Y5-L021-sort.webp",
+        "slot": "sort",
+        "widget": "scisort",
+        "aspect": "16:9",
+        "shows": "A set of cartoon objects for a sorting game in this lesson (Properties and changes of materials — Reversible changes). Vocabulary flavour: reversible, change of state, dissolve, mix, melt, freeze, evaporate, recover. Interaction idea: Predict-then-reveal pairs. Sort reversible vs 'not sure yet'. Practice: name the reverse process for each change. Exit: the statutory trio (dissolving, mixing, changes of state).. Space the objects apart. Faces on objects where it makes sense. No category titles and no other words.",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9. Show a clear set of cartoon objects that can be sorted into groups, spaced apart on a table or in a gentle landscape. Do not draw category names or any words. A set of cartoon objects for a sorting game in this lesson (Properties and changes of materials — Reversible changes). Vocabulary flavour: reversible, change of state, dissolve, mix, melt, freeze, evaporate, recover. Interaction idea: Predict-then-reveal pairs. Sort reversible vs 'not sure yet'. Practice: name the reverse process for each change. Exit: the statutory trio (dissolving, mixing, changes of state).. Space the objects apart. Faces on objects where it makes sense. No category titles and no other words. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots required."
+      }
+    ]
+  }
+}

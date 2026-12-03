@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOVA SEN Game Build Prompts — 30 calming games</title>
+<meta name="description" content="Copy-paste build prompts for 30 NOVA Academy SEN games. Offline HTML, Children’s Code, UK English.">
+<style>
+  :root {
+    --cream: #F7F3EA;
+    --cream-dark: #EFE8D8;
+    --paper: #FFFcf6;
+    --sage: #A8C5A0;
+    --sage-dark: #4F6F4A;
+    --sky: #B8D4E8;
+    --blush: #F0C8C8;
+    --sand: #E8D5B5;
+    --ink: #2C3A3A;
+    --ink-soft: #4A5858;
+    --line: #D9D0BE;
+    --shadow: 0 8px 24px rgba(44, 58, 58, 0.08);
+    --radius: 18px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", "Source Sans 3", Calibri, system-ui, sans-serif;
+    background:
+      radial-gradient(1200px 500px at 10% -10%, rgba(184, 212, 232, 0.45), transparent 50%),
+      radial-gradient(900px 400px at 100% 0%, rgba(168, 197, 160, 0.35), transparent 50%),
+      var(--cream);
+    color: var(--ink);
+    line-height: 1.55;
+    font-size: 18px;
+  }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 32px 20px 80px; }
+  header.hero {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 28px;
+    padding: 36px 32px 32px;
+    box-shadow: var(--shadow);
+  }
+  .kicker {
+    display: inline-block;
+    background: var(--sage);
+    color: var(--ink);
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 6px 12px;
+    border-radius: 999px;
+    margin: 0 0 16px;
+  }
+  h1 {
+    font-family: Georgia, "Palatino Linotype", Palatino, serif;
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    line-height: 1.2;
+    margin: 0 0 10px;
+  }
+  .lede { font-size: 1.1rem; color: var(--ink-soft); margin: 0 0 18px; max-width: 62ch; }
+  .meta {
+    display: flex; flex-wrap: wrap; gap: 8px 16px;
+    padding: 0; margin: 0; list-style: none;
+    font-size: 0.95rem; color: var(--ink-soft);
+  }
+  .meta li { background: var(--cream-dark); border-radius: 999px; padding: 6px 12px; }
+  nav.how {
+    margin: 28px 0 0; padding: 20px 22px;
+    background: #F3F8F1; border: 1px solid #C9DCC4; border-radius: var(--radius);
+  }
+  nav.how h2, #contents h2, #house-style h2 {
+    font-family: Georgia, "Palatino Linotype", Palatino, serif;
+    font-size: 1.45rem; margin: 0 0 10px;
+  }
+  nav.how ol { margin: 8px 0 0 1.2em; padding: 0; }
+  nav.how li { margin: 6px 0; }
+  #contents { margin: 36px 0 28px; }
+  .toc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 10px;
+  }
+  .toc-item {
+    display: flex; gap: 10px; align-items: baseline;
+    text-decoration: none; color: var(--ink);
+    background: var(--paper); border: 1px solid var(--line);
+    border-radius: 14px; padding: 10px 12px;
+  }
+  .toc-item:hover, .toc-item:focus {
+    border-color: var(--sage-dark); background: #F3F8F1; outline: none;
+  }
+  .toc-num { font-variant-numeric: tabular-nums; font-weight: 700; color: var(--sage-dark); min-width: 1.8em; }
+  .house {
+    background: var(--paper); border: 1px solid var(--line);
+    border-radius: 24px; padding: 22px 22px 16px;
+    box-shadow: var(--shadow); margin-bottom: 36px;
+  }
+  .house-head, .card-head {
+    display: flex; justify-content: space-between; gap: 12px;
+    align-items: flex-start; flex-wrap: wrap; margin-bottom: 12px;
+  }
+  .copy-btn {
+    appearance: none; border: 0; background: var(--sage-dark); color: #fff;
+    font: inherit; font-size: 0.95rem; font-weight: 700;
+    padding: 10px 16px; border-radius: 999px; cursor: pointer;
+    min-height: 44px; white-space: nowrap;
+  }
+  .copy-btn:hover, .copy-btn:focus { background: #3E5A3A; outline: 3px solid var(--sky); outline-offset: 2px; }
+  .copy-btn.copied { background: #2C3A3A; }
+  pre.prompt {
+    white-space: pre-wrap; overflow-wrap: anywhere; word-break: break-word;
+    background: #F4F1E8; border: 1px solid var(--line); border-radius: 14px;
+    padding: 16px 18px; margin: 0;
+    font-family: "Cascadia Mono", "Segoe UI Mono", "Liberation Mono", Consolas, ui-monospace, monospace;
+    font-size: 0.92rem; line-height: 1.5; color: var(--ink);
+    max-height: 28rem; overflow: auto;
+  }
+  .card {
+    background: var(--paper); border: 1px solid var(--line);
+    border-radius: 24px; padding: 22px; box-shadow: var(--shadow); margin: 0 0 22px;
+  }
+  .eyebrow { margin: 0 0 4px; font-size: 0.82rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-soft); }
+  .eyebrow code {
+    text-transform: none; letter-spacing: 0; font-size: 0.9em;
+    background: var(--cream-dark); padding: 1px 6px; border-radius: 6px;
+  }
+  .card h2 { font-family: Georgia, "Palatino Linotype", Palatino, serif; font-size: 1.7rem; margin: 0; }
+  .card-foot { margin: 12px 0 0; font-size: 0.92rem; }
+  .card-foot a { color: var(--sage-dark); }
+  footer.site { margin-top: 36px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--ink-soft); font-size: 0.95rem; }
+  @media print {
+    body { background: #fff; }
+    .copy-btn { display: none; }
+    pre.prompt { max-height: none; overflow: visible; background: #fff; }
+    .card, header.hero, .house { box-shadow: none; break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap" id="top">
+  <header class="hero">
+    <p class="kicker">NOVA Academy · Special Educational Needs</p>
+    <h1>SEN game build prompts</h1>
+    <p class="lede">Thirty self-contained prompts for calm, relaxing SEN games. Each one is ready to paste into an AI coding tool to build a single offline HTML file. They all share the same house style, so the set feels like one collection.</p>
+    <ul class="meta">
+      <li>Prepared for Damien, UK home educator</li>
+      <li>30 games · one prompt each</li>
+      <li>UK English · Children’s Code</li>
+      <li>24 November 2026</li>
+    </ul>
+    <nav class="how" aria-label="How to use this document">
+      <h2>How to use this list</h2>
+      <ol>
+        <li>Read the shared <a href="#house-style">NOVA SEN house style</a> once. Every game prompt tells the coding tool to follow it in full.</li>
+        <li>Open a game card, press <strong>Copy prompt</strong>, and paste it into your AI coding tool as the brief for one HTML file.</li>
+        <li>If you also want the house style in that paste, copy the house-style block first and place it above the game prompt.</li>
+        <li>Ask for one game at a time. Save each result as its own file, for example <code>bubble-pop-garden.html</code>.</li>
+        <li>Check the acceptance list in the prompt, on a tablet and a desktop, with the sound on and off, before calling it done.</li>
+        <li>Do not add accounts, ads, chat, tracking, online fonts or any other network use. Progress stays in <code>localStorage</code> only.</li>
+      </ol>
+    </nav>
+  </header>
+
+  <section id="contents" aria-labelledby="contents-heading">
+    <h2 id="contents-heading">Contents</h2>
+    <div class="toc-grid">
+      <a class="toc-item" href="#game-01"><span class="toc-num">01</span><span class="toc-title">Bubble Pop Garden</span></a><a class="toc-item" href="#game-02"><span class="toc-num">02</span><span class="toc-title">Fish Tank</span></a><a class="toc-item" href="#game-03"><span class="toc-num">03</span><span class="toc-title">Breathing Balloon</span></a><a class="toc-item" href="#game-04"><span class="toc-num">04</span><span class="toc-title">Sand Garden</span></a><a class="toc-item" href="#game-05"><span class="toc-num">05</span><span class="toc-title">Colour Drip</span></a><a class="toc-item" href="#game-06"><span class="toc-num">06</span><span class="toc-title">Starry Night</span></a><a class="toc-item" href="#game-07"><span class="toc-num">07</span><span class="toc-title">Rain Window</span></a><a class="toc-item" href="#game-08"><span class="toc-num">08</span><span class="toc-title">Lantern Release</span></a><a class="toc-item" href="#game-09"><span class="toc-num">09</span><span class="toc-title">Feelings Faces</span></a><a class="toc-item" href="#game-10"><span class="toc-num">10</span><span class="toc-title">Calm-Down Corner</span></a><a class="toc-item" href="#game-11"><span class="toc-num">11</span><span class="toc-title">My Day Planner</span></a><a class="toc-item" href="#game-12"><span class="toc-num">12</span><span class="toc-title">Social Story Comics</span></a><a class="toc-item" href="#game-13"><span class="toc-num">13</span><span class="toc-title">Pet Care Buddy</span></a><a class="toc-item" href="#game-14"><span class="toc-num">14</span><span class="toc-title">Shape Sorter</span></a><a class="toc-item" href="#game-15"><span class="toc-num">15</span><span class="toc-title">Pattern Builder</span></a><a class="toc-item" href="#game-16"><span class="toc-num">16</span><span class="toc-title">Counting Garden</span></a><a class="toc-item" href="#game-17"><span class="toc-num">17</span><span class="toc-title">Letter Trace</span></a><a class="toc-item" href="#game-18"><span class="toc-num">18</span><span class="toc-title">Word Builder</span></a><a class="toc-item" href="#game-19"><span class="toc-num">19</span><span class="toc-title">Money Shop</span></a><a class="toc-item" href="#game-20"><span class="toc-num">20</span><span class="toc-title">Telling the Time</span></a><a class="toc-item" href="#game-21"><span class="toc-num">21</span><span class="toc-title">Sequencing Steps</span></a><a class="toc-item" href="#game-22"><span class="toc-num">22</span><span class="toc-title">Dot-to-Dot Animals</span></a><a class="toc-item" href="#game-23"><span class="toc-num">23</span><span class="toc-title">Jigsaw Calm</span></a><a class="toc-item" href="#game-24"><span class="toc-num">24</span><span class="toc-title">Colour by Number</span></a><a class="toc-item" href="#game-25"><span class="toc-num">25</span><span class="toc-title">Spot the Difference</span></a><a class="toc-item" href="#game-26"><span class="toc-num">26</span><span class="toc-title">Maze Paths</span></a><a class="toc-item" href="#game-27"><span class="toc-num">27</span><span class="toc-title">Stacking Blocks</span></a><a class="toc-item" href="#game-28"><span class="toc-num">28</span><span class="toc-title">Getting Dressed</span></a><a class="toc-item" href="#game-29"><span class="toc-num">29</span><span class="toc-title">Kitchen Helper</span></a><a class="toc-item" href="#game-30"><span class="toc-num">30</span><span class="toc-title">Road Safety Walk</span></a>
+    </div>
+  </section>
+
+  <section class="house" id="house-style" aria-labelledby="house-heading">
+    <div class="house-head">
+      <h2 id="house-heading">NOVA SEN house style</h2>
+      <button type="button" class="copy-btn" data-target="prompt-house" aria-label="Copy the house style">Copy house style</button>
+    </div>
+    <p>Paste this block above any game prompt if you want the coding tool to see the shared rules in the same message.</p>
+    <pre id="prompt-house" class="prompt" tabindex="0">NOVA SEN HOUSE STYLE (apply to every game in this document)
+
+Build a single, self-contained HTML file (one game per file). Put all CSS and JavaScript inline in that file. Do not use external libraries, fonts, CDNs, APIs, analytics, images from the web, or any network request. The game must work fully offline once the file is saved. It must work on tablet and desktop, with touch and mouse. Keyboard support is welcome but never required.
+
+Look and layout. Use a soft, consistent palette: cream background #F7F3EA, sage #A8C5A0, sky #B8D4E8, blush #F0C8C8, sand #E8D5B5, and charcoal text #2C3A3A (or a calmer equivalent that keeps contrast). Use rounded shapes (16–24px radii), generous spacing, and no visual clutter. Draw with inline SVG or canvas unless a prompt names PNG assets. Keep the same header and footer on every screen: title on the left; Mute, Pause/Stop (or I’m finished), Reduce motion, and Calm mode on the right as large buttons (minimum 64×64px, prefer 80px). Body text at least 20px, headings 28–36px, system-ui or another highly readable rounded sans. UK English spelling and vocabulary only (colour, practise as a verb, wellies, Mum, post box, zed).
+
+Motion and calm. Animation must be gentle (soft fades or small scales, about 200–300ms). Honour prefers-reduced-motion and a visible Reduce motion toggle that stops decorative movement, particles, weather loops and camera shake. Calm mode reduces contrast slightly, shows fewer moving objects, and quiets audio. Never flash, strobe, or use sudden full-screen changes.
+
+Controls. Prefer one tap or one drag. Every hit target is at least 64px (prefer 72–88px). If the main gesture is a drag, also provide a tap-only alternative (tap to select, tap to place, or on-screen arrow / plus-minus buttons). Generous snap and forgiveness. A visible Pause / I’m finished control is always available so the child can stop at any time.
+
+Audio. Use the Web Audio API only (soft sine or triangle tones, low volume, slow attack and release). No sudden loud sounds, no alarm tones, no harsh buzzers. A Mute button is always visible and its state persists. Use speechSynthesis with lang &quot;en-GB&quot; to read button labels and important prompts when the child taps a speaker icon or when a new instruction appears (do not talk over the child constantly). If a soft ambient loop is used, default it to off or very quiet, and stop it instantly on Mute.
+
+Play rules. No timers, no countdowns, no lives, no game-over, no fail screens, no red crosses, and no scores that punish. If an action does not match, the item eases back and a kind spoken hint is offered. A “show me” or hint control should be available wherever there is a “right” next step. Praise is specific and gentle (“You popped the blue bubble”), never sarcastic. Suggested session length is 2–5 minutes, but the child leaves when they wish.
+
+Progress and safety. Save only to localStorage, using the key named in the game prompt (prefix nova-sen-). Store settings and gentle progress, never clinical notes and never data that leaves the device. Children’s Code: no accounts, no logins, no ads, no chat, no tracking, no cookies, no third parties, no analytics, no social sharing, no comments, no links out. Do not claim to diagnose or treat any condition. Pretend-play disclaimers where relevant (cooking, road safety).
+
+Acceptance baseline (every game must pass): opens offline with no network; Mute, Reduce motion, Calm mode and I’m finished work; localStorage survives a refresh; en-GB speech labels work; targets are large; touch and mouse both work; no flashing; no fail/game-over screen; no external requests in the source.</pre>
+  </section>
+
+  
+<article class="card" id="game-01">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 01 of 30 · <code>nova-sen-bubble-pop-garden</code></p>
+      <h2>Bubble Pop Garden</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-01" aria-label="Copy prompt for Bubble Pop Garden">Copy prompt</button>
+  </header>
+  <pre id="prompt-01" class="prompt" tabindex="0">Build &quot;Bubble Pop Garden&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full (offline file, accessibility, audio, Children’s Code, and the shared acceptance baseline).
+
+Goal and age. A calm sensory garden where the child pops slow-floating bubbles to play soft musical notes. Ages 3–8. The child may also simply watch. There is no rush and no score target.
+
+Target SEN needs. Autism (predictable cause-and-effect), ADHD (gentle focus without pressure), sensory processing differences, anxiety, early visual tracking and fine motor control.
+
+Screens. (1) Start — title, short line “Pop the bubbles. There is no rush.”, large Play, plus Mute, Reduce motion and Calm mode. (2) Play — soft hills, flowers and still clouds. At most eight bubbles drift slowly upward. Popping plays a note and a brief petal burst (skip petals if Reduce motion is on). An I’m finished button is always visible. (3) Gentle end — “That was peaceful.” Buttons: Play again and Back to start.
+
+Controls. One tap or click on a bubble. Bubbles are at least 72px. No drag and no multi-touch required.
+
+Visual style. Soft sage and sky palette. Rounded pastel bubbles in pink, blue, yellow, lilac and mint, each with a simple shine, drawn in SVG or canvas. Calm mode: fewer, larger, slower bubbles and no petals.
+
+Audio. Web Audio pentatonic tones (C4, D4, E4, G4, A4), soft triangle wave, slow attack. Mute persists. speechSynthesis en-GB labels for Play, Mute and I’m finished.
+
+Content data. Three gardens, unlocked by time spent, not by skill: Meadow, Stream, Evening. Colours and notes simply cycle; there is no wrong colour. Include an optional “only yellow bubbles” filter for simpler focus. Never score the filter.
+
+Progress. localStorage key nova-sen-bubble-pop-garden stores mute, calm, reduce-motion, last garden, and a private pop count (shown only as a gentle “you popped 12 bubbles”, never a leaderboard).
+
+Acceptance checklist. In addition to the house-style baseline: bubbles never rush or burst loudly; pop works with touch and mouse; the child can leave via I’m finished at any time; the yellow-only filter works; no timer and no fail state.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-02">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 02 of 30 · <code>nova-sen-fish-tank</code></p>
+      <h2>Fish Tank</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-02" aria-label="Copy prompt for Fish Tank">Copy prompt</button>
+  </header>
+  <pre id="prompt-02" class="prompt" tabindex="0">Build &quot;Fish Tank&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. Decorate and watch a calm aquarium, and feed the fish only when the child chooses. Ages 3–10. Watching counts as playing.
+
+Target SEN needs. Autism (watching, gentle routine), anxiety, ADHD (optional light activity), fine motor control, and children who need a predictable, low-demand activity.
+
+Screens. (1) Start — title, “Watch, feed and decorate. The fish are safe.”, Play and setting toggles. (2) Tank — a rounded tank you can watch, feed and decorate. (3) Gentle end — I’m finished says “The fish look happy.” Play again or Back.
+
+Controls. Tap the food tin, then tap the water to drop flakes (targets at least 80px). Tap a decoration on a bottom tray and tap to place it; tap a placed decoration to move it. Drag is optional; tap-to-place must always work.
+
+Visual style. Soft blue water, rounded tank frame, slow sine-wave swimming, no darting. Draw six SVG fish and six decorations. Calm mode: two slow fish and no bubble particles. Reduce motion: fish hold a still pose with only an occasional slow blink.
+
+Audio. Optional very soft water bed (default off or extremely quiet) and a tiny bubble tone when feeding. Mute stops everything instantly. en-GB labels for Feed, Decorate, Day, Night and I’m finished.
+
+Content data. Fish (never starve, sadden or die): Goldie the goldfish, Angel the angelfish, Pip the clownfish, Dot the guppy, Teal the tetra, Puff the sleepy puffer. Decorations: plant, pebble, shell, castle, chest, star. Day/night tint toggle. Feeding is purely optional flavour; there is no hunger bar.
+
+Progress. localStorage key nova-sen-fish-tank stores decorations, day/night, chosen fish on show, and settings.
+
+Acceptance checklist. Fish never die or look neglected; no hunger timer; decorations persist after refresh; Reduce motion removes swimming; tap-to-place works without drag; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-03">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 03 of 30 · <code>nova-sen-breathing-balloon</code></p>
+      <h2>Breathing Balloon</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-03" aria-label="Copy prompt for Breathing Balloon">Copy prompt</button>
+  </header>
+  <pre id="prompt-03" class="prompt" tabindex="0">Build &quot;Breathing Balloon&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. A balloon grows and shrinks to guide slow breathing. Ages 5–11. This is a calm visual guide, not a medical exercise. Do not claim it treats anxiety or asthma. Add a small grown-up note: “A guide only. Never force breath-holding.”
+
+Target SEN needs. Anxiety, emotional regulation, ADHD, autism (a clear visual routine).
+
+Screens. (1) Start — “Breathe with the balloon.” Three large cycle choices: Easy (in 3, out 3), Steady (in 4, out 4), Long out (in 4, out 6). A “short hold (2)” option is off by default and must stay optional. (2) Play — the balloon cycles quietly; the child need not touch it. (3) Gentle end — any time, I’m finished says “You took some calm breaths.” Play again or Back.
+
+Controls. Hands-free during the cycle. Tap anywhere, or Pause, to pause and resume. Cycle buttons at least 80px.
+
+Visual style. A large rounded balloon in blush or sky on a cream background, scaling smoothly. Word prompts: In, Out (and Hold only if that option is on). Reduce motion: the balloon changes tint and the word prompt instead of a large scale. Calm mode: slower cycle and paler colour.
+
+Audio. A rising soft tone on the in-breath and a falling tone on the out-breath, both very quiet. Optional en-GB whispered “in” / “out” (toggle, default off if it might startle). Mute always available.
+
+Content data. No required number of breaths. An optional “four breaths then rest” suggestion may appear as a kind offer, never as a fail if ignored. Do not include long holds.
+
+Progress. localStorage key nova-sen-breathing-balloon stores the last cycle choice, hold-option, voice-prompt toggle and settings.
+
+Acceptance checklist. No forced hold; pause works mid-cycle; no siren or countdown; Reduce motion works; UI makes no medical claims; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-04">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 04 of 30 · <code>nova-sen-sand-garden</code></p>
+      <h2>Sand Garden</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-04" aria-label="Copy prompt for Sand Garden">Copy prompt</button>
+  </header>
+  <pre id="prompt-04" class="prompt" tabindex="0">Build &quot;Sand Garden&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. Rake patterns in a zen sand garden, place stones, and smooth the sand again. Ages 4–11. Free, quiet play with no “correct” pattern.
+
+Target SEN needs. Sensory needs, anxiety, autism, fine motor control, ADHD (a calm fidget).
+
+Screens. (1) Start — “Rake, place and smooth. There is no wrong pattern.” (2) Garden — a top-down sand tray with a tool strip. (3) Gentle end — “A calm garden.” Play again or Back. I’m finished is always available.
+
+Controls. Drag to rake (the finger or mouse leaves a groove). Tap tools of at least 72px: Rake, Smooth (a wide eraser), and stamps (circle, ripple, spiral). Tap a stone on a tray, then tap to place; drag to move. Include Remove stone, Undo last stroke, and a Clear all button that asks a calm confirm (“Smooth the whole garden?”) and is never treated as a fail.
+
+Visual style. Beige canvas sand with a light grain, dark rounded stones, a wooden rake-head cursor. Calm mode and Reduce motion: no falling-sand animation, only drawn lines and still stones.
+
+Audio. A very low sand hiss mapped to drag speed. en-GB labels for every tool.
+
+Content data. Stones in a few oval sizes, plus a small bridge piece. Optional pattern cards (wave, circles, stripes) that the child may follow or ignore. Free play is the default. Save the garden as stroke and stone data, not an image upload.
+
+Progress. localStorage key nova-sen-sand-garden stores strokes, stone positions, last tool and settings.
+
+Acceptance checklist. Raking feels smooth, or the brush simplifies gracefully on a mid-range tablet; patterns are never scored; Clear all confirms calmly; Undo works; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-05">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 05 of 30 · <code>nova-sen-colour-drip</code></p>
+      <h2>Colour Drip</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-05" aria-label="Copy prompt for Colour Drip">Copy prompt</button>
+  </header>
+  <pre id="prompt-05" class="prompt" tabindex="0">Build &quot;Colour Drip&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. Tap to drop paint that slowly blooms, swirls and blends. There is no wrong colour. Ages 3–10.
+
+Target SEN needs. Sensory play, visual calm, creativity, autism, anxiety, and colour exploration without judgement.
+
+Screens. (1) Start — “Drop colour and watch it blend.” (2) Studio — a paper canvas, colour wells and paper choices. (3) Gentle end — “What lovely colour.” Play again or Back.
+
+Controls. Tap or click the canvas to drop a blob of the selected colour. A slow drag may leave a drip line, but a single tap must be enough. Colour wells at least 72px. Include Undo and a Clear button with a calm confirm.
+
+Visual style. Canvas paint that blooms slowly and blends into neighbouring colour. Calm mode: slower, fewer blooms and no swirl. Reduce motion: soft instant stamps and no animation. Three papers: still pond, sky wash, and night (dark paper with light drips).
+
+Audio. A soft pentatonic note per colour. en-GB colour names spoken when a well is selected (rose, apricot, lemon, mint, sky, lilac, cream, charcoal).
+
+Content data. The eight named wells above. No targets to hit and no colour-matching test. Optional save of a small thumbnail data URL in localStorage only if it stays modest in size; otherwise skip the thumbnail.
+
+Progress. localStorage key nova-sen-colour-drip stores last paper, last colour, settings, and a thumbnail only if practical.
+
+Acceptance checklist. No colour-matching task; drips never flash; Clear is confirmed and Undo works; touch and mouse both drip; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-06">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 06 of 30 · <code>nova-sen-starry-night</code></p>
+      <h2>Starry Night</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-06" aria-label="Copy prompt for Starry Night">Copy prompt</button>
+  </header>
+  <pre id="prompt-06" class="prompt" tabindex="0">Build &quot;Starry Night&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. Join stars into constellations and hear gentle chimes. Ages 5–11. A quiet, night-time calm activity. Suggested pictures are optional, never a test.
+
+Target SEN needs. Visual focus, anxiety (bedtime wind-down), autism, mild fine-motor needs.
+
+Screens. (1) Start — “Join the stars. Make any shape you like.” (2) Sky — a deep soft navy (not pitch black) with large rounded stars. (3) Gentle end — “A beautiful sky.” Play again, New sky, or Back.
+
+Controls. Tap one star, then another, to draw a line (or drag between two stars). Each star’s hit area is at least 64px and larger than the drawn star. Include Undo last line and New sky (a gentle reshuffle). No aiming skill and no timer.
+
+Visual style. Cream lines, soft star glow. Reduce motion removes twinkle. Calm mode uses 8–10 larger stars. Provide three optional faint grey guide pictures (Fox, Teacup, Boat) that the child may follow or ignore. Free play is the default.
+
+Audio. A chime on each connection. A resolved soft chord if a suggested shape is completed (praise, not a requirement). en-GB labels and, if a guide is finished, “You made the fox.”
+
+Content data. Three guide constellations of 8–12 stars with fixed coordinates, plus a free sky of 12–16 random stars with a minimum gap so they do not clump. One optional sentence of story per guide, shown only if the child opens it.
+
+Progress. localStorage key nova-sen-starry-night stores settings and any optional guides completed, as a quiet collection, not a star rating.
+
+Acceptance checklist. Unmatched lines never fail; contrast stays readable; Reduce motion stops twinkle; Undo and New sky work; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-07">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 07 of 30 · <code>nova-sen-rain-window</code></p>
+      <h2>Rain Window</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-07" aria-label="Copy prompt for Rain Window">Copy prompt</button>
+  </header>
+  <pre id="prompt-07" class="prompt" tabindex="0">Build &quot;Rain Window&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. Draw on a misty window while rain falls gently outside. Ages 4–11. Purely sensory and creative, with no goal to complete.
+
+Target SEN needs. Sensory needs, anxiety, creative regulation, autism (watching rain), and children who like quiet doodling.
+
+Screens. (1) Start — “Draw on the misty window.” (2) Window — a framed pane, a blurred view beyond, and drawing on the mist. (3) Gentle end — “A peaceful window.” Play again or Back.
+
+Controls. Drag a finger or mouse to draw clear trails through the mist. Big buttons: Mist again (re-frosts the pane), Wipe all, and a colour toggle (clear trails, or soft finger-colours: sage, sky, blush). I’m finished always available.
+
+Visual style. A simple window frame; a blurred soft-grey or green garden beyond; slow raindrops on the pane. Reduce motion and Calm mode: no falling drops, only a still wet pane. Drawings are translucent clearings, not neon scribbles.
+
+Audio. A very soft rain loop that must be quiet, must stop instantly on Mute, and should default to off or the lowest comfortable level. en-GB labels for Mist again, Wipe all and view names.
+
+Content data. Three still views: garden, quiet rainy street, and countryside. No tasks, no scoring, no “finish the picture”.
+
+Progress. localStorage key nova-sen-rain-window stores last view, colour mode and settings.
+
+Acceptance checklist. Rain is never loud or sudden; drawing feels immediate; Reduce motion stops drops; Mute silences the loop at once; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-08">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 08 of 30 · <code>nova-sen-lantern-release</code></p>
+      <h2>Lantern Release</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-08" aria-label="Copy prompt for Lantern Release">Copy prompt</button>
+  </header>
+  <pre id="prompt-08" class="prompt" tabindex="0">Build &quot;Lantern Release&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. Decorate a paper lantern and float it into the night sky, as a calm closing ritual. Ages 5–11. Useful at the end of a day or after a big feeling. No aiming or skill game.
+
+Target SEN needs. Anxiety, bedtime wind-down, autism (a predictable ritual), emotional regulation.
+
+Screens. (1) Start — “Decorate a lantern and let it float.” (2) Decorate — one large lantern, colours and stickers. (3) Release — tap Release and watch it rise slowly, then fade. (4) Gentle end — “Your lantern is in the sky.” Send another or Back. The child may skip the watching step.
+
+Controls. Tap a paper colour, tap stickers onto the lantern (palette targets at least 72px). Tap Release. No typing is required. No aiming mini-game.
+
+Visual style. A dusk sky, one large paper lantern, SVG stickers (star, moon, heart, leaf, wave, smile). Six paper colours. The rise is slow and smooth. Calm mode: a shorter rise and no particles. Reduce motion: the lantern fades in place rather than travelling far.
+
+Audio. A soft ascending arpeggio on release. en-GB: “Your lantern is flying.”
+
+Content data. Eight sticker types (the six above plus a bird and a tiny house) and six paper colours. An optional one-line “wish” chosen from a list, never a text field: peace, kindness, courage, rest, friends, home. No public sharing.
+
+Progress. localStorage key nova-sen-lantern-release stores a private count of lanterns released (not a leaderboard), last colour and settings.
+
+Acceptance checklist. No text field required; the rise is never sudden; watching can be skipped; no sharing or network; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-09">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 09 of 30 · <code>nova-sen-feelings-faces</code></p>
+      <h2>Feelings Faces</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-09" aria-label="Copy prompt for Feelings Faces">Copy prompt</button>
+  </header>
+  <pre id="prompt-09" class="prompt" tabindex="0">Build &quot;Feelings Faces&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. Match faces to feeling words, and think about how someone might feel in a short everyday scene. Ages 4–10. Picture-first, with kind handling of more than one reasonable feeling.
+
+Target SEN needs. Autism, social communication, emotional literacy, learning difficulties, and children who need practice naming feelings.
+
+Screens. (1) Start — “Faces and feelings.” (2) Mode — Match face to word, or How would they feel? (3) Play — one prompt at a time, 3–4 large choices in a consistent row, prompt at the top. (4) Gentle end — “You thought carefully about feelings.” (A quiet “You practised 8 feelings” is allowed; no percentage score.)
+
+Controls. Tap one large face or word card (at least 88px). If it is not the intended match, the card eases back and the spoken prompt repeats — never “wrong”, never a red cross. A kind chime on a match, then the next card. Show me and Skip are available.
+
+Visual style. Consistent round faces with clear features (not abstract icons). Soft pastels. The same layout every turn.
+
+Audio. en-GB reads the feeling word and the scenario. A soft correct chime only. Mute persists.
+
+Content data. Feelings: happy, sad, angry, scared, surprised, calm, proud, worried, tired, excited. Scenarios (UK English, e.g. Nan not Grandma-as-Mom): “Sam’s tower fell down.” (sad or angry — if the other is chosen, say “Both can fit. Which fits best for you?” then move on); “It is the first day at a new club.” (worried or excited, same flexibility); “Nan is coming to visit.” (happy or excited); “The room is very loud.” (scared or worried); plus at least four more with one fairly clear feeling (lost toy = sad; finished a puzzle = proud; a sudden bang = surprised; a quiet garden = calm). Prefer one clear answer when you can, but never shame a reasonable alternative.
+
+Progress. localStorage key nova-sen-feelings-faces stores seen cards, last mode and settings. No on-screen percentage.
+
+Acceptance checklist. No red crosses; alternative reasonable feelings are handled kindly; all ten feelings appear; UK wording; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-10">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 10 of 30 · <code>nova-sen-calm-down-corner</code></p>
+      <h2>Calm-Down Corner</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-10" aria-label="Copy prompt for Calm-Down Corner">Copy prompt</button>
+  </header>
+  <pre id="prompt-10" class="prompt" tabindex="0">Build &quot;Calm-Down Corner&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. The child picks a feeling, then chooses a calming tool to try. Ages 5–11. Child-led support for big feelings or a busy moment. Language is supportive, never clinical, and the app must not claim to treat anxiety or ADHD.
+
+Target SEN needs. Anxiety, emotional regulation, autism, ADHD, and recovery after a distressed moment.
+
+Screens. (1) Start — “A quiet corner. You are in charge.” Mute defaults to ON. (2) “How do you feel?” — a feelings board. Every step can be skipped. (3) “What might help?” — a tools board. (4) The chosen tool, short and child-controlled. (5) Optional “How do you feel now?” which can be skipped. (6) Gentle end — “You took care of yourself.” Back or try another tool.
+
+Controls. Large feeling and tool buttons with a face plus a word (at least 80px). Skip and I’m finished on every screen.
+
+Visual style. Very plain, uncluttered, warm cream, one question per screen. No busy mural and no flashing “alert” colours.
+
+Audio. Optional quiet bed, mute default ON. en-GB labels on every button.
+
+Content data. Feelings: angry, worried, sad, too loud, too busy, tired, wiggly, ok. Tools: (a) a simple breathing graphic (in 4, out 4, pause any time); (b) 5-4-3-2-1 notice, tapping illustrated icons for five things you might see, four you might touch, three you might hear, two you might smell, one you might taste — pictures, not typing; (c) squeeze a stress-ball graphic (press or hold); (d) listen to three quiet tones; (e) a one-screen scribble pad; (f) count ten slow flowers, one tap each. Each tool can be left at once.
+
+Progress. localStorage key nova-sen-calm-down-corner stores last tools used (so you may offer “Last time you liked the breathing balloon”) and settings. Never store a clinical log and never share data.
+
+Acceptance checklist. Every path can be skipped; mute defaults on; the closing feeling check is optional; no clinical claims; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-11">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 11 of 30 · <code>nova-sen-my-day-planner</code></p>
+      <h2>My Day Planner</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-11" aria-label="Copy prompt for My Day Planner">Copy prompt</button>
+  </header>
+  <pre id="prompt-11" class="prompt" tabindex="0">Build &quot;My Day Planner&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. Build a visual timetable with picture cards. Ages 5–11. The plan is a helper, not a test, and it can change.
+
+Target SEN needs. Autism, ADHD, executive function, anxiety about change, learning difficulties, and children who use visual schedules.
+
+Screens. (1) Start — “Make a clear plan for your day.” (2) Planner — strips for Now / Next / Later, and a fuller Morning / Afternoon / Evening board. (3) Gentle end — “A clear plan. Plans can change.” I’m finished always available.
+
+Controls. Drag a card onto the strip, or tap a card then tap a slot (tap-to-place is required). Tap a placed card to remove it. Reorder with drag or with up/down buttons (buttons are required). An “all done” tick greys a card faintly when the child marks it themselves.
+
+Visual style. Large, simple SVG picture cards of the same size, pastel backgrounds, very clear icons, short labels.
+
+Audio. en-GB names each card when it is selected.
+
+Content data. Include at least these cards: wake up, breakfast, get dressed, teeth, toilet, school or work, outdoor play, lunch, packed lunch, reading, snack, screen time, dinner, bath, story, bed, visit, shopping, quiet time, medicine, pack bag, choice time, plus Mum/Dad/carer. Offer Morning, Afternoon and Evening templates. Include one “my card” built from a colour and a few icon choices; a large-letter on-screen keyboard may be optional, but the planner must work without typing. Reassuring copy: “Plans can change.”
+
+Progress. localStorage key nova-sen-my-day-planner stores today’s plan, templates and settings.
+
+Acceptance checklist. Works without drag and without typing; changing the plan is easy; no punishment if a step is not ticked; UK labels; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-12">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 12 of 30 · <code>nova-sen-social-story-comics</code></p>
+      <h2>Social Story Comics</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-12" aria-label="Copy prompt for Social Story Comics">Copy prompt</button>
+  </header>
+  <pre id="prompt-12" class="prompt" tabindex="0">Build &quot;Social Story Comics&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. Read a short comic about an everyday situation and choose what happens next. Ages 5–11. Every option is respectful and safe; none is a fail. Some choices may be “especially helpful”, but the screen never scores “correct social behaviour”.
+
+Target SEN needs. Autism, social communication, anxiety about new situations, learning difficulties (short sentences and pictures).
+
+Screens. (1) Start — “Stories about everyday moments.” (2) Story picker with a picture and title for each story. (3) Comic of 3–4 rounded panels, then a choice of 2–3 large reply buttons. (4) A calm outcome panel that explains what might happen next. (5) Gentle end — Another story or Back. Back is always available.
+
+Controls. Tap a story, tap a reply (large speech-style buttons, at least 72px tall). No timers and no branching that leads to shame.
+
+Visual style. Two or three consistent child characters, simple rooms, rounded panels, one or two short UK English sentences per panel in large type. SVG art.
+
+Audio. en-GB reads each panel and each option, with a speaker button to hear it again.
+
+Content data. Include these eight stories, 3–4 panels each, with two or three replies such as “use a calm phrase”, “ask an adult”, “move to a quieter spot”, or “take a breath first”: (1) Someone stands in my favourite spot in the queue. (2) A friend wants to join my game. (3) The shop is noisy and bright. (4) I need the toilet at a new place. (5) My adult says it is time to leave the playground. (6) I get a question I do not know in a group. (7) Someone takes my pencil by mistake. (8) A change of plan: the park is cancelled because of rain. Never include violence or shame.
+
+Progress. localStorage key nova-sen-social-story-comics stores stories visited and settings.
+
+Acceptance checklist. Every choice is valid and leads to a kind outcome; no on-screen score of behaviour; language is kind; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-13">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 13 of 30 · <code>nova-sen-pet-care-buddy</code></p>
+      <h2>Pet Care Buddy</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-13" aria-label="Copy prompt for Pet Care Buddy">Copy prompt</button>
+  </header>
+  <pre id="prompt-13" class="prompt" tabindex="0">Build &quot;Pet Care Buddy&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. Look after a calm pet with a gentle daily routine. Ages 4–10. The pet is always safe.
+
+Target SEN needs. Autism (routine), ADHD, empathy, anxiety (predictable care). The pet must never become ill, run away, or die.
+
+Screens. (1) Start — choose a pet: Miso the cat, Clover the rabbit, Pip the spaniel, or Shelly the tortoise. (2) Home — a tidy room and care buttons. (3) Gentle end — “You were kind today.” I’m finished always available.
+
+Controls. Large buttons: Feed, Water, Brush, Play, Sleep. Play is one gentle drag-stroke or a soft toss, with a tap-only alternative. Sleep dims the room. Targets at least 80px.
+
+Visual style. One SVG pet with soft expressions: content, sleepy, playful — never starving or injured. A simple day strip shows care already done today, as a record, not as a threat.
+
+Audio. Short happy tones (a purr-like or chirp-like note). No realistic loud barks. en-GB names the pet and each care action.
+
+Content data. Needs appear only as kind suggestions (“Maybe a brush?”), never as countdown bars or guilt. If a day is missed, show only “Welcome back.” Never “you broke your streak.” A quiet optional note of days opened is allowed if it is never used to scold.
+
+Progress. localStorage key nova-sen-pet-care-buddy stores the chosen pet, today’s care ticks, a gentle days-opened note, and settings. Daily ticks reset kindly.
+
+Acceptance checklist. No death, no red hunger bar, no guilt copy, missed days are welcomed; Play works with tap only; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-14">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 14 of 30 · <code>nova-sen-shape-sorter</code></p>
+      <h2>Shape Sorter</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-14" aria-label="Copy prompt for Shape Sorter">Copy prompt</button>
+  </header>
+  <pre id="prompt-14" class="prompt" tabindex="0">Build &quot;Shape Sorter&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. Sort chunky shapes into matching holes, with no timer. Ages 3–7.
+
+Target SEN needs. Learning difficulties, visual discrimination, fine motor control, autism, early maths.
+
+Screens. (1) Start — “Find the matching hole. There is no rush.” (2) Board of 2–6 holes and the same number of shapes. (3) Gentle end or optional Next board — “All the shapes have a home.” Any board may be repeated. No locked levels.
+
+Controls. Drag a shape to a hole, or tap a shape then tap a hole. If it does not match, it eases back with a soft tone — no buzzer. Snap when close (a generous 40px). Provide a 90° rotate button for triangles and diamonds. Accept a match if the orientation is within about 30 degrees.
+
+Visual style. A wooden-toy look in pastel colours. Clear silhouettes. Shapes: circle, square, triangle, rectangle, star, heart, oval, hexagon, diamond, crescent, drawn in SVG.
+
+Audio. A pleasant note when a shape sits in its hole. en-GB shape names on pick-up.
+
+Content data. Six boards that grow only in number of shapes: 2, 3, 4, 5, 6, then a mixed-size board of familiar shapes. The child may start on any board.
+
+Progress. localStorage key nova-sen-shape-sorter stores boards visited and settings.
+
+Acceptance checklist. Generous snap; no lockouts; rotate and the 30-degree forgiveness work; tap-to-place works without drag; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-15">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 15 of 30 · <code>nova-sen-pattern-builder</code></p>
+      <h2>Pattern Builder</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-15" aria-label="Copy prompt for Pattern Builder">Copy prompt</button>
+  </header>
+  <pre id="prompt-15" class="prompt" tabindex="0">Build &quot;Pattern Builder&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. Continue colour and shape patterns, at the child’s pace. Ages 4–8.
+
+Target SEN needs. Early maths, autism (pattern and predictability), learning difficulties, ADHD (short items).
+
+Screens. (1) Start — “What comes next?” (2) A single pattern row with three large choices below, always in the same layout. (3) Gentle end — “You made patterns.” I’m finished and Skip always available.
+
+Controls. Tap one of three choices (at least 80px). If it is not the intended next piece, it slides back with “Let’s look again,” and an optional highlight of the repeating unit — never “wrong.” A Show me control places the next piece and continues, and is not a fail.
+
+Visual style. Clear SVG tiles or beads in a row of 5–8, plus three choices. Later patterns use shape as well as colour, so they stay colour-blind safe. Do not use colour alone as the only clue on later items.
+
+Audio. en-GB reads the sequence, for example “red, red, blue, red, red…?” and names colours and shapes.
+
+Content data. Include at least twelve patterns, among them: AB (red-blue-red-blue), AAB, ABB, ABC, AABB, shape-only (circle-square), size (big-small), and two-attribute (red circle, blue square). Use SVG tiles in the game (not emoji). Example sequences: red-blue-red-blue-__; green-green-yellow-green-green-__; star-star-heart-star-star-__.
+
+Progress. localStorage key nova-sen-pattern-builder stores patterns completed as a quiet tick list, with no percentage score.
+
+Acceptance checklist. Show me is always available; no timer; later patterns are not colour-only; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-16">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 16 of 30 · <code>nova-sen-counting-garden</code></p>
+      <h2>Counting Garden</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-16" aria-label="Copy prompt for Counting Garden">Copy prompt</button>
+  </header>
+  <pre id="prompt-16" class="prompt" tabindex="0">Build &quot;Counting Garden&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. Plant and count flowers from 1 to 20. Ages 3–7. Overshooting a number is handled kindly, never as a fail.
+
+Target SEN needs. Early number, learning difficulties, fine motor control, autism, one-to-one counting.
+
+Screens. (1) Start — “Plant and count.” (2) Garden with a spoken and printed prompt such as “Plant 7 flowers,” a large numeral, and soil to tap. (3) When the number is reached, a soft bloom and praise, then a new optional prompt, or free planting. (4) Gentle end — “A lovely garden.”
+
+Controls. Tap the soil to plant one flower (a large patch). Tap a flower to pick it back (undo). The count updates at once. If the child plants 8 when 7 were asked: “That’s 8. We wanted 7. You can pick one back, or keep 8.” Never fail.
+
+Visual style. A soil strip, SVG daisies, tulips and sunflowers in a few colours, a very large numeral, and a ten-frame (then two ten-frames for 11–20) at the side.
+
+Audio. en-GB counts each plant (“one”, “two”, …) and reads the prompt.
+
+Content data. Prompts from 1 to 10, then 11 to 20. An optional extra mode: “Plant 4 yellow daisies.” The child may also free-plant with no target.
+
+Progress. localStorage key nova-sen-counting-garden stores numbers practised, last mode and settings.
+
+Acceptance checklist. Overshoot is handled kindly; UK English counting; the ten-frame is visible and calm; undo by tapping a flower works; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-17">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 17 of 30 · <code>nova-sen-letter-trace</code></p>
+      <h2>Letter Trace</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-17" aria-label="Copy prompt for Letter Trace">Copy prompt</button>
+  </header>
+  <pre id="prompt-17" class="prompt" tabindex="0">Build &quot;Letter Trace&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. Trace letters in glowing sand, with sound. Ages 4–7. A pre-writing, dyslexia-friendly tracer, not a timed handwriting test.
+
+Target SEN needs. Dyslexia-friendly practice, fine motor control, dyspraxia (wide paths), learning difficulties, early phonics.
+
+Screens. (1) Start — choose a letter group or “next letter”, and upper or lower case. (2) A sand tray with one letter, a start dot and direction arrows. (3) Gentle praise, then Next letter, Replay or I’m finished.
+
+Controls. Drag along a wide dotted path (hit width about 48–64px). If the finger leaves the path, the trail simply pauses — no scolding — and the child can continue from the last good point. Include Skip letter and Replay. A tap-to-see-the-stroke animation is the Show me control.
+
+Visual style. A sand tray and a glowing trace. Use rounded infant letterforms, including a simple infant ‘a’ and ‘g’ (not two-storey typographic forms). British print style.
+
+Audio. UK phoneme first, then the letter name, for example “sss… the letter S”. For Z use “zed”, never “zee”. A soft grit sound while tracing, very quiet. en-GB throughout.
+
+Content data. A UK phonics-friendly order, not only A–Z: start with s, a, t, p, i, n, then m, d, g, o, c, k, and so on through the alphabet in both cases. Optional later digraphs: sh, ch, th.
+
+Progress. localStorage key nova-sen-letter-trace stores letters visited, case preference and settings.
+
+Acceptance checklist. The path is wide; infant letterforms are used; UK phonemes and “zed”; no timed tracing; Show me and Skip work; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-18">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 18 of 30 · <code>nova-sen-word-builder</code></p>
+      <h2>Word Builder</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-18" aria-label="Copy prompt for Word Builder">Copy prompt</button>
+  </header>
+  <pre id="prompt-18" class="prompt" tabindex="0">Build &quot;Word Builder&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. Build simple words with picture support and letter tiles. Ages 5–8. A phonics helper, not a spelling test.
+
+Target SEN needs. Dyslexia-friendly practice, phonics, learning difficulties, autism (a clear, repeatable structure).
+
+Screens. (1) Start — choose a group (CVC three-sound words, then digraphs, then four-sound words) or “next word”. (2) Play — one large picture, Elkonin-style sound boxes (for example c-a-t), and 4–6 letter tiles. (3) Gentle end — “You built words.” No spelling score.
+
+Controls. Tap or drag a tile into a box (tiles at least 72px). A tile that does not fit eases back. Show me places the next letter and is not a fail. A speaker button says the whole word and each phoneme.
+
+Visual style. One uncluttered picture at a time, large boxes, a limited tile set that includes the needed letters plus one or two extras — never a full alphabet dump. SVG pictures.
+
+Audio. en-GB phonemes and the blended word. Short vowel sounds must be accurate (a as in cat, e as in bed, i as in pig, o as in mop, u as in cup).
+
+Content data. Words, each with a clear SVG picture: cat, dog, sun, hat, bed, pig, cup, mop, ten, win, then frog, milk, ship, fish, then rain, tree. Group them as CVC, then digraph or adjacent consonants, then simple longer words.
+
+Progress. localStorage key nova-sen-word-builder stores words built, last group and settings.
+
+Acceptance checklist. UK phonemes; Show me available; pictures are unambiguous; no test score; tap-to-place works; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-19">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 19 of 30 · <code>nova-sen-money-shop</code></p>
+      <h2>Money Shop</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-19" aria-label="Copy prompt for Money Shop">Copy prompt</button>
+  </header>
+  <pre id="prompt-19" class="prompt" tabindex="0">Build &quot;Money Shop&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. Buy items with UK coins in a calm pretend shop. Ages 5–9. A life-skills shop, not a timed till test. Use UK coins only, never dollars or euros.
+
+Target SEN needs. Life skills, learning difficulties, early maths, autism (a predictable shop).
+
+Screens. (1) Start — choose a list: under 50p, under £1, or mixed. (2) Shelf of items with large price tags. (3) Pay tray — place coins, then a Tick to pay. (4) “Thank you” with a kind explanation of change if needed. (5) Gentle end — “What a helpful shop.” I’m finished always available.
+
+Controls. Tap an item, tap coins onto the tray, tap to pay. Include “Shopkeeper can help” (the exact coins are modelled) and a hint for exact change. If the child pays too little: “Let’s add a bit more,” with the remaining amount spoken. If they pay too much, give change visually and praise. Never “you do not have enough — game over.” Coin and item targets at least 72px.
+
+Visual style. Recognisable simplified UK coins, labelled: 1p, 2p, 5p, 10p, 20p, 50p, £1, £2. Prices written as 15p or £1.20. Large item SVGs.
+
+Audio. en-GB prices and coin names (“a twenty-pee coin”, “one pound”).
+
+Content data. Items: apple 20p, bun 35p, book £1, pencil 15p, ball 50p, postcard 25p, water 60p, hat £2, brush 45p, pear 30p. Unlimited stock, no time pressure.
+
+Progress. localStorage key nova-sen-money-shop stores items practised, last list and settings.
+
+Acceptance checklist. UK coins only; short and over-pay are handled kindly; the helper models coins; no fail state; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-20">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 20 of 30 · <code>nova-sen-telling-the-time</code></p>
+      <h2>Telling the Time</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-20" aria-label="Copy prompt for Telling the Time">Copy prompt</button>
+  </header>
+  <pre id="prompt-20" class="prompt" tabindex="0">Build &quot;Telling the Time&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. Move clock hands to match a time, including times from a daily routine. Ages 5–9. Use UK phrases: o’clock, half past, quarter past, quarter to.
+
+Target SEN needs. Learning difficulties, autism (routine plus time), early maths, and children who find analogue clocks hard.
+
+Screens. (1) Start — choose a stage: o’clock, half past, quarter past and quarter to, then mixed. (2) Play — a large analogue clock, a routine card or a spoken time, and Check / Show me. (3) Gentle end — “You practised the time.”
+
+Controls. Drag the hour or minute hand with a large hit area, and also provide plus and minus buttons for the hour and for five minutes (buttons are required). Check compares kindly: if it is not yet right, “Almost — try moving the long hand a little,” with a hint. Show me animates slowly to the answer and is not a fail. The hour hand must move realistically as the minutes change.
+
+Visual style. A clear analogue clock, numbers 1–12, short blue hour hand, long red minute hand, and a phrase beside the clock such as “8 o’clock”. Optional digital 08:00, toggled.
+
+Audio. en-GB: “eight o’clock”, “half past seven”, “quarter to four”.
+
+Content data. Routine cards: 7:00 wake up, 7:30 breakfast, 8:00 leave, 12:00 lunch, 3:30 home, 6:00 dinner, 7:00 bath, 8:00 story, plus practice times around the clock at the chosen stage.
+
+Progress. localStorage key nova-sen-telling-the-time stores the last stage, digital-toggle and settings.
+
+Acceptance checklist. Buttons and Show me work; UK time phrases; no countdown; the hour hand tracks minutes; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-21">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 21 of 30 · <code>nova-sen-sequencing-steps</code></p>
+      <h2>Sequencing Steps</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-21" aria-label="Copy prompt for Sequencing Steps">Copy prompt</button>
+  </header>
+  <pre id="prompt-21" class="prompt" tabindex="0">Build &quot;Sequencing Steps&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. Put the steps of everyday tasks into order. Ages 4–9. A life-skills sequencer, not a memory test.
+
+Target SEN needs. Autism, executive function, learning difficulties, life skills, language support (pictures plus short captions).
+
+Screens. (1) Start — pick a task, or “next task”. (2) Three to five mixed-up picture cards and numbered empty boxes. (3) Kind check, then the next task or I’m finished — “You put the steps in order.”
+
+Controls. Drag cards into order, or tap “this is next” and tap a card. Up and down buttons are required so drag is optional. On Check, if the order is not yet right, the first out-of-place card wiggles gently (or tints, if Reduce motion is on) and a hint is spoken. Show me lines the cards up and is not a fail.
+
+Visual style. Clear sequential SVG pictures, short captions, numbered boxes 1–4 (or 1–5) once placed.
+
+Audio. en-GB reads each step caption and hints.
+
+Content data. Use these tasks, four steps each: Brushing teeth — squeeze paste, brush, rinse, put the brush away. Getting ready for rain — wellies, coat, umbrella, go out. Making a sandwich — bread, filling, top slice, cut or eat (a small “grown-up helps with a knife” badge on cut). Planting a seed — pot, soil, seed, water. Washing hands — wet, soap, rub, rinse and dry. Bedtime — pyjamas, teeth, story, lights down. Posting a letter — write, envelope, stamp, post box. UK words only (wellies, post box).
+
+Progress. localStorage key nova-sen-sequencing-steps stores tasks visited and settings.
+
+Acceptance checklist. No fail screen; Show me and button-only ordering work; UK wording; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-22">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 22 of 30 · <code>nova-sen-dot-to-dot-animals</code></p>
+      <h2>Dot-to-Dot Animals</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-22" aria-label="Copy prompt for Dot-to-Dot Animals">Copy prompt</button>
+  </header>
+  <pre id="prompt-22" class="prompt" tabindex="0">Build &quot;Dot-to-Dot Animals&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. Join numbered dots to reveal an animal, which then appears gently. Ages 4–8. Number-order practice, not a race.
+
+Target SEN needs. Number order, fine motor control, visual tracking, learning difficulties.
+
+Screens. (1) Start — choose an animal or Next, and a band: 1–10 or 1–20. (2) Play — large numbered dots and a thick polyline. The next expected dot has a subtle ring and is slightly larger. (3) The animal colours in calmly (no jump-scare). (4) Gentle end — “Hello, hedgehog.” Another animal or Back.
+
+Controls. Tap dots in order, or drag through them. Tapping the wrong number does nothing harsh — a whisper “Next is 6.” A Hint draws a faint line to the next dot.
+
+Visual style. Large clear numbers, a thick path, then a simple SVG animal colouring in: fox, duck, hedgehog, owl, whale, butterfly, cat, frog. Reduce motion still shows the finished animal, without a burst.
+
+Audio. en-GB speaks each number as it is connected, and a soft animal tone at the end (never a loud roar).
+
+Content data. At least the eight animals above, in two bands (about 8–15 dots, then 16–25). Numbers always start at 1 and run consecutively. Store dot coordinates in a data list so the paths are hand-designed, not random.
+
+Progress. localStorage key nova-sen-dot-to-dot-animals stores animals completed, last band and settings.
+
+Acceptance checklist. A wrong tap is ignored kindly; numbers are large; Reduce motion has no burst reveal; Hint works; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-23">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 23 of 30 · <code>nova-sen-jigsaw-calm</code></p>
+      <h2>Jigsaw Calm</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-23" aria-label="Copy prompt for Jigsaw Calm">Copy prompt</button>
+  </header>
+  <pre id="prompt-23" class="prompt" tabindex="0">Build &quot;Jigsaw Calm&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. Complete calm nature jigsaws of 4 to 24 pieces. Ages 4–11. The child or an adult chooses the piece count; nothing is locked.
+
+Target SEN needs. Visual-spatial skills, autism (predictable pieces), anxiety (no timer), fine motor control, learning difficulties (fewer pieces).
+
+Screens. (1) Start — choose a picture and a piece count: 4, 6, 9, 12, 16 or 24. (2) Play — pieces plus a board, with a full-picture preview always visible. (3) Gentle end — “The picture is complete.” Another puzzle or Back. No scramble animation.
+
+Controls. Drag pieces, or tap a piece then tap a slot (this alternative is required). Generous snap. A 90° rotate button is available, but default puzzles should not need rotation.
+
+Visual style. Six scenes drawn in canvas or SVG (no photos, so the file stays offline and consistent): meadow, seaside, woodland, duck pond, night hill, garden birds. Pieces may have slight shape variety from 12 pieces up; 4–9 piece puzzles may be simple squares.
+
+Audio. A soft click on snap. en-GB “Well done” at the end, if not muted.
+
+Content data. The six scenes and every piece count are available from the first visit. Preview of the finished picture is always on, never a hidden “challenge mode” by default.
+
+Progress. localStorage key nova-sen-jigsaw-calm stores last picture, last piece count and settings.
+
+Acceptance checklist. Tap-to-place works; no timer; the preview is always there; a 24-piece puzzle still feels calm; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-24">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 24 of 30 · <code>nova-sen-colour-by-number</code></p>
+      <h2>Colour by Number</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-24" aria-label="Copy prompt for Colour by Number">Copy prompt</button>
+  </header>
+  <pre id="prompt-24" class="prompt" tabindex="0">Build &quot;Colour by Number&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. Calm colouring of large regions by number. Ages 4–9. Number recognition and quiet colouring, not a race.
+
+Target SEN needs. Number recognition, fine motor control, autism (clear rules), anxiety, learning difficulties.
+
+Screens. (1) Start — pick a picture. (2) Colouring page with numbered regions and a row of pots. (3) Gentle end — show the finished picture and “What careful colouring.” Another picture or Back.
+
+Controls. Tap a numbered colour pot (at least 72px), then tap a region to fill. A tap on a region with a different number does not fill; a quiet hint says “That space is number 3, blue.” Optional Fill this one for a single region. No penalty. A toggle hides or shows the numbers after a region is filled.
+
+Visual style. Thick outlines, pastel fills, large regions (about 5–12 areas). Six pictures: boat, house, fish, tree, balloon, caterpillar, drawn in SVG.
+
+Audio. en-GB colour and number when a pot is selected.
+
+Content data. Pots 1–6 use the same mapping on every picture, for consistency: 1 blue, 2 green, 3 yellow, 4 red, 5 orange, 6 purple. Numbers stay in the regions until filled (or until hidden by the toggle), so the activity remains colour-blind safe.
+
+Progress. localStorage key nova-sen-colour-by-number stores pictures completed, number-toggle and settings.
+
+Acceptance checklist. A wrong region is never punished; numbers stay readable; colour-plus-number mapping is consistent; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-25">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 25 of 30 · <code>nova-sen-spot-the-difference</code></p>
+      <h2>Spot the Difference</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-25" aria-label="Copy prompt for Spot the Difference">Copy prompt</button>
+  </header>
+  <pre id="prompt-25" class="prompt" tabindex="0">Build &quot;Spot the Difference&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. Find differences between two big, clear pictures, with no time pressure. Ages 5–11. The child may leave before every difference is found, with no scolding.
+
+Target SEN needs. Visual attention, autism (clear, uncluttered art), ADHD (one pair at a time), learning difficulties (fewer, obvious differences).
+
+Screens. (1) Start — choose a pair and how many differences to look for: 3, 5 or 7. (2) Two pictures side by side, or stacked in portrait on a narrow tablet. (3) Gentle end — “You looked carefully,” or, if they leave early, “You found three differences. You can come back any time.”
+
+Controls. Tap a difference on either picture; a soft circle marks it. Hint gently pulses one remaining difference, or shows a static arrow if Reduce motion is on. Tapping a non-difference does nothing much, or a tiny “Try another place.”
+
+Visual style. High-contrast SVG scenes with large objects, not tiny pixel tricks. UK details (a zebra crossing, a post box). Eight pairs: park, kitchen, beach, classroom, bedroom, farm, high street, garden.
+
+Audio. A soft chime per find, en-GB “You found them all” if they finish, and a spoken hint.
+
+Content data. Store the differences in data, for example the park: a missing kite, a different hat colour, an extra duck, a different flower count, a different cloud shape, a missing picnic cup, a different sock colour. Differences must be obvious and well spaced.
+
+Progress. localStorage key nova-sen-spot-the-difference stores pairs visited, preferred count and settings.
+
+Acceptance checklist. No timer; leaving early is kind; Hint works; the layout works in tablet portrait; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-26">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 26 of 30 · <code>nova-sen-maze-paths</code></p>
+      <h2>Maze Paths</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-26" aria-label="Copy prompt for Maze Paths">Copy prompt</button>
+  </header>
+  <pre id="prompt-26" class="prompt" tabindex="0">Build &quot;Maze Paths&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. Guide a character along wide, forgiving paths to a clear home. Ages 4–10. No enemies, no traps that feel like failure, no timer.
+
+Target SEN needs. Fine motor control, planning, dyspraxia (wide paths), ADHD, autism, visual tracking.
+
+Screens. (1) Start — choose a maze or Next. (2) Maze with a clear start and home icon. (3) A small celebration (a flower opens, the character arrives) and “You made it.” Next maze or Back.
+
+Controls. Drag along the path, or tap and hold to inch forward, plus on-screen arrow buttons (up, down, left, right) so the maze can be finished without drag. If the pointer leaves the path, the character pauses at the last good point — no snap-back shame and no buzzer.
+
+Visual style. Paths at least 64px wide (prefer 80px), rounded hedges, a simple child or beetle avatar. Eight short mazes that get only a little longer. Branches should rejoin rather than punish with dead ends. Themes: garden, beach, library, hillside.
+
+Audio. A soft step tone and en-GB “You made it.”
+
+Content data. Eight mazes as grid data (about 5×5 up to 8×8) with wide cells, stored in a list in the file. Start and home are always obvious.
+
+Progress. localStorage key nova-sen-maze-paths stores mazes finished and settings.
+
+Acceptance checklist. A full playthrough with arrow buttons only is possible; leaving the path is handled kindly; no timer and no enemy; paths are wide; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-27">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 27 of 30 · <code>nova-sen-stacking-blocks</code></p>
+      <h2>Stacking Blocks</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-27" aria-label="Copy prompt for Stacking Blocks">Copy prompt</button>
+  </header>
+  <pre id="prompt-27" class="prompt" tabindex="0">Build &quot;Stacking Blocks&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. Stack chunky blocks as high as the child likes. If the tower falls, it is gentle and funny, never a fail. Ages 3–8.
+
+Target SEN needs. Cause-and-effect, spatial play, autism, ADHD, anxiety (falling must not be punished).
+
+Screens. (1) Start — “Build a tower. If it wobbles, we can laugh and try again.” (2) A flat ground and a simple crane or drop point. (3) I’m finished always says “What a tower!” even if it just fell. Again is offered after a fall, never “You lost.”
+
+Controls. Tap to drop the next block. In the default mode a crane may drift slowly; in Calm mode the crane is static and the child taps left, right, then Drop. Drag-to-position then release is optional. Targets at least 72px.
+
+Visual style. Chunky pastel blocks with simple faces that smile when stacked and show a dizzy smile when they tumble. Use simple, stable canvas physics or a very simple stack model — no wild explosions, and blocks must not fly off the screen in a scary way. Reduce motion: no screen shake.
+
+Audio. A soft wooden toc on place, a quiet comic wobble on a fall. en-GB praise in every case (“Eight blocks high,” “What a tumble — shall we try again?”).
+
+Content data. Block sizes small, medium and large, in a few colours. A quiet height number may show if it does not feel like a test. No lives, no target height, no game over. An optional “my towers” note of a tallest height must not be presented as a record the child must beat.
+
+Progress. localStorage key nova-sen-stacking-blocks stores settings and an optional private tallest height.
+
+Acceptance checklist. A fall is never game over; Reduce motion has no shake; physics stay gentle; Mute works; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-28">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 28 of 30 · <code>nova-sen-getting-dressed</code></p>
+      <h2>Getting Dressed</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-28" aria-label="Copy prompt for Getting Dressed">Copy prompt</button>
+  </header>
+  <pre id="prompt-28" class="prompt" tabindex="0">Build &quot;Getting Dressed&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. Dress a character for the weather. Ages 3–8. A life-skills dresser, not a test of the “right” outfit.
+
+Target SEN needs. Life skills, sequencing, autism, learning difficulties, fine motor control.
+
+Screens. (1) Start — optionally choose hair and skin from four inclusive options. (2) A weather card, then a rail of clothes and the character. (3) “Do I look ready?” offers a kind hint if something is missing or odd for the weather. The child may finish anyway: “That’s your choice.” Never blocked, never shamed. (4) Gentle end — “Ready for the day.” Another weather or Back.
+
+Controls. Tap a garment on the rail to put it on, or tap a body zone then a garment. Tap to remove. Tap-only must work; drag is optional. Rail items at least 72px.
+
+Visual style. One child character in SVG, four inclusive hair and skin options (saved). Clothes: t-shirt, jumper, coat, rain mac, hat, sun hat, scarf, gloves, trousers, shorts, wellies, trainers, umbrella. UK weather language.
+
+Audio. en-GB names each garment and weather.
+
+Content data. Six weather cards with suggested outfits stored as data: sunny, rain, snow, wind, puddles, hot. Example: snow suggests coat, hat, scarf, gloves and wellies or trainers; hot suggests t-shirt, shorts and a sun hat. Hints are suggestions only.
+
+Progress. localStorage key nova-sen-getting-dressed stores character look, weathers practised and settings.
+
+Acceptance checklist. Inclusive character options; the child can finish with an “odd” outfit after a hint; no shame; tap-only works; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-29">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 29 of 30 · <code>nova-sen-kitchen-helper</code></p>
+      <h2>Kitchen Helper</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-29" aria-label="Copy prompt for Kitchen Helper">Copy prompt</button>
+  </header>
+  <pre id="prompt-29" class="prompt" tabindex="0">Build &quot;Kitchen Helper&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. Follow a picture recipe one step at a time. Ages 4–9. This is pretend play. Show a clear disclaimer on the start screen: “Pretend play only. Check foods with a grown-up. An adult must help with knives, heat and the hob.”
+
+Target SEN needs. Life skills, sequencing, autism, learning difficulties, early reading support (pictures first).
+
+Screens. (1) Start — disclaimer and a recipe picker. (2) One step per screen: a large picture, one short sentence, and I’ve done this / Next. (3) Done — “Time to pretend to eat or share.” (4) Gentle end — another recipe or Back. Skip is always available. There is no timer on waiting steps.
+
+Controls. Tap I’ve done this or Next. Some steps may add a simple drag (spread, sprinkle) or tap-to-add an ingredient, always with Skip. Buttons at least 80px.
+
+Visual style. A tidy counter, large ingredient SVGs, one action at a time. Do not show dangerous use of heat or knives. A “grown-up helps” badge on cutting, pouring boiled water, or using the oven.
+
+Audio. en-GB reads each step, with a repeat speaker button.
+
+Content data. Four recipes, 5–7 steps each: Cheese sandwich — wash hands, bread, butter, cheese, top slice, adult may cut, plate. Fruit bowl — wash hands, banana, apple, grapes, bowl, share. Cup of tea (play) — bag, cup, an adult pours water, wait, milk if you like, biscuit. Fairy cakes (play) — wash hands, mix (tap to stir), cases, spoon the mix, an adult uses the oven, decorate. Keep language UK (hob, fairy cakes, biscuit).
+
+Progress. localStorage key nova-sen-kitchen-helper stores recipes completed and settings.
+
+Acceptance checklist. The pretend-play disclaimer is present; adult-help steps are clear; Skip works; no timers on wait steps; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+<article class="card" id="game-30">
+  <header class="card-head">
+    <div>
+      <p class="eyebrow">Game 30 of 30 · <code>nova-sen-road-safety-walk</code></p>
+      <h2>Road Safety Walk</h2>
+    </div>
+    <button type="button" class="copy-btn" data-target="prompt-30" aria-label="Copy prompt for Road Safety Walk">Copy prompt</button>
+  </header>
+  <pre id="prompt-30" class="prompt" tabindex="0">Build &quot;Road Safety Walk&quot; as a single offline HTML file for NOVA Academy (UK). Follow the NOVA SEN house style at the top of this document in full.
+
+Goal and age. Practise a safe crossing on a calm UK street. Ages 5–11. This is a rehearsal of a routine, not a scare film and not a real-world guarantee. A short grown-up note: “Practise with an adult in real streets too.”
+
+Target SEN needs. Life skills, autism (rehearsal of a routine), anxiety, learning difficulties, ADHD (a slow, child-led pace).
+
+Screens. (1) Start — “Stop, look, listen, think.” A large “hold a grown-up’s hand” choice is praised if taken. Mute for street sound defaults to ON. (2) Street — the child walks the pavement in short taps. (3) At each crossing, a short Wait or Walk choice. (4) Arrival at the park or shop — “You walked safely.” Another walk or Back.
+
+Controls. Tap to take a few steps along the pavement (the avatar must not walk into the road unless a crossing is active). Tap Wait or Walk, and tap the green man when it appears. The green man appears without rush and stays for a long time — never a dash. Targets at least 80px.
+
+Visual style. A calm high street with a UK zebra crossing and a pelican or puffin crossing (red man and green man), a pavement, and slow cars that always stop in time. Never a near-miss, crash, or injury. Soft colours.
+
+Audio. Optional quiet town bed, mute default ON. en-GB: “Stop, look, listen, think.” “The green man means we may cross, still looking.”
+
+Content data. A walk of four or five beats: leave home; stay on the pavement; a zebra crossing (stop, look both ways, walk, do not run); a puffin crossing (wait for the green man, still look); arrive. Two scenarios: a quiet street and a slightly busier street, with the same rules. If the child taps Walk early, the game waits and restates “We look first.” Cars stay stopped. Never punish.
+
+Progress. localStorage key nova-sen-road-safety-walk stores walks completed, last scenario and settings.
+
+Acceptance checklist. No scare tactics and no forced dash; UK signals; Walk-too-early is coached, not failed; street sound defaults to muted; house-style baseline passes.</pre>
+  <p class="card-foot"><a href="#top">Back to top</a> · <a href="#house-style">House style</a></p>
+</article>
+
+  <footer class="site">
+    <p>NOVA Academy · SEN game build prompts · For private use in home education · Not for publishing as an online account-based product · 24 November 2026 (UK time, Europe/London).</p>
+  </footer>
+</div>
+<script>
+(function () {
+  var buttons = document.querySelectorAll(".copy-btn");
+  buttons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var id = btn.getAttribute("data-target");
+      var el = document.getElementById(id);
+      if (!el) return;
+      var text = el.textContent;
+      function ok() {
+        var old = btn.textContent;
+        btn.textContent = "Copied";
+        btn.classList.add("copied");
+        setTimeout(function () {
+          btn.textContent = old;
+          btn.classList.remove("copied");
+        }, 1600);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(ok).catch(function () { fallback(text, ok); });
+      } else {
+        fallback(text, ok);
+      }
+    });
+  });
+  function fallback(text, ok) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.left = "-9999px";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); ok(); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+import type {StoredState} from "./types";
+export const STORAGE_KEY="routine-studio:v1:state";
+export function loadState():StoredState|null {try {if(typeof window==="undefined")return null;const raw=window.localStorage.getItem(STORAGE_KEY);if(!raw)return null;const x:unknown=JSON.parse(raw);if(!x||typeof x!=="object")return null;const a=x as Record<string,unknown>;if(a.version!==1||!a.routine||typeof a.routine!=="object"||!["parent","child","first-then"].includes(String(a.lastMode)))return null;const r=a.routine as Record<string,unknown>;if(!["morning","after-school","bedtime","leaving"].includes(String(r.templateId))||typeof r.title!=="string"||typeof r.updatedAt!=="string"||!Array.isArray(r.steps))return null;for(const c of r.steps){if(!c||typeof c.id!=="string"||typeof c.label!=="string"||typeof c.emoji!=="string"||!Number.isInteger(c.minutes)||c.minutes<0)return null;}return x as StoredState;}catch{return null;}}
+export function saveState(s:StoredState):boolean {try{window.localStorage.setItem(STORAGE_KEY,JSON.stringify(s));return true;}catch{return false;}}
+

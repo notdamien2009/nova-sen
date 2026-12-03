@@ -1,0 +1,516 @@
+{
+  "id": "SCI-Y6-L012",
+  "year": 6,
+  "n": 12,
+  "term": 2,
+  "term_name": "Autumn 2",
+  "unit": "Animals including humans",
+  "title": "Diet and the body",
+  "objective": "I can recognise that diet affects the way the body functions, and I can give evidence-based, kind examples.",
+  "desc": "A balanced, non-shaming look at food as fuel and as chemistry for a working body, including variety, hydration and conditions some people have (allergies, diabetes) as facts, not gossip.",
+  "vocab": "diet, nutrient, balanced, function, energy, health, evidence, variety",
+  "ws": "Using evidence to support a claim; distinguishing a strong reason from a fad; presenting findings carefully.",
+  "exp": "With a grown-up, look at a typical day's food in your family (no scoring the family). Match foods to jobs (energy, growth and repair, staying well). Talk about advertising claims on a cereal box or a 'health' snack and ask what evidence is missing. Optional: plan one balanced meal the family actually likes, including different cultural foods.",
+  "kit": "A day's menu or packets, a cereal box, paper, a grown-up.",
+  "safety": "Do not weigh the child, count calories, or comment on body size. Avoid 'good/bad' people language. Respect family, faith and allergy needs. Be careful if a child has a difficult relationship with food — a grown-up should lead and can skip food diaries. No detox myths presented as fact.",
+  "adult": "yes",
+  "ix": "Sort claims: evidence-based vs advert. Build a balanced meal for a busy day. Practice: how diet can support the circulatory system (a simple, accurate link). Parent notes. Exit: diet affects how the body functions, said kindly.",
+  "misc": "A single food makes you healthy or unhealthy; supplements replace meals; a tea can 'clean the blood' in a magic way; children should restrict food to look like an influencer; if you are slim you are healthy; protein is only in meat; this lesson is a weigh-in.",
+  "skin": "older",
+  "sticker": {
+    "emoji": "🥗",
+    "label": "Diet and Function"
+  },
+  "images": [
+    {
+      "file": "SCI-Y6-L012-learn.webp",
+      "slot": "learn",
+      "widget": "scene",
+      "aspect": "16:9",
+      "shows": "A single clear teaching scene for “Diet and the body” (Animals including humans). A balanced, non-shaming look at food as fuel and as chemistry for a working body, including variety, hydration and conditions some people have (allergies, diabetes) as facts, not gossip. Show the key idea in one picture a Year 6 child can read at a glance. Faces on objects where it makes sense. No words.",
+      "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. A single clear teaching scene for the lesson idea, uncluttered, with the key objects large and obvious. A single clear teaching scene for “Diet and the body” (Animals including humans). A balanced, non-shaming look at food as fuel and as chemistry for a working body, including variety, hydration and conditions some people have (allergies, diabetes) as facts, not gossip. Show the key idea in one picture a Year 6 child can read at a glance. Faces on objects where it makes sense. No words. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+      "hotspots": [],
+      "hotspot_notes": "No hotspots required."
+    }
+  ],
+  "lesson": 12,
+  "subject": "Science",
+  "strand": "Animals including humans",
+  "subtitle": "I can recognise that diet affects the way the body functions, and I can give evidence-based, kind examples.",
+  "chips": [
+    "Nutrition",
+    "Body function",
+    "Evidence"
+  ],
+  "objects": "cookies",
+  "source": "NOVA KS2 Science V2 curriculum; lesson 012.",
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "Food has many jobs",
+      "jeff": [
+        "Diet means the foods and drinks we usually have, not a plan to change body size. Different nutrients help our bodies work.",
+        "Think back to blood carrying nutrients to cells. What do the cells use them for?"
+      ],
+      "parent": "Do not weigh the child, count calories, or comment on body size. Avoid 'good/bad' people language. Respect family, faith and allergy needs. Be careful if a child has a difficult relationship with food — a grown-up should lead and can skip food diaries. No detox myths presented as fact.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "What does diet mean?",
+          "answer": "The foods and drinks someone usually has",
+          "choices": [
+            "Only a weight-loss plan",
+            "Only vegetables",
+            "A way to judge people",
+            "The foods and drinks someone usually has"
+          ],
+          "hint": "Think about everyday meals and drinks.",
+          "explain": "Diet describes what we usually eat and drink."
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "Where do absorbed nutrients travel?",
+          "answer": "In the blood to cells",
+          "choices": [
+            "Through the skin as whole meals",
+            "In the blood to cells",
+            "Only inside the stomach",
+            "Only in bones"
+          ],
+          "hint": "Recall circulation.",
+          "explain": "Blood carries absorbed nutrients to cells."
+        },
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "s3",
+          "title": "Match the supplies",
+          "prompt": "Choose the best match.",
+          "options": [
+            "Energy",
+            "Growth and repair",
+            "Hydration"
+          ],
+          "items": [
+            {
+              "text": "Starchy foods such as rice",
+              "ans": "Energy",
+              "why": "Starch is broken down into sugars used for energy."
+            },
+            {
+              "text": "Protein in beans",
+              "ans": "Growth and repair",
+              "why": "Protein supplies building blocks."
+            },
+            {
+              "text": "Drinking water",
+              "ans": "Hydration",
+              "why": "Water helps cells and blood function."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "Variety supports the body",
+      "jeff": [
+        "Carbohydrates and fats supply energy. Proteins help build and repair tissues. Vitamins and minerals support many processes; water helps blood transport substances.",
+        "No single food does everything. Different foods and cultural meals can meet the same needs. Some people need adaptations for allergies or diabetes; their care plan matters."
+      ],
+      "parent": "Do not weigh the child, count calories, or comment on body size. Avoid 'good/bad' people language. Respect family, faith and allergy needs. Be careful if a child has a difficult relationship with food — a grown-up should lead and can skip food diaries. No detox myths presented as fact.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "l-diagram",
+          "title": "Explore a varied meal and drink",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y6-L012-learn.svg",
+          "alt": "Plate with grains, vegetables, beans and fruit, beside water.",
+          "labels": [
+            "grains",
+            "vegetables",
+            "beans",
+            "fruit",
+            "water"
+          ],
+          "targets": [
+            {
+              "id": "grains",
+              "label": "grains",
+              "x_pct": 35,
+              "y_pct": 34,
+              "x": 140,
+              "y": 102,
+              "hint": "Look at the golden section at upper left."
+            },
+            {
+              "id": "vegetables",
+              "label": "vegetables",
+              "x_pct": 54,
+              "y_pct": 34,
+              "x": 216,
+              "y": 102,
+              "hint": "Find the green florets."
+            },
+            {
+              "id": "beans",
+              "label": "beans",
+              "x_pct": 35,
+              "y_pct": 65,
+              "x": 140,
+              "y": 195,
+              "hint": "Look for the brown beans."
+            },
+            {
+              "id": "fruit",
+              "label": "fruit",
+              "x_pct": 53,
+              "y_pct": 65,
+              "x": 212,
+              "y": 195,
+              "hint": "Find the colourful fruit pieces."
+            },
+            {
+              "id": "water",
+              "label": "water",
+              "x_pct": 80,
+              "y_pct": 51,
+              "x": 320,
+              "y": 153,
+              "hint": "Find the glass."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "l1",
+          "prompt": "What is one job of protein?",
+          "answer": "Growth and repair",
+          "choices": [
+            "Making blood flow without a heart",
+            "Removing the need for sleep",
+            "Growth and repair",
+            "Replacing all water"
+          ],
+          "hint": "Think of building and repairing tissues.",
+          "explain": "Protein provides building blocks for growth and repair."
+        },
+        {
+          "type": "mcq",
+          "id": "l2",
+          "prompt": "Why drink water regularly?",
+          "answer": "It replaces water lost and supports body processes",
+          "choices": [
+            "It replaces water lost and supports body processes",
+            "It replaces every nutrient",
+            "It cleans blood magically",
+            "It means food is unnecessary"
+          ],
+          "hint": "Water is lost each day.",
+          "explain": "Water helps cells function and is part of blood plasma."
+        },
+        {
+          "type": "mcq",
+          "id": "l3",
+          "prompt": "Which food can supply protein?",
+          "answer": "Lentils",
+          "choices": [
+            "Cooking sugar",
+            "Lentils",
+            "Plain water",
+            "Table salt"
+          ],
+          "hint": "Protein comes from plants as well as animals.",
+          "explain": "Lentils, beans, eggs, fish and many other foods supply protein."
+        },
+        {
+          "type": "mcq",
+          "id": "l4",
+          "prompt": "Why is variety useful?",
+          "answer": "Different foods supply different nutrients",
+          "choices": [
+            "It makes allergies disappear",
+            "It guarantees nobody gets ill",
+            "Different foods supply different nutrients",
+            "One food supplies everything"
+          ],
+          "hint": "Think of different jobs.",
+          "explain": "A varied diet can support many body functions."
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Evidence or advertising?",
+      "jeff": [
+        "A claim is something someone says is true. Evidence is information that supports or challenges it. A bright package is not proof.",
+        "Look at ingredients and nutrition information, and ask what reliable research actually shows. A tea cannot magically clean blood: organs such as kidneys and liver handle waste."
+      ],
+      "parent": "Do not weigh the child, count calories, or comment on body size. Avoid 'good/bad' people language. Respect family, faith and allergy needs. Be careful if a child has a difficult relationship with food — a grown-up should lead and can skip food diaries. No detox myths presented as fact.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "e1",
+          "title": "Which claim is supported?",
+          "prompt": "Choose the best match.",
+          "options": [
+            "Evidence-based",
+            "Advertising without evidence"
+          ],
+          "items": [
+            {
+              "text": "Water helps replace fluid lost through sweat",
+              "ans": "Evidence-based",
+              "why": "This is an established body process."
+            },
+            {
+              "text": "This drink magically cleans your blood",
+              "ans": "Advertising without evidence",
+              "why": "The claim gives no evidence and misrepresents how organs work."
+            },
+            {
+              "text": "Beans supply protein",
+              "ans": "Evidence-based",
+              "why": "Food composition provides evidence."
+            },
+            {
+              "text": "This cereal guarantees perfect health",
+              "ans": "Advertising without evidence",
+              "why": "A guarantee about health needs evidence and ignores many factors."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "e2",
+          "prompt": "A snack says “super healthy”. What should you ask?",
+          "answer": "What evidence supports the claim?",
+          "choices": [
+            "Does an influencer like it?",
+            "Is the packet shiny?",
+            "Is the advert loud?",
+            "What evidence supports the claim?"
+          ],
+          "hint": "Look for information rather than persuasion.",
+          "explain": "A claim needs reliable evidence."
+        },
+        {
+          "type": "explain",
+          "id": "e3",
+          "prompt": "Why is a single food not enough to guarantee health?",
+          "model": "Different nutrients have different jobs; health also depends on many factors, not just food.",
+          "starter": "My evidence is…",
+          "parent": "Accept equivalent explanations, not judgments about people."
+        },
+        {
+          "type": "mcq",
+          "id": "e4",
+          "prompt": "Why might two children need different foods?",
+          "answer": "Allergies, cultural needs or individual medical advice",
+          "choices": [
+            "Everyone needs exactly the same meals",
+            "One must be better than the other",
+            "Allergies, cultural needs or individual medical advice",
+            "Body size proves which diet is best"
+          ],
+          "hint": "People have different needs.",
+          "explain": "Food needs vary; respect allergies, medical advice and family choices."
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Plan a meal and test a claim",
+      "jeff": [
+        "Use an imaginary menu or a family meal if everyone is comfortable. Match the foods to their jobs; no scoring, calorie counting or body comparisons.",
+        "A meal might include rice, lentils, vegetables and water, or other foods that do similar jobs. Balance can be achieved over time, not by making every plate identical."
+      ],
+      "parent": "Do not weigh the child, count calories, or comment on body size. Avoid 'good/bad' people language. Respect family, faith and allergy needs. Be careful if a child has a difficult relationship with food — a grown-up should lead and can skip food diaries. No detox myths presented as fact.",
+      "blocks": [
+        {
+          "type": "activity",
+          "id": "p-activity",
+          "title": "Investigate a menu and an advert with a grown-up",
+          "steps": [
+            "Choose an imaginary menu or a family menu, without scoring anyone.",
+            "Match foods to energy, growth and repair, and staying well; include a drink.",
+            "Read one food packet claim and identify what information or evidence is missing.",
+            "Design a meal your family might enjoy, respecting allergies, culture and medical needs."
+          ],
+          "finish": "Explain two food jobs and one question about the advert.",
+          "parent": "Do not weigh the child, count calories, or comment on body size. Avoid 'good/bad' people language. Respect family, faith and allergy needs. Be careful if a child has a difficult relationship with food — a grown-up should lead and can skip food diaries. No detox myths presented as fact."
+        },
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "p-sort",
+          "title": "Build a varied meal",
+          "prompt": "Choose the best match.",
+          "options": [
+            "Energy source",
+            "Protein source",
+            "Vitamins and minerals",
+            "Drink"
+          ],
+          "items": [
+            {
+              "text": "Rice",
+              "ans": "Energy source",
+              "why": "Rice supplies carbohydrate."
+            },
+            {
+              "text": "Chickpeas",
+              "ans": "Protein source",
+              "why": "Chickpeas supply protein as well as other nutrients."
+            },
+            {
+              "text": "Broccoli",
+              "ans": "Vitamins and minerals",
+              "why": "Vegetables supply a range of vitamins and minerals."
+            },
+            {
+              "text": "Water",
+              "ans": "Drink",
+              "why": "Water replaces fluid losses."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "p1",
+          "prompt": "What makes this meal useful: rice, chickpeas, broccoli and water?",
+          "answer": "It provides a range of nutrients and fluid",
+          "choices": [
+            "It has only one nutrient",
+            "It replaces all other meals",
+            "It guarantees perfect health",
+            "It provides a range of nutrients and fluid"
+          ],
+          "hint": "Think of the different jobs.",
+          "explain": "Different foods contribute different nutrients."
+        },
+        {
+          "type": "mcq",
+          "id": "p2",
+          "prompt": "How can a varied diet support circulation?",
+          "answer": "Nutrients support body tissues and water helps maintain blood fluid",
+          "choices": [
+            "Protein stops blood moving",
+            "Food travels whole in blood",
+            "Nutrients support body tissues and water helps maintain blood fluid",
+            "A special tea replaces the heart"
+          ],
+          "hint": "Recall what blood carries.",
+          "explain": "Water is part of plasma; nutrients support body tissues, including the heart."
+        },
+        {
+          "type": "mcq",
+          "id": "p3",
+          "prompt": "Can supplements normally replace a varied diet?",
+          "answer": "No; they do not replace all the benefits of food",
+          "choices": [
+            "Only if colourful",
+            "Yes, if advertised",
+            "No; they do not replace all the benefits of food",
+            "Yes, always"
+          ],
+          "hint": "Food provides a mixture of nutrients and fibre.",
+          "explain": "Some people need supplements on professional advice, but they are not a replacement for meals."
+        },
+        {
+          "type": "mcq",
+          "id": "p4",
+          "prompt": "What is a respectful response to a food allergy?",
+          "answer": "Follow the person’s safe food plan",
+          "choices": [
+            "Follow the person’s safe food plan",
+            "Tell them to try a little anyway",
+            "Judge their choices",
+            "Ignore ingredient information"
+          ],
+          "hint": "Allergies can be serious.",
+          "explain": "Respect allergy plans and check with a grown-up."
+        },
+        {
+          "type": "input",
+          "id": "p5",
+          "prompt": "What word means information that supports a claim?",
+          "answer": "evidence",
+          "hint": "Scientists use it to test claims.",
+          "inputmode": "text",
+          "explain": "Evidence supports or challenges a claim."
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Explain diet and body function",
+      "jeff": [
+        "You can explain how foods and drinks support body processes without judging anyone. Use evidence, not promises."
+      ],
+      "parent": "Do not weigh the child, count calories, or comment on body size. Avoid 'good/bad' people language. Respect family, faith and allergy needs. Be careful if a child has a difficult relationship with food — a grown-up should lead and can skip food diaries. No detox myths presented as fact.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "What is the strongest reason to choose a variety of foods?",
+          "answer": "Different nutrients support different body functions",
+          "choices": [
+            "One meal changes everything",
+            "It guarantees a particular body shape",
+            "Different nutrients support different body functions",
+            "All foods contain exactly the same nutrients"
+          ],
+          "hint": "Recall energy, repair and hydration.",
+          "explain": "Variety helps supply different nutrients."
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "Which statement is scientifically sound?",
+          "answer": "Health has many influences; body size alone does not show health",
+          "choices": [
+            "Health has many influences; body size alone does not show health",
+            "Children should copy influencers’ restrictive diets",
+            "One food makes someone unhealthy",
+            "Slim people are always healthy"
+          ],
+          "hint": "Avoid judging health from appearance.",
+          "explain": "Health is complex and cannot be judged by appearance alone."
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "Which is the best way to evaluate an advert?",
+          "answer": "Ask for reliable evidence and check what the claim actually says",
+          "choices": [
+            "Believe every promise",
+            "Ask for reliable evidence and check what the claim actually says",
+            "Choose by packet colour",
+            "Trust it because it is popular"
+          ],
+          "hint": "Claims need support.",
+          "explain": "Reliable evidence is stronger than advertising."
+        },
+        {
+          "type": "explain",
+          "id": "x4",
+          "prompt": "Explain how a varied diet and water help the body function.",
+          "model": "Carbohydrates and fats supply energy, protein helps growth and repair, and vitamins and minerals support body processes. Water helps cells function and blood transport substances. Different people can meet these needs with different foods.",
+          "starter": "My evidence is…",
+          "parent": "Accept equivalent explanations, not judgments about people."
+        }
+      ]
+    }
+  ]
+}

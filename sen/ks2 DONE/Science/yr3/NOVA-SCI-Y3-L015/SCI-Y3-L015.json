@@ -1,0 +1,524 @@
+{
+  "id": "SCI-Y3-L015",
+  "year": 3,
+  "lesson": 15,
+  "subject": "Science",
+  "strand": "Animals including humans",
+  "title": "Muscles for movement",
+  "subtitle": "I can explain that muscles help us move, and that many muscles pull on bones to make the body move.",
+  "chips": [
+    "Movement",
+    "Human body",
+    "🔬 Science"
+  ],
+  "skin": "younger",
+  "objects": "cookies",
+  "sticker": {
+    "emoji": "💪",
+    "label": "Muscle Mover"
+  },
+  "phase": "first steps",
+  "source": "NOVA KS2 Science v2 curriculum plan, SCI-Y3-L015",
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "What makes your arm move?",
+      "jeff": [
+        "Your skeleton is brilliant, but it needs a pulling team! Let’s find out how muscles help it move."
+      ],
+      "parent": "Do not over-exercise, strain or compare muscle size. Skip or adapt if a child has an arm or joint injury. A grown-up uses scissors and the fastener. Rubber bands can sting if snapped — supervise.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "What is a joint?",
+          "answer": "where bones meet",
+          "choices": [
+            "a type of skin",
+            "where bones meet",
+            "a food"
+          ],
+          "hint": "Think about your elbow.",
+          "explain": "A joint is where bones meet."
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "What helps bones move?",
+          "answer": "muscles",
+          "choices": [
+            "hair",
+            "muscles",
+            "teeth"
+          ],
+          "hint": "Think of bending your arm.",
+          "explain": "Muscles help move bones."
+        },
+        {
+          "type": "mcq",
+          "id": "s3",
+          "prompt": "Where do we have muscles?",
+          "answer": "throughout the body",
+          "choices": [
+            "only in arms",
+            "throughout the body",
+            "only in athletes"
+          ],
+          "hint": "Think about walking and smiling.",
+          "explain": "Everyone has muscles throughout their body."
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "Muscles pull, not push",
+      "jeff": [
+        "Imagine your muscles as a team of tiny tug-of-war champions. One pulls while another can relax."
+      ],
+      "parent": "Do not over-exercise, strain or compare muscle size. Skip or adapt if a child has an arm or joint injury. A grown-up uses scissors and the fastener. Rubber bands can sting if snapped — supervise.",
+      "blocks": [
+        {
+          "type": "board",
+          "id": "muscleboard",
+          "title": "The pulling team",
+          "concepts": [
+            {
+              "title": "How muscles move bones",
+              "keyWords": "muscle, contract, relax, tendon, joint",
+              "remember": "Muscles pull bones around joints.",
+              "watch": "Muscles pull, not push.",
+              "scene": {
+                "type": "cards",
+                "items": [
+                  "Bones and joints",
+                  "Muscle and tendon",
+                  "Contract and bend",
+                  "Relax and straighten",
+                  "Brain sends signal"
+                ],
+                "hidden": true
+              },
+              "beats": [
+                {
+                  "say": "Bones give the body support. A joint is where bones meet. Many joints let bones move.",
+                  "write": "Bones meet at joints.",
+                  "do": [
+                    {
+                      "show": 0
+                    }
+                  ]
+                },
+                {
+                  "say": "Muscles are living tissue. Many muscles attach to bones through strong cords called tendons.",
+                  "write": "Muscle connects to bone.",
+                  "do": [
+                    {
+                      "show": 1
+                    }
+                  ]
+                },
+                {
+                  "say": "When a muscle contracts, it pulls. The muscle at the front of your upper arm can shorten and pull your forearm up.",
+                  "write": "Contract = pull.",
+                  "do": [
+                    {
+                      "show": 2
+                    }
+                  ]
+                },
+                {
+                  "say": "Muscles cannot push bones. To straighten your elbow, a muscle at the back of your arm contracts while the front muscle relaxes.",
+                  "write": "Muscles work in pairs.",
+                  "do": [
+                    {
+                      "show": 3
+                    }
+                  ]
+                },
+                {
+                  "say": "Your brain sends signals to muscles. The muscles pull bones around joints. That is how many body movements happen.",
+                  "write": "Signal → pull → movement.",
+                  "do": [
+                    {
+                      "show": 4
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "widget",
+          "widget": "predictreveal",
+          "id": "armmodel",
+          "title": "Predict the pull",
+          "scene": "plants",
+          "setup_image_file": "art/SCI-Y3-L015-predict.svg",
+          "result_image_file": "art/SCI-Y3-L015-predict-result.svg",
+          "items": [
+            {
+              "q": "If the red model muscle shortens, what will the joint do?",
+              "choices": [
+                "bend",
+                "stay straight",
+                "turn into a muscle"
+              ],
+              "answer": "bend",
+              "hint": "The red strip pulls the far end towards the upper card.",
+              "why": "The shorter red strip pulls the lower card around the joint. A real muscle contracts to pull on a bone."
+            }
+          ]
+        },
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "parts",
+          "title": "Find the model parts",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y3-L015-predict.svg",
+          "alt": "Two ivory card bones joined by a gold pivot, with a red pulling strip.",
+          "labels": [
+            "bone",
+            "joint",
+            "muscle"
+          ],
+          "targets": [
+            {
+              "id": "bone",
+              "label": "bone",
+              "x_pct": 35,
+              "y_pct": 70,
+              "hint": "Find the ivory card."
+            },
+            {
+              "id": "joint",
+              "label": "joint",
+              "x_pct": 50,
+              "y_pct": 70.4,
+              "hint": "Find the gold pivot."
+            },
+            {
+              "id": "muscle",
+              "label": "muscle",
+              "x_pct": 64,
+              "y_pct": 63,
+              "hint": "Find the red strip."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "l1",
+          "prompt": "When a muscle contracts to bend your elbow, what does it do?",
+          "answer": "pulls a bone",
+          "choices": [
+            "makes a new bone",
+            "pulls a bone",
+            "pushes a bone"
+          ],
+          "hint": "Think about the red strip.",
+          "explain": "The muscle pulls on a bone."
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Try a gentle observation",
+      "jeff": [
+        "If it is comfortable, gently bend your elbow. Can you notice a change in your upper arm?"
+      ],
+      "parent": "Do not over-exercise, strain or compare muscle size. Skip or adapt if a child has an arm or joint injury. A grown-up uses scissors and the fastener. Rubber bands can sting if snapped — supervise. Optional: rest a hand on the upper arm, slowly bend and straighten the elbow. Notice the front muscle becoming firmer as it works. No need to measure strength.",
+      "blocks": [
+        {
+          "type": "explain",
+          "id": "e1",
+          "prompt": "Why might the front upper-arm muscle feel firmer as you bend?",
+          "model": "It is **contracting** and pulling on the forearm bone.",
+          "starter": "The muscle is…",
+          "parent": "Listen for the scientific idea, not exact wording."
+        },
+        {
+          "type": "mcq",
+          "id": "e2",
+          "prompt": "What might you feel as the front muscle works?",
+          "answer": "it becomes firmer",
+          "choices": [
+            "it disappears",
+            "it becomes a bone",
+            "it becomes firmer"
+          ],
+          "hint": "Notice the change, not its size.",
+          "explain": "A working muscle can feel firmer."
+        },
+        {
+          "type": "mcq",
+          "id": "e3",
+          "prompt": "Which muscle helps straighten your elbow?",
+          "answer": "a muscle at the back of the upper arm",
+          "choices": [
+            "the front muscle pushing",
+            "a muscle at the back of the upper arm",
+            "a muscle in your foot"
+          ],
+          "hint": "A different muscle pulls.",
+          "explain": "The back muscle contracts to straighten the elbow."
+        },
+        {
+          "type": "mcq",
+          "id": "e4",
+          "prompt": "What does the gold fastener stand for in our model?",
+          "answer": "a joint",
+          "choices": [
+            "a joint",
+            "a brain",
+            "a tendon"
+          ],
+          "hint": "It joins the two cards.",
+          "explain": "The fastener represents the elbow joint."
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Become a movement detective",
+      "jeff": [
+        "Let’s solve some movement mysteries, then build a model with a grown-up if you want to."
+      ],
+      "parent": "Do not over-exercise, strain or compare muscle size. Skip or adapt if a child has an arm or joint injury. A grown-up uses scissors and the fastener. Rubber bands can sting if snapped — supervise. Optional model kit: Your arm, card, a paper fastener or split pin, a rubber band or string, scissors, a grown-up. Use string rather than an elastic band if safer. Adult prepares card strips and joins them with a split pin; attach string on one side of the pivot so pulling bends the model. Compare before and after.",
+      "blocks": [
+        {
+          "type": "order",
+          "id": "p1",
+          "prompt": "Put the movement events in order.",
+          "items": [
+            "Bone moves at the joint",
+            "Muscle contracts and pulls",
+            "Brain sends a signal"
+          ],
+          "answer": [
+            "Brain sends a signal",
+            "Muscle contracts and pulls",
+            "Bone moves at the joint"
+          ],
+          "hint": "The brain sends the first signal.",
+          "explain": "A signal tells the muscle to contract and pull."
+        },
+        {
+          "type": "sort",
+          "id": "p2",
+          "prompt": "Sort these movement ideas.",
+          "bins": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "tiles": [
+            {
+              "text": "Muscles pull bones",
+              "bin": "t"
+            },
+            {
+              "text": "Muscles push bones",
+              "bin": "f"
+            },
+            {
+              "text": "Everyone has muscles",
+              "bin": "t"
+            },
+            {
+              "text": "Skeletons move themselves",
+              "bin": "f"
+            }
+          ],
+          "hint": "Remember the pulling team.",
+          "explain": "Muscles pull to move bones; everyone has muscles."
+        },
+        {
+          "type": "input",
+          "id": "p3",
+          "prompt": "A muscle pulls when it begins to _____.",
+          "answer": "contract",
+          "hint": "It begins with c.",
+          "inputmode": "text",
+          "explain": "Contract means to tighten and pull."
+        },
+        {
+          "type": "mcq",
+          "id": "p4",
+          "prompt": "What connects many muscles to bones?",
+          "answer": "tendons",
+          "choices": [
+            "tendons",
+            "hair",
+            "skin"
+          ],
+          "hint": "These are strong cords.",
+          "explain": "Tendons attach many muscles to bones."
+        },
+        {
+          "type": "mcq",
+          "id": "p5",
+          "prompt": "What does the red strip represent?",
+          "answer": "a pulling muscle",
+          "choices": [
+            "a pulling muscle",
+            "a brain signal",
+            "a bone"
+          ],
+          "hint": "It shortens to move the card.",
+          "explain": "The red strip models a muscle."
+        },
+        {
+          "type": "mcq",
+          "id": "p6",
+          "prompt": "Are fat and muscle the same tissue?",
+          "answer": "no, they are different tissues",
+          "choices": [
+            "yes, always",
+            "only in children",
+            "no, they are different tissues"
+          ],
+          "hint": "They have different jobs.",
+          "explain": "Fat and muscle are different tissues."
+        },
+        {
+          "type": "mcq",
+          "id": "p7",
+          "prompt": "Which action uses muscles outside your arms?",
+          "answer": "walking",
+          "choices": [
+            "only bending an elbow",
+            "walking",
+            "none"
+          ],
+          "hint": "Think about your legs.",
+          "explain": "Leg muscles help you walk."
+        },
+        {
+          "type": "mcq",
+          "id": "p8",
+          "prompt": "What is a useful observation in this investigation?",
+          "answer": "the muscle feels firmer when working",
+          "choices": [
+            "the muscle feels firmer when working",
+            "whose arm looks best",
+            "whose muscle is biggest"
+          ],
+          "hint": "Observe a change, not a person’s size.",
+          "explain": "Scientists record changes rather than compare bodies."
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Earn your Muscle Mover sticker",
+      "jeff": [
+        "You cracked the mystery! Tell me how your muscles and skeleton work together."
+      ],
+      "parent": "Do not over-exercise, strain or compare muscle size. Skip or adapt if a child has an arm or joint injury. A grown-up uses scissors and the fastener. Rubber bands can sting if snapped — supervise. Listen for contraction, pulling and movement at a joint.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "What makes many bones move?",
+          "answer": "a muscle pulling on them",
+          "choices": [
+            "hair growing",
+            "a muscle pulling on them",
+            "a bone pushing itself"
+          ],
+          "hint": "Think of the card model.",
+          "explain": "Many muscles pull on bones."
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "What happens at the elbow when your front upper-arm muscle pulls?",
+          "answer": "the elbow bends",
+          "choices": [
+            "the elbow becomes a bone",
+            "the elbow bends",
+            "the arm grows longer"
+          ],
+          "hint": "Think of the pivot.",
+          "explain": "The forearm moves around the elbow joint."
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "Why do many muscles work in pairs?",
+          "answer": "each can pull in a different direction",
+          "choices": [
+            "bones have no joints",
+            "one pushes the other bone",
+            "each can pull in a different direction"
+          ],
+          "hint": "Muscles can pull but not push.",
+          "explain": "Different muscles pull to move bones in different directions."
+        },
+        {
+          "type": "explain",
+          "id": "x4",
+          "prompt": "Explain how muscles help your arm move.",
+          "model": "A **muscle contracts** and pulls on a **bone**. The bone moves around a **joint**.",
+          "starter": "When a muscle contracts…",
+          "parent": "Listen for the scientific idea, not exact wording."
+        }
+      ]
+    }
+  ],
+  "curriculum": {
+    "id": "SCI-Y3-L015",
+    "year": 3,
+    "n": 15,
+    "term": 3,
+    "term_name": "Spring 1",
+    "unit": "Animals including humans",
+    "title": "Muscles for movement",
+    "objective": "I can explain that muscles help us move, and that many muscles pull on bones to make the body move.",
+    "desc": "A feel-the-muscle mini enquiry and a simple model of a pulling muscle, without any fitness shaming.",
+    "vocab": "muscle, move, pull, contract, relax, tendon (optional), joint",
+    "ws": "Making careful observations of a change (muscle feeling firmer when it works); recording a simple explanation.",
+    "exp": "Rest a hand on the upper arm. Slowly bend and straighten the elbow and feel the muscle change. Then make a simple model: two card 'bones' with a paper-fastener joint and a rubber band or string 'muscle' that pulls the arm to bend. A grown-up helps with the fastener.",
+    "kit": "Your arm, card, a paper fastener or split pin, a rubber band or string, scissors, a grown-up.",
+    "safety": "Do not over-exercise, strain or compare muscle size. Skip or adapt if a child has an arm or joint injury. A grown-up uses scissors and the fastener. Rubber bands can sting if snapped — supervise.",
+    "adult": "yes",
+    "ix": "Predict-then-reveal: what does the upper-arm muscle do when you lift? Animated arm model. Label muscle and bone. Practice: MCQ and order 'brain signals, muscle pulls, bone moves'. Exit: muscles pull.",
+    "misc": "Muscles push bones (they pull); only sportspeople have muscles; fat and muscle are the same; muscles work only in the arms; the skeleton moves on its own.",
+    "skin": "younger",
+    "sticker": "💪 Muscle Mover",
+    "images": [
+      {
+        "file": "SCI-Y3-L015-predict.webp",
+        "slot": "predict",
+        "widget": "predictreveal",
+        "aspect": "16:9",
+        "shows": "The experiment SET-UP for this lesson: Muscles for movement. Show the starting scene clearly, before the change, with matching characters that can appear again in the result picture. Faces: hopeful or waiting, not yet the final mood. Home experiment flavour: Rest a hand on the upper arm. Slowly bend and straighten the elbow and feel the muscle change. Then make a simple model: two card 'bones' with a paper-fastener joint and a rubber band or string 'muscle' that pulls the arm to bend. A grown-u",
+        "prompt": "A bright children's-book cartoon illustration, clean flat vector style, bold outlines, soft mint (#E7F7F4) and cream background, teal accents (#0F8F83), leaf green (#29d17a), sun yellow (#ffd34d), terracotta pots (#c9844a). Give friendly faces (simple oval eyes and a clear smile or sad/wilted mouth, optional rosy cheeks) to objects where it makes sense: plants, the Sun, lamps, torches, pots, watering cans, bulbs, cells (batteries), switches, magnets, musical instruments, friendly planets. Happy faces when things are healthy, lit, complete or working; sad or droopy faces when things are in the dark, wilted, empty or broken. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. This is the EXPERIMENT SET-UP, before the change. Leave space for a matching result picture later, same camera, same characters, same layout. The experiment SET-UP for this lesson: Muscles for movement. Show the starting scene clearly, before the change, with matching characters that can appear again in the result picture. Faces: hopeful or waiting, not yet the final mood. Home experiment flavour: Rest a hand on the upper arm. Slowly bend and straighten the elbow and feel the muscle change. Then make a simple model: two card 'bones' with a paper-fastener joint and a rubber band or string 'muscle' that pulls the arm to bend. A grown-u Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots. Keep set-up and result as the same scene so they can fade."
+      },
+      {
+        "file": "SCI-Y3-L015-predict-result.webp",
+        "slot": "predict-result",
+        "widget": "predictreveal",
+        "aspect": "16:9",
+        "shows": "The experiment RESULT for this lesson: Muscles for movement. Same camera, same characters and layout as the set-up. Show what changed (growth, a shadow appearing, a lamp lighting, layers settling, ice melting, a magnet moving, and so on) with faces that match the outcome (happy/glowing vs sad/droopy/dark).",
+        "prompt": "A bright children's-book cartoon illustration, clean flat vector style, bold outlines, soft mint (#E7F7F4) and cream background, teal accents (#0F8F83), leaf green (#29d17a), sun yellow (#ffd34d), terracotta pots (#c9844a). Give friendly faces (simple oval eyes and a clear smile or sad/wilted mouth, optional rosy cheeks) to objects where it makes sense: plants, the Sun, lamps, torches, pots, watering cans, bulbs, cells (batteries), switches, magnets, musical instruments, friendly planets. Happy faces when things are healthy, lit, complete or working; sad or droopy faces when things are in the dark, wilted, empty or broken. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. This is the RESULT after the change, using the SAME camera, characters and layout as the set-up picture, so a fade looks like a time-lapse not a cut. The experiment RESULT for this lesson: Muscles for movement. Same camera, same characters and layout as the set-up. Show what changed (growth, a shadow appearing, a lamp lighting, layers settling, ice melting, a magnet moving, and so on) with faces that match the outcome (happy/glowing vs sad/droopy/dark). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots. Keep set-up and result as the same scene so they can fade."
+      }
+    ]
+  }
+}

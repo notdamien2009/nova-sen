@@ -1,0 +1,5 @@
+SCI-Y5-L003 — Life cycle of an amphibian
+PASS: source curriculum row and all three image slots retained; 23 tracked blocks; 5 stages; factory validation and build; SVG XML parsing; original engine/templates unchanged.
+Artwork: image generation rate-limited; approved SVG fallback for all three assets. Four label hotspots adjusted to match four stages rather than generic three planned positions. Prediction shows spawn hatching into tadpoles, with full four-stage progression in label/order activities.
+Safety: adult-supervised pond observation from bank, no collection, no entering water.
+BLOCKED: Chrome QA harness file navigation ERR_BLOCKED_BY_ADMINISTRATOR; full interaction, screenshot, animation, responsive and audio checks not verified. Harness also could not write its hard-coded report destination. Not production-ready certified.

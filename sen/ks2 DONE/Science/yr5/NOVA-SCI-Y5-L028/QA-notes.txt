@@ -1,0 +1,1 @@
+Matched generated panels extracted and letterboxed to 16:9. Lesson-specific untracked linked model added after factory build; step and reset tested. Desktop harness uses direct HTML loading and mocked localStorage; actual persistence, narration, mobile and normal-motion animations not verified. Earlier lesson 023 is not present in the current mounted files.

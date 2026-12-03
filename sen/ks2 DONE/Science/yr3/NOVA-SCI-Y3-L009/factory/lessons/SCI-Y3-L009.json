@@ -1,0 +1,573 @@
+{
+  "id": "SCI-Y3-L009",
+  "year": 3,
+  "lesson": 9,
+  "subject": "Science",
+  "strand": "Plants",
+  "title": "Flowers, pollen and pollination",
+  "subtitle": "I can explain that flowers help the plant reproduce, and that pollen is moved from flower to flower in pollination.",
+  "chips": [
+    "Plants",
+    "Pollination",
+    "Science"
+  ],
+  "skin": "younger",
+  "objects": "cookies",
+  "sticker": {
+    "emoji": "🐝",
+    "label": "Pollen Courier"
+  },
+  "phase": "first steps",
+  "source": "NOVA KS2 Science v2 curriculum plan, SCI-Y3-L009",
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "Why do plants have flowers?",
+      "jeff": [
+        "Look at a flower. It is beautiful, but it has an important job too!"
+      ],
+      "parent": "Recall roots, stems and leaves. Ask what flowers might do. A grown-up supervises. Some flowers (lilies) are toxic to pets and can irritate skin — choose a milder flower and wash hands. Do not put pollen near eyes or mouths. Do not touch bees or wasps. Check pollen allergies before you start.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "recall",
+          "title": "Plant parts",
+          "intro": "Choose the group that fits each card.",
+          "options": [
+            "plant part",
+            "not a plant part"
+          ],
+          "items": [
+            {
+              "text": "petal",
+              "ans": "plant part",
+              "why": "Petals are parts of flowers."
+            },
+            {
+              "text": "root",
+              "ans": "plant part",
+              "why": "Roots anchor plants and take up water."
+            },
+            {
+              "text": "bee",
+              "ans": "not a plant part",
+              "why": "A bee is an insect."
+            },
+            {
+              "text": "leaf",
+              "ans": "plant part",
+              "why": "Leaves help make food."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "Which part of a flowering plant often has colourful petals?",
+          "answer": "flower",
+          "choices": [
+            "flower",
+            "root",
+            "stem"
+          ],
+          "hint": "Think of a daisy.",
+          "explain": "Petals are part of a flower."
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "What does reproduce mean?",
+          "answer": "make new living things of the same kind",
+          "choices": [
+            "make new living things of the same kind",
+            "grow taller only",
+            "drink water"
+          ],
+          "hint": "Think about making the next generation.",
+          "explain": "Reproduction makes new living things."
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "The pollen journey",
+      "jeff": [
+        "Let’s follow some tiny grains of pollen.",
+        "Watch what happens when a bee visits two flowers."
+      ],
+      "parent": "Teach that pollen transfer precedes seed formation. Stamen and stigma are optional vocabulary. A grown-up supervises. Some flowers (lilies) are toxic to pets and can irritate skin — choose a milder flower and wash hands. Do not put pollen near eyes or mouths. Do not touch bees or wasps. Check pollen allergies before you start.",
+      "blocks": [
+        {
+          "type": "board",
+          "id": "pollinationboard",
+          "title": "How flowers help plants reproduce",
+          "concepts": [
+            {
+              "title": "A tiny journey with a big job",
+              "keyWords": "pollen, nectar, pollination, reproduce",
+              "remember": "Pollination is the transfer of pollen to a stigma.",
+              "watch": "Pollination helps seeds form later. It is not seed dispersal.",
+              "scene": {
+                "type": "cards",
+                "items": [
+                  "Flower makes pollen",
+                  "Bee visits for nectar",
+                  "Pollen reaches stigma",
+                  "Seeds may form later"
+                ],
+                "hidden": true
+              },
+              "beats": [
+                {
+                  "say": "Flowers help flowering plants reproduce. That means making new plants of the same kind. Stamens make tiny grains called pollen.",
+                  "write": "Flowers help reproduction.",
+                  "do": [
+                    {
+                      "show": 0
+                    }
+                  ]
+                },
+                {
+                  "say": "Many colourful or scented flowers attract insects. Bees visit to collect nectar, a sugary liquid. Pollen may stick to them.",
+                  "write": "Insects can carry pollen.",
+                  "do": [
+                    {
+                      "show": 1
+                    }
+                  ]
+                },
+                {
+                  "say": "When the bee visits another flower of the same kind, pollen may reach its sticky stigma. Wind can also carry pollen in some plants.",
+                  "write": "Pollen reaches a stigma: pollination.",
+                  "do": [
+                    {
+                      "show": 2
+                    }
+                  ]
+                },
+                {
+                  "say": "After pollination, fertilisation may happen inside the flower. Seeds can then develop. Pollination is not the same as moving seeds.",
+                  "write": "Pollination helps seeds form later.",
+                  "do": [
+                    {
+                      "show": 3
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "flowerparts",
+          "title": "Look inside a flower",
+          "intro": "Petals surround the pollen-making stamens and the sticky stigma.",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y3-L009-label.webp",
+          "alt": "Pink flower with golden pollen-bearing stamens and a green central stigma, above a potted plant.",
+          "labels": [
+            "petal",
+            "stamen",
+            "stigma"
+          ],
+          "targets": [
+            {
+              "id": "petal",
+              "label": "petal",
+              "x": 90,
+              "y": 105,
+              "x_pct": 20,
+              "y_pct": 36,
+              "hint": "Look at the broad pink part."
+            },
+            {
+              "id": "stamen",
+              "label": "stamen",
+              "x": 150,
+              "y": 70,
+              "x_pct": 37,
+              "y_pct": 18,
+              "hint": "Look at the golden pollen-bearing part."
+            },
+            {
+              "id": "stigma",
+              "label": "stigma",
+              "x": 200,
+              "y": 20,
+              "x_pct": 50,
+              "y_pct": 7,
+              "hint": "Look at the sticky green tip in the centre."
+            }
+          ]
+        },
+        {
+          "type": "widget",
+          "widget": "predictreveal",
+          "id": "beevisit",
+          "title": "Where will the pollen go?",
+          "intro": "A bee visits a flower for nectar. Pollen sticks to its body. What may happen when it visits another flower of the same kind?",
+          "scene": "plants",
+          "setup_image_file": "art/SCI-Y3-L009-predict.svg",
+          "result_image_file": "art/SCI-Y3-L009-predict-result.svg",
+          "items": [
+            {
+              "q": "What may happen at the next flower?",
+              "choices": [
+                "some pollen reaches its stigma",
+                "the bee turns into a seed",
+                "the petals become roots"
+              ],
+              "answer": "some pollen reaches its stigma",
+              "why": "The bee can carry **pollen** to the sticky **stigma** of another flower. This is **pollination**.",
+              "hint": "Think about the yellow grains on the bee."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "l1",
+          "prompt": "What is nectar?",
+          "answer": "a sugary liquid made by flowers",
+          "choices": [
+            "a sugary liquid made by flowers",
+            "tiny seeds",
+            "soil dust"
+          ],
+          "hint": "Bees visit some flowers to feed.",
+          "explain": "Nectar is a sugary liquid that attracts many insects."
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Follow the evidence",
+      "jeff": [
+        "Not every flower needs a bee. Some plants use the wind to move pollen."
+      ],
+      "parent": "Compare insect and wind pollination. With adult supervision observe a daisy, tulip or carnation; sketch petals and visible pollen. A grown-up supervises. Some flowers (lilies) are toxic to pets and can irritate skin — choose a milder flower and wash hands. Do not put pollen near eyes or mouths. Do not touch bees or wasps. Check pollen allergies before you start.",
+      "blocks": [
+        {
+          "type": "order",
+          "id": "story",
+          "prompt": "Put the insect pollination story in order.",
+          "items": [
+            "The bee visits another flower of the same kind.",
+            "A bee visits a flower for nectar.",
+            "Pollen reaches the second flower’s stigma.",
+            "Pollen sticks to the bee."
+          ],
+          "answer": [
+            "A bee visits a flower for nectar.",
+            "Pollen sticks to the bee.",
+            "The bee visits another flower of the same kind.",
+            "Pollen reaches the second flower’s stigma."
+          ],
+          "hint": "Begin when the bee first visits a flower.",
+          "explain": "The bee carries pollen between flowers."
+        },
+        {
+          "type": "explain",
+          "id": "e1",
+          "prompt": "A bee has yellow grains on its body after visiting a flower. Explain what the grains might be.",
+          "model": "They may be **pollen** from the flower’s stamens. The bee may carry it to another flower.",
+          "starter": "The grains might be…",
+          "parent": "Listen for the scientific idea, not exact wording."
+        },
+        {
+          "type": "mcq",
+          "id": "e2",
+          "prompt": "Grass flowers can release pollen into the air. What may carry it?",
+          "answer": "wind",
+          "choices": [
+            "wind",
+            "roots",
+            "soil"
+          ],
+          "hint": "What moves air around?",
+          "explain": "Wind can carry pollen to another flower."
+        },
+        {
+          "type": "mcq",
+          "id": "e3",
+          "prompt": "Why might a brightly coloured, scented flower attract an insect?",
+          "answer": "the insect may find nectar there",
+          "choices": [
+            "the insect may find nectar there",
+            "the flower needs to eat the insect",
+            "the insect is planting seeds"
+          ],
+          "hint": "Think about the insect’s food.",
+          "explain": "Nectar attracts insects, which can help move pollen."
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Become a pollen courier",
+      "jeff": [
+        "Use what you have learned to solve these flower mysteries."
+      ],
+      "parent": "Encourage short spoken explanations. For home observation use paper, pencil, an adult and an optional hand lens. A grown-up supervises. Some flowers (lilies) are toxic to pets and can irritate skin — choose a milder flower and wash hands. Do not put pollen near eyes or mouths. Do not touch bees or wasps. Check pollen allergies before you start.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "p1",
+          "prompt": "Which flower part makes pollen?",
+          "answer": "stamen",
+          "choices": [
+            "stamen",
+            "petal",
+            "root"
+          ],
+          "hint": "Find the golden parts in the diagram.",
+          "explain": "Stamens make pollen."
+        },
+        {
+          "type": "mcq",
+          "id": "p2",
+          "prompt": "Which part receives pollen?",
+          "answer": "stigma",
+          "choices": [
+            "stigma",
+            "stem",
+            "leaf"
+          ],
+          "hint": "Find the sticky tip.",
+          "explain": "The stigma receives pollen."
+        },
+        {
+          "type": "mcq",
+          "id": "p3",
+          "prompt": "What is pollination?",
+          "answer": "pollen moving to a stigma",
+          "choices": [
+            "pollen moving to a stigma",
+            "seeds blowing away",
+            "roots taking up water"
+          ],
+          "hint": "Think about the bee journey.",
+          "explain": "Pollination is the transfer of pollen to a stigma."
+        },
+        {
+          "type": "mcq",
+          "id": "p4",
+          "prompt": "Are bees the only way pollen can move?",
+          "answer": "no, wind and other insects can move pollen",
+          "choices": [
+            "no, wind and other insects can move pollen",
+            "yes, always",
+            "no, pollen never moves"
+          ],
+          "hint": "Remember grass flowers.",
+          "explain": "Wind and other animals can move pollen too."
+        },
+        {
+          "type": "mcq",
+          "id": "p5",
+          "prompt": "What can happen after pollination and fertilisation?",
+          "answer": "seeds may develop",
+          "choices": [
+            "seeds may develop",
+            "all leaves disappear",
+            "pollen becomes nectar"
+          ],
+          "hint": "Think of the next generation.",
+          "explain": "Seeds may form after fertilisation."
+        },
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "p6",
+          "title": "Pollen or nectar?",
+          "intro": "Choose the group that fits each card.",
+          "options": [
+            "pollen",
+            "nectar"
+          ],
+          "items": [
+            {
+              "text": "tiny grains made by stamens",
+              "ans": "pollen",
+              "why": "Stamens make pollen."
+            },
+            {
+              "text": "a sugary liquid",
+              "ans": "nectar",
+              "why": "Nectar is food for many visiting insects."
+            },
+            {
+              "text": "grains carried to a stigma",
+              "ans": "pollen",
+              "why": "Pollen is transferred during pollination."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "p7",
+          "prompt": "A flower wilts after seeds start developing. Has it necessarily failed?",
+          "answer": "no, it may have helped reproduction",
+          "choices": [
+            "no, it may have helped reproduction",
+            "yes, always",
+            "yes, flowers must stay open forever"
+          ],
+          "hint": "Think about the flower’s job.",
+          "explain": "Flowers often fade as seeds develop."
+        },
+        {
+          "type": "mcq",
+          "id": "p8",
+          "prompt": "How can you safely observe a bee on a garden flower?",
+          "answer": "watch quietly from a safe distance",
+          "choices": [
+            "watch quietly from a safe distance",
+            "try to pick it up",
+            "put your face next to it"
+          ],
+          "hint": "Give the insect space.",
+          "explain": "Never touch bees or wasps."
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Earn your Pollen Courier sticker",
+      "jeff": [
+        "You have followed pollen on its journey. Now show what you know."
+      ],
+      "parent": "Listen for pollen transfer and reproduction, not magical growth. A grown-up supervises. Some flowers (lilies) are toxic to pets and can irritate skin — choose a milder flower and wash hands. Do not put pollen near eyes or mouths. Do not touch bees or wasps. Check pollen allergies before you start.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "What is an important job of flowers?",
+          "answer": "help the plant reproduce",
+          "choices": [
+            "help the plant reproduce",
+            "hold the roots in soil",
+            "make rain"
+          ],
+          "hint": "Think about making seeds later.",
+          "explain": "Flowers help flowering plants reproduce."
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "Where does pollen need to reach in pollination?",
+          "answer": "a stigma",
+          "choices": [
+            "a stigma",
+            "a root",
+            "a leaf tip"
+          ],
+          "hint": "Think of the sticky flower part.",
+          "explain": "Pollen reaches a stigma."
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "Which statement is true?",
+          "answer": "wind can pollinate some plants",
+          "choices": [
+            "wind can pollinate some plants",
+            "all plants need bees to pollinate",
+            "pollen is just dirt"
+          ],
+          "hint": "Remember grass flowers.",
+          "explain": "Pollen is made by flowers and may be carried by wind or animals."
+        },
+        {
+          "type": "explain",
+          "id": "x4",
+          "prompt": "Explain how a bee can help a flowering plant reproduce.",
+          "model": "A bee visits a flower for nectar. **Pollen** sticks to it and may reach the **stigma** of another flower. This **pollination** helps seeds form later.",
+          "starter": "A bee visits…",
+          "parent": "Listen for the scientific idea, not exact wording."
+        }
+      ]
+    }
+  ],
+  "curriculum": {
+    "id": "SCI-Y3-L009",
+    "year": 3,
+    "n": 9,
+    "term": 2,
+    "term_name": "Autumn 2",
+    "unit": "Plants",
+    "title": "Flowers, pollen and pollination",
+    "objective": "I can explain that flowers help the plant reproduce, and that pollen is moved from flower to flower in pollination.",
+    "desc": "A gentle look inside a shop-bought flower and a simple story of insect or wind pollination, as part of the flowering-plant life cycle.",
+    "vocab": "flower, pollen, pollination, petal, insect, nectar, reproduce, stamen, stigma (optional names)",
+    "ws": "Observing closely; recording with a labelled diagram; using simple scientific language.",
+    "exp": "With a grown-up, look closely at a shop-bought flower (lilies can stain and irritate — a daisy, tulip or carnation is milder). Find petals and the powdery pollen. Draw and label what you see. Optional: watch a bee on a garden flower from a safe distance.",
+    "kit": "A shop-bought flower, paper, a pencil, a grown-up. Optional: a hand lens.",
+    "safety": "A grown-up supervises. Some flowers (lilies) are toxic to pets and can irritate skin — choose a milder flower and wash hands. Do not put pollen near eyes or mouths. Do not touch bees or wasps. Check pollen allergies before you start.",
+    "adult": "yes",
+    "ix": "Label-the-diagram of a simple flower. Predict-then-reveal: what happens when an insect visits? Order the pollination story. Practice: MCQ on why flowers are often colourful or scented.",
+    "misc": "Flowers are only decoration; pollen is dust or dirt; bees 'make' flowers grow by magic; all flowers are pollinated by bees; plants do not reproduce; the flower dies so the plant has failed.",
+    "skin": "younger",
+    "sticker": "🐝 Pollen Courier",
+    "images": [
+      {
+        "file": "SCI-Y3-L009-label.webp",
+        "slot": "label",
+        "widget": "labeldiag",
+        "aspect": "4:3",
+        "shows": "A single flowering plant in a terracotta pot, side-on cutaway so the roots show in the soil. Happy face on the flower and a small smile on the pot. Parts clearly separated: flower, leaves, stem, roots.",
+        "prompt": "A bright children's-book cartoon illustration, clean flat vector style, bold outlines, soft mint (#E7F7F4) and cream background, teal accents (#0F8F83), leaf green (#29d17a), sun yellow (#ffd34d), terracotta pots (#c9844a). Give friendly faces (simple oval eyes and a clear smile or sad/wilted mouth, optional rosy cheeks) to objects where it makes sense: plants, the Sun, lamps, torches, pots, watering cans, bulbs, cells (batteries), switches, magnets, musical instruments, friendly planets. Happy faces when things are healthy, lit, complete or working; sad or droopy faces when things are in the dark, wilted, empty or broken. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 4:3. Centre the diagram with plenty of empty margin so circular hotspots can sit on each named part. Keep the parts visually separated and obvious. A single flowering plant in a terracotta pot, side-on cutaway so the roots show in the soil. Happy face on the flower and a small smile on the pot. Parts clearly separated: flower, leaves, stem, roots. Leave clear space so circular hotspots can sit on: petal around 30% x, 40% y (a large petal on the left); stamen around 50% x, 42% y (the pollen-bearing parts in the centre); stigma around 50% x, 28% y (the central sticky tip that receives pollen). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [
+          {
+            "id": "petal",
+            "label": "petal",
+            "x_pct": 30,
+            "y_pct": 40,
+            "note": "a large petal on the left"
+          },
+          {
+            "id": "stamen",
+            "label": "stamen",
+            "x_pct": 50,
+            "y_pct": 42,
+            "note": "the pollen-bearing parts in the centre"
+          },
+          {
+            "id": "stigma",
+            "label": "stigma",
+            "x_pct": 50,
+            "y_pct": 28,
+            "note": "the central sticky tip that receives pollen"
+          }
+        ]
+      },
+      {
+        "file": "SCI-Y3-L009-predict.webp",
+        "slot": "predict",
+        "widget": "predictreveal",
+        "aspect": "16:9",
+        "shows": "The experiment SET-UP for this lesson: Flowers, pollen and pollination. Show the starting scene clearly, before the change, with matching characters that can appear again in the result picture. Faces: hopeful or waiting, not yet the final mood. Home experiment flavour: With a grown-up, look closely at a shop-bought flower (lilies can stain and irritate — a daisy, tulip or carnation is milder). Find petals and the powdery pollen. Draw and label what you see. Optional: watch a bee on a garden flower from a ",
+        "prompt": "A bright children's-book cartoon illustration, clean flat vector style, bold outlines, soft mint (#E7F7F4) and cream background, teal accents (#0F8F83), leaf green (#29d17a), sun yellow (#ffd34d), terracotta pots (#c9844a). Give friendly faces (simple oval eyes and a clear smile or sad/wilted mouth, optional rosy cheeks) to objects where it makes sense: plants, the Sun, lamps, torches, pots, watering cans, bulbs, cells (batteries), switches, magnets, musical instruments, friendly planets. Happy faces when things are healthy, lit, complete or working; sad or droopy faces when things are in the dark, wilted, empty or broken. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. This is the EXPERIMENT SET-UP, before the change. Leave space for a matching result picture later, same camera, same characters, same layout. The experiment SET-UP for this lesson: Flowers, pollen and pollination. Show the starting scene clearly, before the change, with matching characters that can appear again in the result picture. Faces: hopeful or waiting, not yet the final mood. Home experiment flavour: With a grown-up, look closely at a shop-bought flower (lilies can stain and irritate — a daisy, tulip or carnation is milder). Find petals and the powdery pollen. Draw and label what you see. Optional: watch a bee on a garden flower from a  Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots. Keep set-up and result as the same scene so they can fade."
+      },
+      {
+        "file": "SCI-Y3-L009-predict-result.webp",
+        "slot": "predict-result",
+        "widget": "predictreveal",
+        "aspect": "16:9",
+        "shows": "The experiment RESULT for this lesson: Flowers, pollen and pollination. Same camera, same characters and layout as the set-up. Show what changed (growth, a shadow appearing, a lamp lighting, layers settling, ice melting, a magnet moving, and so on) with faces that match the outcome (happy/glowing vs sad/droopy/dark).",
+        "prompt": "A bright children's-book cartoon illustration, clean flat vector style, bold outlines, soft mint (#E7F7F4) and cream background, teal accents (#0F8F83), leaf green (#29d17a), sun yellow (#ffd34d), terracotta pots (#c9844a). Give friendly faces (simple oval eyes and a clear smile or sad/wilted mouth, optional rosy cheeks) to objects where it makes sense: plants, the Sun, lamps, torches, pots, watering cans, bulbs, cells (batteries), switches, magnets, musical instruments, friendly planets. Happy faces when things are healthy, lit, complete or working; sad or droopy faces when things are in the dark, wilted, empty or broken. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. This is the RESULT after the change, using the SAME camera, characters and layout as the set-up picture, so a fade looks like a time-lapse not a cut. The experiment RESULT for this lesson: Flowers, pollen and pollination. Same camera, same characters and layout as the set-up. Show what changed (growth, a shadow appearing, a lamp lighting, layers settling, ice melting, a magnet moving, and so on) with faces that match the outcome (happy/glowing vs sad/droopy/dark). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots. Keep set-up and result as the same scene so they can fade."
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+"use client";
+import ActivityPicture from "./ActivityPicture";
+import {useState} from "react";
+import {COPY} from "../lib/copy";
+import type {StepCard,Routine,TemplateId,ViewMode,NowNextThenSlots,FirstThenPair} from "../lib/types";
+interface PrintableScheduleProps{routine:Routine;controls?:boolean}export default function PrintableSchedule({routine,controls=true}:PrintableScheduleProps){const [layout,setLayout]=useState("vertical");return <>{controls&&<div className="no-print"><a className="pill" href="/">{COPY.backToStudio}</a><h1>{COPY.printPageTitle}</h1><p>{COPY.printPageHint}</p><label>Print format <select value={layout} onChange={e=>setLayout(e.target.value)}><option value="vertical">Vertical schedule</option><option value="horizontal">Horizontal schedule</option><option value="cutouts">Cut-out cards</option><option value="pair">First / Then</option></select></label><button className="primary" onClick={()=>window.print()}>{COPY.printPageButton}</button></div>}<article className={`print-sheet ${layout}`}><h2 className="print-title">{routine.title}</h2>{(layout==="pair"?routine.steps.slice(0,2):routine.steps).map(c=><div className="print-step" key={c.id}><ActivityPicture card={c}/><span className="label">{c.label}</span></div>)}<footer className="print-footer">{COPY.printFooter}</footer></article></>;}

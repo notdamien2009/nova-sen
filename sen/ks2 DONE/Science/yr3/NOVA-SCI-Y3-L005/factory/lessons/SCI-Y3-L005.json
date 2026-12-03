@@ -1,0 +1,607 @@
+{
+  "id": "SCI-Y3-L005",
+  "year": 3,
+  "lesson": 5,
+  "subject": "Science",
+  "strand": "Plants",
+  "title": "Stems, trunks and water transport",
+  "subtitle": "I can investigate how water is transported through the stem (or trunk) to other parts of the plant.",
+  "chips": [
+    "Plants",
+    "Water transport",
+    "🔬 Science"
+  ],
+  "skin": "younger",
+  "objects": "cookies",
+  "sticker": {
+    "emoji": "💧",
+    "label": "Stem Explorer"
+  },
+  "phase": "first steps",
+  "source": "NOVA KS2 Science v2 curriculum plan, SCI-Y3-L005",
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "How does a leaf get a drink?",
+      "jeff": [
+        "I can sip water, but a tree has no straw! How does water reach the leaves high above the ground?"
+      ],
+      "parent": "Introduce water transport and the stem. A grown-up uses the knife to trim or slice the stem. Food colouring can stain clothes and surfaces — use an old cloth and an apron. Do not drink the dyed water. Keep the glass where it will not spill. Listen for water travelling up a plant.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "vstart",
+          "title": "Plant part or not?",
+          "intro": "Choose the group that fits each card.",
+          "options": [
+            "plant part",
+            "not a plant part"
+          ],
+          "items": [
+            {
+              "text": "stem",
+              "ans": "plant part",
+              "why": "A **stem** supports a plant and carries water."
+            },
+            {
+              "text": "leaf",
+              "ans": "plant part",
+              "why": "Leaves receive water through the stem."
+            },
+            {
+              "text": "trunk",
+              "ans": "plant part",
+              "why": "A trunk is a woody stem."
+            },
+            {
+              "text": "straw",
+              "ans": "not a plant part",
+              "why": "A straw is a useful comparison, not a plant part."
+            },
+            {
+              "text": "root",
+              "ans": "plant part",
+              "why": "Roots take up water from the soil."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "Where does a rooted plant usually take in water?",
+          "answer": "roots",
+          "choices": [
+            "roots",
+            "flowers",
+            "the air around its leaves"
+          ],
+          "hint": "Think about the parts in the soil.",
+          "explain": "**Roots** take in water from the soil."
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "Which part connects roots to leaves?",
+          "answer": "stem",
+          "choices": [
+            "stem",
+            "petal",
+            "seed"
+          ],
+          "hint": "Find the upright part.",
+          "explain": "The **stem** connects the roots to the leaves."
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "Follow the water",
+      "jeff": [
+        "A stem does more than hold a plant up. Tiny tubes inside carry water towards its leaves and flowers.",
+        "A tree trunk is a woody stem. Water travels through tubes inside the trunk, too."
+      ],
+      "parent": "Teach stem and trunk as water pathways. Celery stalks are leaf stalks; they contain water-carrying tubes like those in stems. A grown-up uses the knife to trim or slice the stem. Food colouring can stain clothes and surfaces — use an old cloth and an apron. Do not drink the dyed water. Keep the glass where it will not spill.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "parts",
+          "title": "Look inside a celery stalk",
+          "intro": "A cross-section is a view across a sliced stalk. Tiny water-carrying tubes are called xylem.",
+          "diagram": "plant",
+          "prompt": "Name the highlighted part.",
+          "labels": [
+            "celery stalk",
+            "cross-section",
+            "water-carrying tubes"
+          ],
+          "targets": [
+            {
+              "id": "stalk",
+              "label": "celery stalk",
+              "x": 50,
+              "y": 150,
+              "x_pct": 12,
+              "y_pct": 59,
+              "hint": "The long green part."
+            },
+            {
+              "id": "section",
+              "label": "cross-section",
+              "x": 170,
+              "y": 150,
+              "x_pct": 42,
+              "y_pct": 56,
+              "hint": "The round view across the cut stalk."
+            },
+            {
+              "id": "tubes",
+              "label": "water-carrying tubes",
+              "x": 290,
+              "y": 150,
+              "x_pct": 81,
+              "y_pct": 53,
+              "hint": "Look at the enlarged blue tubes."
+            }
+          ],
+          "image_file": "art/SCI-Y3-L005-label.webp",
+          "alt": "Celery stalk, cross-section with coloured dots, and enlarged water-carrying tubes."
+        },
+        {
+          "type": "widget",
+          "widget": "predictreveal",
+          "id": "pr1",
+          "title": "Will the colour travel?",
+          "intro": "Stand pale celery in blue food-coloured water. Predict what you might see after a few hours or overnight.",
+          "scene": "plants",
+          "setup_image_file": "art/SCI-Y3-L005-predict.svg",
+          "result_image_file": "art/SCI-Y3-L005-predict-result.svg",
+          "items": [
+            {
+              "q": "Where might blue colour appear after several hours?",
+              "choices": [
+                "inside the stalk and in leaf veins",
+                "only on the outside of the glass",
+                "nowhere above the water"
+              ],
+              "answer": "inside the stalk and in leaf veins",
+              "why": "The coloured water travels through tiny **tubes** inside the stalk. Blue lines may appear in the leaf **veins**.",
+              "hint": "Water moves through pathways inside the plant.",
+              "scene": "plants"
+            }
+          ]
+        },
+        {
+          "type": "widget",
+          "widget": "fairtest",
+          "id": "ft1",
+          "title": "Plan a fair comparison",
+          "question": "Does food colouring help us see where water travels?",
+          "change": {
+            "options": [
+              "add blue dye to one glass only",
+              "change the celery and water amount too",
+              "use a different glass and different stalk"
+            ],
+            "answer": "add blue dye to one glass only",
+            "hint": "Change only the dye.",
+            "why": "One glass has dye; the other has plain water."
+          },
+          "measure": {
+            "options": [
+              "look for coloured paths inside the stalk",
+              "count the glasses",
+              "measure the table"
+            ],
+            "answer": "look for coloured paths inside the stalk",
+            "hint": "Look for evidence inside the stalk.",
+            "why": "Observe the paths at the same times."
+          },
+          "same": {
+            "options": [
+              "same type and size of celery, water amount and time",
+              "change the water amount",
+              "use different waiting times"
+            ],
+            "answer": "same type and size of celery, water amount and time",
+            "hint": "Keep the other things the same.",
+            "why": "Keep the conditions the same for a fair comparison."
+          }
+        },
+        {
+          "type": "mcq",
+          "id": "l1",
+          "prompt": "What does the coloured water help us see?",
+          "answer": "the paths water travels through",
+          "choices": [
+            "the paths water travels through",
+            "new roots appearing instantly",
+            "paint on the outside only"
+          ],
+          "hint": "Look inside a cut stalk.",
+          "explain": "The dye makes the **water pathways** easier to see."
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Evidence from an investigation",
+      "jeff": [
+        "Scientists observe carefully and record what changes. A drawing at the start and another later can show the difference."
+      ],
+      "parent": "Illustrative observations, not actual measured results. Use paper for a record. A grown-up uses the knife to trim or slice the stem. Food colouring can stain clothes and surfaces — use an old cloth and an apron. Do not drink the dyed water. Keep the glass where it will not spill. Listen for evidence inside the stalk.",
+      "blocks": [
+        {
+          "type": "explain",
+          "id": "ex0",
+          "prompt": "At first, the celery is pale. Later, blue lines appear inside the stalk and leaf veins. What does this show?",
+          "model": "The blue lines show that **water travelled inside the stalk** towards the leaves. The dye travelled with the water.",
+          "parent": "Listen for inside the stalk, not paint on the outside.",
+          "starter": "The blue lines show…"
+        },
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "exsort",
+          "title": "Observation or prediction?",
+          "intro": "Choose the group that fits each card.",
+          "options": [
+            "observation",
+            "prediction"
+          ],
+          "items": [
+            {
+              "text": "I think the veins will turn blue.",
+              "ans": "prediction",
+              "why": "A **prediction** says what you think will happen."
+            },
+            {
+              "text": "I can see blue dots in the cut stalk.",
+              "ans": "observation",
+              "why": "An **observation** records what you actually notice."
+            },
+            {
+              "text": "I think the colour will reach the top.",
+              "ans": "prediction",
+              "why": "This has not happened yet."
+            },
+            {
+              "text": "The leaves have blue lines.",
+              "ans": "observation",
+              "why": "This describes what you can see."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "ex1",
+          "prompt": "Can a cut white flower still take up water through its stem?",
+          "answer": "yes, through tubes in its cut stem",
+          "choices": [
+            "yes, through tubes in its cut stem",
+            "no, it has no soil",
+            "only through its petals"
+          ],
+          "hint": "Think of a flower in a vase.",
+          "explain": "A cut flower can still take in water through its **stem**."
+        },
+        {
+          "type": "mcq",
+          "id": "ex2",
+          "prompt": "What is a tree trunk?",
+          "answer": "a woody stem",
+          "choices": [
+            "a woody stem",
+            "a giant root above the ground",
+            "a leaf rolled up"
+          ],
+          "hint": "It supports the branches and carries water.",
+          "explain": "A **trunk** is a woody stem that carries water."
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Be a water detective",
+      "jeff": [
+        "Now plan your own investigation. Think about what changes, what stays the same and what your evidence really tells you."
+      ],
+      "parent": "Optional practical: Stand a pale celery stick (or a white carnation) in a glass of water dyed with a few drops of dark food colouring. Predict what will happen. Leave it for a few hours or overnight, then slice the stem and look for coloured paths. Kit: Celery or a white carnation, a clear glass, water, dark food colouring, a knife for a grown-up, paper to record. A grown-up uses the knife to trim or slice the stem. Food colouring can stain clothes and surfaces — use an old cloth and an apron. Do not drink the dyed water. Keep the glass where it will not spill. Record observations at the start and later; outcomes vary.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "fairtest",
+          "id": "pft",
+          "title": "Compare two white flowers",
+          "question": "Does dyed water make water transport easier to see?",
+          "change": {
+            "options": [
+              "put dye in one glass",
+              "use different flowers and dye",
+              "move one glass to a different room"
+            ],
+            "answer": "put dye in one glass",
+            "hint": "Change just one thing.",
+            "why": "Change only the presence of dye."
+          },
+          "measure": {
+            "options": [
+              "look for colour in the petals over time",
+              "count the petals once",
+              "measure the glass"
+            ],
+            "answer": "look for colour in the petals over time",
+            "hint": "Look for where the water reaches.",
+            "why": "Record visible colour at the same times."
+          },
+          "same": {
+            "options": [
+              "flower type, water amount and waiting time",
+              "change flower type",
+              "change waiting time"
+            ],
+            "answer": "flower type, water amount and waiting time",
+            "hint": "Keep the comparison fair.",
+            "why": "Keep other conditions the same."
+          }
+        },
+        {
+          "type": "sort",
+          "id": "psort",
+          "prompt": "Sort the ideas into true or false.",
+          "hint": "Water travels inside plants through tubes.",
+          "explain": "Stems and trunks transport water through internal pathways.",
+          "bins": [
+            {
+              "id": "true",
+              "label": "True"
+            },
+            {
+              "id": "false",
+              "label": "False"
+            }
+          ],
+          "tiles": [
+            {
+              "text": "A trunk is a woody stem",
+              "bin": "true"
+            },
+            {
+              "text": "Water jumps from air into leaves",
+              "bin": "false"
+            },
+            {
+              "text": "A cut flower can take up water",
+              "bin": "true"
+            },
+            {
+              "text": "Stems only hold plants up",
+              "bin": "false"
+            },
+            {
+              "text": "Dye can reveal internal pathways",
+              "bin": "true"
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "id": "pord",
+          "prompt": "Order the water journey in a rooted flowering plant.",
+          "hint": "Start in the soil, then the roots.",
+          "explain": "Water travels from soil into roots, up the stem and to leaves.",
+          "items": [
+            "Leaves",
+            "Stem",
+            "Soil water",
+            "Roots"
+          ],
+          "answer": [
+            "Soil water",
+            "Roots",
+            "Stem",
+            "Leaves"
+          ]
+        },
+        {
+          "type": "input",
+          "id": "pin",
+          "prompt": "A tree has a woody stem called a ______.",
+          "hint": "Think of the thick part below the branches.",
+          "answer": "trunk",
+          "inputmode": "text",
+          "explain": "A tree trunk is a woody **stem**."
+        },
+        {
+          "type": "mcq",
+          "id": "p1",
+          "prompt": "Who should cut the celery to look inside?",
+          "answer": "a grown-up",
+          "choices": [
+            "a grown-up",
+            "the learner alone",
+            "nobody needs to check inside"
+          ],
+          "hint": "A knife needs adult handling.",
+          "explain": "A grown-up uses the knife safely."
+        },
+        {
+          "type": "mcq",
+          "id": "p2",
+          "prompt": "Which is the best record of the investigation?",
+          "answer": "draw what you see at the start and later",
+          "choices": [
+            "draw what you see at the start and later",
+            "draw only a guessed result",
+            "write only the glass colour"
+          ],
+          "hint": "Record changes over time.",
+          "explain": "Record actual **observations** at different times."
+        },
+        {
+          "type": "mcq",
+          "id": "p3",
+          "prompt": "Blue dots appear inside a slice of celery. What does this support?",
+          "answer": "water moved through tiny internal pathways",
+          "choices": [
+            "water moved through tiny internal pathways",
+            "the colour only coated the outside",
+            "the leaf made blue paint"
+          ],
+          "hint": "The dots are inside the cut surface.",
+          "explain": "The dye reveals **internal pathways**."
+        },
+        {
+          "type": "mcq",
+          "id": "p4",
+          "prompt": "Why might the colour take a few hours to appear?",
+          "answer": "water needs time to travel through the stalk",
+          "choices": [
+            "water needs time to travel through the stalk",
+            "the glass has to turn green",
+            "all plants change instantly"
+          ],
+          "hint": "Think of a journey up the stalk.",
+          "explain": "Water transport takes time; colour may appear gradually."
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Earn your Stem Explorer sticker",
+      "jeff": [
+        "You have followed water from the roots to the leaves. Tell me how the coloured-water experiment helps us know the route."
+      ],
+      "parent": "Check stem, trunk and evidence of water transport. A grown-up uses the knife to trim or slice the stem. Food colouring can stain clothes and surfaces — use an old cloth and an apron. Do not drink the dyed water. Keep the glass where it will not spill. Listen for the dye moving inside the stalk.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "How does water reach leaves from roots?",
+          "answer": "through tubes inside the stem",
+          "choices": [
+            "through tubes inside the stem",
+            "by jumping through the air",
+            "through the outside of petals"
+          ],
+          "hint": "Follow the internal pathway.",
+          "explain": "Water travels up the **stem** through tiny tubes."
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "What does blue dye inside celery show?",
+          "answer": "water has moved inside the stalk",
+          "choices": [
+            "water has moved inside the stalk",
+            "water stayed in the glass",
+            "the outside was painted"
+          ],
+          "hint": "Think of the coloured paths.",
+          "explain": "The dye provides evidence of **water transport**."
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "What should you do before making a conclusion?",
+          "answer": "observe and record the results",
+          "choices": [
+            "observe and record the results",
+            "guess and stop",
+            "ignore the changes"
+          ],
+          "hint": "Use what you can see.",
+          "explain": "Use **evidence** from your observations."
+        },
+        {
+          "type": "explain",
+          "id": "say",
+          "prompt": "Explain aloud how the coloured-water investigation shows water transport.",
+          "model": "Water enters the cut stalk. The **stem or stalk carries water** through tiny tubes. The dye shows coloured paths inside and may reach leaf veins. A trunk carries water too.",
+          "parent": "Listen for water, internal tubes, coloured evidence and trunk.",
+          "starter": "The colour travelled…"
+        }
+      ]
+    }
+  ],
+  "curriculum": {
+    "id": "SCI-Y3-L005",
+    "year": 3,
+    "n": 5,
+    "term": 1,
+    "term_name": "Autumn 1",
+    "unit": "Plants",
+    "title": "Stems, trunks and water transport",
+    "objective": "I can investigate how water is transported through the stem (or trunk) to other parts of the plant.",
+    "desc": "The classic coloured-water investigation, with a prediction, a wait, and a labelled look at how the stem is a pathway.",
+    "vocab": "stem, trunk, transport, xylem (optional word), water, vein, investigation",
+    "ws": "Setting up a simple practical enquiry, making systematic observations over time, and recording findings.",
+    "exp": "Stand a pale celery stick (or a white carnation) in a glass of water dyed with a few drops of dark food colouring. Predict what will happen. Leave it for a few hours or overnight, then slice the stem and look for coloured paths.",
+    "kit": "Celery or a white carnation, a clear glass, water, dark food colouring, a knife for a grown-up, paper to record.",
+    "safety": "A grown-up uses the knife to trim or slice the stem. Food colouring can stain clothes and surfaces — use an old cloth and an apron. Do not drink the dyed water. Keep the glass where it will not spill.",
+    "adult": "yes",
+    "ix": "Start: Jeff is thirsty and wonders how a leaf at the top gets a drink. Fair-test planner for 'one colour, one stem'. Predict-then-reveal animated experiment (colour climbing the stem). Practice: order the journey of the water, label a stem cross-section. Exit: explain the result.",
+    "misc": "The stem is only to hold the flower up; water jumps straight into the leaves from the air; the colour 'paints' the outside of the celery; cut flowers do not transport water; trunks are not stems.",
+    "skin": "younger",
+    "sticker": "💧 Stem Explorer",
+    "images": [
+      {
+        "file": "SCI-Y3-L005-label.webp",
+        "slot": "label",
+        "widget": "labeldiag",
+        "aspect": "4:3",
+        "shows": "A clear diagram of the main parts in this lesson (Plants — Stems, trunks and water transport). Key idea: The classic coloured-water investigation, with a prediction, a wait, and a labelled look at how the stem is a pathway.. Spread the parts out with empty margin for circular hotspots. Faces on objects where it makes sense. No words.",
+        "prompt": "A bright children's-book cartoon illustration, clean flat vector style, bold outlines, soft mint (#E7F7F4) and cream background, teal accents (#0F8F83), leaf green (#29d17a), sun yellow (#ffd34d), terracotta pots (#c9844a). Give friendly faces (simple oval eyes and a clear smile or sad/wilted mouth, optional rosy cheeks) to objects where it makes sense: plants, the Sun, lamps, torches, pots, watering cans, bulbs, cells (batteries), switches, magnets, musical instruments, friendly planets. Happy faces when things are healthy, lit, complete or working; sad or droopy faces when things are in the dark, wilted, empty or broken. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 4:3. Centre the diagram with plenty of empty margin so circular hotspots can sit on each named part. Keep the parts visually separated and obvious. A clear diagram of the main parts in this lesson (Plants — Stems, trunks and water transport). Key idea: The classic coloured-water investigation, with a prediction, a wait, and a labelled look at how the stem is a pathway.. Spread the parts out with empty margin for circular hotspots. Faces on objects where it makes sense. No words. Leave clear space so circular hotspots can sit on: first part around 22% x, 50% y (left-hand main part, clearly separated); second part around 50% x, 50% y (centre part); third part around 78% x, 50% y (right-hand main part). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [
+          {
+            "id": "a",
+            "label": "first part",
+            "x_pct": 22,
+            "y_pct": 50,
+            "note": "left-hand main part, clearly separated"
+          },
+          {
+            "id": "b",
+            "label": "second part",
+            "x_pct": 50,
+            "y_pct": 50,
+            "note": "centre part"
+          },
+          {
+            "id": "c",
+            "label": "third part",
+            "x_pct": 78,
+            "y_pct": 50,
+            "note": "right-hand main part"
+          }
+        ]
+      },
+      {
+        "file": "SCI-Y3-L005-predict.webp",
+        "slot": "predict",
+        "widget": "predictreveal",
+        "aspect": "16:9",
+        "shows": "The experiment SET-UP for this lesson: Stems, trunks and water transport. Show the starting scene clearly, before the change, with matching characters that can appear again in the result picture. Faces: hopeful or waiting, not yet the final mood. Home experiment flavour: Stand a pale celery stick (or a white carnation) in a glass of water dyed with a few drops of dark food colouring. Predict what will happen. Leave it for a few hours or overnight, then slice the stem and look for coloured paths.",
+        "prompt": "A bright children's-book cartoon illustration, clean flat vector style, bold outlines, soft mint (#E7F7F4) and cream background, teal accents (#0F8F83), leaf green (#29d17a), sun yellow (#ffd34d), terracotta pots (#c9844a). Give friendly faces (simple oval eyes and a clear smile or sad/wilted mouth, optional rosy cheeks) to objects where it makes sense: plants, the Sun, lamps, torches, pots, watering cans, bulbs, cells (batteries), switches, magnets, musical instruments, friendly planets. Happy faces when things are healthy, lit, complete or working; sad or droopy faces when things are in the dark, wilted, empty or broken. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. This is the EXPERIMENT SET-UP, before the change. Leave space for a matching result picture later, same camera, same characters, same layout. The experiment SET-UP for this lesson: Stems, trunks and water transport. Show the starting scene clearly, before the change, with matching characters that can appear again in the result picture. Faces: hopeful or waiting, not yet the final mood. Home experiment flavour: Stand a pale celery stick (or a white carnation) in a glass of water dyed with a few drops of dark food colouring. Predict what will happen. Leave it for a few hours or overnight, then slice the stem and look for coloured paths. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots. Keep set-up and result as the same scene so they can fade."
+      },
+      {
+        "file": "SCI-Y3-L005-predict-result.webp",
+        "slot": "predict-result",
+        "widget": "predictreveal",
+        "aspect": "16:9",
+        "shows": "The experiment RESULT for this lesson: Stems, trunks and water transport. Same camera, same characters and layout as the set-up. Show what changed (growth, a shadow appearing, a lamp lighting, layers settling, ice melting, a magnet moving, and so on) with faces that match the outcome (happy/glowing vs sad/droopy/dark).",
+        "prompt": "A bright children's-book cartoon illustration, clean flat vector style, bold outlines, soft mint (#E7F7F4) and cream background, teal accents (#0F8F83), leaf green (#29d17a), sun yellow (#ffd34d), terracotta pots (#c9844a). Give friendly faces (simple oval eyes and a clear smile or sad/wilted mouth, optional rosy cheeks) to objects where it makes sense: plants, the Sun, lamps, torches, pots, watering cans, bulbs, cells (batteries), switches, magnets, musical instruments, friendly planets. Happy faces when things are healthy, lit, complete or working; sad or droopy faces when things are in the dark, wilted, empty or broken. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. This is the RESULT after the change, using the SAME camera, characters and layout as the set-up picture, so a fade looks like a time-lapse not a cut. The experiment RESULT for this lesson: Stems, trunks and water transport. Same camera, same characters and layout as the set-up. Show what changed (growth, a shadow appearing, a lamp lighting, layers settling, ice melting, a magnet moving, and so on) with faces that match the outcome (happy/glowing vs sad/droopy/dark). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots. Keep set-up and result as the same scene so they can fade."
+      }
+    ]
+  }
+}

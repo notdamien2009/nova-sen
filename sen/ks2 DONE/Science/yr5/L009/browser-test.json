@@ -1,0 +1,14 @@
+{
+  "file": "NOVA-SCI-Y5-L009.html",
+  "pass": false,
+  "stages": null,
+  "boards": null,
+  "widgets": null,
+  "q_ok": null,
+  "q_total": null,
+  "wrong_rejected": null,
+  "progress": null,
+  "problems": [
+    "EXCEPTION Error('Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///tmp/y509/NOVA-Science-ChatGPT-Production-Kit-v2/factory/out/NOVA-SCI-Y5-L009.html\\nCall log:\\n  - navigating to \"file:///tmp/y509/NOVA-Science-ChatGPT-Production-Kit-v2/factory/out/NOVA-SCI-Y5-L009.html\", waiting until \"load\"\\n')"
+  ]
+}

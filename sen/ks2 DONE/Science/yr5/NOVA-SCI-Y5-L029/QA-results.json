@@ -1,0 +1,16 @@
+{
+  "id": "SCI-Y5-L029",
+  "title": "A month of Moon observations",
+  "stages": 5,
+  "q_ok": 16,
+  "q_total": 16,
+  "wrong_rejected": 16,
+  "boards": 0,
+  "widgets": 1,
+  "problems": [],
+  "progress": "23/23 done",
+  "missing": 23,
+  "errors": [],
+  "pass": true,
+  "diary_add_save": "pass"
+}

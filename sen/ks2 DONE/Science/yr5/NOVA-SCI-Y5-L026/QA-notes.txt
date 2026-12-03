@@ -1,0 +1,1 @@
+Build and image check passed. Chromium harness direct HTML load with in-memory storage; real persistence, audio and mobile not tested. Lesson-specific orbit extension included. Quarter-step and reset tested.

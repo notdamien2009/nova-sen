@@ -1,0 +1,541 @@
+{
+  "id": "SCI-Y5-L006",
+  "year": 5,
+  "lesson": 6,
+  "subject": "Science",
+  "strand": "Living things and their habitats",
+  "title": "Comparing life cycles",
+  "subtitle": "I can describe differences in the life cycles of a mammal, an amphibian, an insect and a bird.",
+  "chips": [
+    "Compare",
+    "Life cycles",
+    "Science"
+  ],
+  "skin": "older",
+  "objects": "cookies",
+  "sticker": {
+    "emoji": "📊",
+    "label": "Cycle Comparer"
+  },
+  "phase": "going deeper",
+  "source": "NOVA KS2 Science Production Kit v2",
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "Four animals, four journeys",
+      "jeff": [
+        "We have met four animals with different life cycles. Let us find what changes and what stays the same."
+      ],
+      "parent": "Recall lessons 002–005. Use notes and photos, not live collections. Compare features, not which animal is better.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "warm",
+          "title": "Which animal group?",
+          "options": [
+            "Mammal",
+            "Amphibian",
+            "Insect",
+            "Bird"
+          ],
+          "items": [
+            {
+              "text": "Dog",
+              "ans": "Mammal",
+              "why": "Dogs feed their young milk."
+            },
+            {
+              "text": "Frog",
+              "ans": "Amphibian",
+              "why": "Frogs are amphibians."
+            },
+            {
+              "text": "Butterfly",
+              "ans": "Insect",
+              "why": "Butterflies have six legs as adults."
+            },
+            {
+              "text": "Robin",
+              "ans": "Bird",
+              "why": "Robins have feathers."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "What does comparing mean?",
+          "answer": "Finding similarities and differences",
+          "choices": [
+            "Finding similarities and differences",
+            "Only naming animals",
+            "Choosing the largest animal",
+            "Drawing four pictures"
+          ],
+          "hint": "Look for what matches and what differs.",
+          "explain": "A comparison identifies **similarities and differences**."
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "What can adults in all four groups do?",
+          "answer": "Reproduce",
+          "choices": [
+            "Reproduce",
+            "Grow feathers",
+            "Make milk",
+            "Become a pupa"
+          ],
+          "hint": "Think of the next generation.",
+          "explain": "Reproduction produces offspring and continues the life cycle."
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "Compare the stages",
+      "jeff": [
+        "Read each row from left to right. Look for a major change in body form, called metamorphosis.",
+        "Dogs are born live. Robins, frogs and butterflies hatch from eggs, but their later stages differ."
+      ],
+      "parent": "The image shows example species, not every member of each group. Most mammals give birth to live young; monotremes lay eggs. Use notes and photos, not live collections. Compare features, not which animal is better.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "rows",
+          "title": "Identify each life-cycle row",
+          "intro": "Tap the animal group that matches the highlighted row.",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y5-L006-learn.webp",
+          "alt": "Four rows showing dog, frog, butterfly and robin development from young to adult.",
+          "labels": [
+            "Mammal",
+            "Amphibian",
+            "Insect",
+            "Bird"
+          ],
+          "targets": [
+            {
+              "id": "r0",
+              "label": "Mammal",
+              "x_pct": 91,
+              "y_pct": 14,
+              "x": 364,
+              "y": 42,
+              "hint": "Find the dog row."
+            },
+            {
+              "id": "r1",
+              "label": "Amphibian",
+              "x_pct": 91,
+              "y_pct": 37,
+              "x": 364,
+              "y": 111,
+              "hint": "Find the frog row."
+            },
+            {
+              "id": "r2",
+              "label": "Insect",
+              "x_pct": 91,
+              "y_pct": 60,
+              "x": 364,
+              "y": 180,
+              "hint": "Find the butterfly row."
+            },
+            {
+              "id": "r3",
+              "label": "Bird",
+              "x_pct": 91,
+              "y_pct": 83,
+              "x": 364,
+              "y": 249,
+              "hint": "Find the robin row."
+            }
+          ]
+        },
+        {
+          "type": "explain",
+          "id": "teach",
+          "prompt": "Compare a dog and a frog.",
+          "model": "A dog is born live and drinks milk. A frog hatches from an egg and begins as a water-living tadpole. Both grow into adults.",
+          "parent": "Listen for two differences and one similarity.",
+          "starter": ""
+        },
+        {
+          "type": "mcq",
+          "id": "l1",
+          "prompt": "Which example has a pupa?",
+          "answer": "Butterfly",
+          "choices": [
+            "Butterfly",
+            "Dog",
+            "Frog",
+            "Robin"
+          ],
+          "hint": "Think of a chrysalis.",
+          "explain": "A butterfly has a **pupa** stage inside its chrysalis."
+        },
+        {
+          "type": "mcq",
+          "id": "l2",
+          "prompt": "Which examples undergo metamorphosis?",
+          "answer": "Frog and butterfly",
+          "choices": [
+            "Frog and butterfly",
+            "Dog and robin",
+            "Dog and frog",
+            "Robin and butterfly"
+          ],
+          "hint": "Look for a major change in body form.",
+          "explain": "A tadpole becomes a frog; a caterpillar becomes a butterfly."
+        },
+        {
+          "type": "mcq",
+          "id": "l3",
+          "prompt": "Why are frog and robin cycles different even though both lay eggs?",
+          "answer": "Their young develop through different stages",
+          "choices": [
+            "Their young develop through different stages",
+            "Their eggs make them the same group",
+            "Only robins grow",
+            "Frogs are insects"
+          ],
+          "hint": "Compare tadpole and chick.",
+          "explain": "Frogs have a tadpole stage; robins have a chick and fledgling stage."
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Build a comparison table",
+      "jeff": [
+        "Scientists compare the same feature in each animal. Our features are birth, milk, body changes and care of young."
+      ],
+      "parent": "Make a four-column table on paper or a spreadsheet. Use L002–L005 and a book or approved page. Rows: egg/live young, milk, metamorphosis, water stage, parental care. Kit: large sheet or spreadsheet, pencil and previous notes. Use notes and photos, not live collections. Compare features, not which animal is better.",
+      "blocks": [
+        {
+          "type": "explain",
+          "id": "table",
+          "prompt": "Use these worked comparison rows to fill your table.",
+          "model": "**Dog:** live young; milk; no metamorphosis; no water stage; mother cares for pups.\n\n**Frog:** eggs; no milk; metamorphosis; aquatic tadpole; common frogs usually leave eggs.\n\n**Butterfly:** eggs; no milk; metamorphosis; no aquatic stage in this example; no care after laying.\n\n**Robin:** eggs; no milk; no metamorphosis; no aquatic stage; adults feed chicks.",
+          "parent": "Check each row is comparing the same feature. These are example species.",
+          "starter": ""
+        },
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "features",
+          "title": "Match the distinctive feature",
+          "options": [
+            "Mammal",
+            "Amphibian",
+            "Insect",
+            "Bird"
+          ],
+          "items": [
+            {
+              "text": "Puppies drink their mother’s milk",
+              "ans": "Mammal",
+              "why": "Milk is a mammal feature."
+            },
+            {
+              "text": "Tadpole develops in water",
+              "ans": "Amphibian",
+              "why": "Common frogs begin as aquatic tadpoles."
+            },
+            {
+              "text": "Chrysalis contains a pupa",
+              "ans": "Insect",
+              "why": "Butterflies have complete metamorphosis."
+            },
+            {
+              "text": "Fledgling leaves its nest",
+              "ans": "Bird",
+              "why": "Robins become fledglings."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "e1",
+          "prompt": "Which pair both hatch from eggs but have different young stages?",
+          "answer": "Frog and robin",
+          "choices": [
+            "Frog and robin",
+            "Dog and frog",
+            "Dog and robin",
+            "Dog and butterfly"
+          ],
+          "hint": "Compare the egg-laying examples.",
+          "explain": "Both hatch, but one becomes a tadpole and the other a chick."
+        },
+        {
+          "type": "mcq",
+          "id": "e2",
+          "prompt": "Which example is born live and fed milk?",
+          "answer": "Dog",
+          "choices": [
+            "Dog",
+            "Butterfly",
+            "Frog",
+            "Robin"
+          ],
+          "hint": "Recall puppies.",
+          "explain": "Dogs are mammals and their pups drink milk."
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Think like a comparative scientist",
+      "jeff": [
+        "Use evidence from the rows and your table. A good comparison names the feature, not just the animal."
+      ],
+      "parent": "Ask the learner to explain their evidence; not all insects have a pupa or all amphibians the same development. Use notes and photos, not live collections. Compare features, not which animal is better.",
+      "blocks": [
+        {
+          "type": "sort",
+          "id": "p1",
+          "prompt": "Sort these stages into the example life cycles.",
+          "bins": [
+            {
+              "id": "m",
+              "label": "Dog"
+            },
+            {
+              "id": "a",
+              "label": "Frog"
+            },
+            {
+              "id": "i",
+              "label": "Butterfly"
+            },
+            {
+              "id": "b",
+              "label": "Robin"
+            }
+          ],
+          "tiles": [
+            {
+              "text": "Nursing puppy",
+              "bin": "m"
+            },
+            {
+              "text": "Tadpole",
+              "bin": "a"
+            },
+            {
+              "text": "Caterpillar",
+              "bin": "i"
+            },
+            {
+              "text": "Fledgling",
+              "bin": "b"
+            },
+            {
+              "text": "Pupa",
+              "bin": "i"
+            },
+            {
+              "text": "Froglet",
+              "bin": "a"
+            }
+          ],
+          "hint": "Use the stage names from the table.",
+          "explain": "Each example has its own stage names."
+        },
+        {
+          "type": "mcq",
+          "id": "p2",
+          "prompt": "A frog changes shape dramatically. Why is it not an insect?",
+          "answer": "It is an amphibian with a different body plan",
+          "choices": [
+            "It is an amphibian with a different body plan",
+            "All changing animals are insects",
+            "It has a pupa",
+            "It grows feathers"
+          ],
+          "hint": "Metamorphosis occurs in more than one group.",
+          "explain": "Metamorphosis does not make an animal an insect."
+        },
+        {
+          "type": "mcq",
+          "id": "p3",
+          "prompt": "Which feature is best for comparing life cycles?",
+          "answer": "Whether young hatch or are born live",
+          "choices": [
+            "Whether young hatch or are born live",
+            "Colour of the adult",
+            "Length of its name",
+            "Which is your favourite"
+          ],
+          "hint": "Choose a feature of development.",
+          "explain": "Birth and hatching describe life-cycle stages."
+        },
+        {
+          "type": "input",
+          "id": "p4",
+          "prompt": "Name the butterfly stage between larva and adult.",
+          "answer": "pupa",
+          "inputmode": "text",
+          "hint": "It develops inside a chrysalis.",
+          "explain": "The **pupa** is the stage before adulthood."
+        },
+        {
+          "type": "mcq",
+          "id": "p5",
+          "prompt": "Do humans have a pupa stage?",
+          "answer": "No, humans grow from babies into adults",
+          "choices": [
+            "No, humans grow from babies into adults",
+            "Yes, during sleep",
+            "Yes, before walking",
+            "Yes, inside an egg shell"
+          ],
+          "hint": "Humans are mammals.",
+          "explain": "Humans do not undergo insect metamorphosis."
+        },
+        {
+          "type": "mcq",
+          "id": "p6",
+          "prompt": "Which comparison is supported by the table?",
+          "answer": "Robins feed chicks; butterflies do not feed caterpillars",
+          "choices": [
+            "Robins feed chicks; butterflies do not feed caterpillars",
+            "All animals feed milk",
+            "All young live in water",
+            "Only insects lay eggs"
+          ],
+          "hint": "Look at parental care.",
+          "explain": "Parental care varies between species."
+        },
+        {
+          "type": "mcq",
+          "id": "p7",
+          "prompt": "Why use the same rows for each animal in a table?",
+          "answer": "To compare the same features fairly",
+          "choices": [
+            "To compare the same features fairly",
+            "To make every cycle identical",
+            "To avoid recording differences",
+            "To rank animals by importance"
+          ],
+          "hint": "Think about comparing like with like.",
+          "explain": "A shared feature makes differences and similarities clear."
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Your conclusion",
+      "jeff": [
+        "You can now describe differences in how animals develop. Finish by explaining what all four life cycles share."
+      ],
+      "parent": "Listen for two distinct differences and a shared feature, not just names. Use notes and photos, not live collections. Compare features, not which animal is better.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "Which example has a water-living tadpole?",
+          "answer": "Frog",
+          "choices": [
+            "Frog",
+            "Dog",
+            "Butterfly",
+            "Robin"
+          ],
+          "hint": "Recall frogspawn.",
+          "explain": "Common frog tadpoles develop in water."
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "Which statement is true for all four examples?",
+          "answer": "Adults can reproduce",
+          "choices": [
+            "Adults can reproduce",
+            "All hatch from eggs",
+            "All feed milk",
+            "All have a pupa"
+          ],
+          "hint": "Think of the next generation.",
+          "explain": "All four species reproduce."
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "Which is a valid difference between a butterfly and a robin?",
+          "answer": "Butterfly has a pupa; robin has a chick",
+          "choices": [
+            "Butterfly has a pupa; robin has a chick",
+            "Only butterflies grow",
+            "Only robins reproduce",
+            "Both have the same named stages"
+          ],
+          "hint": "Compare the young stages.",
+          "explain": "A butterfly undergoes complete metamorphosis; a robin does not."
+        },
+        {
+          "type": "explain",
+          "id": "xs",
+          "prompt": "Say two differences and one similarity across the four life cycles.",
+          "model": "Dogs are born live, while robins hatch from eggs. Frogs have a tadpole stage, while butterflies have a pupa. All four species grow and reproduce.",
+          "parent": "Accept other accurate comparisons with two differences and one similarity.",
+          "starter": ""
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "SCI-Y5-L006-learn.webp",
+      "slot": "learn",
+      "widget": "scene",
+      "aspect": "16:9",
+      "shows": "A single clear teaching scene for “Comparing life cycles” (Living things and their habitats). A comparison table or Venn work that meets the statutory 'differences' point head-on. Show the key idea in one picture a Year 5 child can read at a glance. Faces on objects where it makes sense. No words.",
+      "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. A single clear teaching scene for the lesson idea, uncluttered, with the key objects large and obvious. A single clear teaching scene for “Comparing life cycles” (Living things and their habitats). A comparison table or Venn work that meets the statutory 'differences' point head-on. Show the key idea in one picture a Year 5 child can read at a glance. Faces on objects where it makes sense. No words. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+      "hotspots": [],
+      "hotspot_notes": "No hotspots required."
+    }
+  ],
+  "curriculum": {
+    "id": "SCI-Y5-L006",
+    "year": 5,
+    "n": 6,
+    "term": 1,
+    "term_name": "Autumn 1",
+    "unit": "Living things and their habitats",
+    "title": "Comparing life cycles",
+    "objective": "I can describe differences in the life cycles of a mammal, an amphibian, an insect and a bird.",
+    "desc": "A comparison table or Venn work that meets the statutory 'differences' point head-on.",
+    "vocab": "compare, difference, similar, metamorphosis, egg, live young, stage, life cycle",
+    "ws": "Identifying differences and similarities; presenting findings in a table; drawing a conclusion.",
+    "exp": "Make a four-column table: mammal, amphibian, insect, bird. Rows might be: egg or live young? milk? big change of body form? water stage? parental care? Fill it from the last four lessons and one book or approved page.",
+    "kit": "A large sheet or spreadsheet with a grown-up, notes from L002–L005, a pencil.",
+    "safety": "Use notes and photos, not live collections. Keep the tone comparative, not 'which animal is better'.",
+    "adult": "no",
+    "ix": "Compare-table widget. Sort statements onto the four groups. Practice: 'which life cycle includes a pupa?' and 'which has live young and milk?'. Exit: two important differences and one similarity (all reproduce; all have a cycle that continues).",
+    "misc": "All life cycles have the same named stages; 'difference' only means size or colour; a frog is an insect because it changes; humans have a pupa; if two animals both lay eggs their cycles are the same; comparison is just copying four wheels onto one page.",
+    "skin": "older",
+    "sticker": "📊 Cycle Comparer",
+    "images": [
+      {
+        "file": "SCI-Y5-L006-learn.webp",
+        "slot": "learn",
+        "widget": "scene",
+        "aspect": "16:9",
+        "shows": "A single clear teaching scene for “Comparing life cycles” (Living things and their habitats). A comparison table or Venn work that meets the statutory 'differences' point head-on. Show the key idea in one picture a Year 5 child can read at a glance. Faces on objects where it makes sense. No words.",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. A single clear teaching scene for the lesson idea, uncluttered, with the key objects large and obvious. A single clear teaching scene for “Comparing life cycles” (Living things and their habitats). A comparison table or Venn work that meets the statutory 'differences' point head-on. Show the key idea in one picture a Year 5 child can read at a glance. Faces on objects where it makes sense. No words. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots required."
+      }
+    ]
+  }
+}

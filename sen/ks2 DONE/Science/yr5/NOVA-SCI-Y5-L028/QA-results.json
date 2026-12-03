@@ -1,0 +1,16 @@
+{
+  "id": "SCI-Y5-L028",
+  "title": "The apparent movement of the Sun",
+  "stages": 5,
+  "q_ok": 16,
+  "q_total": 16,
+  "wrong_rejected": 17,
+  "boards": 0,
+  "widgets": 1,
+  "problems": [],
+  "progress": "23/23 done",
+  "missing": 23,
+  "errors": [],
+  "pass": true,
+  "model_step_reset": "pass"
+}

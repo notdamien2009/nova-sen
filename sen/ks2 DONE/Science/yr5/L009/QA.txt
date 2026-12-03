@@ -1,0 +1,7 @@
+Image checker: PASS
+Build: PASS, 23 tracked items, five stages, unique IDs
+Original factory src files: byte-identical
+Artwork: generated WebP, symbolic calendar and newborn; two hotspots adapted for existing widget.
+Comparison data: rounded teaching estimates; table built by learner.
+Parent-led, no private family details or graphic material.
+Browser harness: BLOCKED by administrator policy; full interaction, animation, accessibility and progress not verified.

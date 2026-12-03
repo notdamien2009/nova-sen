@@ -1,0 +1,16 @@
+{
+  "id": "SCI-Y6-L016",
+  "title": "Fossils as evidence of the past",
+  "stages": 5,
+  "q_ok": 17,
+  "q_total": 17,
+  "wrong_rejected": 19,
+  "boards": 0,
+  "widgets": 3,
+  "problems": [],
+  "progress": "23/23 done",
+  "missing": 23,
+  "errors": [],
+  "pass": true,
+  "test_mode": "Inline HTML with memory-only storage, browser policy blocks file and HTTP navigation; persistence not verified."
+}

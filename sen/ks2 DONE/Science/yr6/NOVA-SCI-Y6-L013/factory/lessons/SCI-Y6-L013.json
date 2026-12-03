@@ -1,0 +1,493 @@
+{
+  "id": "SCI-Y6-L013",
+  "year": 6,
+  "n": 13,
+  "term": 3,
+  "term_name": "Spring 1",
+  "unit": "Animals including humans",
+  "title": "Exercise and the body",
+  "objective": "I can recognise the impact of exercise on the way the body functions, and I can measure a simple change in pulse after activity.",
+  "desc": "A fair, inclusive pulse enquiry: moderate activity, rest, and recovery, with medicine and disability in mind.",
+  "vocab": "exercise, pulse, heart rate, recovery, function, circulation, fair test, moderate",
+  "ws": "Taking measurements, including repeats if possible; recording a table or a simple graph; concluding with a causal link, and thinking about trust in the results.",
+  "exp": "Sit quietly and take a wrist pulse for 15 seconds (x4) with a grown-up. Then do a short, moderate activity the child can do safely (star jumps, a brisk walk, dancing — adapted for any disability or asthma plan). Take the pulse again, then after two minutes of rest. Record a table and, if you like, a simple bar or line graph. Stop at once if anyone feels unwell.",
+  "kit": "A timer, a results table, a safe space, water, a grown-up, any inhaler or medical plan the child already uses.",
+  "safety": "A grown-up must know about asthma, heart conditions, fainting, or joint problems and must adapt or skip the activity. This is moderate and short — not a punishment workout. No body-shaming, no comparing 'best body'. Stop if there is chest pain, dizziness or unusual shortness of breath and seek medical advice. Do not press the neck for a pulse if unsure.",
+  "adult": "yes",
+  "ix": "Fair-test planner (same counting method, before / after / recovery). Line-graph or table widget. Practice: explain why pulse rises (muscles need more oxygen and nutrients, the heart pumps faster). Exit: exercise affects how the body functions, plus a recovery idea. Parent notes on medical adaptation.",
+  "misc": "A higher pulse is always bad; sitting still means the heart has stopped working hard at all; only sporty people need exercise; if you do not sweat it does not count; you should exercise until you feel unwell; a single test proves a lifetime rule; disabled children cannot do this science (they can, with an adapted activity or with data from a demo).",
+  "skin": "older",
+  "sticker": {
+    "emoji": "🏃",
+    "label": "Pulse Change"
+  },
+  "images": [
+    {
+      "file": "SCI-Y6-L013-learn.webp",
+      "slot": "learn",
+      "widget": "scene",
+      "aspect": "16:9",
+      "shows": "A modest, non-explicit teaching scene for a parent-led KS2 lesson: “Exercise and the body”. Use symbolic everyday objects only, or a simple clothed outline if a figure is essential. No nudity, no sexualised images, no graphic medical pictures, no jokes about bodies. No words.",
+      "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Respectful and non-explicit, suitable for a parent-led KS2 science lesson. No nudity, no sexualised images, no faces on genitals or breasts. Keep any human figure simple, clothed or as a modest outline. Aspect ratio 16:9, wide landscape. A single clear teaching scene for the lesson idea, uncluttered, with the key objects large and obvious. A modest, non-explicit teaching scene for a parent-led KS2 lesson: “Exercise and the body”. Use symbolic everyday objects only, or a simple clothed outline if a figure is essential. No nudity, no sexualised images, no graphic medical pictures, no jokes about bodies. No words. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+      "hotspots": [],
+      "hotspot_notes": "No hotspots required."
+    }
+  ],
+  "lesson": 13,
+  "subject": "Science",
+  "strand": "Animals including humans",
+  "subtitle": "I can recognise the impact of exercise on the way the body functions, and I can measure a simple change in pulse after activity.",
+  "chips": [
+    "Pulse",
+    "Recovery",
+    "Fair test"
+  ],
+  "objects": "cookies",
+  "source": "NOVA KS2 Science V2 curriculum; lesson 013.",
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "Your heart never clocks off",
+      "jeff": [
+        "Your heart pumps blood even when you sit quietly. A pulse is the pressure wave you can feel in an artery as your heart beats.",
+        "Today we will investigate what happens to heart rate during activity and recovery. You can use sample data instead of exercising."
+      ],
+      "parent": "A grown-up must know about asthma, heart conditions, fainting, or joint problems and must adapt or skip the activity. This is moderate and short — not a punishment workout. No body-shaming, no comparing 'best body'. Stop if there is chest pain, dizziness or unusual shortness of breath and seek medical advice. Do not press the neck for a pulse if unsure.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "What does the heart do while you rest?",
+          "answer": "Pumps blood around the body",
+          "choices": [
+            "Pumps air instead of blood",
+            "Only pumps when you sweat",
+            "Stops pumping",
+            "Pumps blood around the body"
+          ],
+          "hint": "Cells need supplies all the time.",
+          "explain": "The heart keeps circulating blood at rest."
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "What does blood deliver to working muscles?",
+          "answer": "Oxygen and nutrients",
+          "choices": [
+            "Whole pieces of food",
+            "Oxygen and nutrients",
+            "Only carbon dioxide",
+            "Only water vapour"
+          ],
+          "hint": "Recall what blood transports.",
+          "explain": "Muscles receive oxygen and nutrients through the blood."
+        },
+        {
+          "type": "mcq",
+          "id": "s3",
+          "prompt": "What does a pulse help us estimate?",
+          "answer": "Heartbeats per minute",
+          "choices": [
+            "Amount of sweat",
+            "Body temperature",
+            "Heartbeats per minute",
+            "Number of bones"
+          ],
+          "hint": "Feel the rhythm of the heart.",
+          "explain": "Counting the pulse helps estimate heart rate."
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "Why heart rate changes",
+      "jeff": [
+        "During activity, muscles need more energy. They generally need more oxygen and nutrients, so the heart usually beats faster and delivers more blood.",
+        "Recovery is the period after activity when the body settles towards its resting state. A faster pulse during activity is often a normal response, not a contest."
+      ],
+      "parent": "A grown-up must know about asthma, heart conditions, fainting, or joint problems and must adapt or skip the activity. This is moderate and short — not a punishment workout. No body-shaming, no comparing 'best body'. Stop if there is chest pain, dizziness or unusual shortness of breath and seek medical advice. Do not press the neck for a pulse if unsure.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "l-scene",
+          "title": "Equipment for a safe pulse enquiry",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y6-L013-learn.svg",
+          "alt": "Illustration of a stopwatch, heart with pulse wave, and water bottle.",
+          "labels": [
+            "stopwatch",
+            "heart",
+            "water bottle"
+          ],
+          "targets": [
+            {
+              "id": "stopwatch",
+              "label": "stopwatch",
+              "x_pct": 21,
+              "y_pct": 50,
+              "x": 84,
+              "y": 150,
+              "hint": "Look at the round timer."
+            },
+            {
+              "id": "heart",
+              "label": "heart",
+              "x_pct": 50,
+              "y_pct": 49,
+              "x": 200,
+              "y": 147,
+              "hint": "Find the red heart."
+            },
+            {
+              "id": "water bottle",
+              "label": "water bottle",
+              "x_pct": 79,
+              "y_pct": 50,
+              "x": 316,
+              "y": 150,
+              "hint": "Find the bottle."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "l1",
+          "prompt": "Why does the heart usually beat faster during exercise?",
+          "answer": "Working muscles need more oxygen and nutrients",
+          "choices": [
+            "The heart has stopped working",
+            "Muscles stop using energy",
+            "Working muscles need more oxygen and nutrients",
+            "Blood needs less oxygen"
+          ],
+          "hint": "Activity increases energy demand.",
+          "explain": "The heart pumps faster to help meet increased demand."
+        },
+        {
+          "type": "mcq",
+          "id": "l2",
+          "prompt": "What is recovery?",
+          "answer": "The body settling after activity",
+          "choices": [
+            "The body settling after activity",
+            "A race to get the lowest pulse",
+            "The heart stopping",
+            "The moment activity begins"
+          ],
+          "hint": "Think about the rest period.",
+          "explain": "Heart rate often falls towards its resting level during recovery."
+        },
+        {
+          "type": "mcq",
+          "id": "l3",
+          "prompt": "Must you sweat for movement to count as exercise?",
+          "answer": "No, many types of movement count",
+          "choices": [
+            "Only team sports count",
+            "No, many types of movement count",
+            "Yes, always",
+            "Only running counts"
+          ],
+          "hint": "Think of walking or adapted movement.",
+          "explain": "Movement can be beneficial without sweating."
+        },
+        {
+          "type": "mcq",
+          "id": "l4",
+          "prompt": "If a person cannot safely exercise today, how can they investigate?",
+          "answer": "Analyse sample pulse data",
+          "choices": [
+            "Compare body shapes",
+            "Guess without evidence",
+            "Analyse sample pulse data",
+            "Skip all science"
+          ],
+          "hint": "Scientists can study existing data.",
+          "explain": "Sample measurements allow everyone to investigate the pattern."
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Plan a fair enquiry",
+      "jeff": [
+        "Compare the same person at rest, just after a short moderate activity, and after two minutes of rest. Keep the wrist-counting method and time consistent.",
+        "Count beats for 15 seconds and multiply by four to estimate beats per minute. For example, 20 beats × 4 = 80 bpm."
+      ],
+      "parent": "A grown-up must know about asthma, heart conditions, fainting, or joint problems and must adapt or skip the activity. This is moderate and short — not a punishment workout. No body-shaming, no comparing 'best body'. Stop if there is chest pain, dizziness or unusual shortness of breath and seek medical advice. Do not press the neck for a pulse if unsure.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "fairtest",
+          "id": "e-fair",
+          "title": "Design a fair pulse test",
+          "question": "How does pulse change after moderate activity?",
+          "change": {
+            "options": [
+              "Stage of activity",
+              "Counting method",
+              "Person each time"
+            ],
+            "answer": "Stage of activity",
+            "hint": "Compare rest, activity and recovery.",
+            "why": "The condition changes across the three measurements."
+          },
+          "measure": {
+            "options": [
+              "Pulse in beats per minute",
+              "Shoe size",
+              "Water bottle colour"
+            ],
+            "answer": "Pulse in beats per minute",
+            "hint": "What does the heart do?",
+            "why": "Pulse estimates heart rate."
+          },
+          "same": {
+            "options": [
+              "Same person and 15-second wrist method",
+              "Different counting times",
+              "Different people each time"
+            ],
+            "answer": "Same person and 15-second wrist method",
+            "hint": "Keep the method consistent.",
+            "why": "Consistency helps make comparisons meaningful."
+          }
+        },
+        {
+          "type": "mcq",
+          "id": "e1",
+          "prompt": "A wrist pulse gives 18 beats in 15 seconds. What is the estimate per minute?",
+          "answer": "72 bpm",
+          "choices": [
+            "90 bpm",
+            "18 bpm",
+            "36 bpm",
+            "72 bpm"
+          ],
+          "hint": "Multiply by four.",
+          "explain": "18 × 4 = 72."
+        },
+        {
+          "type": "mcq",
+          "id": "e2",
+          "prompt": "Why count for the same time each time?",
+          "answer": "To make measurements comparable",
+          "choices": [
+            "To guarantee perfect accuracy",
+            "To make everyone have the same pulse",
+            "To avoid doing multiplication",
+            "To make measurements comparable"
+          ],
+          "hint": "Keep the method consistent.",
+          "explain": "Different counting times without conversion can mislead."
+        },
+        {
+          "type": "mcq",
+          "id": "e3",
+          "prompt": "What should happen if someone feels dizzy during activity?",
+          "answer": "Stop and tell the grown-up",
+          "choices": [
+            "Stop and tell the grown-up",
+            "Ignore the feeling and finish the test",
+            "Continue to the next measurement",
+            "Record a normal result instead"
+          ],
+          "hint": "Safety comes first.",
+          "explain": "Stop activity and seek appropriate help; use sample data instead."
+        },
+        {
+          "type": "explain",
+          "id": "e4",
+          "prompt": "Why can repeated measurements help?",
+          "model": "Repeats can reveal variation or counting errors and improve confidence; repeat only if safe, after full recovery, using the same method.",
+          "starter": "My evidence shows…",
+          "parent": "Accept equivalent explanations using evidence and the causal link."
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Investigate and interpret results",
+      "jeff": [
+        "Ask a grown-up to supervise and adapt or skip the practical. Use the demonstration data if you prefer; never compare people as better or worse.",
+        "Sample results (invented for learning): rest 18 beats in 15 seconds = 72 bpm; just after movement 27 = 108 bpm; after two minutes 21 = 84 bpm."
+      ],
+      "parent": "A grown-up must know about asthma, heart conditions, fainting, or joint problems and must adapt or skip the activity. This is moderate and short — not a punishment workout. No body-shaming, no comparing 'best body'. Stop if there is chest pain, dizziness or unusual shortness of breath and seek medical advice. Do not press the neck for a pulse if unsure.",
+      "blocks": [
+        {
+          "type": "activity",
+          "id": "p-act",
+          "title": "Pulse enquiry: real or demonstration data",
+          "steps": [
+            "With a grown-up, choose sample data or a safe adapted moderate activity. Prepare a timer, water and a safe space.",
+            "Sit quietly. With adult help, gently feel the wrist pulse using two fingertips, not the thumb. Count for 15 seconds and multiply by 4. Never press the neck.",
+            "If safe, do a short moderate activity agreed by the adult, then count again using the same method. Stop if unwell; follow any medical plan.",
+            "Rest two minutes and take another reading. Record the three rows: rest, after activity, recovery; columns: 15-second count and bpm. Or copy the sample: 18/72, 27/108, 21/84.",
+            "Draw three bars with a common zero baseline or a line graph labelled stage and bpm. Repeat only if safe and fully recovered."
+          ],
+          "finish": "Compare the three readings and explain the pattern.",
+          "parent": "A grown-up must know about asthma, heart conditions, fainting, or joint problems and must adapt or skip the activity. This is moderate and short — not a punishment workout. No body-shaming, no comparing 'best body'. Stop if there is chest pain, dizziness or unusual shortness of breath and seek medical advice. Do not press the neck for a pulse if unsure."
+        },
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "p-table",
+          "title": "Complete the sample results table",
+          "prompt": "Match each row to its calculated heart rate.",
+          "options": [
+            "72 bpm",
+            "108 bpm",
+            "84 bpm"
+          ],
+          "items": [
+            {
+              "text": "Rest: 18 beats in 15 seconds",
+              "ans": "72 bpm",
+              "why": "18 × 4 = 72."
+            },
+            {
+              "text": "After activity: 27 beats in 15 seconds",
+              "ans": "108 bpm",
+              "why": "27 × 4 = 108."
+            },
+            {
+              "text": "After two minutes: 21 beats in 15 seconds",
+              "ans": "84 bpm",
+              "why": "21 × 4 = 84."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "p1",
+          "prompt": "How much higher was the sample pulse after activity than at rest?",
+          "answer": "36 bpm",
+          "choices": [
+            "24 bpm",
+            "108 bpm",
+            "12 bpm",
+            "36 bpm"
+          ],
+          "hint": "Subtract 72 from 108.",
+          "explain": "108 − 72 = 36 bpm."
+        },
+        {
+          "type": "mcq",
+          "id": "p2",
+          "prompt": "What happened during recovery in the sample?",
+          "answer": "Pulse fell by 24 bpm but remained above rest",
+          "choices": [
+            "Pulse returned exactly to 72 bpm",
+            "Pulse stopped",
+            "Pulse fell by 24 bpm but remained above rest",
+            "Pulse rose by 24 bpm"
+          ],
+          "hint": "Compare 108 and 84.",
+          "explain": "108 − 84 = 24; 84 is still above 72."
+        },
+        {
+          "type": "mcq",
+          "id": "p3",
+          "prompt": "Which graph would fairly display these three readings?",
+          "answer": "Three bars starting at zero with a bpm axis",
+          "choices": [
+            "A graph with invented readings",
+            "A chart of shoe sizes",
+            "Three bars starting at zero with a bpm axis",
+            "Three bars with no units"
+          ],
+          "hint": "Show the actual measurements and units.",
+          "explain": "A common baseline and units allow a fair comparison."
+        },
+        {
+          "type": "mcq",
+          "id": "p4",
+          "prompt": "Does this single sample prove everyone will recover at the same rate?",
+          "answer": "No, people and conditions differ",
+          "choices": [
+            "No, people and conditions differ",
+            "Yes, always",
+            "Yes, if the graph is colourful",
+            "Yes, if the pulse is high"
+          ],
+          "hint": "One sample has limits.",
+          "explain": "One test cannot establish a universal rule; medicines, health and circumstances can affect pulse."
+        },
+        {
+          "type": "explain",
+          "id": "p5",
+          "prompt": "Use the sample numbers to describe the pulse pattern and explain why it changed.",
+          "model": "Pulse rose from 72 to 108 bpm after activity because muscles needed more oxygen and nutrients. It fell to 84 bpm during recovery as demand decreased.",
+          "starter": "My evidence shows…",
+          "parent": "Accept equivalent explanations using evidence and the causal link."
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "What did the evidence tell us?",
+      "jeff": [
+        "Exercise can affect how the heart, muscles and lungs work. Regular suitable activity can support heart and muscle health, but safe choices differ from person to person."
+      ],
+      "parent": "A grown-up must know about asthma, heart conditions, fainting, or joint problems and must adapt or skip the activity. This is moderate and short — not a punishment workout. No body-shaming, no comparing 'best body'. Stop if there is chest pain, dizziness or unusual shortness of breath and seek medical advice. Do not press the neck for a pulse if unsure.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "Which statement about a higher pulse during exercise is accurate?",
+          "answer": "It can be a normal response to increased demand",
+          "choices": [
+            "It is always a sign of illness",
+            "It always proves someone is unfit",
+            "It can be a normal response to increased demand",
+            "It means blood has stopped"
+          ],
+          "hint": "Think about muscle demand.",
+          "explain": "Heart rate usually rises during activity to support muscles."
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "What does a falling pulse during recovery usually show?",
+          "answer": "Demand is reducing after activity",
+          "choices": [
+            "Demand is reducing after activity",
+            "Muscles have stopped needing oxygen forever",
+            "Blood has disappeared",
+            "The heart is no longer needed"
+          ],
+          "hint": "The body is returning towards rest.",
+          "explain": "The body is settling after activity."
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "Which conclusion is most supported by our sample?",
+          "answer": "This sample showed a rise and then a fall in pulse",
+          "choices": [
+            "Everyone must do the same exercise",
+            "This sample showed a rise and then a fall in pulse",
+            "One result proves lifetime fitness",
+            "Every child has exactly the same pulse"
+          ],
+          "hint": "Stay close to the data.",
+          "explain": "The conclusion describes the observed pattern only."
+        },
+        {
+          "type": "explain",
+          "id": "x4",
+          "prompt": "Explain how exercise changes body function and how you would investigate recovery safely.",
+          "model": "Working muscles need more oxygen and nutrients, so the heart usually beats faster. Measure the same person using the same 15-second wrist count at rest, after safe activity and after two minutes of rest, or use sample data. Recovery often lowers heart rate towards rest.",
+          "starter": "My evidence shows…",
+          "parent": "Accept equivalent explanations using evidence and the causal link."
+        }
+      ]
+    }
+  ]
+}

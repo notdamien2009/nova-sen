@@ -1,0 +1,441 @@
+{
+  "id": "SCI-Y6-L019",
+  "year": 6,
+  "n": 19,
+  "term": 4,
+  "term_name": "Spring 2",
+  "unit": "Evolution and inheritance",
+  "title": "Adaptation in animals",
+  "objective": "I can identify how animals are adapted to suit their environment in different ways.",
+  "desc": "A close look at adaptation as a feature that helps a living thing to survive and reproduce in its environment, not a wish or a costume.",
+  "vocab": "adaptation, adapted, environment, survive, habitat, feature, camouflage, advantage",
+  "ws": "Using evidence from examples; writing a because-explanation; avoiding 'it wanted to change'.",
+  "exp": "Study three animals from different environments (for example a polar bear or an Arctic fox, a camel or a desert fox, and a British garden bird or a fish). For each, pick two features and explain how they help in that environment. Optional: a 'bird-beak' test with tweezers, a spoon and a peg picking up seeds or raisins — a model of different beaks, not a complete story of evolution yet.",
+  "kit": "Animal information cards or a book, optional tweezers, spoon, peg, seeds, a tray, a grown-up.",
+  "safety": "Do not use unkind 'human adaptation' examples. Keep to animals and, next lesson, plants. The beak test is a model; do not force a 'winner' child. Watch choking with seeds. No wild-animal handling.",
+  "adult": "yes",
+  "ix": "Sort feature to environment to how it helps. Practice: fix 'the bear wanted a white coat so it grew one'. Exit: an accurate definition of adaptation with one animal example. Parent notes: this leads into evolution next, not 'just outfits'.",
+  "misc": "Adaptation means an individual changes on purpose in its lifetime because it feels like it (that is not the Y6 idea of adaptation leading to evolution); a feature that looks odd cannot be an adaptation; humans 'are not adapted' to anything; camouflage is the only kind of adaptation; zoos prove animals do not need adaptations; desert animals never need water at all, in any amount.",
+  "skin": "older",
+  "sticker": {
+    "emoji": "🦊",
+    "label": "Animal Adapter"
+  },
+  "images": [
+    {
+      "file": "SCI-Y6-L019-sort.webp",
+      "slot": "sort",
+      "widget": "scisort",
+      "aspect": "16:9",
+      "shows": "A set of cartoon objects for a sorting game in this lesson (Evolution and inheritance — Adaptation in animals). Vocabulary flavour: adaptation, adapted, environment, survive, habitat, feature, camouflage, advantage. Interaction idea: Sort feature to environment to how it helps. Practice: fix 'the bear wanted a white coat so it grew one'. Exit: an accurate definition of adaptation with one animal example. Parent. Space the objects apart. Faces on objects where it makes sense. No category titles and no other words.",
+      "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9. Show a clear set of cartoon objects that can be sorted into groups, spaced apart on a table or in a gentle landscape. Do not draw category names or any words. A set of cartoon objects for a sorting game in this lesson (Evolution and inheritance — Adaptation in animals). Vocabulary flavour: adaptation, adapted, environment, survive, habitat, feature, camouflage, advantage. Interaction idea: Sort feature to environment to how it helps. Practice: fix 'the bear wanted a white coat so it grew one'. Exit: an accurate definition of adaptation with one animal example. Parent. Space the objects apart. Faces on objects where it makes sense. No category titles and no other words. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+      "hotspots": [],
+      "hotspot_notes": "No hotspots required."
+    }
+  ],
+  "lesson": 19,
+  "subject": "Science",
+  "strand": "Evolution and inheritance",
+  "subtitle": "I can identify how animals are adapted to suit their environment in different ways.",
+  "chips": [
+    "Habitats",
+    "Features",
+    "Survival"
+  ],
+  "objects": "cookies",
+  "source": "NOVA KS2 Science V2 curriculum; lesson 019.",
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "A feature has a job",
+      "jeff": [
+        "Why does a polar bear have such thick fur? Why does a camel have broad feet?",
+        "Today we will connect a feature to its habitat and explain why it helps."
+      ],
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "What is a habitat?",
+          "answer": "The place where an organism lives",
+          "choices": [
+            "The place where an organism lives",
+            "A type of food",
+            "An inherited colour",
+            "A change in body size"
+          ],
+          "hint": "Think of a home in nature.",
+          "explain": "A habitat provides conditions and resources an organism needs."
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "Which challenge is typical of a desert?",
+          "answer": "Limited water and loose sand",
+          "choices": [
+            "Permanent sea ice",
+            "Deep ocean pressure",
+            "Constant heavy rain",
+            "Limited water and loose sand"
+          ],
+          "hint": "Think of a dry sandy environment.",
+          "explain": "Deserts are dry; some also have loose sand."
+        },
+        {
+          "type": "mcq",
+          "id": "s3",
+          "prompt": "Which is a physical feature?",
+          "answer": "A bird’s beak",
+          "choices": [
+            "A nearby river",
+            "The season of the year",
+            "A bird’s beak",
+            "The temperature outside"
+          ],
+          "hint": "Look for a part of an animal.",
+          "explain": "A beak is part of a bird’s body."
+        }
+      ],
+      "parent": "Discuss familiar animals without comparing people."
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "Adaptations help animals survive",
+      "jeff": [
+        "An **adaptation** is a feature that helps an organism survive and reproduce in its environment. It may help it stay warm, find food, move or avoid danger.",
+        "A polar bear has thick insulating fur and pale colouring; a camel has broad feet and long eyelashes; a robin has a slender beak and gripping toes. These features help in different ways."
+      ],
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "l-art",
+          "title": "Meet three habitat specialists",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y6-L019-sort.webp",
+          "alt": "Polar bear on Arctic ice, camel in desert sand, robin on a leafy branch.",
+          "labels": [
+            "Polar bear",
+            "Camel",
+            "Robin"
+          ],
+          "targets": [
+            {
+              "id": "t0",
+              "label": "Polar bear",
+              "x_pct": 24,
+              "y_pct": 31,
+              "x": 96,
+              "y": 93,
+              "hint": "Look at the animal on ice."
+            },
+            {
+              "id": "t1",
+              "label": "Camel",
+              "x_pct": 75,
+              "y_pct": 30,
+              "x": 300,
+              "y": 90,
+              "hint": "Look at the animal on sand."
+            },
+            {
+              "id": "t2",
+              "label": "Robin",
+              "x_pct": 47,
+              "y_pct": 70,
+              "x": 188,
+              "y": 210,
+              "hint": "Look at the bird on the branch."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "l1",
+          "prompt": "How does thick fur help a polar bear?",
+          "answer": "It reduces heat loss",
+          "choices": [
+            "It produces sunlight",
+            "It stores drinking water",
+            "It makes ice warmer",
+            "It reduces heat loss"
+          ],
+          "hint": "Think of insulation.",
+          "explain": "Thick fur traps air and slows heat loss."
+        },
+        {
+          "type": "mcq",
+          "id": "l2",
+          "prompt": "What does camouflage help an animal do?",
+          "answer": "Blend into its surroundings",
+          "choices": [
+            "Change species instantly",
+            "Remove its need for water",
+            "Blend into its surroundings",
+            "Make its own food from sunlight"
+          ],
+          "hint": "Think of being difficult to spot.",
+          "explain": "Camouflage can help animals hide from predators or approach prey."
+        },
+        {
+          "type": "mcq",
+          "id": "l3",
+          "prompt": "Why do broad camel feet help on loose sand?",
+          "answer": "They spread the animal’s weight",
+          "choices": [
+            "They create more sand",
+            "They spread the animal’s weight",
+            "They store water",
+            "They cool the Sun"
+          ],
+          "hint": "Compare a wide footprint and a narrow footprint.",
+          "explain": "Spreading weight over a larger area helps reduce sinking."
+        },
+        {
+          "type": "mcq",
+          "id": "l4",
+          "prompt": "What does a camel’s hump mainly store?",
+          "answer": "Fat",
+          "choices": [
+            "Fat",
+            "Drinking water",
+            "Air",
+            "Sand"
+          ],
+          "hint": "It is an energy reserve.",
+          "explain": "A hump stores fat, not water; camels still need water."
+        }
+      ],
+      "parent": "Explain that the illustration is simplified; the features have different functions."
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Feature → environment → advantage",
+      "jeff": [
+        "A good explanation links three things: a feature, the environment and its advantage.",
+        "For example: a robin’s slender beak helps it pick up insects in gardens, providing food."
+      ],
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "e-sort",
+          "title": "Match the feature to the animal and habitat",
+          "prompt": "Which animal uses this feature in its habitat?",
+          "options": [
+            "Arctic polar bear",
+            "Desert camel",
+            "Garden robin"
+          ],
+          "items": [
+            {
+              "text": "Thick fur reduces heat loss in freezing weather",
+              "ans": "Arctic polar bear",
+              "why": "Insulating fur slows heat loss."
+            },
+            {
+              "text": "Wide padded feet spread weight over loose sand",
+              "ans": "Desert camel",
+              "why": "This helps the camel avoid sinking deeply."
+            },
+            {
+              "text": "A slender pointed beak picks up small insects",
+              "ans": "Garden robin",
+              "why": "The robin can gather food from soil and vegetation."
+            },
+            {
+              "text": "Pale fur makes an animal less conspicuous on snow",
+              "ans": "Arctic polar bear",
+              "why": "Camouflage helps the bear approach prey."
+            },
+            {
+              "text": "Long eyelashes shield eyes from blowing sand",
+              "ans": "Desert camel",
+              "why": "They help protect the eyes."
+            },
+            {
+              "text": "Clawed toes grip a branch",
+              "ans": "Garden robin",
+              "why": "This helps a robin perch securely."
+            }
+          ]
+        },
+        {
+          "type": "explain",
+          "id": "e1",
+          "prompt": "Explain how a polar bear’s pale fur can help it hunt.",
+          "model": "Pale fur helps a polar bear blend into snowy surroundings, making it harder for prey to notice it.",
+          "parent": "Listen for a feature, the environment and a clear because-explanation."
+        },
+        {
+          "type": "mcq",
+          "id": "e2",
+          "prompt": "Which explanation links feature, environment and advantage?",
+          "answer": "Long eyelashes help protect camel eyes from blowing desert sand",
+          "choices": [
+            "A robin has feathers",
+            "Long eyelashes help protect camel eyes from blowing desert sand",
+            "A camel is interesting because it is tall",
+            "A polar bear lives somewhere cold"
+          ],
+          "hint": "Look for a reason the feature helps.",
+          "explain": "A because-explanation connects the feature to a challenge and benefit."
+        }
+      ],
+      "parent": "Encourage explanations rather than just naming body parts."
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Think like a wildlife scientist",
+      "jeff": [
+        "Compare three animals using the pictures and information we have studied.",
+        "Optional: test tools as models of beaks. A model helps us investigate one idea; it does not show the whole story of evolution."
+      ],
+      "blocks": [
+        {
+          "type": "activity",
+          "id": "p-act",
+          "title": "Animal feature investigation",
+          "jeff": "Use our three animals or an animal information book.",
+          "steps": [
+            "Make a table with animal, habitat, feature and advantage.",
+            "Record two features for each of the three animals.",
+            "Explain how each feature helps in that habitat.",
+            "Optional with a grown-up: use a spoon, peg and tweezers to collect large raisins from a tray; use the same time and amount each trial. Compare results."
+          ],
+          "finish": "Explain what your evidence shows and what the model cannot show.",
+          "parent": "Supervise optional tools and small foods; choking risk. Do not eat the test items or handle wild animals. Skip the model if unsuitable."
+        },
+        {
+          "type": "mcq",
+          "id": "p1",
+          "prompt": "A bear wanted a white coat, so it grew one. What is wrong?",
+          "answer": "Inherited features do not arise just because an individual wants them",
+          "choices": [
+            "Bears never have pale fur",
+            "All fur is acquired through practice",
+            "Animals choose their inherited features",
+            "Inherited features do not arise just because an individual wants them"
+          ],
+          "hint": "Think about inherited variation from the previous lesson.",
+          "explain": "Adaptations linked to evolution develop across generations, not because an animal wishes for them."
+        },
+        {
+          "type": "mcq",
+          "id": "p2",
+          "prompt": "What does the optional beak-tool test model?",
+          "answer": "How different shapes can help collect food",
+          "choices": [
+            "How all birds evolve in one afternoon",
+            "How to prove one bird is best everywhere",
+            "How different shapes can help collect food",
+            "How a bird chooses its genes"
+          ],
+          "hint": "Think about collecting food.",
+          "explain": "The model compares how tools work on a food type, not the entire process of evolution."
+        },
+        {
+          "type": "mcq",
+          "id": "p3",
+          "prompt": "A zoo provides food and warmth. What does this show?",
+          "answer": "The zoo changes the conditions, not the need for adaptations in the wild",
+          "choices": [
+            "Wild animals never need food",
+            "The zoo changes the conditions, not the need for adaptations in the wild",
+            "Animals lose inherited features immediately",
+            "All habitats are identical"
+          ],
+          "hint": "Think about the difference between a zoo and the wild.",
+          "explain": "Human care changes conditions; wild adaptations remain important."
+        },
+        {
+          "type": "mcq",
+          "id": "p4",
+          "prompt": "Which statement is accurate?",
+          "answer": "An unusual feature can be useful in a particular environment",
+          "choices": [
+            "An unusual feature can be useful in a particular environment",
+            "Only camouflage counts as adaptation",
+            "Every feature always helps in every environment",
+            "Desert animals never require water"
+          ],
+          "hint": "Think of camel feet and robin beaks.",
+          "explain": "Adaptations can help in many ways and depend on conditions."
+        },
+        {
+          "type": "explain",
+          "id": "p5",
+          "prompt": "Choose one animal. Explain two features and why they help.",
+          "model": "A camel has wide feet that spread its weight on sand and long eyelashes that help keep blowing sand out of its eyes.",
+          "parent": "Listen for a feature, the environment and a clear because-explanation."
+        }
+      ],
+      "parent": "Adult supervision required for optional model. No wild-animal handling; no comparisons between children."
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Explain the science",
+      "jeff": [
+        "Adaptations are useful features, not costumes or wishes. Different habitats create different challenges.",
+        "Next we will investigate adaptations in plants."
+      ],
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "Which is the best definition of adaptation?",
+          "answer": "A feature that helps an organism survive and reproduce in its environment",
+          "choices": [
+            "A change an individual chooses on purpose",
+            "A feature that only changes appearance",
+            "A habitat with no challenges",
+            "A feature that helps an organism survive and reproduce in its environment"
+          ],
+          "hint": "Think of survival and reproduction.",
+          "explain": "An adaptation provides an advantage in a particular environment."
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "Why is a robin’s pointed beak useful?",
+          "answer": "It helps collect small insects and other food",
+          "choices": [
+            "It insulates the whole body",
+            "It makes the bird invisible",
+            "It helps collect small insects and other food",
+            "It stores water for months"
+          ],
+          "hint": "Think about feeding.",
+          "explain": "Beak shape can help a bird obtain food."
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "Why might a feature help in one habitat but not another?",
+          "answer": "Different habitats present different challenges",
+          "choices": [
+            "All adaptations are camouflage",
+            "Different habitats present different challenges",
+            "All environments have the same conditions",
+            "Every animal can choose new inherited features"
+          ],
+          "hint": "Compare a desert with Arctic ice.",
+          "explain": "The benefit of a feature depends on its environment."
+        },
+        {
+          "type": "explain",
+          "id": "x4",
+          "prompt": "Define adaptation and explain one example using because.",
+          "model": "An adaptation is a feature that helps an organism survive and reproduce in its environment. A polar bear’s thick fur helps it survive in the Arctic because it reduces heat loss.",
+          "parent": "Listen for a feature, the environment and a clear because-explanation."
+        }
+      ],
+      "parent": "Listen for survival and reproduction, plus an accurate feature–environment–advantage link. Humans also have adaptations, but this lesson uses non-human animals."
+    }
+  ]
+}

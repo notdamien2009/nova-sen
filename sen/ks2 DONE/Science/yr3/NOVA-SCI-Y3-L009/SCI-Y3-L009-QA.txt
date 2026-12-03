@@ -1,0 +1,6 @@
+Image checker: PASS
+Factory build: PASS; 23 tracked blocks; 5 stages
+Curriculum and safety reviewed. Hotspots manually positioned against original artwork.
+One generated diagram and two matched SVG fallback scenes after repeated unrelated generated images.
+Browser harness: BLOCKED; configured Chrome distribution not installed. Responsive layout, audio and interactions unverified. Not GOLD.
+Shared engine and templates unchanged.

@@ -1,0 +1,6 @@
+{
+  "pass": false,
+  "problems": [
+    "Error('Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://localhost:8765/lesson\\nCall log:\\n  - navigating to \"http://localhost:8765/lesson\", waiting until \"load\"\\n')"
+  ]
+}

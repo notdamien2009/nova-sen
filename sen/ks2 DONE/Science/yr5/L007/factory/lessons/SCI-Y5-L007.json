@@ -1,0 +1,561 @@
+{
+  "id": "SCI-Y5-L007",
+  "year": 5,
+  "lesson": 7,
+  "subject": "Science",
+  "strand": "Living things and their habitats",
+  "title": "Reproduction in plants and animals",
+  "subtitle": "I can describe the life process of reproduction in some plants and some animals, in an age-right way.",
+  "chips": [
+    "Reproduction",
+    "Plants and animals",
+    "Science"
+  ],
+  "skin": "older",
+  "objects": "cookies",
+  "sticker": {
+    "emoji": "🍓",
+    "label": "New Generation"
+  },
+  "source": "NOVA KS2 Science production kit v2",
+  "images": [
+    {
+      "file": "SCI-Y5-L007-label.webp",
+      "slot": "label",
+      "widget": "labeldiag",
+      "aspect": "4:3",
+      "shows": "A single flowering plant in a terracotta pot, side-on cutaway so the roots show in the soil. Happy face on the flower and a small smile on the pot. Parts clearly separated: flower, leaves, stem, roots.",
+      "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Respectful and non-explicit, suitable for a parent-led KS2 science lesson. No nudity, no sexualised images, no faces on genitals or breasts. Keep any human figure simple, clothed or as a modest outline. Aspect ratio 4:3. Centre the diagram with plenty of empty margin so circular hotspots can sit on each named part. Keep the parts visually separated and obvious. A single flowering plant in a terracotta pot, side-on cutaway so the roots show in the soil. Happy face on the flower and a small smile on the pot. Parts clearly separated: flower, leaves, stem, roots. Leave clear space so circular hotspots can sit on: petal around 30% x, 40% y (a large petal on the left); stamen around 50% x, 42% y (the pollen-bearing parts in the centre); stigma around 50% x, 28% y (the central sticky tip that receives pollen). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+      "hotspots": [
+        {
+          "id": "petal",
+          "label": "petal",
+          "x_pct": 30,
+          "y_pct": 40,
+          "note": "a large petal on the left"
+        },
+        {
+          "id": "stamen",
+          "label": "stamen",
+          "x_pct": 50,
+          "y_pct": 42,
+          "note": "the pollen-bearing parts in the centre"
+        },
+        {
+          "id": "stigma",
+          "label": "stigma",
+          "x_pct": 50,
+          "y_pct": 28,
+          "note": "the central sticky tip that receives pollen"
+        }
+      ]
+    },
+    {
+      "file": "SCI-Y5-L007-sort.webp",
+      "slot": "sort",
+      "widget": "scisort",
+      "aspect": "16:9",
+      "shows": "A modest, non-explicit set of everyday cartoon objects only (for example a calendar, a flannel, a toothbrush, a clean shirt, a water bottle, a bed, a pair of trainers). No bodies, no nudity, no sexualised images, no jokes about bodies. Space the objects apart. No words. Suitable for a parent-led KS2 lesson: Reproduction in plants and animals.",
+      "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Respectful and non-explicit, suitable for a parent-led KS2 science lesson. No nudity, no sexualised images, no faces on genitals or breasts. Keep any human figure simple, clothed or as a modest outline. Aspect ratio 16:9. Show a clear set of cartoon objects that can be sorted into groups, spaced apart on a table or in a gentle landscape. Do not draw category names or any words. A modest, non-explicit set of everyday cartoon objects only (for example a calendar, a flannel, a toothbrush, a clean shirt, a water bottle, a bed, a pair of trainers). No bodies, no nudity, no sexualised images, no jokes about bodies. Space the objects apart. No words. Suitable for a parent-led KS2 lesson: Reproduction in plants and animals. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+      "hotspots": [],
+      "hotspot_notes": "No hotspots required."
+    }
+  ],
+  "curriculum": {
+    "id": "SCI-Y5-L007",
+    "year": 5,
+    "n": 7,
+    "term": 2,
+    "term_name": "Autumn 2",
+    "unit": "Living things and their habitats",
+    "title": "Reproduction in plants and animals",
+    "objective": "I can describe the life process of reproduction in some plants and some animals, in an age-right way.",
+    "desc": "Plant sexual reproduction (flowers, pollen, seeds) and asexual examples (runners, cuttings), plus animal reproduction at a calm, non-graphic level that links to life cycles. Parent-supported.",
+    "vocab": "reproduction, sexual, asexual, pollen, seed, runner, cutting, offspring, fertilisation (simple)",
+    "ws": "Observing plant structures; using scientific language; comparing two types of plant reproduction.",
+    "exp": "Look at a shop-bought flower and at a strawberry plant photo or a spider plant with runners. If a grown-up agrees, take a simple cutting of a hardy house plant (such as a spider-plant baby) and pot it up, or watch a runner. For animals, use the cycles already studied: offspring from two parents in many animals, in a simple sentence, without graphic detail. A grown-up stays for the animal talk.",
+    "kit": "A flower or clear photo, a spider plant or strawberry photo, optional pot and compost for a cutting, a grown-up.",
+    "safety": "Parent or trusted adult should be present for the animal-reproduction talk. Keep language accurate and modest. Do not use graphic videos. Wash hands after plants and compost. Some families will want to add their own values — the science is the life process itself. Do not require children to talk about their own conception.",
+    "adult": "yes",
+    "ix": "Label a flower (revisit Y3 with sharper language). Sort sexual vs asexual plant examples. Practice: two short explains — a plant example and an animal example. Parent notes on tone. Exit: the word reproduction in one careful sentence for a plant and one for an animal.",
+    "misc": "Only animals reproduce; plants reproduce only by seeds, never by runners or cuttings; asexual means the plant is lonely; two parents are needed for every living thing including every plant; talking about reproduction is rude, so we skip the science; seeds appear inside fruit with no link to flowers.",
+    "skin": "older",
+    "sticker": "🍓 New Generation",
+    "images": [
+      {
+        "file": "SCI-Y5-L007-label.webp",
+        "slot": "label",
+        "widget": "labeldiag",
+        "aspect": "4:3",
+        "shows": "A single flowering plant in a terracotta pot, side-on cutaway so the roots show in the soil. Happy face on the flower and a small smile on the pot. Parts clearly separated: flower, leaves, stem, roots.",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Respectful and non-explicit, suitable for a parent-led KS2 science lesson. No nudity, no sexualised images, no faces on genitals or breasts. Keep any human figure simple, clothed or as a modest outline. Aspect ratio 4:3. Centre the diagram with plenty of empty margin so circular hotspots can sit on each named part. Keep the parts visually separated and obvious. A single flowering plant in a terracotta pot, side-on cutaway so the roots show in the soil. Happy face on the flower and a small smile on the pot. Parts clearly separated: flower, leaves, stem, roots. Leave clear space so circular hotspots can sit on: petal around 30% x, 40% y (a large petal on the left); stamen around 50% x, 42% y (the pollen-bearing parts in the centre); stigma around 50% x, 28% y (the central sticky tip that receives pollen). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [
+          {
+            "id": "petal",
+            "label": "petal",
+            "x_pct": 30,
+            "y_pct": 40,
+            "note": "a large petal on the left"
+          },
+          {
+            "id": "stamen",
+            "label": "stamen",
+            "x_pct": 50,
+            "y_pct": 42,
+            "note": "the pollen-bearing parts in the centre"
+          },
+          {
+            "id": "stigma",
+            "label": "stigma",
+            "x_pct": 50,
+            "y_pct": 28,
+            "note": "the central sticky tip that receives pollen"
+          }
+        ]
+      },
+      {
+        "file": "SCI-Y5-L007-sort.webp",
+        "slot": "sort",
+        "widget": "scisort",
+        "aspect": "16:9",
+        "shows": "A modest, non-explicit set of everyday cartoon objects only (for example a calendar, a flannel, a toothbrush, a clean shirt, a water bottle, a bed, a pair of trainers). No bodies, no nudity, no sexualised images, no jokes about bodies. Space the objects apart. No words. Suitable for a parent-led KS2 lesson: Reproduction in plants and animals.",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Respectful and non-explicit, suitable for a parent-led KS2 science lesson. No nudity, no sexualised images, no faces on genitals or breasts. Keep any human figure simple, clothed or as a modest outline. Aspect ratio 16:9. Show a clear set of cartoon objects that can be sorted into groups, spaced apart on a table or in a gentle landscape. Do not draw category names or any words. A modest, non-explicit set of everyday cartoon objects only (for example a calendar, a flannel, a toothbrush, a clean shirt, a water bottle, a bed, a pair of trainers). No bodies, no nudity, no sexualised images, no jokes about bodies. Space the objects apart. No words. Suitable for a parent-led KS2 lesson: Reproduction in plants and animals. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots required."
+      }
+    ]
+  },
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "A new generation",
+      "jeff": [
+        "A life cycle continues when living things produce offspring. Today we will discover two ways that can happen."
+      ],
+      "parent": "Recall the four animal cycles. A trusted adult stays for animal reproduction discussion. No personal questions or graphic materials.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "What is reproduction?",
+          "answer": "Producing new living things of the same kind",
+          "choices": [
+            "Producing new living things of the same kind",
+            "Growing taller",
+            "Finding food",
+            "Changing habitat"
+          ],
+          "hint": "Think of the next generation.",
+          "explain": "**Reproduction** produces offspring."
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "Which living things reproduce?",
+          "answer": "Plants and animals",
+          "choices": [
+            "Plants and animals",
+            "Animals only",
+            "Plants only",
+            "Neither"
+          ],
+          "hint": "Think about seeds and young animals.",
+          "explain": "Plants and animals both reproduce."
+        },
+        {
+          "type": "mcq",
+          "id": "s3",
+          "prompt": "What are offspring?",
+          "answer": "New individuals produced by parents",
+          "choices": [
+            "New individuals produced by parents",
+            "Food for adults",
+            "Parts of soil",
+            "Old leaves"
+          ],
+          "hint": "Think of young animals or new plants.",
+          "explain": "Offspring are new individuals."
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "Flowers and fertilisation",
+      "jeff": [
+        "Flowers contain structures involved in sexual reproduction. Pollen carries male reproductive cells; the stigma receives pollen.",
+        "Pollination moves pollen to a stigma. Fertilisation happens when male and female reproductive cells join; seeds can then develop."
+      ],
+      "parent": "Use a flower or photo; observe without tasting. Wash hands after handling plants. A trusted adult stays for animal reproduction discussion. No personal questions or graphic materials.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "flower",
+          "title": "Identify the flower structures",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y5-L007-label.webp",
+          "alt": "Flowering plant cutaway showing yellow petals, orange pollen-bearing anthers on stalks and a green central stigma.",
+          "labels": [
+            "petal",
+            "stamen",
+            "stigma"
+          ],
+          "targets": [
+            {
+              "id": "petal",
+              "label": "petal",
+              "x_pct": 34,
+              "y_pct": 36,
+              "x": 136,
+              "y": 108,
+              "hint": "Find the broad yellow part."
+            },
+            {
+              "id": "stamen",
+              "label": "stamen",
+              "x_pct": 57.5,
+              "y_pct": 27,
+              "x": 230,
+              "y": 81,
+              "hint": "Find the orange pollen-bearing tip and its stalk."
+            },
+            {
+              "id": "stigma",
+              "label": "stigma",
+              "x_pct": 50,
+              "y_pct": 14.3,
+              "x": 200,
+              "y": 43,
+              "hint": "Find the green tip at the centre."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "l1",
+          "prompt": "Which structure receives pollen?",
+          "answer": "Stigma",
+          "choices": [
+            "Stigma",
+            "Petal",
+            "Root",
+            "Leaf"
+          ],
+          "hint": "Find the central tip.",
+          "explain": "The **stigma** receives pollen."
+        },
+        {
+          "type": "mcq",
+          "id": "l2",
+          "prompt": "What does pollination mean?",
+          "answer": "Moving pollen to a stigma",
+          "choices": [
+            "Moving pollen to a stigma",
+            "A seed sprouting",
+            "A root absorbing water",
+            "A petal falling"
+          ],
+          "hint": "Think about where pollen travels.",
+          "explain": "Pollination transfers pollen to a stigma."
+        },
+        {
+          "type": "mcq",
+          "id": "l3",
+          "prompt": "What happens during fertilisation?",
+          "answer": "Male and female reproductive cells join",
+          "choices": [
+            "Male and female reproductive cells join",
+            "A flower opens",
+            "A leaf changes colour",
+            "A runner grows"
+          ],
+          "hint": "Think about the two reproductive cells.",
+          "explain": "Fertilisation can lead to seed formation."
+        },
+        {
+          "type": "mcq",
+          "id": "l4",
+          "prompt": "What can develop after fertilisation in a flower?",
+          "answer": "Seeds",
+          "choices": [
+            "Seeds",
+            "Feathers",
+            "Milk",
+            "New soil"
+          ],
+          "hint": "Think about the next plant generation.",
+          "explain": "Fertilised ovules can develop into seeds."
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Two ways to make new plants",
+      "jeff": [
+        "Sexual reproduction involves joining reproductive cells. Asexual reproduction makes new plants from one parent without that joining.",
+        "A strawberry runner can grow a new plant. Some stem cuttings can grow roots and become independent plants."
+      ],
+      "parent": "Observe a strawberry or spider plant photo, or a hardy houseplant cutting with adult permission. Adult handles tools; wash hands after compost. A trusted adult stays for animal reproduction discussion. No personal questions or graphic materials.",
+      "blocks": [
+        {
+          "type": "explain",
+          "id": "e1",
+          "prompt": "Explain how a strawberry runner makes a new plant.",
+          "model": "A **runner** grows from the parent plant. It can form roots and a new plant without fertilisation. This is asexual reproduction. Asexual describes a reproductive process, not whether a plant is lonely.",
+          "parent": "Listen for one parent and no fertilisation. Asexual does not mean lonely.",
+          "starter": ""
+        },
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "plantways",
+          "title": "Identify three ways new plants can grow",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y5-L007-sort.webp",
+          "alt": "Flower and seeds, strawberry runner connecting plants, and a cutting growing roots in water.",
+          "labels": [
+            "Seeds",
+            "Runner",
+            "Cutting"
+          ],
+          "targets": [
+            {
+              "id": "seeds",
+              "label": "Seeds",
+              "x_pct": 17.5,
+              "y_pct": 79,
+              "x": 70.0,
+              "y": 237,
+              "hint": "Look below the flower."
+            },
+            {
+              "id": "runner",
+              "label": "Runner",
+              "x_pct": 50,
+              "y_pct": 64,
+              "x": 200,
+              "y": 192,
+              "hint": "Find the stem linking two plants."
+            },
+            {
+              "id": "cutting",
+              "label": "Cutting",
+              "x_pct": 82.5,
+              "y_pct": 70,
+              "x": 330.0,
+              "y": 210,
+              "hint": "Find the stem growing roots in water."
+            }
+          ]
+        },
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "e2",
+          "title": "Sort the plant examples",
+          "options": [
+            "Sexual",
+            "Asexual"
+          ],
+          "items": [
+            {
+              "text": "A seed forms after a flower’s ovule is fertilised",
+              "ans": "Sexual",
+              "why": "Reproductive cells join."
+            },
+            {
+              "text": "A strawberry runner forms a new plant",
+              "ans": "Asexual",
+              "why": "No joining of reproductive cells is needed."
+            },
+            {
+              "text": "A stem cutting grows roots",
+              "ans": "Asexual",
+              "why": "A new plant grows from part of one parent."
+            },
+            {
+              "text": "A fertilised flower produces seeds",
+              "ans": "Sexual",
+              "why": "Seeds develop following fertilisation in this example."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "e4",
+          "prompt": "Can a flower fertilise itself in some species?",
+          "answer": "Yes, some plants can self-fertilise",
+          "choices": [
+            "Yes, some plants can self-fertilise",
+            "No, all plants need two separate parents",
+            "Only if it has no pollen",
+            "Only if it makes a runner"
+          ],
+          "hint": "Sexual reproduction describes cells joining, not necessarily two plants.",
+          "explain": "Some flowers use pollen from the same plant."
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Apply your knowledge",
+      "jeff": [
+        "In many animals, a male reproductive cell and a female reproductive cell join during fertilisation. Offspring then develop.",
+        "Different animals develop in different ways: a dog develops inside its mother, while a bird develops inside an egg."
+      ],
+      "parent": "Adult present throughout this discussion. Keep language scientific and non-graphic. Do not ask about the learner’s conception. A trusted adult stays for animal reproduction discussion. No personal questions or graphic materials.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "p1",
+          "prompt": "What do dogs and birds have in common?",
+          "answer": "They can reproduce sexually",
+          "choices": [
+            "They can reproduce sexually",
+            "Both develop inside laid eggs",
+            "Both feed young milk",
+            "Both make runners"
+          ],
+          "hint": "Think about reproductive cells.",
+          "explain": "Both can produce offspring after fertilisation."
+        },
+        {
+          "type": "mcq",
+          "id": "p2",
+          "prompt": "Where does a dog embryo normally develop?",
+          "answer": "Inside its mother",
+          "choices": [
+            "Inside its mother",
+            "Inside a laid egg",
+            "On a leaf",
+            "In a flower"
+          ],
+          "hint": "Recall the mammal life cycle.",
+          "explain": "Dogs develop inside their mother before birth."
+        },
+        {
+          "type": "mcq",
+          "id": "p3",
+          "prompt": "Where does a bird embryo develop after its egg is laid?",
+          "answer": "Inside the egg",
+          "choices": [
+            "Inside the egg",
+            "Inside a runner",
+            "Inside a seed",
+            "Inside its father"
+          ],
+          "hint": "Recall incubation.",
+          "explain": "A fertilised bird egg contains a developing embryo."
+        },
+        {
+          "type": "order",
+          "id": "p4",
+          "prompt": "Order the events in this flowering plant example.",
+          "items": [
+            "Seed develops",
+            "Pollen reaches stigma",
+            "Seed germinates",
+            "Fertilisation"
+          ],
+          "answer": [
+            "Pollen reaches stigma",
+            "Fertilisation",
+            "Seed develops",
+            "Seed germinates"
+          ],
+          "hint": "Pollination comes before fertilisation."
+        },
+        {
+          "type": "input",
+          "id": "p5",
+          "prompt": "What is the long stem that can make a new strawberry plant?",
+          "answer": "runner",
+          "inputmode": "text",
+          "hint": "It grows away from the parent plant.",
+          "explain": "A runner can form a new plant."
+        },
+        {
+          "type": "explain",
+          "id": "p6",
+          "prompt": "Explain a sexual plant reproduction example.",
+          "model": "Pollen reaches the stigma of a flower. Male and female reproductive cells join during fertilisation. A seed can develop.",
+          "parent": "Listen for pollination and fertilisation as separate processes.",
+          "starter": ""
+        },
+        {
+          "type": "explain",
+          "id": "p7",
+          "prompt": "Explain an animal reproduction example.",
+          "model": "In birds, male and female reproductive cells can join. An embryo develops inside a fertilised egg and may hatch as a chick.",
+          "parent": "Listen for fertilisation and offspring, without personal detail.",
+          "starter": ""
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Explain the next generation",
+      "jeff": [
+        "You have compared sexual and asexual reproduction. Now use the scientific words to explain how new living things are produced."
+      ],
+      "parent": "Accept equivalent accurate language. Adult stays for the animal explanation. A trusted adult stays for animal reproduction discussion. No personal questions or graphic materials.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "Which example is asexual reproduction?",
+          "answer": "A cutting grows into a new plant",
+          "choices": [
+            "A cutting grows into a new plant",
+            "Fertilisation in a flower",
+            "A fertilised bird egg develops",
+            "A dog embryo develops after fertilisation"
+          ],
+          "hint": "Look for a new plant from one parent without fertilisation.",
+          "explain": "A cutting can produce a new plant asexually."
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "Which statement is correct?",
+          "answer": "Reproduction occurs in plants and animals",
+          "choices": [
+            "Reproduction occurs in plants and animals",
+            "Only animals reproduce",
+            "All plants must reproduce by runners",
+            "All reproduction needs two separate parents"
+          ],
+          "hint": "Think of both kinds of living things.",
+          "explain": "Both plants and animals reproduce; methods vary."
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "Which event is fertilisation?",
+          "answer": "Joining male and female reproductive cells",
+          "choices": [
+            "Joining male and female reproductive cells",
+            "Moving pollen to a stigma",
+            "Water entering roots",
+            "A chick leaving its egg"
+          ],
+          "hint": "Remember that pollination and fertilisation differ.",
+          "explain": "Fertilisation is the joining of reproductive cells."
+        },
+        {
+          "type": "explain",
+          "id": "x4",
+          "prompt": "Use reproduction in one sentence about a plant and one about an animal.",
+          "model": "A strawberry plant can reproduce asexually by growing a runner. A robin can reproduce sexually and produce offspring that develop inside fertilised eggs.",
+          "parent": "Listen for an accurate plant example and animal example.",
+          "starter": ""
+        }
+      ]
+    }
+  ]
+}

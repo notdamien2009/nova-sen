@@ -1,0 +1,550 @@
+{
+  "id": "SCI-Y5-L003",
+  "year": 5,
+  "lesson": 3,
+  "subject": "Science",
+  "strand": "Living things and their habitats",
+  "title": "Life cycle of an amphibian",
+  "subtitle": "I can describe the life cycle of an amphibian, including a water stage and a change of form, using a frog as the main example.",
+  "chips": [
+    "Living things",
+    "Amphibians",
+    "🔬 Science"
+  ],
+  "skin": "older",
+  "objects": "cookies",
+  "sticker": {
+    "emoji": "🐸",
+    "label": "Amphibian Cycle"
+  },
+  "phase": "going deeper",
+  "source": "NOVA KS2 Science Production Kit v2; SCI-Y5-L003",
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "A pond mystery",
+      "jeff": [
+        "A frog begins life looking surprisingly unlike its parents. Let’s investigate how its body changes."
+      ],
+      "parent": "Recall life cycles from lessons 001–002. Use pictures rather than handling wildlife.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "Which animal is an amphibian?",
+          "answer": "Frog",
+          "choices": [
+            "Frog",
+            "Dog",
+            "Chicken",
+            "Goldfish"
+          ],
+          "hint": "Think of an animal that can live on land and in water.",
+          "explain": "Frogs are amphibians."
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "What is a life cycle?",
+          "answer": "Stages of life across generations",
+          "choices": [
+            "A list of habitats",
+            "Stages of life across generations",
+            "A daily feeding routine",
+            "The distance an animal travels"
+          ],
+          "hint": "Think of growth and reproduction.",
+          "explain": "A life cycle describes growth, development and reproduction across generations."
+        },
+        {
+          "type": "explain",
+          "id": "s3",
+          "prompt": "How does a young frog differ from an adult?",
+          "model": "A young **tadpole** has a tail and lives in water. An adult frog has legs.",
+          "parent": "Accept observations; revisit after Learn."
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "Four stages of a frog’s life",
+      "jeff": [
+        "Common frogs lay jelly-covered eggs in water, called frogspawn. Tadpoles hatch and swim using their tails.",
+        "As tadpoles develop, legs grow, lungs develop and the tail gradually shortens. This major change of form is called metamorphosis."
+      ],
+      "parent": "Explain that frogs can also exchange gases through their skin. Not all amphibians follow this exact pattern.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "cycle",
+          "title": "Label the frog life cycle",
+          "intro": "Follow the arrows. The final arrow represents a new generation.",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y5-L003-label.svg",
+          "alt": "Four stages arranged clockwise: frogspawn, tadpole, froglet and adult frog.",
+          "labels": [
+            "Frogspawn",
+            "Tadpole",
+            "Froglet",
+            "Adult frog"
+          ],
+          "targets": [
+            {
+              "id": "t0",
+              "label": "Frogspawn",
+              "x_pct": 22.5,
+              "y_pct": 25,
+              "x": 90.0,
+              "y": 75,
+              "hint": "Look for jelly-covered eggs."
+            },
+            {
+              "id": "t1",
+              "label": "Tadpole",
+              "x_pct": 77.5,
+              "y_pct": 25,
+              "x": 310.0,
+              "y": 75,
+              "hint": "Look for a long tail without legs."
+            },
+            {
+              "id": "t2",
+              "label": "Froglet",
+              "x_pct": 77.5,
+              "y_pct": 75,
+              "x": 310.0,
+              "y": 225,
+              "hint": "Look for legs and a remaining tail."
+            },
+            {
+              "id": "t3",
+              "label": "Adult frog",
+              "x_pct": 22.5,
+              "y_pct": 75,
+              "x": 90.0,
+              "y": 225,
+              "hint": "Look for a fully developed frog."
+            }
+          ]
+        },
+        {
+          "type": "explain",
+          "id": "l0",
+          "prompt": "Explain the journey from tadpole to froglet.",
+          "model": "A tadpole initially breathes using **gills**. As it develops, legs and lungs grow and the tail is gradually absorbed. A froglet may still have a short tail.",
+          "parent": "Listen for gradual development, not a sudden loss of the tail."
+        },
+        {
+          "type": "mcq",
+          "id": "l1",
+          "prompt": "What is frogspawn?",
+          "answer": "A cluster of frog eggs in jelly",
+          "choices": [
+            "A cluster of fish",
+            "A cluster of frog eggs in jelly",
+            "A group of adult frogs",
+            "A type of pond pollution"
+          ],
+          "hint": "Look for small dark centres in clear jelly.",
+          "explain": "Frogspawn contains developing frog embryos."
+        },
+        {
+          "type": "mcq",
+          "id": "l2",
+          "prompt": "What helps a young tadpole breathe underwater?",
+          "answer": "Gills",
+          "choices": [
+            "Feathers",
+            "Fur",
+            "Gills",
+            "Wings"
+          ],
+          "hint": "Think of taking oxygen from water.",
+          "explain": "Young tadpoles use gills to obtain oxygen."
+        },
+        {
+          "type": "mcq",
+          "id": "l3",
+          "prompt": "What does metamorphosis mean?",
+          "answer": "A major change in body form during development",
+          "choices": [
+            "Moving to a new pond",
+            "Growing without changing body form",
+            "Turning into a different species",
+            "A major change in body form during development"
+          ],
+          "hint": "Compare a tadpole and a frog.",
+          "explain": "Metamorphosis changes the body form of the same animal."
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Watch the changes",
+      "jeff": [
+        "Imagine observing the same pond over several weeks. What would our pictures show?"
+      ],
+      "parent": "Use the illustrated sequence as a model of observations over time; development speed varies with conditions.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "predictreveal",
+          "id": "hatch",
+          "title": "Predict what happens in the pond",
+          "scene": "plants",
+          "setup_image_file": "art/SCI-Y5-L003-predict.svg",
+          "result_image_file": "art/SCI-Y5-L003-predict-result.svg",
+          "items": [
+            {
+              "q": "What will hatch from common frogspawn?",
+              "choices": [
+                "Tiny adult frogs",
+                "Tadpoles",
+                "Fish",
+                "Froglets with four legs"
+              ],
+              "answer": "Tadpoles",
+              "hint": "The first free-swimming stage has a tail.",
+              "why": "The eggs hatch into **tadpoles**. They live in water and initially breathe using gills."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "id": "eord",
+          "prompt": "Arrange the four stages from egg to adult.",
+          "items": [
+            "Adult frog",
+            "Tadpole",
+            "Frogspawn",
+            "Froglet"
+          ],
+          "answer": [
+            "Frogspawn",
+            "Tadpole",
+            "Froglet",
+            "Adult frog"
+          ],
+          "hint": "Start with the eggs in water.",
+          "explain": "Eggs hatch into tadpoles, which develop into froglets and then adults."
+        },
+        {
+          "type": "explain",
+          "id": "e0",
+          "prompt": "Compare a tadpole and a froglet.",
+          "model": "Both are developing frogs. A **froglet** has legs and may have a short tail; a young **tadpole** has a long tail and no legs.",
+          "parent": "Look for at least one similarity and one difference."
+        },
+        {
+          "type": "mcq",
+          "id": "e1",
+          "prompt": "Why is a tadpole not a fish?",
+          "answer": "It develops into a frog",
+          "choices": [
+            "It never swims",
+            "It has no tail",
+            "It develops into a frog",
+            "It lives on land from birth"
+          ],
+          "hint": "Look at the complete life cycle.",
+          "explain": "A tadpole is the larval stage of an amphibian."
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Think like a pond scientist",
+      "jeff": [
+        "Look for evidence of change, not just size. Can you spot the misleading ideas?"
+      ],
+      "parent": "Optional: use an adult-approved photo sequence, paper and pencil to record the stages. If visiting a pond, stay within arm’s reach of an adult on a safe bank; never collect spawn or enter water. Wash hands after contact.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "p1",
+          "prompt": "A tadpole has grown back legs but still has a long tail. What is happening?",
+          "answer": "It is developing towards a froglet",
+          "choices": [
+            "It is becoming a fish",
+            "It is developing towards a froglet",
+            "It has finished growing",
+            "It is returning to an egg"
+          ],
+          "hint": "Legs appear gradually.",
+          "explain": "Leg development is part of metamorphosis."
+        },
+        {
+          "type": "mcq",
+          "id": "p2",
+          "prompt": "What happens to the tadpole’s tail during development?",
+          "answer": "It is gradually absorbed",
+          "choices": [
+            "It drops off in one piece overnight",
+            "It turns into a separate animal",
+            "It is gradually absorbed",
+            "It becomes a shell"
+          ],
+          "hint": "Think of gradual changes.",
+          "explain": "The tail gradually shortens as its tissues are absorbed."
+        },
+        {
+          "type": "mcq",
+          "id": "p3",
+          "prompt": "Which organs develop to help a frog breathe air?",
+          "answer": "Lungs",
+          "choices": [
+            "Fins",
+            "Feathers",
+            "A shell",
+            "Lungs"
+          ],
+          "hint": "Humans also have these organs.",
+          "explain": "Lungs develop during metamorphosis; frogs also breathe through their skin."
+        },
+        {
+          "type": "input",
+          "id": "p4",
+          "prompt": "Complete: A young frog with legs and a remaining tail is a ______.",
+          "answer": "froglet",
+          "inputmode": "text",
+          "hint": "Frog + let.",
+          "explain": "A froglet is a young frog near the end of metamorphosis."
+        },
+        {
+          "type": "mcq",
+          "id": "p5",
+          "prompt": "Which observation best shows change of form?",
+          "answer": "A tadpole develops legs",
+          "choices": [
+            "A frog swims farther",
+            "A tadpole develops legs",
+            "A tadpole rests",
+            "A pond gets deeper"
+          ],
+          "hint": "Choose a change to the body.",
+          "explain": "Growing legs is a visible change in body form."
+        },
+        {
+          "type": "mcq",
+          "id": "p6",
+          "prompt": "Are all amphibians frogs?",
+          "answer": "No, newts and salamanders are amphibians too",
+          "choices": [
+            "Yes, all amphibians are frogs",
+            "No, amphibians are all fish",
+            "No, newts and salamanders are amphibians too",
+            "Yes, but only adult frogs"
+          ],
+          "hint": "Think of other amphibian groups.",
+          "explain": "Frogs are one group of amphibians; life cycles can differ."
+        },
+        {
+          "type": "mcq",
+          "id": "p7",
+          "prompt": "How should you observe frogspawn at a pond?",
+          "answer": "Stay on the safe bank with an adult and leave spawn in place",
+          "choices": [
+            "Lean over deep water alone",
+            "Collect eggs to take home",
+            "Wade into the pond",
+            "Stay on the safe bank with an adult and leave spawn in place"
+          ],
+          "hint": "Wildlife stays in its habitat.",
+          "explain": "Observe safely with an adult within arm’s reach; never collect spawn."
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Show what you know",
+      "jeff": [
+        "You have traced a frog’s remarkable transformation. Explain how a new generation begins."
+      ],
+      "parent": "Check the four stages, water stage and metamorphosis. Accept accurate wording without requiring the optional term.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "Which stage usually comes immediately after frogspawn?",
+          "answer": "Tadpole",
+          "choices": [
+            "Adult frog",
+            "Tadpole",
+            "Froglet",
+            "Juvenile fish"
+          ],
+          "hint": "What hatches from the eggs?",
+          "explain": "Tadpoles hatch from frogspawn."
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "Which statement describes the change from tadpole to adult?",
+          "answer": "Legs and lungs develop and the tail shortens",
+          "choices": [
+            "The tadpole becomes a different species",
+            "The tail grows longer forever",
+            "Legs and lungs develop and the tail shortens",
+            "The frog grows feathers"
+          ],
+          "hint": "Think about the body changes.",
+          "explain": "The frog changes form during metamorphosis."
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "What can adult frogs do to begin another generation?",
+          "answer": "Reproduce and produce eggs",
+          "choices": [
+            "Change back into tadpoles",
+            "Grow a second tail",
+            "Become fish",
+            "Reproduce and produce eggs"
+          ],
+          "hint": "Think about the return arrow.",
+          "explain": "Reproduction produces the next generation."
+        },
+        {
+          "type": "explain",
+          "id": "xs",
+          "prompt": "Describe the four stages of a common frog’s life cycle.",
+          "model": "**Frogspawn** hatches into a **tadpole** in water. Legs and lungs develop as it becomes a **froglet**. Its tail gradually disappears and it grows into an **adult frog**, which can reproduce.",
+          "parent": "Listen for the four stages in order, a water stage and at least one body change."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "SCI-Y5-L003-label.webp",
+      "slot": "label",
+      "widget": "labeldiag",
+      "aspect": "4:3",
+      "shows": "A clear diagram of the main parts in this lesson (Living things and their habitats — Life cycle of an amphibian). Key idea: Eggs, tadpole, froglet, adult frog — and a note that not every amphibian looks exactly like this, but the frog is the statutory-friendly model.. Spread the parts out with empty margin for circular hotspots. Faces on objects where it makes sense. No words.",
+      "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 4:3. Centre the diagram with plenty of empty margin so circular hotspots can sit on each named part. Keep the parts visually separated and obvious. A clear diagram of the main parts in this lesson (Living things and their habitats — Life cycle of an amphibian). Key idea: Eggs, tadpole, froglet, adult frog — and a note that not every amphibian looks exactly like this, but the frog is the statutory-friendly model.. Spread the parts out with empty margin for circular hotspots. Faces on objects where it makes sense. No words. Leave clear space so circular hotspots can sit on: first part around 22% x, 50% y (left-hand main part, clearly separated); second part around 50% x, 50% y (centre part); third part around 78% x, 50% y (right-hand main part). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+      "hotspots": [
+        {
+          "id": "a",
+          "label": "first part",
+          "x_pct": 22,
+          "y_pct": 50,
+          "note": "left-hand main part, clearly separated"
+        },
+        {
+          "id": "b",
+          "label": "second part",
+          "x_pct": 50,
+          "y_pct": 50,
+          "note": "centre part"
+        },
+        {
+          "id": "c",
+          "label": "third part",
+          "x_pct": 78,
+          "y_pct": 50,
+          "note": "right-hand main part"
+        }
+      ]
+    },
+    {
+      "file": "SCI-Y5-L003-predict.webp",
+      "slot": "predict",
+      "widget": "predictreveal",
+      "aspect": "16:9",
+      "shows": "The experiment SET-UP for this lesson: Life cycle of an amphibian. Show the starting scene clearly, before the change, with matching characters that can appear again in the result picture. Faces: hopeful or waiting, not yet the final mood. Home experiment flavour: If you can visit a pond in season with a grown-up, look for frogspawn from the bank — do not scoop it up unless a local expert and the rules allow, and never take spawn home to a bedroom tank and dump it later. Otherwise use a photo sequenc",
+      "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. This is the EXPERIMENT SET-UP, before the change. Leave space for a matching result picture later, same camera, same characters, same layout. The experiment SET-UP for this lesson: Life cycle of an amphibian. Show the starting scene clearly, before the change, with matching characters that can appear again in the result picture. Faces: hopeful or waiting, not yet the final mood. Home experiment flavour: If you can visit a pond in season with a grown-up, look for frogspawn from the bank — do not scoop it up unless a local expert and the rules allow, and never take spawn home to a bedroom tank and dump it later. Otherwise use a photo sequenc Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+      "hotspots": [],
+      "hotspot_notes": "No hotspots. Keep set-up and result as the same scene so they can fade."
+    },
+    {
+      "file": "SCI-Y5-L003-predict-result.webp",
+      "slot": "predict-result",
+      "widget": "predictreveal",
+      "aspect": "16:9",
+      "shows": "The experiment RESULT for this lesson: Life cycle of an amphibian. Same camera, same characters and layout as the set-up. Show what changed (growth, a shadow appearing, a lamp lighting, layers settling, ice melting, a magnet moving, and so on) with faces that match the outcome (happy/glowing vs sad/droopy/dark).",
+      "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. This is the RESULT after the change, using the SAME camera, characters and layout as the set-up picture, so a fade looks like a time-lapse not a cut. The experiment RESULT for this lesson: Life cycle of an amphibian. Same camera, same characters and layout as the set-up. Show what changed (growth, a shadow appearing, a lamp lighting, layers settling, ice melting, a magnet moving, and so on) with faces that match the outcome (happy/glowing vs sad/droopy/dark). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+      "hotspots": [],
+      "hotspot_notes": "No hotspots. Keep set-up and result as the same scene so they can fade."
+    }
+  ],
+  "curriculum": {
+    "id": "SCI-Y5-L003",
+    "year": 5,
+    "n": 3,
+    "term": 1,
+    "term_name": "Autumn 1",
+    "unit": "Living things and their habitats",
+    "title": "Life cycle of an amphibian",
+    "objective": "I can describe the life cycle of an amphibian, including a water stage and a change of form, using a frog as the main example.",
+    "desc": "Eggs, tadpole, froglet, adult frog — and a note that not every amphibian looks exactly like this, but the frog is the statutory-friendly model.",
+    "vocab": "amphibian, frog, spawn, tadpole, gills, lungs, metamorphosis (optional), froglet",
+    "ws": "Ordering stages; observing change (photos or a pond visit); recording a labelled cycle.",
+    "exp": "If you can visit a pond in season with a grown-up, look for frogspawn from the bank — do not scoop it up unless a local expert and the rules allow, and never take spawn home to a bedroom tank and dump it later. Otherwise use a photo sequence. Order the stages and note the change from gills to lungs and from tail to legs.",
+    "kit": "Pond visit or a photo sequence, paper, a pencil, a grown-up, waterproof shoes if you visit.",
+    "safety": "Ponds are dangerous — a grown-up stays within arm's reach, no leaning over deep water, no wellies full of water at the edge. Do not collect spawn. Wash hands after pond water. Wildlife stays in its habitat.",
+    "adult": "yes",
+    "ix": "Predict-then-reveal stage animation (spawn → tadpole → froglet → frog). Label-the-diagram. Practice: what changed, and what stayed the same? Exit: amphibian cycle in four stages.",
+    "misc": "Tadpoles are fish; frogs lay shelled eggs on land like hens; the tail falls off overnight with no in-between; all amphibians are frogs; if you kiss a frog it becomes a prince (fun to dismiss); spawn is pollution.",
+    "skin": "older",
+    "sticker": "🐸 Amphibian Cycle",
+    "images": [
+      {
+        "file": "SCI-Y5-L003-label.webp",
+        "slot": "label",
+        "widget": "labeldiag",
+        "aspect": "4:3",
+        "shows": "A clear diagram of the main parts in this lesson (Living things and their habitats — Life cycle of an amphibian). Key idea: Eggs, tadpole, froglet, adult frog — and a note that not every amphibian looks exactly like this, but the frog is the statutory-friendly model.. Spread the parts out with empty margin for circular hotspots. Faces on objects where it makes sense. No words.",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 4:3. Centre the diagram with plenty of empty margin so circular hotspots can sit on each named part. Keep the parts visually separated and obvious. A clear diagram of the main parts in this lesson (Living things and their habitats — Life cycle of an amphibian). Key idea: Eggs, tadpole, froglet, adult frog — and a note that not every amphibian looks exactly like this, but the frog is the statutory-friendly model.. Spread the parts out with empty margin for circular hotspots. Faces on objects where it makes sense. No words. Leave clear space so circular hotspots can sit on: first part around 22% x, 50% y (left-hand main part, clearly separated); second part around 50% x, 50% y (centre part); third part around 78% x, 50% y (right-hand main part). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [
+          {
+            "id": "a",
+            "label": "first part",
+            "x_pct": 22,
+            "y_pct": 50,
+            "note": "left-hand main part, clearly separated"
+          },
+          {
+            "id": "b",
+            "label": "second part",
+            "x_pct": 50,
+            "y_pct": 50,
+            "note": "centre part"
+          },
+          {
+            "id": "c",
+            "label": "third part",
+            "x_pct": 78,
+            "y_pct": 50,
+            "note": "right-hand main part"
+          }
+        ]
+      },
+      {
+        "file": "SCI-Y5-L003-predict.webp",
+        "slot": "predict",
+        "widget": "predictreveal",
+        "aspect": "16:9",
+        "shows": "The experiment SET-UP for this lesson: Life cycle of an amphibian. Show the starting scene clearly, before the change, with matching characters that can appear again in the result picture. Faces: hopeful or waiting, not yet the final mood. Home experiment flavour: If you can visit a pond in season with a grown-up, look for frogspawn from the bank — do not scoop it up unless a local expert and the rules allow, and never take spawn home to a bedroom tank and dump it later. Otherwise use a photo sequenc",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. This is the EXPERIMENT SET-UP, before the change. Leave space for a matching result picture later, same camera, same characters, same layout. The experiment SET-UP for this lesson: Life cycle of an amphibian. Show the starting scene clearly, before the change, with matching characters that can appear again in the result picture. Faces: hopeful or waiting, not yet the final mood. Home experiment flavour: If you can visit a pond in season with a grown-up, look for frogspawn from the bank — do not scoop it up unless a local expert and the rules allow, and never take spawn home to a bedroom tank and dump it later. Otherwise use a photo sequenc Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots. Keep set-up and result as the same scene so they can fade."
+      },
+      {
+        "file": "SCI-Y5-L003-predict-result.webp",
+        "slot": "predict-result",
+        "widget": "predictreveal",
+        "aspect": "16:9",
+        "shows": "The experiment RESULT for this lesson: Life cycle of an amphibian. Same camera, same characters and layout as the set-up. Show what changed (growth, a shadow appearing, a lamp lighting, layers settling, ice melting, a magnet moving, and so on) with faces that match the outcome (happy/glowing vs sad/droopy/dark).",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. This is the RESULT after the change, using the SAME camera, characters and layout as the set-up picture, so a fade looks like a time-lapse not a cut. The experiment RESULT for this lesson: Life cycle of an amphibian. Same camera, same characters and layout as the set-up. Show what changed (growth, a shadow appearing, a lamp lighting, layers settling, ice melting, a magnet moving, and so on) with faces that match the outcome (happy/glowing vs sad/droopy/dark). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots. Keep set-up and result as the same scene so they can fade."
+      }
+    ]
+  }
+}

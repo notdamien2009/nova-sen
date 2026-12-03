@@ -1,0 +1,597 @@
+{
+  "id": "SCI-Y6-L010",
+  "year": 6,
+  "n": 10,
+  "term": 2,
+  "term_name": "Autumn 2",
+  "unit": "Animals including humans",
+  "title": "What blood does",
+  "objective": "I can describe the simple functions of blood, including carrying oxygen, nutrients, water and waste, and helping the body to fight infection.",
+  "desc": "Blood as a transport and defence tissue, with a simple look at red cells, white cells and plasma, without a full secondary-school cell biology load.",
+  "vocab": "blood, plasma, red blood cell, white blood cell, oxygen, nutrient, waste, clot (simple), infection",
+  "ws": "Using a diagram; matching parts to jobs; using evidence from everyday health (a cut scabbing).",
+  "exp": "Make a 'blood jar model' with a grown-up: mostly yellow-tinted water (plasma), red beads or red-dyed rice (red cells), a few white beads (white cells), and a pinch of tiny bits for other parts. It is a model, not a recipe for real blood. Talk about donations only if the family wants to — no pressure and no graphic clinic videos.",
+  "kit": "A clear jar, water and food colouring, beads or rice, a tray, a grown-up, a simple diagram.",
+  "safety": "Do not use real blood. Do not prick fingers. Food colouring stains. Beads are a choking hazard for little siblings. Be sensitive about fainting, medical procedures and conditions such as anaemia — a grown-up should adapt. Never tell a child to 'toughen up' about blood.",
+  "adult": "yes",
+  "ix": "Label a simple blood-parts diagram. Sort jobs of blood. Practice: which part helps with oxygen? with infection? Exit: blood is a transporter and a helper against infection, not just 'red stuff'.",
+  "misc": "Blood is only red paint; we have a fixed cupful that sits in the feet; losing a little blood from a grazed knee is usually a disaster (keep calm and accurate); white cells are bits of fat; plasma is not really part of blood; you can tell someone's personality from blood type (no).",
+  "skin": "older",
+  "sticker": {
+    "emoji": "🔴",
+    "label": "Blood Jobs"
+  },
+  "images": [
+    {
+      "file": "SCI-Y6-L010-label.webp",
+      "slot": "label",
+      "widget": "labeldiag",
+      "aspect": "4:3",
+      "shows": "A clear diagram of the main parts in this lesson (Animals including humans — What blood does). Key idea: Blood as a transport and defence tissue, with a simple look at red cells, white cells and plasma, without a full secondary-school cell biology load.. Spread the parts out with empty margin for circular hotspots. Faces on objects where it makes sense. No words.",
+      "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Batteries (cells) only. No mains plugs, no wall sockets, no cut household cables. Aspect ratio 4:3. Centre the diagram with plenty of empty margin so circular hotspots can sit on each named part. Keep the parts visually separated and obvious. A clear diagram of the main parts in this lesson (Animals including humans — What blood does). Key idea: Blood as a transport and defence tissue, with a simple look at red cells, white cells and plasma, without a full secondary-school cell biology load.. Spread the parts out with empty margin for circular hotspots. Faces on objects where it makes sense. No words. Leave clear space so circular hotspots can sit on: first part around 22% x, 50% y (left-hand main part, clearly separated); second part around 50% x, 50% y (centre part); third part around 78% x, 50% y (right-hand main part). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+      "hotspots": [
+        {
+          "id": "a",
+          "label": "first part",
+          "x_pct": 22,
+          "y_pct": 50,
+          "note": "left-hand main part, clearly separated"
+        },
+        {
+          "id": "b",
+          "label": "second part",
+          "x_pct": 50,
+          "y_pct": 50,
+          "note": "centre part"
+        },
+        {
+          "id": "c",
+          "label": "third part",
+          "x_pct": 78,
+          "y_pct": 50,
+          "note": "right-hand main part"
+        }
+      ]
+    },
+    {
+      "file": "SCI-Y6-L010-sort.webp",
+      "slot": "sort",
+      "widget": "scisort",
+      "aspect": "16:9",
+      "shows": "A set of cartoon objects for a sorting game in this lesson (Animals including humans — What blood does). Vocabulary flavour: blood, plasma, red blood cell, white blood cell, oxygen, nutrient, waste, clot (simple), infection. Interaction idea: Label a simple blood-parts diagram. Sort jobs of blood. Practice: which part helps with oxygen? with infection? Exit: blood is a transporter and a helper against infection, not jus. Space the objects apart. Faces on objects where it makes sense. No category titles and no other words.",
+      "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Batteries (cells) only. No mains plugs, no wall sockets, no cut household cables. Aspect ratio 16:9. Show a clear set of cartoon objects that can be sorted into groups, spaced apart on a table or in a gentle landscape. Do not draw category names or any words. A set of cartoon objects for a sorting game in this lesson (Animals including humans — What blood does). Vocabulary flavour: blood, plasma, red blood cell, white blood cell, oxygen, nutrient, waste, clot (simple), infection. Interaction idea: Label a simple blood-parts diagram. Sort jobs of blood. Practice: which part helps with oxygen? with infection? Exit: blood is a transporter and a helper against infection, not jus. Space the objects apart. Faces on objects where it makes sense. No category titles and no other words. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+      "hotspots": [],
+      "hotspot_notes": "No hotspots required."
+    }
+  ],
+  "lesson": 10,
+  "subject": "Science",
+  "strand": "Animals including humans",
+  "subtitle": "I can describe the simple functions of blood, including carrying oxygen, nutrients, water and waste, and helping the body to fight infection.",
+  "chips": [
+    "Circulation",
+    "Transport and defence",
+    "🔬 Science"
+  ],
+  "objects": "cookies",
+  "source": "NOVA KS2 Science V2 curriculum; lesson 010.",
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "Your travelling delivery team",
+      "jeff": [
+        "Your heart keeps blood moving around your body. Today we investigate what this remarkable transport system carries and how it protects us.",
+        "Blood is not simply red liquid. It contains several different parts, each with important jobs."
+      ],
+      "parent": "Introduce the idea that blood circulates through vessels; no medical images are needed. Use the illustrated model only if preferred. Never use real blood or prick fingers. A grown-up adapts the lesson if blood or medical topics cause distress.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "s-sort",
+          "title": "What does blood carry?",
+          "prompt": "Choose the best group for each example.",
+          "options": [
+            "Carried by blood",
+            "Not carried in that form"
+          ],
+          "items": [
+            {
+              "text": "oxygen",
+              "ans": "Carried by blood",
+              "why": "Red blood cells carry oxygen from the lungs."
+            },
+            {
+              "text": "nutrients from digested food",
+              "ans": "Carried by blood",
+              "why": "Blood transports dissolved nutrients to cells."
+            },
+            {
+              "text": "water",
+              "ans": "Carried by blood",
+              "why": "Plasma is mostly water and transports it around the body."
+            },
+            {
+              "text": "a whole sandwich",
+              "ans": "Not carried in that form",
+              "why": "Digestion breaks food into nutrients before absorption."
+            },
+            {
+              "text": "carbon dioxide",
+              "ans": "Carried by blood",
+              "why": "Blood carries this waste gas towards the lungs."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "What keeps blood circulating?",
+          "answer": "The heart pumping",
+          "choices": [
+            "The heart pumping",
+            "Gravity alone",
+            "The stomach digesting",
+            "The bones bending"
+          ],
+          "hint": "Which organ pumps blood?",
+          "explain": "The **heart** pumps blood through blood vessels."
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "Why do body cells need a transport system?",
+          "answer": "To receive useful substances and remove waste",
+          "choices": [
+            "To receive useful substances and remove waste",
+            "To store all blood in the feet",
+            "To make bones disappear",
+            "To stop all movement"
+          ],
+          "hint": "Think of supplies going in and waste going out.",
+          "explain": "Blood delivers oxygen, water and nutrients and carries away waste."
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "Meet the parts of blood",
+      "jeff": [
+        "**Red blood cells** carry oxygen from the lungs to body cells. **White blood cells** help fight infection.",
+        "**Plasma** is the yellowish, mostly watery liquid carrying cells and dissolved substances. Tiny cell fragments called **platelets** help form clots."
+      ],
+      "parent": "Ask the learner to distinguish cells from liquid; the isolated parts are enlarged illustrations, not to scale. Use the illustrated model only if preferred. Never use real blood or prick fingers. A grown-up adapts the lesson if blood or medical topics cause distress.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "l-label",
+          "title": "Identify three blood components",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y6-L010-label.webp",
+          "alt": "Enlarged red disc-shaped cell on left, pale cell with purple nucleus in centre, yellow liquid in tube on right. Not to scale.",
+          "labels": [
+            "red blood cell",
+            "white blood cell",
+            "plasma"
+          ],
+          "targets": [
+            {
+              "id": "part0",
+              "label": "red blood cell",
+              "x_pct": 19,
+              "y_pct": 52,
+              "x": 76,
+              "y": 156,
+              "hint": "Look for the red disc that carries oxygen."
+            },
+            {
+              "id": "part1",
+              "label": "white blood cell",
+              "x_pct": 50,
+              "y_pct": 49,
+              "x": 200,
+              "y": 147,
+              "hint": "Look for the pale cell with a purple nucleus."
+            },
+            {
+              "id": "part2",
+              "label": "plasma",
+              "x_pct": 79,
+              "y_pct": 60,
+              "x": 316,
+              "y": 180,
+              "hint": "Find the yellow liquid inside the tube."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "l1",
+          "prompt": "Which component carries most oxygen?",
+          "answer": "Red blood cells",
+          "choices": [
+            "Red blood cells",
+            "White blood cells",
+            "Platelets",
+            "Plasma"
+          ],
+          "hint": "The red discs are specialised for this job.",
+          "explain": "**Red blood cells** carry most oxygen around the body."
+        },
+        {
+          "type": "mcq",
+          "id": "l2",
+          "prompt": "What is plasma?",
+          "answer": "The liquid part of blood",
+          "choices": [
+            "The liquid part of blood",
+            "A type of fat cell",
+            "A solid red cell",
+            "A blood vessel"
+          ],
+          "hint": "It is mostly water.",
+          "explain": "**Plasma** is part of blood and carries cells, water, nutrients and waste substances."
+        },
+        {
+          "type": "mcq",
+          "id": "l3",
+          "prompt": "What is a white blood cell mainly involved in?",
+          "answer": "Defending against infection",
+          "choices": [
+            "Defending against infection",
+            "Digesting food in the stomach",
+            "Pumping the heart",
+            "Carrying most oxygen"
+          ],
+          "hint": "Think of the body’s defence team.",
+          "explain": "**White blood cells** help protect the body against infection."
+        },
+        {
+          "type": "mcq",
+          "id": "l4",
+          "prompt": "How do platelets help after a small graze?",
+          "answer": "They help form a clot",
+          "choices": [
+            "They help form a clot",
+            "They make bones grow instantly",
+            "They carry most oxygen",
+            "They turn into fat"
+          ],
+          "hint": "A clot helps stop bleeding.",
+          "explain": "**Platelets** work with other substances in blood to form a **clot**, which helps stop bleeding."
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Blood at work",
+      "jeff": [
+        "Imagine blood as a moving supply and collection service. It delivers useful materials, removes waste and helps defend the body.",
+        "A small graze often stops bleeding because blood forms a clot; a grown-up can help care for it."
+      ],
+      "parent": "Use the poster to discuss three jobs. Keep any conversation about injuries calm and non-graphic. Use the illustrated model only if preferred. Never use real blood or prick fingers. A grown-up adapts the lesson if blood or medical topics cause distress.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "e-jobs",
+          "title": "Match the three jobs",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y6-L010-sort.webp",
+          "alt": "Three illustrated panels: a red cell with oxygen and water, a white cell near microbes, and a simplified clot sealing a damaged vessel.",
+          "labels": [
+            "transport",
+            "defence",
+            "clotting"
+          ],
+          "targets": [
+            {
+              "id": "part0",
+              "label": "transport",
+              "x_pct": 18,
+              "y_pct": 50,
+              "x": 72,
+              "y": 150,
+              "hint": "The red cell and water represent carrying supplies."
+            },
+            {
+              "id": "part1",
+              "label": "defence",
+              "x_pct": 50,
+              "y_pct": 50,
+              "x": 200,
+              "y": 150,
+              "hint": "The pale cell helps fight microbes."
+            },
+            {
+              "id": "part2",
+              "label": "clotting",
+              "x_pct": 82,
+              "y_pct": 50,
+              "x": 328,
+              "y": 150,
+              "hint": "The small platelets and mesh represent a clot."
+            }
+          ]
+        },
+        {
+          "type": "explain",
+          "id": "e1",
+          "prompt": "Explain what happens to oxygen after it enters the blood in the lungs.",
+          "model": "**Red blood cells** carry oxygen from the lungs to body cells. Body cells use oxygen to release energy from nutrients.",
+          "starter": "Oxygen travels…",
+          "parent": "Listen for lungs, red blood cells and body cells."
+        },
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "e-sort",
+          "title": "Match each example to a blood job",
+          "prompt": "Choose the best group for each example.",
+          "options": [
+            "Transport",
+            "Defence",
+            "Clotting"
+          ],
+          "items": [
+            {
+              "text": "carrying glucose to muscles",
+              "ans": "Transport",
+              "why": "Glucose is a nutrient carried in blood."
+            },
+            {
+              "text": "white cells responding to germs",
+              "ans": "Defence",
+              "why": "White blood cells help fight infection."
+            },
+            {
+              "text": "a small graze stops bleeding as a clot forms",
+              "ans": "Clotting",
+              "why": "Platelets help form the clot."
+            },
+            {
+              "text": "carrying carbon dioxide back to the lungs",
+              "ans": "Transport",
+              "why": "Carbon dioxide is a waste gas removed when we breathe out."
+            },
+            {
+              "text": "carrying water around the body",
+              "ans": "Transport",
+              "why": "Plasma transports water."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "e2",
+          "prompt": "Why is a blood jar model not the same as real blood?",
+          "answer": "Beads and water represent parts but cannot do their jobs",
+          "choices": [
+            "Beads and water represent parts but cannot do their jobs",
+            "Beads turn into living cells",
+            "Coloured water becomes real plasma",
+            "Rice carries oxygen like a red cell"
+          ],
+          "hint": "Models represent something rather than becoming it.",
+          "explain": "A **model** helps us picture the parts, but real blood is living tissue with specialised components."
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Think like a scientist",
+      "jeff": [
+        "Let’s use a safe model to connect each blood component to its job. You can imagine the model instead of making it.",
+        "Good scientists know both what a model shows and what it cannot show."
+      ],
+      "parent": "Optional adult-led blood jar: clear jar, water and yellow food colouring, red rice or beads, a few white beads and a pinch of tiny bits. Use a tray; colouring stains; keep small objects away from young children. Never use actual blood. Discuss blood donation only if the family wishes; no graphic media. Use the illustrated model only if preferred. Never use real blood or prick fingers. A grown-up adapts the lesson if blood or medical topics cause distress.",
+      "blocks": [
+        {
+          "type": "activity",
+          "id": "p-model",
+          "title": "Build or imagine a blood jar",
+          "steps": [
+            "With a grown-up, imagine or prepare a clear jar on a tray with mostly yellow-tinted water to represent **plasma**.",
+            "Add or imagine many red beads or red-dyed rice for red blood cells.",
+            "Add or imagine a few white beads for white blood cells and tiny pieces for platelets.",
+            "Explain one way the model differs from living blood."
+          ],
+          "finish": "You have represented the main components without using any real blood.",
+          "parent": "Adult supervises; keep small pieces away from siblings and pets. Use the screen-only option if preferred."
+        },
+        {
+          "type": "sort",
+          "id": "p-match",
+          "prompt": "Match each blood component to its main role.",
+          "hint": "Remember the jobs of red cells, white cells, plasma and platelets.",
+          "explain": "Each part of blood has a different role in transport, defence or clotting.",
+          "bins": [
+            {
+              "id": "r",
+              "label": "Red blood cells"
+            },
+            {
+              "id": "w",
+              "label": "White blood cells"
+            },
+            {
+              "id": "p",
+              "label": "Plasma"
+            },
+            {
+              "id": "t",
+              "label": "Platelets"
+            }
+          ],
+          "tiles": [
+            {
+              "text": "Carry most oxygen",
+              "bin": "r"
+            },
+            {
+              "text": "Help fight infection",
+              "bin": "w"
+            },
+            {
+              "text": "Liquid transport medium",
+              "bin": "p"
+            },
+            {
+              "text": "Help form a clot",
+              "bin": "t"
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "id": "p-order",
+          "prompt": "Put the oxygen journey in order, starting with breathing in.",
+          "hint": "Oxygen enters the lungs before it is carried to body cells.",
+          "items": [
+            "Blood delivers oxygen to body cells",
+            "Air enters the lungs",
+            "Oxygen moves into blood",
+            "Red blood cells carry oxygen"
+          ],
+          "answer": [
+            "Air enters the lungs",
+            "Oxygen moves into blood",
+            "Red blood cells carry oxygen",
+            "Blood delivers oxygen to body cells"
+          ]
+        },
+        {
+          "type": "input",
+          "id": "p-input",
+          "prompt": "What is the mostly watery liquid part of blood called? Type one word.",
+          "hint": "It starts with p.",
+          "answer": "plasma",
+          "inputmode": "text",
+          "explain": "**Plasma** is the liquid part of blood."
+        },
+        {
+          "type": "mcq",
+          "id": "p1",
+          "prompt": "Which statement about blood is accurate?",
+          "answer": "It circulates through vessels around the body",
+          "choices": [
+            "It circulates through vessels around the body",
+            "It sits in a fixed cupful in the feet",
+            "It is only red paint",
+            "It never moves unless we run"
+          ],
+          "hint": "Think of the heart pumping all the time.",
+          "explain": "Blood **circulates**, even when we are resting."
+        },
+        {
+          "type": "mcq",
+          "id": "p2",
+          "prompt": "What happens to waste substances carried in blood?",
+          "answer": "They travel to organs that can remove them",
+          "choices": [
+            "They travel to organs that can remove them",
+            "They stay in every cell forever",
+            "They all become oxygen",
+            "They turn into white blood cells"
+          ],
+          "hint": "Think of lungs removing carbon dioxide and kidneys removing some other waste.",
+          "explain": "Blood carries carbon dioxide to the lungs and other waste substances to organs such as the kidneys."
+        },
+        {
+          "type": "mcq",
+          "id": "p3",
+          "prompt": "Are white blood cells bits of fat?",
+          "answer": "No, they are specialised cells that help defend the body",
+          "choices": [
+            "No, they are specialised cells that help defend the body",
+            "Yes, all pale cells are fat",
+            "Yes, they store all the body’s energy",
+            "No, they are tiny bones"
+          ],
+          "hint": "Their role is defence.",
+          "explain": "**White blood cells** are specialised cells, not pieces of fat."
+        },
+        {
+          "type": "mcq",
+          "id": "p4",
+          "prompt": "Can blood type tell you someone’s personality?",
+          "answer": "No, blood type does not determine personality",
+          "choices": [
+            "No, blood type does not determine personality",
+            "Yes, always",
+            "Only when someone is tired",
+            "Only if they are very active"
+          ],
+          "hint": "Scientific evidence matters more than myths.",
+          "explain": "Blood types are biological groupings, not reliable descriptions of personality."
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "What must stick?",
+      "jeff": [
+        "You’ve investigated blood as a transporter and a protector. Can you explain both jobs without looking back?"
+      ],
+      "parent": "Listen for oxygen, nutrients, water, waste, defence and clotting. If injuries are worrying, keep the discussion factual and reassuring; ask a grown-up for help with bleeding. Use the illustrated model only if preferred. Never use real blood or prick fingers. A grown-up adapts the lesson if blood or medical topics cause distress.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "Which list contains substances blood transports?",
+          "answer": "Oxygen, nutrients, water and waste",
+          "choices": [
+            "Oxygen, nutrients, water and waste",
+            "Only oxygen",
+            "Only water and fat",
+            "Only air and whole food"
+          ],
+          "hint": "Blood carries both useful materials and waste.",
+          "explain": "Blood transports **oxygen**, **nutrients**, **water** and **waste substances**."
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "What helps the body fight infection?",
+          "answer": "White blood cells",
+          "choices": [
+            "White blood cells",
+            "Red blood cells only",
+            "The yellow colour of plasma",
+            "Bones"
+          ],
+          "hint": "Remember the defence cells.",
+          "explain": "**White blood cells** help defend the body."
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "Why can a small graze often stop bleeding?",
+          "answer": "A clot forms and helps seal the damaged area",
+          "choices": [
+            "A clot forms and helps seal the damaged area",
+            "All blood leaves the body",
+            "Blood stops circulating everywhere",
+            "Plasma becomes bone"
+          ],
+          "hint": "Think of platelets and clotting.",
+          "explain": "A **clot** helps stop bleeding. A grown-up can help care for the graze."
+        },
+        {
+          "type": "explain",
+          "id": "x4",
+          "prompt": "Describe two main jobs of blood and name the parts involved.",
+          "model": "Blood carries oxygen using **red blood cells**. **Plasma** transports water, nutrients and waste. **White blood cells** help fight infection, and platelets help form clots.",
+          "starter": "Blood transports… and protects…",
+          "parent": "Listen for transport and defence, with an accurate component named for each."
+        }
+      ]
+    }
+  ]
+}

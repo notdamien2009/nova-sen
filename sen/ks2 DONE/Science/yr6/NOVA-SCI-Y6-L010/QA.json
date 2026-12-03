@@ -1,0 +1,16 @@
+{
+  "id": "SCI-Y6-L010",
+  "title": "What blood does",
+  "stages": 5,
+  "q_ok": 17,
+  "q_total": 17,
+  "wrong_rejected": 19,
+  "boards": 0,
+  "widgets": 4,
+  "problems": [],
+  "progress": "24/24 done",
+  "missing": 24,
+  "errors": [],
+  "pass": true,
+  "test_mode": "Inline HTML with memory-only storage, browser policy blocks file and HTTP navigation; persistence not verified."
+}

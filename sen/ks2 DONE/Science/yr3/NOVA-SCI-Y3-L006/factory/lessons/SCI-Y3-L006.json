@@ -1,0 +1,582 @@
+{
+  "id": "SCI-Y3-L006",
+  "year": 3,
+  "lesson": 6,
+  "subject": "Science",
+  "strand": "Plants",
+  "title": "Leaves and making food",
+  "subtitle": "I can explain that leaves use light to help the plant make its own food, and that this is different from how animals get food.",
+  "chips": [
+    "Plants",
+    "Food making",
+    "🔬 Science"
+  ],
+  "skin": "younger",
+  "objects": "cookies",
+  "sticker": {
+    "emoji": "🍃",
+    "label": "Leaf Chef"
+  },
+  "phase": "first steps",
+  "source": "NOVA KS2 Science v2 curriculum plan, SCI-Y3-L006",
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "A kitchen inside a leaf?",
+      "jeff": [
+        "A rabbit munches a carrot. A plant cannot visit the fridge! How does it get food?"
+      ],
+      "parent": "Check prior knowledge of roots and leaves. Do not leave a precious plant in the dark for so long that it is harmed — a short cover is enough. Wash hands. Do not look at the sun through a leaf or a lens.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "Which plant part is usually green and catches light?",
+          "answer": "leaf",
+          "choices": [
+            "leaf",
+            "root",
+            "flower pot"
+          ],
+          "hint": "Look at the flat green parts.",
+          "explain": "A **leaf** catches light."
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "What does a rabbit do to get food?",
+          "answer": "eats plants",
+          "choices": [
+            "eats plants",
+            "makes food using light",
+            "absorbs food through roots"
+          ],
+          "hint": "Think about its mouth.",
+          "explain": "Animals obtain food by eating."
+        },
+        {
+          "type": "mcq",
+          "id": "s3",
+          "prompt": "What do roots usually take from soil?",
+          "answer": "water and minerals",
+          "choices": [
+            "water and minerals",
+            "ready-made plant food",
+            "sunlight"
+          ],
+          "hint": "Think of water moving up the stem.",
+          "explain": "Roots absorb **water and minerals**, not ready-made food."
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "Meet the leaf chef",
+      "jeff": [
+        "Leaves are tiny food factories. They use light energy, water and a gas from air to make sugar.",
+        "This is called photosynthesis. Animals get their food by eating instead."
+      ],
+      "parent": "Introduce carbon dioxide as a gas in air; no chemical equation is needed. Listen for light as energy, not food. Do not leave a precious plant in the dark for so long that it is harmed — a short cover is enough. Wash hands. Do not look at the sun through a leaf or a lens.",
+      "blocks": [
+        {
+          "type": "board",
+          "id": "foodfactory",
+          "title": "The leaf food factory",
+          "concepts": [
+            {
+              "title": "Light helps leaves make food",
+              "keyWords": "light, leaf, food, energy",
+              "remember": "Leaves use light energy to make sugar.",
+              "watch": "Light is energy, not food.",
+              "scene": {
+                "type": "cards",
+                "items": [
+                  "Light",
+                  "Leaf",
+                  "Sugar"
+                ],
+                "hidden": true
+              },
+              "beats": [
+                {
+                  "say": "Light gives the leaf energy.",
+                  "write": "Light supplies energy.",
+                  "do": [
+                    {
+                      "show": 0
+                    }
+                  ]
+                },
+                {
+                  "say": "The leaf uses water and carbon dioxide from air.",
+                  "write": "Water + carbon dioxide",
+                  "do": [
+                    {
+                      "show": 1
+                    },
+                    {
+                      "arrow": [
+                        0,
+                        "energy"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "say": "The leaf makes sugar, a kind of food.",
+                  "write": "Sugar is plant food.",
+                  "do": [
+                    {
+                      "show": 2
+                    },
+                    {
+                      "arrow": [
+                        1,
+                        "makes"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "say": "Plants use this food for energy and growth.",
+                  "write": "Food helps the plant grow.",
+                  "do": [
+                    {
+                      "ring": 2
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "picture",
+          "title": "Spot the food makers and eaters",
+          "intro": "Look at the plant, rabbit and bird.",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y3-L006-sort.webp",
+          "alt": "A leafy plant in daylight, a rabbit eating a carrot and a bird pecking seeds.",
+          "labels": [
+            "plant",
+            "rabbit",
+            "bird"
+          ],
+          "targets": [
+            {
+              "id": "plant",
+              "label": "plant",
+              "x": 0,
+              "y": 0,
+              "x_pct": 17,
+              "y_pct": 37,
+              "hint": "Find the green leaves."
+            },
+            {
+              "id": "rabbit",
+              "label": "rabbit",
+              "x": 0,
+              "y": 0,
+              "x_pct": 49,
+              "y_pct": 57,
+              "hint": "Find the animal with long ears."
+            },
+            {
+              "id": "bird",
+              "label": "bird",
+              "x": 0,
+              "y": 0,
+              "x_pct": 85,
+              "y_pct": 66,
+              "hint": "Find the animal with feathers."
+            }
+          ]
+        },
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "lsort",
+          "title": "Food maker or food eater?",
+          "prompt": "Choose how each living thing gets food.",
+          "options": [
+            "makes its own food",
+            "eats food"
+          ],
+          "items": [
+            {
+              "text": "A green bean plant",
+              "ans": "makes its own food",
+              "why": "Its leaves use light to make sugar."
+            },
+            {
+              "text": "A rabbit eating grass",
+              "ans": "eats food",
+              "why": "It eats plants for food."
+            },
+            {
+              "text": "An oak tree",
+              "ans": "makes its own food",
+              "why": "Its green leaves make food."
+            },
+            {
+              "text": "A bird pecking seeds",
+              "ans": "eats food",
+              "why": "It eats seeds."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "l1",
+          "prompt": "What does light provide for a leaf?",
+          "answer": "energy to make food",
+          "choices": [
+            "energy to make food",
+            "ready-made sugar",
+            "minerals from soil"
+          ],
+          "hint": "Light helps the food-making process.",
+          "explain": "Light supplies **energy** for making food."
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Follow the food",
+      "jeff": [
+        "A leaf can make sugar, but a caterpillar must eat food. Let us compare their jobs."
+      ],
+      "parent": "Use the examples to distinguish making food from eating food. Do not leave a precious plant in the dark for so long that it is harmed — a short cover is enough. Wash hands. Do not look at the sun through a leaf or a lens.",
+      "blocks": [
+        {
+          "type": "explain",
+          "id": "ex1",
+          "prompt": "Why does a gardener give a plant a light place?",
+          "model": "Its leaves use **light energy** to make food. The food helps it grow.",
+          "starter": "The leaves need…",
+          "parent": "Listen for the scientific idea in the model, not exact wording."
+        },
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "exsort",
+          "title": "More food detectives",
+          "prompt": "Choose how each living thing gets food.",
+          "options": [
+            "makes its own food",
+            "eats food"
+          ],
+          "items": [
+            {
+              "text": "A sunflower",
+              "ans": "makes its own food",
+              "why": "Green leaves make food using light."
+            },
+            {
+              "text": "A caterpillar eating a leaf",
+              "ans": "eats food",
+              "why": "It gets food by eating the leaf."
+            },
+            {
+              "text": "A fox eating prey",
+              "ans": "eats food",
+              "why": "It eats other animals."
+            },
+            {
+              "text": "Grass",
+              "ans": "makes its own food",
+              "why": "Grass leaves make their own food."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "ex2",
+          "prompt": "A plant has water but very little light. What may happen?",
+          "answer": "it makes less food",
+          "choices": [
+            "it makes less food",
+            "it makes more food",
+            "water turns into food by itself"
+          ],
+          "hint": "Think about the energy it needs.",
+          "explain": "Without enough light, leaves make less food."
+        },
+        {
+          "type": "mcq",
+          "id": "ex3",
+          "prompt": "Which statement about soil is correct?",
+          "answer": "soil supplies water and minerals",
+          "choices": [
+            "soil supplies water and minerals",
+            "soil supplies all plant sugar",
+            "soil supplies sunlight"
+          ],
+          "hint": "Remember the job of roots.",
+          "explain": "Soil provides **water and minerals**; leaves make sugar."
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Investigate a leaf",
+      "jeff": [
+        "Scientists compare carefully. Can you plan a fair comparison of leaves with different amounts of light?"
+      ],
+      "parent": "Optional practical: Compare two similar leaves: one that has been in good light and one that has been covered or left in a darker place for a day or two (use a plant you are allowed to cover with card, or compare a healthy leaf with a pale one). Draw and describe colour and firmness. Talk about why gardeners put plants on a windowsill. Kit: A safe house plant or two leaves, a piece of card, paper, a pencil. Optional: a sunny windowsill. A short comparison may show no visible change. Record that honestly; leaf colour alone does not prove food-making. Do not leave a precious plant in the dark for so long that it is harmed — a short cover is enough. Wash hands. Do not look at the sun through a leaf or a lens.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "fairtest",
+          "id": "ft",
+          "title": "Compare two similar plants",
+          "question": "How does light affect leaf appearance?",
+          "change": {
+            "options": [
+              "amount of light",
+              "light and water",
+              "type of plant"
+            ],
+            "answer": "amount of light",
+            "hint": "Change one thing.",
+            "why": "Change only light."
+          },
+          "measure": {
+            "options": [
+              "colour and firmness of leaves",
+              "pot colour",
+              "number of windows"
+            ],
+            "answer": "colour and firmness of leaves",
+            "hint": "Observe the leaves.",
+            "why": "Draw and describe colour and firmness."
+          },
+          "same": {
+            "options": [
+              "plant type, water and time",
+              "different water amounts",
+              "different plant types"
+            ],
+            "answer": "plant type, water and time",
+            "hint": "Keep other conditions alike.",
+            "why": "Keep the comparison fair."
+          }
+        },
+        {
+          "type": "sort",
+          "id": "psort",
+          "prompt": "Sort the statements into true or false.",
+          "hint": "Leaves use light to make food.",
+          "explain": "Plants make food; animals eat food.",
+          "bins": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "tiles": [
+            {
+              "text": "Leaves make sugar",
+              "bin": "t"
+            },
+            {
+              "text": "Light provides energy",
+              "bin": "t"
+            },
+            {
+              "text": "Roots absorb ready-made sugar from soil",
+              "bin": "f"
+            },
+            {
+              "text": "Water replaces light",
+              "bin": "f"
+            },
+            {
+              "text": "Animals eat food",
+              "bin": "t"
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "id": "ord",
+          "prompt": "Put the food-making story in order.",
+          "hint": "Start with light reaching a leaf.",
+          "items": [
+            "Plant uses sugar to grow",
+            "Leaf uses light energy to make sugar",
+            "Light reaches leaf"
+          ],
+          "answer": [
+            "Light reaches leaf",
+            "Leaf uses light energy to make sugar",
+            "Plant uses sugar to grow"
+          ],
+          "explain": "Light supplies energy; leaves make sugar; the plant uses it."
+        },
+        {
+          "type": "input",
+          "id": "pin",
+          "prompt": "Leaves need ______ energy to make food.",
+          "hint": "It comes from the Sun or a suitable lamp.",
+          "answer": "light",
+          "inputmode": "text",
+          "explain": "Leaves use **light** energy."
+        },
+        {
+          "type": "mcq",
+          "id": "p1",
+          "prompt": "Which gas from air helps leaves make food?",
+          "answer": "carbon dioxide",
+          "choices": [
+            "carbon dioxide",
+            "helium",
+            "steam"
+          ],
+          "hint": "It is named in the leaf food factory.",
+          "explain": "Leaves use **carbon dioxide** and water."
+        },
+        {
+          "type": "mcq",
+          "id": "p2",
+          "prompt": "What should you do if both leaves look the same after one day?",
+          "answer": "record no visible change",
+          "choices": [
+            "record no visible change",
+            "pretend one is yellow",
+            "throw away the results"
+          ],
+          "hint": "Record what really happened.",
+          "explain": "Honest observations matter even when nothing changes."
+        },
+        {
+          "type": "mcq",
+          "id": "p3",
+          "prompt": "What is the main source of food for most green plants?",
+          "answer": "sugar made by their leaves",
+          "choices": [
+            "sugar made by their leaves",
+            "insects caught by leaves",
+            "food swallowed by roots"
+          ],
+          "hint": "Think of the leaf factory.",
+          "explain": "Most green plants make their own food; even insect-catching plants make sugar."
+        },
+        {
+          "type": "mcq",
+          "id": "p4",
+          "prompt": "What is a safe way to observe a leaf?",
+          "answer": "look at the leaf in normal light",
+          "choices": [
+            "look at the leaf in normal light",
+            "look through it at the Sun",
+            "leave the plant covered for weeks"
+          ],
+          "hint": "Observe the leaf, not the Sun.",
+          "explain": "Never look at the Sun. Use a short cover only."
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Earn your Leaf Chef sticker",
+      "jeff": [
+        "You have discovered a plant’s kitchen! Tell me how a leaf makes food and how that differs from a rabbit."
+      ],
+      "parent": "Listen for light energy, leaves making food, and animals eating food. Do not leave a precious plant in the dark for so long that it is harmed — a short cover is enough. Wash hands. Do not look at the sun through a leaf or a lens.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "Where do most green plants make their food?",
+          "answer": "in their leaves",
+          "choices": [
+            "in their leaves",
+            "in the soil",
+            "inside their pots"
+          ],
+          "hint": "Think of the green food factory.",
+          "explain": "Leaves make **sugar**."
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "What does a leaf need to make sugar?",
+          "answer": "light energy, water and carbon dioxide",
+          "choices": [
+            "light energy, water and carbon dioxide",
+            "soil sugar and stones",
+            "only water"
+          ],
+          "hint": "Remember the food factory ingredients.",
+          "explain": "Leaves use light energy, water and carbon dioxide."
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "How does a rabbit get food differently from a plant?",
+          "answer": "it eats food instead of making sugar using light",
+          "choices": [
+            "it eats food instead of making sugar using light",
+            "it makes food in green leaves",
+            "it takes in food through roots"
+          ],
+          "hint": "Think of a rabbit eating grass.",
+          "explain": "Animals get food by eating other living things or their products."
+        },
+        {
+          "type": "explain",
+          "id": "say",
+          "prompt": "Explain why leaves need light and how animals get food.",
+          "model": "Leaves use **light energy** to make sugar from water and carbon dioxide. Animals get food by **eating**.",
+          "starter": "A leaf makes…",
+          "parent": "Listen for the scientific idea in the model, not exact wording."
+        }
+      ]
+    }
+  ],
+  "curriculum": {
+    "id": "SCI-Y3-L006",
+    "year": 3,
+    "n": 6,
+    "term": 1,
+    "term_name": "Autumn 1",
+    "unit": "Plants",
+    "title": "Leaves and making food",
+    "objective": "I can explain that leaves use light to help the plant make its own food, and that this is different from how animals get food.",
+    "desc": "A first, age-right look at leaves as food-makers, ready for the next lesson on what plants need to grow.",
+    "vocab": "leaf, leaves, light, food, photosynthesis (optional word), energy, green",
+    "ws": "Using straightforward scientific evidence and identifying simple differences (plants make food; animals eat food).",
+    "exp": "Compare two similar leaves: one that has been in good light and one that has been covered or left in a darker place for a day or two (use a plant you are allowed to cover with card, or compare a healthy leaf with a pale one). Draw and describe colour and firmness. Talk about why gardeners put plants on a windowsill.",
+    "kit": "A safe house plant or two leaves, a piece of card, paper, a pencil. Optional: a sunny windowsill.",
+    "safety": "Do not leave a precious plant in the dark for so long that it is harmed — a short cover is enough. Wash hands. Do not look at the sun through a leaf or a lens.",
+    "adult": "no",
+    "ix": "Learn: simple animated leaf 'food factory' (light in, food made — no chemical equations). Sort: plant vs animal ways of getting food. Practice: MCQ and a short explain. Exit: 'leaves need light to make food'.",
+    "misc": "Plants get their food from the soil (soil provides water and nutrients, not the plant's food); leaves are only umbrellas; the greener side does not matter; plants eat insects as their main food; plants do not need light if they have water.",
+    "skin": "younger",
+    "sticker": "🍃 Leaf Chef",
+    "images": [
+      {
+        "file": "SCI-Y3-L006-sort.webp",
+        "slot": "sort",
+        "widget": "scisort",
+        "aspect": "16:9",
+        "shows": "A set of cartoon objects for a sorting game in this lesson (Plants — Leaves and making food). Vocabulary flavour: leaf, leaves, light, food, photosynthesis (optional word), energy, green. Interaction idea: Learn: simple animated leaf 'food factory' (light in, food made — no chemical equations). Sort: plant vs animal ways of getting food. Practice: MCQ and a short explain. Exit: 'leav. Space the objects apart. Faces on objects where it makes sense. No category titles and no other words.",
+        "prompt": "A bright children's-book cartoon illustration, clean flat vector style, bold outlines, soft mint (#E7F7F4) and cream background, teal accents (#0F8F83), leaf green (#29d17a), sun yellow (#ffd34d), terracotta pots (#c9844a). Give friendly faces (simple oval eyes and a clear smile or sad/wilted mouth, optional rosy cheeks) to objects where it makes sense: plants, the Sun, lamps, torches, pots, watering cans, bulbs, cells (batteries), switches, magnets, musical instruments, friendly planets. Happy faces when things are healthy, lit, complete or working; sad or droopy faces when things are in the dark, wilted, empty or broken. No text, no letters, no written labels, no people, no watermarks, no photorealism. Never show a character looking at the Sun. The Sun may have a friendly face but is not for staring at. Aspect ratio 16:9. Show a clear set of cartoon objects that can be sorted into groups, spaced apart on a table or in a gentle landscape. Do not draw category names or any words. A set of cartoon objects for a sorting game in this lesson (Plants — Leaves and making food). Vocabulary flavour: leaf, leaves, light, food, photosynthesis (optional word), energy, green. Interaction idea: Learn: simple animated leaf 'food factory' (light in, food made — no chemical equations). Sort: plant vs animal ways of getting food. Practice: MCQ and a short explain. Exit: 'leav. Space the objects apart. Faces on objects where it makes sense. No category titles and no other words. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots required."
+      }
+    ]
+  }
+}

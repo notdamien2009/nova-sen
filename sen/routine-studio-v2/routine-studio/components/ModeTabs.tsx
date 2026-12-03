@@ -1,0 +1,4 @@
+import type {MouseEvent} from "react";
+import {COPY} from "../lib/copy";
+import type {StepCard,Routine,TemplateId,ViewMode,NowNextThenSlots,FirstThenPair} from "../lib/types";
+import Link from "next/link";interface ModeTabsProps{mode:ViewMode;onChange:(m:ViewMode)=>void;childEnabled:boolean;firstThenEnabled:boolean;onPrint?:(e:MouseEvent<HTMLAnchorElement>)=>void}export default function ModeTabs({mode,onChange,onPrint}:ModeTabsProps){return <nav className="mode-tabs" aria-label={COPY.siteTitle}><div role="group" className="pills">{([['parent',COPY.modeParent],['child',COPY.modeChild],['first-then',COPY.modeFirstThen]] as const).map(([m,label])=><button key={m} aria-pressed={mode===m} onClick={()=>onChange(m)}>{label}</button>)}</div><Link className="pill print-link" href="/print" onClick={onPrint}>{COPY.printButton}</Link></nav>;}

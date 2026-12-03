@@ -1,0 +1,1 @@
+Error('Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/NOVA-Science-ChatGPT-Production-Kit-v2/factory/out/NOVA-SCI-Y3-L016.html\nCall log:\n  - navigating to "file:///mnt/data/NOVA-Science-ChatGPT-Production-Kit-v2/factory/out/NOVA-SCI-Y3-L016.html", waiting until "load"\n')

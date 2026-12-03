@@ -1,0 +1,16 @@
+{
+  "id": "SCI-Y6-L019",
+  "title": "Adaptation in animals",
+  "stages": 5,
+  "q_ok": 15,
+  "q_total": 15,
+  "wrong_rejected": 17,
+  "boards": 0,
+  "widgets": 2,
+  "problems": [],
+  "progress": "21/21 done",
+  "missing": 21,
+  "errors": [],
+  "pass": true,
+  "storage": "in-memory shim; persistence unverified"
+}

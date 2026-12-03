@@ -1,0 +1,612 @@
+{
+  "id": "SCI-Y3-L016",
+  "year": 3,
+  "lesson": 16,
+  "subject": "Science",
+  "strand": "Animals including humans",
+  "title": "Comparing skeletons",
+  "subtitle": "I can compare animals that have a skeleton inside, a skeleton outside, or no hard skeleton, and say how this helps them.",
+  "chips": [
+    "Skeletons",
+    "Classifying",
+    "🔬 Science"
+  ],
+  "skin": "younger",
+  "objects": "cookies",
+  "sticker": {
+    "emoji": "🦀",
+    "label": "Skeleton Sorter"
+  },
+  "source": "NOVA KS2 Science production kit v2",
+  "curriculum_plan": {
+    "id": "SCI-Y3-L016",
+    "year": 3,
+    "n": 16,
+    "term": 3,
+    "term_name": "Spring 1",
+    "unit": "Animals including humans",
+    "title": "Comparing skeletons",
+    "objective": "I can compare animals that have a skeleton inside, a skeleton outside, or no hard skeleton, and say how this helps them.",
+    "desc": "Vertebrates, exoskeletons (insects, crabs) and animals like worms or jellyfish, compared with a sort and a look at real or toy examples.",
+    "vocab": "vertebrate, invertebrate, exoskeleton, shell, support, compare, insect, worm",
+    "ws": "Identifying similarities and differences; classifying animals in more than one way.",
+    "exp": "Sort toy animals, magazine pictures or on-screen cards into 'bones inside', 'hard covering outside', and 'no hard skeleton'. If you can, look safely at a washed seashell or a photograph of a crab or beetle.",
+    "kit": "Toy animals or pictures, optional clean shell, paper for a three-column sort.",
+    "safety": "Do not collect live animals. Wash found shells and wash hands. Do not break shells near eyes.",
+    "adult": "no",
+    "ix": "Sort/classify animals by skeleton type. Label a fish, a human and a beetle. Practice: 'which animal would stay the same shape if it had no hard support?' Exit: three group names in child-friendly language.",
+    "misc": "Only land animals have skeletons; if you cannot see bones, there are none; a snail's shell is a bone; insects have no support; all skeletons look like a human's; snakes have no bones.",
+    "skin": "younger",
+    "sticker": "🦀 Skeleton Sorter",
+    "images": [
+      {
+        "file": "SCI-Y3-L016-label.webp",
+        "slot": "label",
+        "widget": "labeldiag",
+        "aspect": "4:3",
+        "shows": "A simple, non-scary cartoon skeleton in a friendly pose, parts clearly separated: skull, ribcage, an arm, a leg. Suitable for Year 3. No gore.",
+        "prompt": "A bright children's-book cartoon illustration, clean flat vector style, bold outlines, soft mint (#E7F7F4) and cream background, teal accents (#0F8F83), leaf green (#29d17a), sun yellow (#ffd34d), terracotta pots (#c9844a). Give friendly faces (simple oval eyes and a clear smile or sad/wilted mouth, optional rosy cheeks) to objects where it makes sense: plants, the Sun, lamps, torches, pots, watering cans, bulbs, cells (batteries), switches, magnets, musical instruments, friendly planets. Happy faces when things are healthy, lit, complete or working; sad or droopy faces when things are in the dark, wilted, empty or broken. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 4:3. Centre the diagram with plenty of empty margin so circular hotspots can sit on each named part. Keep the parts visually separated and obvious. A simple, non-scary cartoon skeleton in a friendly pose, parts clearly separated: skull, ribcage, an arm, a leg. Suitable for Year 3. No gore. Leave clear space so circular hotspots can sit on: skull around 50% x, 12% y (the skull at the top); ribcage around 50% x, 38% y (the ribcage in the chest); arm bones around 22% x, 45% y (an arm on the left); leg bones around 45% x, 75% y (a leg at the bottom). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [
+          {
+            "id": "skull",
+            "label": "skull",
+            "x_pct": 50,
+            "y_pct": 12,
+            "note": "the skull at the top"
+          },
+          {
+            "id": "ribs",
+            "label": "ribcage",
+            "x_pct": 50,
+            "y_pct": 38,
+            "note": "the ribcage in the chest"
+          },
+          {
+            "id": "arm",
+            "label": "arm bones",
+            "x_pct": 22,
+            "y_pct": 45,
+            "note": "an arm on the left"
+          },
+          {
+            "id": "leg",
+            "label": "leg bones",
+            "x_pct": 45,
+            "y_pct": 75,
+            "note": "a leg at the bottom"
+          }
+        ]
+      },
+      {
+        "file": "SCI-Y3-L016-sort.webp",
+        "slot": "sort",
+        "widget": "scisort",
+        "aspect": "16:9",
+        "shows": "A set of cartoon objects for a sorting game in this lesson (Animals including humans — Comparing skeletons). Vocabulary flavour: vertebrate, invertebrate, exoskeleton, shell, support, compare, insect, worm. Interaction idea: Sort/classify animals by skeleton type. Label a fish, a human and a beetle. Practice: 'which animal would stay the same shape if it had no hard support?' Exit: three group names in. Space the objects apart. Faces on objects where it makes sense. No category titles and no other words.",
+        "prompt": "A bright children's-book cartoon illustration, clean flat vector style, bold outlines, soft mint (#E7F7F4) and cream background, teal accents (#0F8F83), leaf green (#29d17a), sun yellow (#ffd34d), terracotta pots (#c9844a). Give friendly faces (simple oval eyes and a clear smile or sad/wilted mouth, optional rosy cheeks) to objects where it makes sense: plants, the Sun, lamps, torches, pots, watering cans, bulbs, cells (batteries), switches, magnets, musical instruments, friendly planets. Happy faces when things are healthy, lit, complete or working; sad or droopy faces when things are in the dark, wilted, empty or broken. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9. Show a clear set of cartoon objects that can be sorted into groups, spaced apart on a table or in a gentle landscape. Do not draw category names or any words. A set of cartoon objects for a sorting game in this lesson (Animals including humans — Comparing skeletons). Vocabulary flavour: vertebrate, invertebrate, exoskeleton, shell, support, compare, insect, worm. Interaction idea: Sort/classify animals by skeleton type. Label a fish, a human and a beetle. Practice: 'which animal would stay the same shape if it had no hard support?' Exit: three group names in. Space the objects apart. Faces on objects where it makes sense. No category titles and no other words. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots required."
+      }
+    ]
+  },
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "What holds us up?",
+      "jeff": [
+        "Hello, skeleton detective! Some animals have bones inside, others wear hard armour, and some have neither."
+      ],
+      "parent": "Recall support and protection from earlier lessons. Do not collect live animals. Wash found shells and hands; never break shells near eyes.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "What helps a human stand upright?",
+          "answer": "a skeleton",
+          "choices": [
+            "a skeleton",
+            "hair",
+            "skin alone"
+          ],
+          "hint": "Think of the bones inside you.",
+          "explain": "Our **skeleton** supports our body."
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "Which animal has bones inside?",
+          "answer": "a dog",
+          "choices": [
+            "a dog",
+            "a worm",
+            "a beetle"
+          ],
+          "hint": "Think about a backbone.",
+          "explain": "A dog has an internal skeleton."
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "Three ways to support a body",
+      "jeff": [
+        "A vertebrate has a backbone. An invertebrate has no backbone, but it may have a hard covering outside."
+      ],
+      "parent": "Explain that the three groups describe support, not habitat. Do not collect live animals. Wash found shells and hands; never break shells near eyes.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "parts",
+          "title": "Look inside a human",
+          "kicker": "Look closely",
+          "intro": "Name the highlighted part or animal.",
+          "diagram": "skeleton",
+          "prompt": "Choose the correct name.",
+          "labels": [
+            "skull",
+            "ribcage",
+            "arm bones",
+            "leg bones"
+          ],
+          "targets": [
+            {
+              "id": "t0",
+              "label": "skull",
+              "x": 180,
+              "y": 100,
+              "x_pct": 49,
+              "y_pct": 12,
+              "hint": "At the top of the body."
+            },
+            {
+              "id": "t1",
+              "label": "ribcage",
+              "x": 180,
+              "y": 100,
+              "x_pct": 52,
+              "y_pct": 33,
+              "hint": "Protects the chest."
+            },
+            {
+              "id": "t2",
+              "label": "arm bones",
+              "x": 180,
+              "y": 100,
+              "x_pct": 31,
+              "y_pct": 42,
+              "hint": "Between shoulder and hand."
+            },
+            {
+              "id": "t3",
+              "label": "leg bones",
+              "x": 180,
+              "y": 100,
+              "x_pct": 42,
+              "y_pct": 82,
+              "hint": "Below the knee."
+            }
+          ],
+          "image_file": "art/SCI-Y3-L016-label.webp",
+          "alt": "Friendly human skeleton with skull, ribs, arms and legs"
+        },
+        {
+          "type": "explain",
+          "id": "lteach",
+          "prompt": "How can an animal have support without bones?",
+          "model": "A beetle has an **exoskeleton**, a hard covering outside. A worm has no hard skeleton. Muscles and fluid inside its body help support it.",
+          "parent": "Listen for the reason, not just the group name.",
+          "starter": "I think…"
+        },
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "animals",
+          "title": "Meet six animals",
+          "kicker": "Look closely",
+          "intro": "Name the highlighted part or animal.",
+          "diagram": "skeleton",
+          "prompt": "Choose the correct name.",
+          "labels": [
+            "fish",
+            "snake",
+            "beetle",
+            "crab",
+            "earthworm",
+            "jellyfish"
+          ],
+          "targets": [
+            {
+              "id": "t0",
+              "label": "fish",
+              "x": 180,
+              "y": 100,
+              "x_pct": 16.7,
+              "y_pct": 26,
+              "hint": "Look at the highlighted animal."
+            },
+            {
+              "id": "t1",
+              "label": "snake",
+              "x": 180,
+              "y": 100,
+              "x_pct": 50,
+              "y_pct": 26,
+              "hint": "Look at the highlighted animal."
+            },
+            {
+              "id": "t2",
+              "label": "beetle",
+              "x": 180,
+              "y": 100,
+              "x_pct": 83.3,
+              "y_pct": 26,
+              "hint": "Look at the highlighted animal."
+            },
+            {
+              "id": "t3",
+              "label": "crab",
+              "x": 180,
+              "y": 100,
+              "x_pct": 16.7,
+              "y_pct": 74,
+              "hint": "Look at the highlighted animal."
+            },
+            {
+              "id": "t4",
+              "label": "earthworm",
+              "x": 180,
+              "y": 100,
+              "x_pct": 50,
+              "y_pct": 74,
+              "hint": "Look at the highlighted animal."
+            },
+            {
+              "id": "t5",
+              "label": "jellyfish",
+              "x": 180,
+              "y": 100,
+              "x_pct": 83.3,
+              "y_pct": 74,
+              "hint": "Look at the highlighted animal."
+            }
+          ],
+          "image_file": "art/SCI-Y3-L016-sort.svg",
+          "alt": "Six cartoon animals: fish, snake, beetle, crab, earthworm and jellyfish"
+        },
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "learnsort",
+          "title": "Skeleton detective",
+          "kicker": "Classify animals",
+          "prompt": "Which kind of support does this animal have?",
+          "options": [
+            "bones inside",
+            "hard covering outside",
+            "no hard skeleton"
+          ],
+          "items": [
+            {
+              "text": "fish",
+              "ans": "bones inside",
+              "why": "A fish has a backbone inside."
+            },
+            {
+              "text": "beetle",
+              "ans": "hard covering outside",
+              "why": "A beetle has an **exoskeleton**."
+            },
+            {
+              "text": "earthworm",
+              "ans": "no hard skeleton",
+              "why": "A worm has no hard skeleton; its muscles and fluid support it."
+            },
+            {
+              "text": "snake",
+              "ans": "bones inside",
+              "why": "A snake has a backbone and ribs."
+            },
+            {
+              "text": "crab",
+              "ans": "hard covering outside",
+              "why": "A crab has a hard **exoskeleton**."
+            },
+            {
+              "text": "jellyfish",
+              "ans": "no hard skeleton",
+              "why": "A jellyfish has no hard skeleton."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "l1",
+          "prompt": "What is a vertebrate?",
+          "answer": "an animal with a backbone",
+          "choices": [
+            "an animal with a backbone",
+            "any animal with a shell",
+            "any animal that lives on land"
+          ],
+          "hint": "The word refers to a backbone.",
+          "explain": "A **vertebrate** has a backbone."
+        },
+        {
+          "type": "mcq",
+          "id": "l2",
+          "prompt": "What is an exoskeleton?",
+          "answer": "a hard skeleton outside the body",
+          "choices": [
+            "a hard skeleton outside the body",
+            "a backbone",
+            "a soft skin"
+          ],
+          "hint": "Exo means outside.",
+          "explain": "An **exoskeleton** supports and protects from outside."
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Compare the evidence",
+      "jeff": [
+        "A fish and a crab both live in water. Their skeletons are different, so habitat alone cannot tell us."
+      ],
+      "parent": "Compare a fish, human and beetle verbally; identify their type of support. Do not collect live animals. Wash found shells and hands; never break shells near eyes.",
+      "blocks": [
+        {
+          "type": "explain",
+          "id": "ex0",
+          "prompt": "A fish has a backbone. A beetle has a hard outer covering. How are they alike and different?",
+          "model": "Both have hard support. A fish has bones inside, like a human. A beetle has an **exoskeleton** outside.",
+          "parent": "Listen for the reason, not just the group name.",
+          "starter": "I think…"
+        },
+        {
+          "type": "mcq",
+          "id": "ex1",
+          "prompt": "A snake has no legs. Does it have a backbone?",
+          "answer": "yes",
+          "choices": [
+            "yes",
+            "no",
+            "only when it grows legs"
+          ],
+          "hint": "Legs are not needed for a backbone.",
+          "explain": "A snake has a long backbone and ribs."
+        },
+        {
+          "type": "mcq",
+          "id": "ex2",
+          "prompt": "Is a snail shell a bone?",
+          "answer": "no, it is a protective shell",
+          "choices": [
+            "no, it is a protective shell",
+            "yes, a rib",
+            "yes, a skull"
+          ],
+          "hint": "Shells and bones are different materials.",
+          "explain": "A snail makes a protective **shell**, not a bone."
+        },
+        {
+          "type": "mcq",
+          "id": "ex3",
+          "prompt": "Which animal has a skeleton outside?",
+          "answer": "crab",
+          "choices": [
+            "crab",
+            "human",
+            "fish"
+          ],
+          "hint": "Look for hard outer armour.",
+          "explain": "A crab has an **exoskeleton**."
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Your turn to classify",
+      "jeff": [
+        "Look for evidence, not just legs or where an animal lives. A jellyfish is not secretly wearing a tiny skeleton!"
+      ],
+      "parent": "Use toy animals or photographs; optional clean shell and paper with three columns. Do not collect live animals. Wash found shells and hands; never break shells near eyes.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "psort",
+          "title": "Skeleton detective",
+          "kicker": "Classify animals",
+          "prompt": "Which kind of support does this animal have?",
+          "options": [
+            "bones inside",
+            "hard covering outside",
+            "no hard skeleton"
+          ],
+          "items": [
+            {
+              "text": "human",
+              "ans": "bones inside",
+              "why": "Humans have bones inside."
+            },
+            {
+              "text": "ant",
+              "ans": "hard covering outside",
+              "why": "An ant has an exoskeleton."
+            },
+            {
+              "text": "jellyfish",
+              "ans": "no hard skeleton",
+              "why": "A jellyfish has no hard skeleton."
+            },
+            {
+              "text": "frog",
+              "ans": "bones inside",
+              "why": "A frog has a backbone."
+            },
+            {
+              "text": "lobster",
+              "ans": "hard covering outside",
+              "why": "A lobster has an exoskeleton."
+            },
+            {
+              "text": "earthworm",
+              "ans": "no hard skeleton",
+              "why": "A worm has no hard skeleton."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "p1",
+          "prompt": "Which animal has no hard skeleton but can still move?",
+          "answer": "earthworm",
+          "choices": [
+            "earthworm",
+            "crab",
+            "dog"
+          ],
+          "hint": "Think of a soft-bodied animal.",
+          "explain": "An earthworm moves using muscles and fluid support."
+        },
+        {
+          "type": "mcq",
+          "id": "p2",
+          "prompt": "Which pair both have a backbone?",
+          "answer": "fish and snake",
+          "choices": [
+            "fish and snake",
+            "crab and beetle",
+            "worm and jellyfish"
+          ],
+          "hint": "Both have bones inside.",
+          "explain": "Fish and snakes are **vertebrates**."
+        },
+        {
+          "type": "mcq",
+          "id": "p3",
+          "prompt": "Why does a beetle have a hard outer covering?",
+          "answer": "support and protection",
+          "choices": [
+            "support and protection",
+            "to make bones inside",
+            "to stop all movement"
+          ],
+          "hint": "Think about armour.",
+          "explain": "An exoskeleton supports and protects the body."
+        },
+        {
+          "type": "mcq",
+          "id": "p4",
+          "prompt": "Can an animal have a skeleton that you cannot see?",
+          "answer": "yes, it may be inside",
+          "choices": [
+            "yes, it may be inside",
+            "no, all skeletons are visible",
+            "only if it has a shell"
+          ],
+          "hint": "Think of your own bones.",
+          "explain": "Bones are often hidden inside the body."
+        },
+        {
+          "type": "mcq",
+          "id": "p5",
+          "prompt": "A crab loses its hard support. What would be harder?",
+          "answer": "keeping its body shape and protecting it",
+          "choices": [
+            "keeping its body shape and protecting it",
+            "seeing colours",
+            "finding sunlight"
+          ],
+          "hint": "Its hard covering has two jobs.",
+          "explain": "The hard covering supports and protects."
+        },
+        {
+          "type": "input",
+          "id": "pin",
+          "prompt": "A vertebrate has a ______.",
+          "answer": "backbone",
+          "hint": "The row of bones along the back.",
+          "explain": "A vertebrate has a **backbone**.",
+          "inputmode": "text"
+        },
+        {
+          "type": "mcq",
+          "id": "p6",
+          "prompt": "What is the best way to group these animals by skeleton?",
+          "answer": "look at their kind of body support",
+          "choices": [
+            "look at their kind of body support",
+            "look only at colour",
+            "look only at size"
+          ],
+          "hint": "Use evidence about their bodies.",
+          "explain": "Classify using the kind of support."
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Three groups to remember",
+      "jeff": [
+        "You have cracked the skeleton mystery! Tell me the three groups and one animal in each."
+      ],
+      "parent": "Listen for bones inside, hard covering outside and no hard skeleton. Optional home sort with toys or pictures. Do not collect live animals. Wash found shells and hands; never break shells near eyes.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "Which animal has bones inside?",
+          "answer": "fish",
+          "choices": [
+            "fish",
+            "beetle",
+            "jellyfish"
+          ],
+          "hint": "Find the vertebrate.",
+          "explain": "A fish has a backbone."
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "Which animal has a hard outer skeleton?",
+          "answer": "beetle",
+          "choices": [
+            "beetle",
+            "human",
+            "earthworm"
+          ],
+          "hint": "Find the exoskeleton.",
+          "explain": "A beetle has an exoskeleton."
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "Which animal has no hard skeleton?",
+          "answer": "jellyfish",
+          "choices": [
+            "jellyfish",
+            "crab",
+            "snake"
+          ],
+          "hint": "Find the soft-bodied animal.",
+          "explain": "A jellyfish has no hard skeleton."
+        },
+        {
+          "type": "explain",
+          "id": "say",
+          "prompt": "Say the three groups and give an example of each.",
+          "model": "**Bones inside:** fish. **Hard covering outside:** crab. **No hard skeleton:** earthworm. These groups describe how animals are supported.",
+          "parent": "Listen for the reason, not just the group name.",
+          "starter": "I think…"
+        }
+      ]
+    }
+  ]
+}

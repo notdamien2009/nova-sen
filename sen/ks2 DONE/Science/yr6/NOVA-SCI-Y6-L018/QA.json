@@ -1,0 +1,16 @@
+{
+  "id": "SCI-Y6-L018",
+  "title": "Variation in a species",
+  "stages": 5,
+  "q_ok": 16,
+  "q_total": 16,
+  "wrong_rejected": 18,
+  "boards": 0,
+  "widgets": 2,
+  "problems": [],
+  "progress": "21/21 done",
+  "missing": 21,
+  "errors": [],
+  "pass": true,
+  "test_mode": "Inline HTML with memory-only storage, browser policy blocks file and HTTP navigation; persistence not verified."
+}

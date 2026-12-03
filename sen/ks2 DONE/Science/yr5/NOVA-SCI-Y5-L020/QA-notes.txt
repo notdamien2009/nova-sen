@@ -1,0 +1,3 @@
+Image check: PASS. Factory build: PASS. 23 tracked items.
+Browser harness: PASS using direct HTML injection and reduced-motion preference; file and localhost navigation blocked by environment policy. LocalStorage persistence check omitted because injected page has opaque origin. Original engine and templates unchanged. No manual responsive or narration testing.
+Teaching scene placed in existing labeldiag widget with three hotspots aligned to the generated spoons; plan did not require hotspots.

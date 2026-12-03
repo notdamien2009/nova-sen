@@ -1,0 +1,414 @@
+{
+  "id": "SCI-Y5-L025",
+  "year": 5,
+  "lesson": 25,
+  "subject": "Science",
+  "strand": "Earth and space",
+  "title": "Earth moves around the Sun",
+  "subtitle": "I can describe the movement of the Earth, and other planets, relative to the Sun, and I can link a year to Earth's orbit.",
+  "chips": [
+    "Earth and space",
+    "One year",
+    "🔬 Science"
+  ],
+  "skin": "older",
+  "objects": "cookies",
+  "sticker": {
+    "emoji": "🌍",
+    "label": "Year in Orbit"
+  },
+  "source": "NOVA KS2 Science production kit v2",
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "What makes a year?",
+      "jeff": [
+        "A year measures a movement in space. Today we will discover which movement and compare it with a day."
+      ],
+      "parent": "Ask what changes between birthdays. Use a ball as the model Sun and clear a space with a grown-up. Walk slowly. Never look directly at the real Sun.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "q01",
+          "prompt": "Which body does Earth orbit?",
+          "answer": "The Sun",
+          "choices": [
+            "The Sun",
+            "The Moon",
+            "Mars",
+            "Jupiter"
+          ],
+          "hint": "Think of the star at the centre of our solar system.",
+          "explain": "Earth travels around the Sun."
+        },
+        {
+          "type": "mcq",
+          "id": "q02",
+          "prompt": "What is an orbit?",
+          "answer": "A path around another object",
+          "choices": [
+            "A path around another object",
+            "A type of light",
+            "A spin in place",
+            "A straight path away"
+          ],
+          "hint": "Think of going around.",
+          "explain": "An orbit is a path around another body."
+        },
+        {
+          "type": "explain",
+          "id": "q03",
+          "prompt": "How could you model an orbit with two balls?",
+          "model": "Keep one ball in the centre and move the other around it.",
+          "parent": "Look for movement around, not just spinning.",
+          "starter": "My evidence is…"
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "One lap, one year",
+      "jeff": [
+        "Earth takes about 365¼ days to travel once around the Sun. Its orbit is almost circular. A year is the time for one complete orbit."
+      ],
+      "parent": "Use the illustration and counter; the drawing is not to scale. Use a ball as the model Sun and clear a space with a grown-up. Walk slowly. Never look directly at the real Sun.",
+      "blocks": [
+        {
+          "type": "widget",
+          "id": "q04",
+          "widget": "scisort",
+          "title": "Two different movements",
+          "image_file": "art/SCI-Y5-L025-learn.webp",
+          "options": [
+            "Orbit around Sun",
+            "Spin on axis"
+          ],
+          "items": [
+            {
+              "text": "One Earth year",
+              "ans": "Orbit around Sun",
+              "why": "One complete trip takes about 365¼ days."
+            },
+            {
+              "text": "One Earth day (about 24 hours)",
+              "ans": "Spin on axis",
+              "why": "Earth turns on its own axis."
+            },
+            {
+              "text": "Earth travels around a star",
+              "ans": "Orbit around Sun",
+              "why": "The star is the Sun."
+            },
+            {
+              "text": "Earth turns like a spinning top",
+              "ans": "Spin on axis",
+              "why": "The planet rotates."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "q05",
+          "prompt": "How long does Earth take to complete one orbit?",
+          "answer": "About 365¼ days",
+          "choices": [
+            "About 365¼ days",
+            "About 24 hours",
+            "About 28 days",
+            "About 7 days"
+          ],
+          "hint": "Think of a year.",
+          "explain": "One orbit takes about 365¼ days."
+        },
+        {
+          "type": "mcq",
+          "id": "q06",
+          "prompt": "What is the shape of Earth’s orbit?",
+          "answer": "Almost circular",
+          "choices": [
+            "Almost circular",
+            "A very long narrow oval",
+            "A square",
+            "A straight line"
+          ],
+          "hint": "The distance from the Sun changes only a little.",
+          "explain": "Earth follows a slightly elliptical, almost circular path."
+        },
+        {
+          "type": "mcq",
+          "id": "q07",
+          "prompt": "What mainly causes the seasons?",
+          "answer": "Earth’s tilted axis as it orbits",
+          "choices": [
+            "Earth’s tilted axis as it orbits",
+            "Earth moving much closer in summer",
+            "The Sun switching off",
+            "The Moon blocking sunlight all winter"
+          ],
+          "hint": "Think of the angle of sunlight.",
+          "explain": "Tilt changes the angle of sunlight and length of daylight across the year."
+        },
+        {
+          "type": "explain",
+          "id": "q08",
+          "prompt": "Explain the difference between spinning and orbiting.",
+          "model": "Spinning means turning on an axis. Orbiting means travelling around another object.",
+          "parent": "Use a ball to show both.",
+          "starter": "My evidence is…"
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Make a human orbit model",
+      "jeff": [
+        "Imagine a stationary ball as the Sun. Carry a second ball around it. Each complete lap represents one Earth year."
+      ],
+      "parent": "Use a clear space and slow walking. Digital alternative: use the year counter. Use a ball as the model Sun and clear a space with a grown-up. Walk slowly. Never look directly at the real Sun.",
+      "blocks": [
+        {
+          "type": "activity",
+          "id": "q09",
+          "title": "Model one year",
+          "steps": [
+            "Place a ball on a chair to represent the Sun.",
+            "Hold a second ball to represent Earth.",
+            "Walk slowly all the way around the Sun once.",
+            "Return to the starting point and count one year."
+          ],
+          "finish": "One full orbit represents one Earth year."
+        },
+        {
+          "type": "mcq",
+          "id": "q10",
+          "prompt": "After half an orbit, roughly how much time has passed?",
+          "answer": "Half a year",
+          "choices": [
+            "Half a year",
+            "One day",
+            "Two years",
+            "One week"
+          ],
+          "hint": "Half a lap means half the time approximately.",
+          "explain": "Half an orbit is approximately six months."
+        },
+        {
+          "type": "mcq",
+          "id": "q11",
+          "prompt": "Why is our classroom model not to scale?",
+          "answer": "Real distances and sizes are much larger in proportion",
+          "choices": [
+            "Real distances and sizes are much larger in proportion",
+            "Earth is actually the size of a ball",
+            "The Sun is a chair",
+            "Earth stops at each quarter"
+          ],
+          "hint": "Compare a model with reality.",
+          "explain": "Models simplify sizes, speeds and distances."
+        },
+        {
+          "type": "explain",
+          "id": "q12",
+          "prompt": "Show two complete Earth orbits and explain the time.",
+          "model": "Two full laps represent two Earth years.",
+          "parent": "Use the counter or physical model.",
+          "starter": "My evidence is…"
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Think like an astronomer",
+      "jeff": [
+        "Other planets orbit the Sun too. In our solar system, planets further out take longer to complete an orbit."
+      ],
+      "parent": "Compare Mercury and Mars with Earth. Use a ball as the model Sun and clear a space with a grown-up. Walk slowly. Never look directly at the real Sun.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "q13",
+          "prompt": "Which planet has a shorter year than Earth?",
+          "answer": "Mercury",
+          "choices": [
+            "Mercury",
+            "Mars",
+            "Neptune",
+            "Saturn"
+          ],
+          "hint": "Mercury is closer to the Sun.",
+          "explain": "Mercury completes an orbit more quickly."
+        },
+        {
+          "type": "mcq",
+          "id": "q14",
+          "prompt": "Which planet takes longer to orbit the Sun than Earth?",
+          "answer": "Mars",
+          "choices": [
+            "Mars",
+            "Mercury",
+            "Venus",
+            "None of them"
+          ],
+          "hint": "Mars is farther out.",
+          "explain": "Mars takes about 687 Earth days."
+        },
+        {
+          "type": "mcq",
+          "id": "q15",
+          "prompt": "What does three complete Earth orbits represent?",
+          "answer": "Three years",
+          "choices": [
+            "Three years",
+            "Three days",
+            "Three weeks",
+            "Three months"
+          ],
+          "hint": "One lap represents one year.",
+          "explain": "Three orbits represent three years."
+        },
+        {
+          "type": "input",
+          "id": "q16",
+          "prompt": "How many complete orbits does Earth make in five years?",
+          "answer": "5",
+          "hint": "One orbit each year.",
+          "inputmode": "numeric"
+        },
+        {
+          "type": "mcq",
+          "id": "q17",
+          "prompt": "Which observation shows an orbit, rather than a rotation?",
+          "answer": "Earth travelling around the Sun",
+          "choices": [
+            "Earth travelling around the Sun",
+            "Earth turning in place",
+            "A globe spinning on its stand",
+            "A wheel turning on its axle"
+          ],
+          "hint": "Look for movement around another object.",
+          "explain": "Orbiting and spinning are different movements."
+        },
+        {
+          "type": "mcq",
+          "id": "q18",
+          "prompt": "Why do Australia and Britain have opposite seasons?",
+          "answer": "Earth’s tilt makes their sunlight patterns different",
+          "choices": [
+            "Earth’s tilt makes their sunlight patterns different",
+            "Australia is always closer to the Sun",
+            "The Sun orbits Britain",
+            "Australia has a different orbit"
+          ],
+          "hint": "The hemispheres tilt differently towards sunlight.",
+          "explain": "Opposite hemispheres experience opposite seasonal patterns."
+        },
+        {
+          "type": "explain",
+          "id": "q19",
+          "prompt": "A friend says every planet has a 365-day year. Correct them.",
+          "model": "A planet’s year is the time it takes to orbit the Sun. Different planets have different orbital periods.",
+          "parent": "Accept equivalent explanations.",
+          "starter": "My evidence is…"
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Your year in orbit",
+      "jeff": [
+        "You can now explain why a year is linked to Earth’s movement around the Sun."
+      ],
+      "parent": "Check that orbit and rotation are distinct. Use a ball as the model Sun and clear a space with a grown-up. Walk slowly. Never look directly at the real Sun.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "q20",
+          "prompt": "What defines one Earth year?",
+          "answer": "One complete Earth orbit around the Sun",
+          "choices": [
+            "One complete Earth orbit around the Sun",
+            "One spin of Earth",
+            "One Moon orbit",
+            "One Sun orbit around Earth"
+          ],
+          "hint": "Think of a full lap.",
+          "explain": "Earth completes one orbit per year."
+        },
+        {
+          "type": "mcq",
+          "id": "q21",
+          "prompt": "What defines the roughly 24-hour day?",
+          "answer": "Earth rotating on its axis",
+          "choices": [
+            "Earth rotating on its axis",
+            "Earth orbiting the Sun once",
+            "Mars orbiting Earth",
+            "The Moon producing light"
+          ],
+          "hint": "Think of spinning.",
+          "explain": "Earth rotates in about a day relative to the Sun."
+        },
+        {
+          "type": "mcq",
+          "id": "q22",
+          "prompt": "If a model Earth completes four laps, how many years does it represent?",
+          "answer": "Four years",
+          "choices": [
+            "Four years",
+            "One year",
+            "Four days",
+            "Twelve years"
+          ],
+          "hint": "Count one year per lap.",
+          "explain": "Four complete orbits represent four years."
+        },
+        {
+          "type": "explain",
+          "id": "q23",
+          "prompt": "Explain why a year on Neptune is longer than a year on Earth.",
+          "model": "Neptune orbits much farther from the Sun and takes much longer to complete its orbit.",
+          "parent": "Listen for orbit duration.",
+          "starter": "My evidence is…"
+        }
+      ]
+    }
+  ],
+  "curriculum": {
+    "id": "SCI-Y5-L025",
+    "year": 5,
+    "n": 25,
+    "term": 5,
+    "term_name": "Summer 1",
+    "unit": "Earth and space",
+    "title": "Earth moves around the Sun",
+    "objective": "I can describe the movement of the Earth, and other planets, relative to the Sun, and I can link a year to Earth's orbit.",
+    "desc": "The year as one orbit, and a first hint that seasons are not 'the Earth getting closer' as the main idea — keep the statutory focus on the movement itself.",
+    "vocab": "orbit, year, Earth, Sun, ellipse (optional, simple), relative, planet, day (contrast)",
+    "ws": "Using a physical model; explaining a time unit with a movement; correcting a common orbit myth.",
+    "exp": "A child walks a slow orbit around a 'Sun' (a lamp or a ball on a chair — not a look at the real Sun), holding a globe or a ball. Count one year per lap. A grown-up can spin the globe at the same time as a preview of day and night. Talk about other planets also orbiting the Sun, taking different times.",
+    "kit": "A lamp or a ball as the Sun, a globe or a second ball, space to walk slowly, a grown-up.",
+    "safety": "Use a lamp with a shade, not a bare hot bulb, and never stare at it. Trailing leads are a trip hazard. Do not use the real Sun as the centre of a staring exercise. Slow walking only — no running orbits in a kitchen.",
+    "adult": "yes",
+    "ix": "Orbit animation with a year counter. Practice: if a planet is further out, what happens to its year? (A simple, qualitative idea.) Exit: a year is one Earth orbit of the Sun. Optional parent note: seasons are mainly about tilt, which can wait if it would overload this lesson; do not teach 'closer in summer' as the cause.",
+    "misc": "The Sun orbits the Earth; a year is the time the Sun is switched on; we are closer to the Sun in summer and that is why it is hot (a very common misconception to handle carefully); all planets take one year; Earth's path is a very long thin oval that goes near the Sun then far away each year; day and year are the same movement.",
+    "skin": "older",
+    "sticker": "🌍 Year in Orbit",
+    "images": [
+      {
+        "file": "SCI-Y5-L025-learn.webp",
+        "slot": "learn",
+        "widget": "scene",
+        "aspect": "16:9",
+        "shows": "A single clear teaching scene for “Earth moves around the Sun” (Earth and space). The year as one orbit, and a first hint that seasons are not 'the Earth getting closer' as the main idea — keep the statutory focus on the movement itself. Show the key idea in one picture a Year 5 child can read at a glance. Faces on objects where it makes sense. No words.",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Never show a character looking at the Sun. The Sun may have a friendly face but is not for staring at. Aspect ratio 16:9, wide landscape. A single clear teaching scene for the lesson idea, uncluttered, with the key objects large and obvious. A single clear teaching scene for “Earth moves around the Sun” (Earth and space). The year as one orbit, and a first hint that seasons are not 'the Earth getting closer' as the main idea — keep the statutory focus on the movement itself. Show the key idea in one picture a Year 5 child can read at a glance. Faces on objects where it makes sense. No words. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots required."
+      }
+    ]
+  }
+}

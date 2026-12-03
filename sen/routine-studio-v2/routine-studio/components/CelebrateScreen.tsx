@@ -1,0 +1,1 @@
+interface CelebrateScreenProps{title:string;body:string;cta:string;onCta:()=>void}export default function CelebrateScreen({title,body,cta,onCta}:CelebrateScreenProps){return <section className="quiet"><div className="stars" aria-hidden="true">✦ ✦ ✦</div><h2>{title}</h2><p>{body}</p><button className="primary" onClick={onCta}>{cta}</button></section>;}

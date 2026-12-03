@@ -1,0 +1,15 @@
+{
+  "image_check": "PASS",
+  "build": "PASS",
+  "tracked_items": 23,
+  "stages": 5,
+  "browser": {
+    "pass": false,
+    "problems": [
+      "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/NOVA-Science-ChatGPT-Production-Kit-v2/factory/out/NOVA-SCI-Y3-L008.html\nCall log:\n  - navigating to \"file:///mnt/data/NOVA-Science-ChatGPT-Production-Kit-v2/factory/out/NOVA-SCI-Y3-L008.html\", waiting until \"load\"\n"
+    ]
+  },
+  "notes": [
+    "Shared engine unchanged. Sort artwork displayed through labeldiag because scisort does not render image fields. Care-label comparison uses existing custom-step widget, not a new table widget. Browser interaction, screenshot and audio checks not verified."
+  ]
+}

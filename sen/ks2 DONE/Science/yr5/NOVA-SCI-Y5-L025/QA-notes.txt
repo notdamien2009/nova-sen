@@ -1,0 +1,1 @@
+Factory build and direct HTML browser QA passed. Year counter four steps, play/pause and reset tested. Lesson-specific post-build extension included; reapply after rebuilding. Mobile, narration and persistence unverified.

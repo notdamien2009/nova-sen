@@ -1,0 +1,418 @@
+{
+  "id": "SCI-Y5-L027",
+  "year": 5,
+  "lesson": 27,
+  "subject": "Science",
+  "strand": "Earth and space",
+  "title": "Day and night: Earth's rotation",
+  "subtitle": "I can use the idea of the Earth’s rotation to explain day and night.",
+  "chips": [
+    "Earth and space",
+    "Moon orbit",
+    "🔬 Science"
+  ],
+  "skin": "older",
+  "objects": "cookies",
+  "sticker": {
+    "emoji": "🌅",
+    "label": "Day and Night"
+  },
+  "source": "NOVA KS2 Science production kit v2",
+  "curriculum": {
+    "id": "SCI-Y5-L027",
+    "year": 5,
+    "n": 27,
+    "term": 5,
+    "term_name": "Summer 1",
+    "unit": "Earth and space",
+    "title": "Day and night: Earth's rotation",
+    "objective": "I can use the idea of the Earth’s rotation to explain day and night.",
+    "desc": "The key explanation: we have day and night because the Earth turns, not because the Sun races around us.",
+    "vocab": "rotate, rotation, axis, day, night, Earth, Sun, twenty-four hours",
+    "ws": "Using a model to explain a phenomenon; writing a causal explanation.",
+    "exp": "In a dim room, a lamp is the Sun (still). A globe or a ball with a sticker 'you are here' slowly rotates. Watch the sticker move from light to dark. Time a slow 24-count if it helps. Contrast with a wrong model where the child runs the lamp around a still head — which looks similar from the ground, and is the misconception to unpack.",
+    "kit": "A lamp, a globe or ball, a sticker, a dim room, a grown-up.",
+    "safety": "Lamp and lead safety. Do not stare at the bulb. Do not spin a heavy globe off a table. Never look at the real Sun to check.",
+    "adult": "yes",
+    "ix": "Predict-then-reveal of the sticker moving into night. Side-by-side models: Earth turns vs Sun runs around. Practice: write a 'because' sentence. Exit: day and night are caused by Earth's rotation.",
+    "misc": "The Sun moves around the Earth once a day; the Sun is switched off at night; night is caused by clouds or by the Moon covering the Sun; the Earth orbits the Sun once a day; the dark side of the Earth is always the UK; rotation and orbit are the same word.",
+    "skin": "older",
+    "sticker": "🌅 Day and Night",
+    "images": [
+      {
+        "file": "SCI-Y5-L027-predict.webp",
+        "slot": "predict",
+        "widget": "predictreveal",
+        "aspect": "16:9",
+        "shows": "The experiment SET-UP for this lesson: Day and night: Earth's rotation. Show the starting scene clearly, before the change, with matching characters that can appear again in the result picture. Faces: hopeful or waiting, not yet the final mood. Home experiment flavour: In a dim room, a lamp is the Sun (still). A globe or a ball with a sticker 'you are here' slowly rotates. Watch the sticker move from light to dark. Time a slow 24-count if it helps. Contrast with a wrong model where the child runs the lamp",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Never show a character looking at the Sun. The Sun may have a friendly face but is not for staring at. Aspect ratio 16:9, wide landscape. This is the EXPERIMENT SET-UP, before the change. Leave space for a matching result picture later, same camera, same characters, same layout. The experiment SET-UP for this lesson: Day and night: Earth's rotation. Show the starting scene clearly, before the change, with matching characters that can appear again in the result picture. Faces: hopeful or waiting, not yet the final mood. Home experiment flavour: In a dim room, a lamp is the Sun (still). A globe or a ball with a sticker 'you are here' slowly rotates. Watch the sticker move from light to dark. Time a slow 24-count if it helps. Contrast with a wrong model where the child runs the lamp Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots. Keep set-up and result as the same scene so they can fade."
+      },
+      {
+        "file": "SCI-Y5-L027-predict-result.webp",
+        "slot": "predict-result",
+        "widget": "predictreveal",
+        "aspect": "16:9",
+        "shows": "The experiment RESULT for this lesson: Day and night: Earth's rotation. Same camera, same characters and layout as the set-up. Show what changed (growth, a shadow appearing, a lamp lighting, layers settling, ice melting, a magnet moving, and so on) with faces that match the outcome (happy/glowing vs sad/droopy/dark).",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Never show a character looking at the Sun. The Sun may have a friendly face but is not for staring at. Aspect ratio 16:9, wide landscape. This is the RESULT after the change, using the SAME camera, characters and layout as the set-up picture, so a fade looks like a time-lapse not a cut. The experiment RESULT for this lesson: Day and night: Earth's rotation. Same camera, same characters and layout as the set-up. Show what changed (growth, a shadow appearing, a lamp lighting, layers settling, ice melting, a magnet moving, and so on) with faces that match the outcome (happy/glowing vs sad/droopy/dark). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots. Keep set-up and result as the same scene so they can fade."
+      }
+    ]
+  },
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "Why does night arrive?",
+      "jeff": [
+        "Yesterday we explored orbits. Today we investigate a different movement: Earth turning in place."
+      ],
+      "parent": "Use a cool lamp and a stable globe or ball with a grown-up. Keep leads clear, do not stare at the bulb, and never look at the real Sun. ",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "q01",
+          "prompt": "Which object provides daylight?",
+          "answer": "The Sun",
+          "choices": [
+            "The Sun",
+            "The Moon",
+            "Earth",
+            "Mars"
+          ],
+          "hint": "Think of our star.",
+          "explain": "The Sun is our star and provides sunlight."
+        },
+        {
+          "type": "mcq",
+          "id": "q02",
+          "prompt": "What does orbit mean?",
+          "answer": "Travel around another body",
+          "choices": [
+            "Spin in place",
+            "Stay still",
+            "Give out light",
+            "Travel around another body"
+          ],
+          "hint": "Think of a lap.",
+          "explain": "An orbit is a path around another body."
+        },
+        {
+          "type": "explain",
+          "id": "q03",
+          "prompt": "Why might two places have different times of day?",
+          "model": "They can be facing different directions relative to the Sun.",
+          "parent": "Listen for a causal explanation using rotation and sunlight.",
+          "starter": "This happens because…"
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "A spinning planet",
+      "jeff": [
+        "Earth rotates around an imaginary line called its axis. About once every 24 hours it turns completely. The half facing the Sun receives daylight; the half facing away has night. The Sun keeps shining."
+      ],
+      "parent": "Use a cool lamp and a stable globe or ball with a grown-up. Keep leads clear, do not stare at the bulb, and never look at the real Sun. ",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "q04",
+          "prompt": "What is rotation?",
+          "answer": "Turning around an axis",
+          "choices": [
+            "Travelling around the Sun",
+            "Turning around an axis",
+            "Moving the Moon",
+            "Making sunlight"
+          ],
+          "hint": "Think of a spinning top.",
+          "explain": "Rotation is a spin around an axis."
+        },
+        {
+          "type": "mcq",
+          "id": "q05",
+          "prompt": "How long is one complete day-night cycle?",
+          "answer": "About 24 hours",
+          "choices": [
+            "About 365 days",
+            "About 12 months",
+            "About 27 days",
+            "About 24 hours"
+          ],
+          "hint": "Think of one day.",
+          "explain": "Earth turns once relative to the Sun in about 24 hours."
+        },
+        {
+          "type": "mcq",
+          "id": "q06",
+          "prompt": "Which side of Earth has daylight?",
+          "answer": "The side facing the Sun",
+          "choices": [
+            "The side facing away",
+            "The side facing the Moon",
+            "The north side always",
+            "The side facing the Sun"
+          ],
+          "hint": "Where does light land?",
+          "explain": "Sunlight reaches the half facing the Sun."
+        },
+        {
+          "type": "explain",
+          "id": "q07",
+          "prompt": "Explain why the Sun is not switched off at night.",
+          "model": "The Sun continues shining; our part of Earth has rotated away from it.",
+          "parent": "Listen for a causal explanation using rotation and sunlight.",
+          "starter": "This happens because…"
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Test two explanations",
+      "jeff": [
+        "A moving lamp around a still globe can mimic the appearance of sunrise and sunset. But the real daily change is explained by Earth rotating. A model can show an idea without proving it by itself."
+      ],
+      "parent": "Use a cool lamp and a stable globe or ball with a grown-up. Keep leads clear, do not stare at the bulb, and never look at the real Sun. ",
+      "blocks": [
+        {
+          "type": "widget",
+          "id": "q08",
+          "widget": "predictreveal",
+          "title": "Follow the sticker",
+          "kicker": "Predict, then watch",
+          "intro": "The lamp stays still. The yellow sticker marks one place on the globe, initially in daylight.",
+          "prompt": "Imagine turning the globe until the sticker is on the side facing away from the lamp.",
+          "scene": "earth",
+          "setup_image_file": "art/SCI-Y5-L027-predict.webp",
+          "result_image_file": "art/SCI-Y5-L027-predict-result.webp",
+          "items": [
+            {
+              "q": "What happens to the marked place?",
+              "choices": [
+                "It enters night",
+                "The lamp switches off",
+                "The whole globe becomes dark"
+              ],
+              "answer": "It enters night",
+              "why": "Earth turns. The marked place moves away from direct light while the lamp stays on.",
+              "hint": "Look at the shaded half."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "q09",
+          "prompt": "In the correct day-night model, what stays fixed?",
+          "answer": "The lamp",
+          "choices": [
+            "The shadow on the sticker",
+            "The sticker relative to the room",
+            "The lamp",
+            "The globe surface relative to the room"
+          ],
+          "hint": "Only the globe turns.",
+          "explain": "The lamp represents the Sun during this model."
+        },
+        {
+          "type": "mcq",
+          "id": "q10",
+          "prompt": "Which model represents the daily movement correctly?",
+          "answer": "Fixed lamp, spinning globe",
+          "choices": [
+            "Moving lamp, fixed globe",
+            "Moon covering the lamp",
+            "Fixed lamp, spinning globe",
+            "Both switched off"
+          ],
+          "hint": "Which object turns in place?",
+          "explain": "Earth rotates, causing day and night."
+        },
+        {
+          "type": "explain",
+          "id": "q11",
+          "prompt": "What is a limitation of the lamp model?",
+          "model": "The lamp and globe are not to scale, and the model speeds up a real 24-hour cycle.",
+          "parent": "Listen for a causal explanation using rotation and sunlight.",
+          "starter": "This happens because…"
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Explain the evidence",
+      "jeff": [
+        "Imagine standing on the marked place. As Earth turns towards the Sun you experience sunrise; as it turns away you experience sunset."
+      ],
+      "parent": "Use a cool lamp and a stable globe or ball with a grown-up. Keep leads clear, do not stare at the bulb, and never look at the real Sun. ",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "q12",
+          "prompt": "What causes ordinary night?",
+          "answer": "Earth turns our location away from the Sun",
+          "choices": [
+            "The Moon covers the Sun every evening",
+            "Earth turns our location away from the Sun",
+            "Clouds block all sunlight",
+            "The Sun stops shining"
+          ],
+          "hint": "Think about the rotation model.",
+          "explain": "Night occurs when our location faces away from the Sun."
+        },
+        {
+          "type": "mcq",
+          "id": "q13",
+          "prompt": "Is the UK always on the dark half?",
+          "answer": "No, it rotates into daylight too",
+          "choices": [
+            "No, it rotates into daylight too",
+            "Yes, except in summer",
+            "No, because the Sun switches on",
+            "Yes, it never moves"
+          ],
+          "hint": "Think of a sticker on a turning globe.",
+          "explain": "Places rotate with Earth, so the UK moves between light and dark."
+        },
+        {
+          "type": "mcq",
+          "id": "q14",
+          "prompt": "Which movement takes about a year?",
+          "answer": "Earth orbiting the Sun",
+          "choices": [
+            "Earth rotating once",
+            "Earth orbiting the Sun",
+            "The Sun orbiting Earth daily",
+            "The Moon rotating once"
+          ],
+          "hint": "Recall the previous lesson.",
+          "explain": "One Earth orbit takes about a year, not one day."
+        },
+        {
+          "type": "mcq",
+          "id": "q15",
+          "prompt": "What happens at sunrise?",
+          "answer": "Our location turns towards sunlight",
+          "choices": [
+            "The Moon turns off",
+            "Our location turns towards sunlight",
+            "The Sun turns on",
+            "Earth stops rotating"
+          ],
+          "hint": "The light source stays on.",
+          "explain": "Rotation brings our location into the sunlit half."
+        },
+        {
+          "type": "mcq",
+          "id": "q16",
+          "prompt": "What is an axis?",
+          "answer": "An imaginary line Earth spins around",
+          "choices": [
+            "A line between clouds",
+            "The path around the Sun",
+            "A beam of sunlight",
+            "An imaginary line Earth spins around"
+          ],
+          "hint": "It runs through the poles.",
+          "explain": "Earth rotates around its axis."
+        },
+        {
+          "type": "explain",
+          "id": "q17",
+          "prompt": "Write a because sentence explaining day and night.",
+          "model": "We have day and night because Earth rotates, taking our location into and out of sunlight.",
+          "parent": "Listen for a causal explanation using rotation and sunlight.",
+          "starter": "This happens because…"
+        },
+        {
+          "type": "mcq",
+          "id": "q18",
+          "prompt": "If one place has night, can another have daylight?",
+          "answer": "Yes, it may face the Sun",
+          "choices": [
+            "No, all Earth is dark",
+            "Yes, it may face the Sun",
+            "Only if the Moon shines",
+            "Only if Earth stops spinning"
+          ],
+          "hint": "Think of the two halves.",
+          "explain": "Different locations can face different directions."
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Day and Night scientist",
+      "jeff": [
+        "You can now explain why the Sun appears to move across the sky without needing it to orbit Earth every day."
+      ],
+      "parent": "Use a cool lamp and a stable globe or ball with a grown-up. Keep leads clear, do not stare at the bulb, and never look at the real Sun. ",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "q19",
+          "prompt": "What causes day and night?",
+          "answer": "Earth rotating on its axis",
+          "choices": [
+            "Earth rotating on its axis",
+            "The Moon blocking sunlight daily",
+            "Earth orbiting the Sun daily",
+            "The Sun orbiting Earth daily"
+          ],
+          "hint": "Think of one spin.",
+          "explain": "Earth rotates once in about 24 hours."
+        },
+        {
+          "type": "mcq",
+          "id": "q20",
+          "prompt": "At night, what is true of the Sun?",
+          "answer": "It is still shining",
+          "choices": [
+            "It has become the Moon",
+            "It is hidden behind every cloud",
+            "It has gone out",
+            "It is still shining"
+          ],
+          "hint": "Think about the fixed lamp.",
+          "explain": "The Sun still lights the opposite half of Earth."
+        },
+        {
+          "type": "mcq",
+          "id": "q21",
+          "prompt": "How many hours are in one complete day?",
+          "answer": "24",
+          "choices": [
+            "365",
+            "12",
+            "24",
+            "27"
+          ],
+          "hint": "Include day and night.",
+          "explain": "One day is 24 hours."
+        },
+        {
+          "type": "explain",
+          "id": "q22",
+          "prompt": "Correct a friend who says the Sun travels around Earth every day.",
+          "model": "The Sun appears to move because Earth rotates on its axis about once every 24 hours.",
+          "parent": "Listen for a causal explanation using rotation and sunlight.",
+          "starter": "This happens because…"
+        },
+        {
+          "type": "explain",
+          "id": "q23",
+          "prompt": "Use the lamp model to explain sunset.",
+          "model": "The marked place rotates away from the lamp, so direct light no longer reaches it. This represents sunset.",
+          "parent": "Listen for a causal explanation using rotation and sunlight.",
+          "starter": "This happens because…"
+        }
+      ]
+    }
+  ]
+}

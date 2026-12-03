@@ -1,0 +1,4 @@
+{"file": "NOVA-ENG-Y3-L001.html", "pass": true, "stages": 5, "boards": 2, "widgets": 5, "q_ok": 17, "q_total": 17, "wrong_rejected": 20, "progress": "25/25 done", "problems": []}
+{"file": "NOVA-ENG-Y3-L002.html", "pass": true, "stages": 5, "boards": 2, "widgets": 5, "q_ok": 17, "q_total": 17, "wrong_rejected": 21, "progress": "25/25 done", "problems": []}
+{"file": "NOVA-ENG-Y3-L003.html", "pass": true, "stages": 5, "boards": 2, "widgets": 5, "q_ok": 18, "q_total": 18, "wrong_rejected": 22, "progress": "26/26 done", "problems": []}
+{"file": "NOVA-ENG-Y3-L004.html", "pass": true, "stages": 5, "boards": 2, "widgets": 6, "q_ok": 18, "q_total": 18, "wrong_rejected": 22, "progress": "27/27 done", "problems": []}

@@ -1,0 +1,18 @@
+[
+ {
+  "id": "SCI-Y5-L024",
+  "title": "The solar system and the planets",
+  "stages": 5,
+  "q_ok": 18,
+  "q_total": 18,
+  "wrong_rejected": 17,
+  "boards": 0,
+  "widgets": 2,
+  "problems": [],
+  "progress": "23/23 done",
+  "missing": null,
+  "errors": [],
+  "pass": true,
+  "file": "NOVA-SCI-Y5-L024.html"
+ }
+]

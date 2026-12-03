@@ -1,0 +1,576 @@
+{
+  "id": "SCI-Y3-L008",
+  "year": 3,
+  "lesson": 8,
+  "subject": "Science",
+  "strand": "Plants",
+  "title": "Do all plants need the same things?",
+  "subtitle": "I can explain that different plants need different amounts of light, water and space, even though they all need the same kinds of things.",
+  "chips": [
+    "Plants",
+    "Habitats",
+    "🔬 Science"
+  ],
+  "skin": "younger",
+  "objects": "cookies",
+  "sticker": {
+    "emoji": "🌵",
+    "label": "Variety Gardener"
+  },
+  "phase": "first steps",
+  "source": "NOVA KS2 Science v2 curriculum plan, SCI-Y3-L008",
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "Would a cactus enjoy a pond?",
+      "jeff": [
+        "Imagine a cactus and a water lily swapping homes! Would both be happy?"
+      ],
+      "parent": "Recall the five basic needs. Do not overwater or move a family plant into harsh sun 'to test it'. Photos are enough. Wash hands after touching plants.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "Which do all these plants need?",
+          "answer": "water",
+          "choices": [
+            "water",
+            "a flower pot",
+            "daily watering"
+          ],
+          "hint": "Think about living roots.",
+          "explain": "All plants need water."
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "What is a habitat?",
+          "answer": "a natural home",
+          "choices": [
+            "a natural home",
+            "a type of leaf",
+            "a watering can"
+          ],
+          "hint": "Think of where a plant lives.",
+          "explain": "A habitat is a living thing’s natural home."
+        },
+        {
+          "type": "mcq",
+          "id": "s3",
+          "prompt": "What does vary mean?",
+          "answer": "differ",
+          "choices": [
+            "differ",
+            "stay identical",
+            "disappear"
+          ],
+          "hint": "Think about different amounts.",
+          "explain": "To vary means to differ."
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "Plant homes and needs",
+      "jeff": [
+        "Plants need similar things, but not the same amounts.",
+        "A cactus is not a fern in a spiky costume!"
+      ],
+      "parent": "Teach that these examples are not rules for every species. Do not overwater or move a family plant into harsh sun 'to test it'. Photos are enough. Wash hands after touching plants.",
+      "blocks": [
+        {
+          "type": "board",
+          "id": "needsboard",
+          "title": "Same needs, different amounts",
+          "concepts": [
+            {
+              "title": "Every plant has its own requirements",
+              "keyWords": "vary, amount, habitat, requirement",
+              "remember": "Plants need the same kinds of things, but amounts vary.",
+              "watch": "Shade still has light. A cactus still needs water.",
+              "scene": {
+                "type": "cards",
+                "items": [
+                  "Desert cactus",
+                  "Woodland fern",
+                  "Oak tree",
+                  "Water lily"
+                ],
+                "hidden": true
+              },
+              "beats": [
+                {
+                  "say": "Plants need light, water, air, nutrients and space. The amounts can vary, or differ.",
+                  "write": "Same kinds of needs.",
+                  "do": [
+                    {
+                      "show": 0
+                    }
+                  ]
+                },
+                {
+                  "say": "A desert cactus needs little water. Many woodland ferns prefer moist soil and shade. Shade still has light.",
+                  "write": "Different water and light amounts.",
+                  "do": [
+                    {
+                      "show": 1
+                    }
+                  ]
+                },
+                {
+                  "say": "An oak needs room for roots and branches. A tiny pot is not enough for a mature oak.",
+                  "write": "Space requirements vary.",
+                  "do": [
+                    {
+                      "show": 2
+                    }
+                  ]
+                },
+                {
+                  "say": "A water lily grows in a pond. It still needs light and gases from air or water.",
+                  "write": "Habitat means natural home.",
+                  "do": [
+                    {
+                      "show": 3
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "habitats",
+          "title": "Meet four plants",
+          "intro": "Identify each plant in its habitat.",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y3-L008-sort.webp",
+          "alt": "Four scenes showing a desert cactus, woodland fern, oak tree and pond water lily.",
+          "labels": [
+            "desert cactus",
+            "woodland fern",
+            "oak tree",
+            "water lily"
+          ],
+          "targets": [
+            {
+              "id": "plant0",
+              "label": "desert cactus",
+              "x": 0,
+              "y": 0,
+              "x_pct": 13,
+              "y_pct": 58,
+              "hint": "Find the spiny plant."
+            },
+            {
+              "id": "plant1",
+              "label": "woodland fern",
+              "x": 0,
+              "y": 0,
+              "x_pct": 37,
+              "y_pct": 58,
+              "hint": "Find the feathery leaves."
+            },
+            {
+              "id": "plant2",
+              "label": "oak tree",
+              "x": 0,
+              "y": 0,
+              "x_pct": 63,
+              "y_pct": 58,
+              "hint": "Find the tall woody trunk."
+            },
+            {
+              "id": "plant3",
+              "label": "water lily",
+              "x": 0,
+              "y": 0,
+              "x_pct": 86,
+              "y_pct": 58,
+              "hint": "Find the floating leaves."
+            }
+          ]
+        },
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "water",
+          "title": "Water requirements",
+          "prompt": "Choose the best match for these examples.",
+          "options": [
+            "little water",
+            "lots of water"
+          ],
+          "items": [
+            {
+              "text": "Desert cactus",
+              "ans": "little water",
+              "why": "It stores water and tolerates dry conditions."
+            },
+            {
+              "text": "Water lily",
+              "ans": "lots of water",
+              "why": "It grows in a pond."
+            },
+            {
+              "text": "Woodland fern that likes moist soil",
+              "ans": "lots of water",
+              "why": "It needs more moisture than a desert cactus."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "l1",
+          "prompt": "Does a desert cactus need any water?",
+          "answer": "yes, a little",
+          "choices": [
+            "yes, a little",
+            "no, never",
+            "yes, a pond full"
+          ],
+          "hint": "It is a living plant.",
+          "explain": "Cacti need water, but many need less than other plants."
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Compare two plant homes",
+      "jeff": [
+        "Compare the clues: moisture, light and room to grow."
+      ],
+      "parent": "Use a two-column chart of plant care needs. Do not overwater or move a family plant into harsh sun 'to test it'. Photos are enough. Wash hands after touching plants.",
+      "blocks": [
+        {
+          "type": "explain",
+          "id": "e1",
+          "prompt": "Compare a desert cactus and a woodland fern.",
+          "model": "**Cactus:** bright light, little water. **Fern:** shade, moist soil. Both need air, nutrients and room.",
+          "starter": "Both need…",
+          "parent": "Listen for the idea in the model, not exact words."
+        },
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "light",
+          "title": "Light requirements",
+          "prompt": "Choose the best match for these examples.",
+          "options": [
+            "bright sunny spot",
+            "shady spot"
+          ],
+          "items": [
+            {
+              "text": "Desert cactus",
+              "ans": "bright sunny spot",
+              "why": "Many desert cacti thrive in bright light."
+            },
+            {
+              "text": "Woodland shade-loving fern",
+              "ans": "shady spot",
+              "why": "It grows well in filtered light."
+            },
+            {
+              "text": "Oak in an open field",
+              "ans": "bright sunny spot",
+              "why": "An open field gives its leaves plenty of light."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "e2",
+          "prompt": "Would a desert cactus thrive in a fern’s wet soil?",
+          "answer": "usually not",
+          "choices": [
+            "usually not",
+            "always",
+            "only if watered daily"
+          ],
+          "hint": "Think of its dry habitat.",
+          "explain": "Wet soil can harm a desert cactus."
+        },
+        {
+          "type": "mcq",
+          "id": "e3",
+          "prompt": "What does a mature oak need more of than a small fern?",
+          "answer": "space",
+          "choices": [
+            "space",
+            "darkness",
+            "a small pot"
+          ],
+          "hint": "Think of roots and branches.",
+          "explain": "A large tree needs more room."
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Be a plant-care detective",
+      "jeff": [
+        "Use evidence from plant-care labels. You need not move a real plant."
+      ],
+      "parent": "If you have two different house plants (or seed packets / garden-centre labels / photos), compare their care instructions: how much water, sun or shade, and space. Make a simple two-column chart. Kit: Two plant-care labels, seed packets or photos of different plants; paper for a chart. Do not overwater or move a family plant into harsh sun 'to test it'. Photos are enough. Wash hands after touching plants.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "fairtest",
+          "id": "comparecare",
+          "title": "Plan a fair comparison of care labels",
+          "prompt": "Compare what the labels say.",
+          "steps": [
+            {
+              "key": "change",
+              "title": "Choose what to compare",
+              "options": [
+                "two different plant types",
+                "two pot colours"
+              ],
+              "answer": "two different plant types",
+              "hint": "Compare different plants.",
+              "why": "Choose two kinds of plants."
+            },
+            {
+              "key": "measure",
+              "title": "Record the evidence",
+              "options": [
+                "water, light and space needs",
+                "price only"
+              ],
+              "answer": "water, light and space needs",
+              "hint": "Look for care information.",
+              "why": "Record the same needs for both plants."
+            },
+            {
+              "key": "same",
+              "title": "Keep the chart headings the same",
+              "options": [
+                "same headings for both",
+                "different headings for each"
+              ],
+              "answer": "same headings for both",
+              "hint": "Make comparisons easy.",
+              "why": "Use matching headings."
+            }
+          ]
+        },
+        {
+          "type": "sort",
+          "id": "truth",
+          "prompt": "Sort these plant-care ideas.",
+          "hint": "Remember that needs vary.",
+          "explain": "Use evidence rather than one rule for every plant.",
+          "bins": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "tiles": [
+            {
+              "text": "All plants need some water",
+              "bin": "t"
+            },
+            {
+              "text": "Every plant needs daily watering",
+              "bin": "f"
+            },
+            {
+              "text": "A bigger pot is always better",
+              "bin": "f"
+            },
+            {
+              "text": "Shade-loving plants still need light",
+              "bin": "t"
+            },
+            {
+              "text": "Pond plants need gases too",
+              "bin": "t"
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "id": "chart",
+          "prompt": "Put the care-label investigation in order.",
+          "hint": "First choose two plants.",
+          "items": [
+            "Compare the recorded needs",
+            "Choose two plant labels",
+            "Record each plant’s needs"
+          ],
+          "answer": [
+            "Choose two plant labels",
+            "Record each plant’s needs",
+            "Compare the recorded needs"
+          ],
+          "explain": "Collect evidence before drawing a conclusion."
+        },
+        {
+          "type": "input",
+          "id": "word",
+          "prompt": "A plant’s natural home is its _____.",
+          "answer": "habitat",
+          "hint": "It begins with h.",
+          "inputmode": "text",
+          "explain": "A habitat is a natural home."
+        },
+        {
+          "type": "mcq",
+          "id": "p1",
+          "prompt": "Why is a huge pot not always best for a small cactus?",
+          "answer": "extra wet soil may harm its roots",
+          "choices": [
+            "extra wet soil may harm its roots",
+            "all roots dislike space",
+            "plants never grow"
+          ],
+          "hint": "Think of water staying in soil.",
+          "explain": "Choose a suitable pot, not simply the biggest."
+        },
+        {
+          "type": "mcq",
+          "id": "p2",
+          "prompt": "Do pond plants need gases?",
+          "answer": "yes, from air or water",
+          "choices": [
+            "yes, from air or water",
+            "no, never",
+            "only when moved indoors"
+          ],
+          "hint": "They are living things too.",
+          "explain": "Pond plants use gases for life processes."
+        },
+        {
+          "type": "mcq",
+          "id": "p3",
+          "prompt": "A label says “keep soil moist”. What is the best evidence?",
+          "answer": "the care label",
+          "choices": [
+            "the care label",
+            "pot colour",
+            "a guess"
+          ],
+          "hint": "Use the information given.",
+          "explain": "Care instructions are evidence about requirements."
+        },
+        {
+          "type": "mcq",
+          "id": "p4",
+          "prompt": "How can you compare plants safely?",
+          "answer": "compare photos or care labels",
+          "choices": [
+            "compare photos or care labels",
+            "touch cactus spines",
+            "move plants without permission"
+          ],
+          "hint": "You can investigate without moving plants.",
+          "explain": "Photos and labels are enough; wash hands after touching plants."
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Earn your Variety Gardener sticker",
+      "jeff": [
+        "You can now choose the right home for different plants!"
+      ],
+      "parent": "Listen for same kinds of needs but different amounts. Do not overwater or move a family plant into harsh sun 'to test it'. Photos are enough. Wash hands after touching plants.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "Which statement is correct?",
+          "answer": "plants need different amounts of the same things",
+          "choices": [
+            "plants need different amounts of the same things",
+            "all plants need identical care",
+            "cacti need nothing"
+          ],
+          "hint": "Compare the four habitats.",
+          "explain": "Plant requirements vary."
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "Which plant is suited to moist shade?",
+          "answer": "a shade-loving woodland fern",
+          "choices": [
+            "a shade-loving woodland fern",
+            "a desert cactus",
+            "neither plant"
+          ],
+          "hint": "Think of the woodland habitat.",
+          "explain": "Many woodland ferns prefer moist shade."
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "Why should you check a plant-care label?",
+          "answer": "to find its particular needs",
+          "choices": [
+            "to find its particular needs",
+            "to learn its pot colour",
+            "to avoid giving it water"
+          ],
+          "hint": "Different plants need different care.",
+          "explain": "Labels help you choose suitable conditions."
+        },
+        {
+          "type": "explain",
+          "id": "x4",
+          "prompt": "Explain how the needs of two plants vary.",
+          "model": "Both need water and light, but a desert cactus needs less water and brighter light than a shade-loving woodland fern.",
+          "starter": "Both need…",
+          "parent": "Listen for the idea in the model, not exact words."
+        }
+      ]
+    }
+  ],
+  "curriculum": {
+    "id": "SCI-Y3-L008",
+    "year": 3,
+    "n": 8,
+    "term": 2,
+    "term_name": "Autumn 2",
+    "unit": "Plants",
+    "title": "Do all plants need the same things?",
+    "objective": "I can explain that different plants need different amounts of light, water and space, even though they all need the same kinds of things.",
+    "desc": "A comparison of familiar plants (cactus, fern, tree, pond plant) so children see that 'needs' vary from plant to plant.",
+    "vocab": "vary, amount, cactus, shade, habitat, requirement, compare",
+    "ws": "Identifying differences related to simple scientific ideas; using evidence to support findings.",
+    "exp": "If you have two different house plants (or seed packets / garden-centre labels / photos), compare their care instructions: how much water, sun or shade, and space. Make a simple two-column chart.",
+    "kit": "Two plant-care labels, seed packets or photos of different plants; paper for a chart.",
+    "safety": "Do not overwater or move a family plant into harsh sun 'to test it'. Photos are enough. Wash hands after touching plants.",
+    "adult": "no",
+    "ix": "Sort plants into 'lots of water / little water' and 'sun / shade'. Compare-table widget. MCQ: would a cactus like a fern's home? Exit: one sentence on how needs vary.",
+    "misc": "Every plant should be watered every day; a cactus needs no water at all; all plants like full sun; a bigger pot is always better; pond plants do not need air.",
+    "skin": "younger",
+    "sticker": "🌵 Variety Gardener",
+    "images": [
+      {
+        "file": "SCI-Y3-L008-sort.webp",
+        "slot": "sort",
+        "widget": "scisort",
+        "aspect": "16:9",
+        "shows": "A set of cartoon objects for a sorting game in this lesson (Plants — Do all plants need the same things?). Vocabulary flavour: vary, amount, cactus, shade, habitat, requirement, compare. Interaction idea: Sort plants into 'lots of water / little water' and 'sun / shade'. Compare-table widget. MCQ: would a cactus like a fern's home? Exit: one sentence on how needs vary.. Space the objects apart. Faces on objects where it makes sense. No category titles and no other words.",
+        "prompt": "A bright children's-book cartoon illustration, clean flat vector style, bold outlines, soft mint (#E7F7F4) and cream background, teal accents (#0F8F83), leaf green (#29d17a), sun yellow (#ffd34d), terracotta pots (#c9844a). Give friendly faces (simple oval eyes and a clear smile or sad/wilted mouth, optional rosy cheeks) to objects where it makes sense: plants, the Sun, lamps, torches, pots, watering cans, bulbs, cells (batteries), switches, magnets, musical instruments, friendly planets. Happy faces when things are healthy, lit, complete or working; sad or droopy faces when things are in the dark, wilted, empty or broken. No text, no letters, no written labels, no people, no watermarks, no photorealism. Never show a character looking at the Sun. The Sun may have a friendly face but is not for staring at. Aspect ratio 16:9. Show a clear set of cartoon objects that can be sorted into groups, spaced apart on a table or in a gentle landscape. Do not draw category names or any words. A set of cartoon objects for a sorting game in this lesson (Plants — Do all plants need the same things?). Vocabulary flavour: vary, amount, cactus, shade, habitat, requirement, compare. Interaction idea: Sort plants into 'lots of water / little water' and 'sun / shade'. Compare-table widget. MCQ: would a cactus like a fern's home? Exit: one sentence on how needs vary.. Space the objects apart. Faces on objects where it makes sense. No category titles and no other words. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots required."
+      }
+    ]
+  }
+}

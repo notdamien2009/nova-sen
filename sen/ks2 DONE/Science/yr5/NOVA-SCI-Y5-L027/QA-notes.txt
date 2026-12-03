@@ -1,0 +1,1 @@
+Matching schematic fallback art used after generated result did not match setup. Desktop harness uses direct HTML loading and mocked localStorage; real persistence, narration and mobile not tested.

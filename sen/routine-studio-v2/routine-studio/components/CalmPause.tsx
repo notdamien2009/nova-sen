@@ -1,0 +1,1 @@
+interface CalmPauseProps{title:string;body:string;cta:string;onCta:()=>void}export default function CalmPause({title,body,cta,onCta}:CalmPauseProps){return <section className="quiet"><h2>{title}</h2><p>{body}</p><button className="primary" onClick={onCta}>{cta}</button></section>;}

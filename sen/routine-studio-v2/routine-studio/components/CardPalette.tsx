@@ -1,0 +1,3 @@
+import type {StepCard} from '../lib/types';import {COPY} from '../lib/copy';
+interface CardPaletteProps{library:StepCard[];addedIds:string[];onAdd:(c:StepCard)=>void}
+export default function CardPalette({library,addedIds,onAdd}:CardPaletteProps){return <div className="palette">{library.length===0?<p>{COPY.noMatches}</p>:library.map(c=><button key={c.id} disabled={addedIds.includes(c.id)} onClick={()=>onAdd(c)}><span className="palette-emoji" aria-hidden="true">{c.emoji}</span><span>{c.label}</span><span className="palette-action" aria-hidden="true">{addedIds.includes(c.id)?'✓':'+'}</span></button>)}</div>}

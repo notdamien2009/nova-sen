@@ -1,0 +1,460 @@
+{
+  "id": "SCI-Y5-L009",
+  "year": 5,
+  "lesson": 9,
+  "subject": "Science",
+  "strand": "Animals including humans",
+  "title": "Gestation and growing before birth",
+  "subtitle": "I can describe, in simple terms, that a human baby grows in the womb and that gestation takes about nine months, and I can compare this with some other animals.",
+  "chips": [
+    "Gestation",
+    "Comparing time",
+    "Science"
+  ],
+  "skin": "older",
+  "objects": "cookies",
+  "sticker": {
+    "emoji": "📅",
+    "label": "Gestation Guide"
+  },
+  "source": "NOVA KS2 Science production kit v2",
+  "images": [
+    {
+      "file": "SCI-Y5-L009-learn.webp",
+      "slot": "learn",
+      "widget": "scene",
+      "aspect": "16:9",
+      "shows": "A modest, non-explicit teaching scene for a parent-led KS2 lesson: “Gestation and growing before birth”. Use symbolic everyday objects only, or a simple clothed outline if a figure is essential. No nudity, no sexualised images, no graphic medical pictures, no jokes about bodies. No words.",
+      "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Respectful and non-explicit, suitable for a parent-led KS2 science lesson. No nudity, no sexualised images, no faces on genitals or breasts. Keep any human figure simple, clothed or as a modest outline. Aspect ratio 16:9, wide landscape. A single clear teaching scene for the lesson idea, uncluttered, with the key objects large and obvious. A modest, non-explicit teaching scene for a parent-led KS2 lesson: “Gestation and growing before birth”. Use symbolic everyday objects only, or a simple clothed outline if a figure is essential. No nudity, no sexualised images, no graphic medical pictures, no jokes about bodies. No words. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+      "hotspots": [],
+      "hotspot_notes": "No hotspots required."
+    }
+  ],
+  "curriculum": {
+    "id": "SCI-Y5-L009",
+    "year": 5,
+    "n": 9,
+    "term": 2,
+    "term_name": "Autumn 2",
+    "unit": "Animals including humans",
+    "title": "Gestation and growing before birth",
+    "objective": "I can describe, in simple terms, that a human baby grows in the womb and that gestation takes about nine months, and I can compare this with some other animals.",
+    "desc": "A factual, calm look at gestation, as suggested in the non-statutory notes, with parent involvement and no graphic imagery.",
+    "vocab": "gestation, womb, pregnancy, month, develop, compare, mammal, birth",
+    "ws": "Researching a fact; comparing values in a table; using units of time.",
+    "exp": "With a grown-up, look at a simple, age-right diagram of a baby in the womb (no graphic birth videos). Mark nine months on a calendar. Then research gestation times for two other animals (for example a mouse and an elephant, or a cat and a human) and put them in a table. Talk about why we do not use this lesson to guess or comment on anyone's family.",
+    "kit": "A simple approved diagram, a calendar, a research book or approved page, a table, a grown-up.",
+    "safety": "A parent or trusted adult should sit with this lesson. Skip or postpone if a family is dealing with pregnancy loss, infertility or a difficult birth — the adult decides. No graphic content. Do not ask children to share private family medical stories. Do not use 'a bump' in the room as a live teaching aid unless the adult offers it.",
+    "adult": "yes",
+    "ix": "Compare-table of gestation times. Timeline of nine months in simple language (the baby grows; it is protected in the womb). Practice: read a table and answer 'which animal has the longer gestation?'. Parent notes. Exit: a careful one-sentence definition of gestation.",
+    "misc": "A baby in the womb is not living; gestation is the same for all mammals; bigger animals always have longer gestation with no exceptions worth checking; talking about this is automatically rude; nine months is a school term; the baby eats pizza through a tube from the plate.",
+    "skin": "older",
+    "sticker": "📅 Gestation Guide",
+    "images": [
+      {
+        "file": "SCI-Y5-L009-learn.webp",
+        "slot": "learn",
+        "widget": "scene",
+        "aspect": "16:9",
+        "shows": "A modest, non-explicit teaching scene for a parent-led KS2 lesson: “Gestation and growing before birth”. Use symbolic everyday objects only, or a simple clothed outline if a figure is essential. No nudity, no sexualised images, no graphic medical pictures, no jokes about bodies. No words.",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Respectful and non-explicit, suitable for a parent-led KS2 science lesson. No nudity, no sexualised images, no faces on genitals or breasts. Keep any human figure simple, clothed or as a modest outline. Aspect ratio 16:9, wide landscape. A single clear teaching scene for the lesson idea, uncluttered, with the key objects large and obvious. A modest, non-explicit teaching scene for a parent-led KS2 lesson: “Gestation and growing before birth”. Use symbolic everyday objects only, or a simple clothed outline if a figure is essential. No nudity, no sexualised images, no graphic medical pictures, no jokes about bodies. No words. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots required."
+      }
+    ]
+  },
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "Before birth",
+      "jeff": [
+        "Today we will learn how mammals develop before birth. We will compare approximate lengths of time, not anyone’s personal story."
+      ],
+      "parent": "Discuss privately with a trusted adult; postpone if appropriate. A parent or trusted adult should sit with this lesson. Skip or postpone if a family is dealing with pregnancy loss, infertility or a difficult birth — the adult decides. No graphic content. Do not ask children to share private family medical stories. Do not use 'a bump' in the room as a live teaching aid unless the adult offers it.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "What happens before a baby is born?",
+          "answer": "It develops inside the womb",
+          "choices": [
+            "It develops inside the womb",
+            "It begins growing only after birth",
+            "It grows inside the stomach",
+            "It stays the same size"
+          ],
+          "hint": "Think about development before birth.",
+          "explain": "A baby develops in the **womb** before birth."
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "Which unit helps describe a human pregnancy?",
+          "answer": "Months",
+          "choices": [
+            "Months",
+            "Metres",
+            "Kilograms",
+            "Litres"
+          ],
+          "hint": "We are measuring time.",
+          "explain": "Months measure time, not size or mass."
+        },
+        {
+          "type": "mcq",
+          "id": "s3",
+          "prompt": "Which animal is a mammal?",
+          "answer": "Cat",
+          "choices": [
+            "Cat",
+            "Frog",
+            "Butterfly",
+            "Robin"
+          ],
+          "hint": "Think of an animal whose young feed on milk.",
+          "explain": "Cats are **mammals**."
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "About nine months",
+      "jeff": [
+        "Gestation is the time a developing baby spends in the womb before birth. The womb is an organ where the baby grows.",
+        "Human gestation lasts about nine months. Oxygen and nutrients reach the developing baby through the placenta and umbilical cord."
+      ],
+      "parent": "Use a simple approved womb diagram if the child is comfortable. Explain that the illustration is a symbolic timeline, not anatomy. A parent or trusted adult should sit with this lesson. Skip or postpone if a family is dealing with pregnancy loss, infertility or a difficult birth — the adult decides. No graphic content. Do not ask children to share private family medical stories. Do not use 'a bump' in the room as a live teaching aid unless the adult offers it.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "timelinepic",
+          "title": "Explore the gestation timeline",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y5-L009-learn.webp",
+          "alt": "Nine calendar icons lead to a wrapped newborn.",
+          "labels": [
+            "Months of development",
+            "Birth"
+          ],
+          "targets": [
+            {
+              "id": "months",
+              "label": "Months of development",
+              "x_pct": 40,
+              "y_pct": 48,
+              "x": 160,
+              "y": 144,
+              "hint": "Look at the calendars."
+            },
+            {
+              "id": "birth",
+              "label": "Birth",
+              "x_pct": 88,
+              "y_pct": 54,
+              "x": 352,
+              "y": 162,
+              "hint": "Find the newborn."
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "id": "l1",
+          "prompt": "Put the broad stages in order.",
+          "items": [
+            "Birth",
+            "Early development in the womb",
+            "Continued growth in the womb"
+          ],
+          "answer": [
+            "Early development in the womb",
+            "Continued growth in the womb",
+            "Birth"
+          ],
+          "hint": "Start before birth."
+        },
+        {
+          "type": "mcq",
+          "id": "l2",
+          "prompt": "Is a developing baby in the womb alive?",
+          "answer": "Yes, it is growing and developing",
+          "choices": [
+            "Yes, it is growing and developing",
+            "No, life only means walking",
+            "No, it cannot grow",
+            "Only during the final month"
+          ],
+          "hint": "Growth is a sign of life.",
+          "explain": "A developing baby is living before birth."
+        },
+        {
+          "type": "mcq",
+          "id": "l3",
+          "prompt": "How does a developing baby receive nutrients?",
+          "answer": "Through the placenta and umbilical cord",
+          "choices": [
+            "Through the placenta and umbilical cord",
+            "By eating food from a plate",
+            "By drinking through a straw",
+            "Through the air alone"
+          ],
+          "hint": "Think of the connection inside the womb.",
+          "explain": "The placenta and umbilical cord help supply nutrients and oxygen."
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Compare mammal gestation",
+      "jeff": [
+        "Here are rounded comparison figures: mouse about 3 weeks, cat about 9 weeks, human about 39 weeks, elephant about 95 weeks.",
+        "Using the same unit makes comparison easier. These are typical estimates, not exact deadlines."
+      ],
+      "parent": "Use the same unit in the table. Values are rounded: mouse about 20 days, cat about 63 days, human about 38 weeks from fertilisation, elephant about 22 months. Discuss differences between pregnancy dating and gestation only if asked. A parent or trusted adult should sit with this lesson. Skip or postpone if a family is dealing with pregnancy loss, infertility or a difficult birth — the adult decides. No graphic content. Do not ask children to share private family medical stories. Do not use 'a bump' in the room as a live teaching aid unless the adult offers it.",
+      "blocks": [
+        {
+          "type": "explain",
+          "id": "e1",
+          "prompt": "Read the comparison data: mouse 3 weeks; cat 9 weeks; human 39 weeks; elephant 95 weeks. Which is shortest and longest?",
+          "model": "The **mouse** has the shortest gestation here. The **elephant** has the longest.",
+          "parent": "Listen for comparison using the same unit.",
+          "starter": ""
+        },
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "e2",
+          "title": "Compare each duration with human gestation",
+          "options": [
+            "Shorter",
+            "Longer"
+          ],
+          "items": [
+            {
+              "text": "Mouse: about 3 weeks",
+              "ans": "Shorter",
+              "why": "3 is less than 39."
+            },
+            {
+              "text": "Elephant: about 95 weeks",
+              "ans": "Longer",
+              "why": "95 is greater than 39."
+            },
+            {
+              "text": "Cat: about 9 weeks",
+              "ans": "Shorter",
+              "why": "9 is less than 39."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "e3",
+          "prompt": "Cat: 9 weeks. Mouse: 3 weeks. About how many weeks longer is the cat’s gestation?",
+          "answer": "6 weeks",
+          "choices": [
+            "6 weeks",
+            "12 weeks",
+            "3 weeks",
+            "9 weeks"
+          ],
+          "hint": "Subtract 3 from 9.",
+          "explain": "9 − 3 = **6 weeks**."
+        },
+        {
+          "type": "mcq",
+          "id": "e4",
+          "prompt": "Can body size alone tell us an animal’s exact gestation time?",
+          "answer": "No, we need evidence about the species",
+          "choices": [
+            "No, we need evidence about the species",
+            "Yes, all large animals take 95 weeks",
+            "Yes, every mammal takes nine months",
+            "Yes, size gives an exact date"
+          ],
+          "hint": "Different species develop differently.",
+          "explain": "Gestation varies between species; size alone is not enough."
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Research and record",
+      "jeff": [
+        "Researchers use reliable information and record units carefully. Let’s make a comparison table and practise reading the evidence."
+      ],
+      "parent": "Use paper, a calendar and an adult-approved reference. No graphic videos or personal medical information. A parent or trusted adult should sit with this lesson. Skip or postpone if a family is dealing with pregnancy loss, infertility or a difficult birth — the adult decides. No graphic content. Do not ask children to share private family medical stories. Do not use 'a bump' in the room as a live teaching aid unless the adult offers it.",
+      "blocks": [
+        {
+          "type": "activity",
+          "id": "research",
+          "title": "Calendar and comparison table",
+          "steps": [
+            "With your grown-up, mark nine consecutive months on a calendar.",
+            "Draw a table with columns Animal and Approximate gestation (weeks).",
+            "Research two animals using an approved book or page. Record each rounded duration in weeks.",
+            "Compare the two values with human gestation. Explain why they are approximate."
+          ],
+          "finish": "Research table complete!"
+        },
+        {
+          "type": "order",
+          "id": "p1",
+          "prompt": "Order these approximate gestation periods from shortest to longest.",
+          "items": [
+            "Elephant: 95 weeks",
+            "Mouse: 3 weeks",
+            "Human: 39 weeks",
+            "Cat: 9 weeks"
+          ],
+          "answer": [
+            "Mouse: 3 weeks",
+            "Cat: 9 weeks",
+            "Human: 39 weeks",
+            "Elephant: 95 weeks"
+          ],
+          "hint": "Compare the numbers."
+        },
+        {
+          "type": "mcq",
+          "id": "p2",
+          "prompt": "Which pair uses matching units?",
+          "answer": "3 weeks and 9 weeks",
+          "choices": [
+            "3 weeks and 9 weeks",
+            "3 weeks and 9 months",
+            "3 days and 9 weeks",
+            "3 months and 9 days"
+          ],
+          "hint": "Look at the units after the numbers.",
+          "explain": "Matching units make direct comparison possible."
+        },
+        {
+          "type": "mcq",
+          "id": "p3",
+          "prompt": "What does about nine months mean?",
+          "answer": "An approximate duration that can vary",
+          "choices": [
+            "An approximate duration that can vary",
+            "Exactly nine months for everyone",
+            "One school term",
+            "Nine weeks"
+          ],
+          "hint": "About means not exact.",
+          "explain": "Human gestation is approximately nine months."
+        },
+        {
+          "type": "mcq",
+          "id": "p4",
+          "prompt": "Which is a respectful research question?",
+          "answer": "What is the typical gestation of a cat?",
+          "choices": [
+            "What is the typical gestation of a cat?",
+            "What private medical details can I collect?",
+            "Can I guess someone’s pregnancy?",
+            "Must every family tell its story?"
+          ],
+          "hint": "Use species facts, not private information.",
+          "explain": "Scientific research can respect privacy."
+        },
+        {
+          "type": "input",
+          "id": "p5",
+          "prompt": "What is the name of the organ where a human baby develops before birth?",
+          "answer": "womb",
+          "inputmode": "text",
+          "hint": "It begins with w.",
+          "explain": "The **womb**, or uterus, supports development before birth."
+        },
+        {
+          "type": "mcq",
+          "id": "p6",
+          "prompt": "Human: 39 weeks. Elephant: 95 weeks. Which has the longer typical gestation?",
+          "answer": "Elephant",
+          "choices": [
+            "Elephant",
+            "Human",
+            "They are equal",
+            "Neither has gestation"
+          ],
+          "hint": "Compare 39 and 95.",
+          "explain": "The elephant has a longer typical gestation."
+        },
+        {
+          "type": "explain",
+          "id": "p7",
+          "prompt": "Why should a scientist record a unit beside every duration?",
+          "model": "Units tell us how time was measured. We can compare values correctly when both use the same unit.",
+          "parent": "Listen for accurate use of time units.",
+          "starter": ""
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "What have we learned?",
+      "jeff": [
+        "You have compared gestation periods using evidence. Remember that mammals develop before birth in different ways and at different rates."
+      ],
+      "parent": "Listen for a simple definition, approximate time and respectful language. A parent or trusted adult should sit with this lesson. Skip or postpone if a family is dealing with pregnancy loss, infertility or a difficult birth — the adult decides. No graphic content. Do not ask children to share private family medical stories. Do not use 'a bump' in the room as a live teaching aid unless the adult offers it.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "What is gestation?",
+          "answer": "The time a baby develops before birth",
+          "choices": [
+            "The time a baby develops before birth",
+            "The time after birth until adulthood",
+            "The time a child spends learning",
+            "The time between school terms"
+          ],
+          "hint": "Think about growth before birth.",
+          "explain": "**Gestation** is the period of development before birth."
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "About how long is human gestation?",
+          "answer": "Nine months",
+          "choices": [
+            "Nine months",
+            "Nine days",
+            "Nine weeks",
+            "Nine years"
+          ],
+          "hint": "Think of the calendar illustration.",
+          "explain": "About nine months is the usual estimate."
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "Which statement is accurate?",
+          "answer": "Gestation periods vary between mammal species",
+          "choices": [
+            "Gestation periods vary between mammal species",
+            "All mammals take nine months",
+            "All mammals have the same gestation",
+            "Body size always predicts the exact duration"
+          ],
+          "hint": "Recall the comparison data.",
+          "explain": "Different mammal species have different typical gestation periods."
+        },
+        {
+          "type": "explain",
+          "id": "x4",
+          "prompt": "Define gestation in one sentence and give one comparison.",
+          "model": "**Gestation** is the period when a baby develops before birth. A human baby grows in the womb for about nine months, longer than a cat’s typical gestation.",
+          "parent": "Accept a correct definition and an evidence-based comparison.",
+          "starter": ""
+        }
+      ]
+    }
+  ]
+}

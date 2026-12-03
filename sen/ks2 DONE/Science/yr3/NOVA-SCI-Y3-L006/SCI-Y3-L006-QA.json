@@ -1,0 +1,16 @@
+{
+  "pass": false,
+  "problems": [
+    "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://nova.invalid/lesson\nCall log:\n  - navigating to \"https://nova.invalid/lesson\", waiting until \"load\"\n"
+  ],
+  "build": "PASS",
+  "image_check": "PASS",
+  "tracked_items": 23,
+  "stages_defined": 5,
+  "notes": [
+    "Browser launch succeeded using installed Chromium, but navigation was blocked by administrator policy for file, localhost and intercepted HTTPS URLs. Runtime QA not verified.",
+    "Sort widget does not render images; required artwork is displayed by the existing labeldiag widget immediately before sorting.",
+    "No shared template or engine changes.",
+    "Generated artwork inspected; hotspot coordinates selected from actual image, not browser screenshot."
+  ]
+}

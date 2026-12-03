@@ -1,0 +1,516 @@
+{
+  "id": "SCI-Y5-L022",
+  "year": 5,
+  "lesson": 22,
+  "subject": "Science",
+  "strand": "Properties and changes of materials",
+  "title": "Irreversible changes and new materials",
+  "subtitle": "I can explain that some changes make new materials and are not usually reversible, including burning and the action of acid on bicarbonate of soda.",
+  "chips": [
+    "Chemical change",
+    "New materials",
+    "🔬 Science"
+  ],
+  "skin": "older",
+  "objects": "cookies",
+  "sticker": {
+    "emoji": "⚗️",
+    "label": "New Material"
+  },
+  "source": "NOVA KS2 Science production kit v2",
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "Can we get the original materials back?",
+      "jeff": [
+        "Today we investigate changes that make completely new materials."
+      ],
+      "parent": "Recall the previous lesson on reversible changes. Adult-led only: use a small amount of bicarbonate of soda and vinegar in an open cup on a tray; protect eyes, wipe spills, never taste or seal a container. Never mix other household chemicals. Burning is digital observation only.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "q01",
+          "prompt": "What reverses melting ice?",
+          "answer": "Freezing the water",
+          "choices": [
+            "Freezing the water",
+            "Stirring the water",
+            "Sieving the water",
+            "Adding salt"
+          ],
+          "hint": "Think about cooling.",
+          "explain": "The solid and liquid are both water."
+        },
+        {
+          "type": "mcq",
+          "id": "q02",
+          "prompt": "What does irreversible mean in everyday science?",
+          "answer": "Not easily undone to recover the starting materials",
+          "choices": [
+            "Not easily undone to recover the starting materials",
+            "Always instant",
+            "Always dangerous",
+            "Always makes a gas"
+          ],
+          "hint": "Think about recovering the original materials.",
+          "explain": "An irreversible change cannot usually be reversed by simple methods."
+        },
+        {
+          "type": "explain",
+          "id": "q03",
+          "prompt": "Can burnt toast become fresh bread again by cooling?",
+          "model": "No. Burning forms new materials, including blackened solids and gases. Cooling does not recover fresh bread.",
+          "parent": "Use a picture of burnt toast only.",
+          "starter": "My evidence is…"
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "A reaction makes new materials",
+      "jeff": [
+        "Watch the fizz and look for evidence of a chemical change."
+      ],
+      "parent": "A grown-up may demonstrate using the kit: bicarbonate, vinegar, open clear cup and tray. The digital result is sufficient. Adult-led only: use a small amount of bicarbonate of soda and vinegar in an open cup on a tray; protect eyes, wipe spills, never taste or seal a container. Never mix other household chemicals. Burning is digital observation only.",
+      "blocks": [
+        {
+          "type": "widget",
+          "id": "q04",
+          "widget": "predictreveal",
+          "title": "Predict the fizz",
+          "scene": "earth",
+          "setup_image_file": "art/SCI-Y5-L022-predict.webp",
+          "result_image_file": "art/SCI-Y5-L022-predict-result.webp",
+          "items": [
+            {
+              "q": "What happens when a grown-up adds vinegar to bicarbonate of soda?",
+              "choices": [
+                "Bubbles of gas form",
+                "The powder turns into ice",
+                "Nothing changes"
+              ],
+              "answer": "Bubbles of gas form",
+              "why": "Vinegar contains an **acid**. It reacts with bicarbonate of soda to produce **carbon dioxide gas**, water and dissolved sodium acetate.",
+              "hint": "Look for a new material that can escape into the air."
+            }
+          ]
+        },
+        {
+          "type": "explain",
+          "id": "q05",
+          "prompt": "What is a chemical change?",
+          "model": "In a **chemical change**, starting materials react to form new materials with different properties. The original materials are not usually easy to recover.",
+          "parent": "Listen for new materials, rather than a change in shape alone.",
+          "starter": "My evidence is…"
+        },
+        {
+          "type": "mcq",
+          "id": "q06",
+          "prompt": "Which gas forms in this reaction?",
+          "answer": "Carbon dioxide",
+          "choices": [
+            "Carbon dioxide",
+            "Oxygen",
+            "Helium",
+            "Nitrogen"
+          ],
+          "hint": "It is also a gas we breathe out.",
+          "explain": "Carbon dioxide forms when vinegar reacts with bicarbonate of soda."
+        },
+        {
+          "type": "mcq",
+          "id": "q07",
+          "prompt": "Why is this different from dissolving salt in water?",
+          "answer": "New materials form in the reaction",
+          "choices": [
+            "New materials form in the reaction",
+            "Both always make a new gas",
+            "Salt turns into vinegar",
+            "Both are only freezing"
+          ],
+          "hint": "Compare recovering the starting materials.",
+          "explain": "Salt can be recovered by evaporating water; the reaction forms different substances."
+        },
+        {
+          "type": "explain",
+          "id": "q08",
+          "prompt": "Does every bubble prove a chemical reaction?",
+          "model": "No. Boiling water produces water vapour, which is still water. In this particular reaction, carbon dioxide is newly formed.",
+          "parent": "Compare bubbles from boiling or trapped air with the gas in the reaction.",
+          "starter": "My evidence is…"
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Evidence detectives",
+      "jeff": [
+        "Use the evidence to decide whether new materials have formed."
+      ],
+      "parent": "Discuss burnt toast and rust using the picture. Iron rusts when it reacts with oxygen and water; no practical burning. Adult-led only: use a small amount of bicarbonate of soda and vinegar in an open cup on a tray; protect eyes, wipe spills, never taste or seal a container. Never mix other household chemicals. Burning is digital observation only.",
+      "blocks": [
+        {
+          "type": "widget",
+          "id": "q09",
+          "widget": "labeldiag",
+          "title": "Spot the evidence",
+          "diagram": "earth",
+          "image_file": "art/SCI-Y5-L022-sort.webp",
+          "alt": "Melting ice, rusty nail, burnt toast, salt in water and fizzing cup.",
+          "labels": [
+            "melting ice",
+            "rusty nail",
+            "burnt toast",
+            "salt in water",
+            "fizzing cup"
+          ],
+          "targets": [
+            {
+              "id": "0",
+              "label": "melting ice",
+              "x_pct": 12,
+              "y_pct": 52,
+              "hint": "Find the cube."
+            },
+            {
+              "id": "1",
+              "label": "rusty nail",
+              "x_pct": 30,
+              "y_pct": 52,
+              "hint": "Find the metal object."
+            },
+            {
+              "id": "2",
+              "label": "burnt toast",
+              "x_pct": 47,
+              "y_pct": 52,
+              "hint": "Find the blackened bread."
+            },
+            {
+              "id": "3",
+              "label": "salt in water",
+              "x_pct": 68,
+              "y_pct": 52,
+              "hint": "Find the wide bowl."
+            },
+            {
+              "id": "4",
+              "label": "fizzing cup",
+              "x_pct": 89,
+              "y_pct": 52,
+              "hint": "Find bubbles above the cup."
+            }
+          ]
+        },
+        {
+          "type": "widget",
+          "id": "q10",
+          "widget": "scisort",
+          "title": "Sort the changes",
+          "options": [
+            "reversible",
+            "irreversible"
+          ],
+          "items": [
+            {
+              "text": "Ice melting",
+              "ans": "reversible",
+              "why": "Water can freeze again."
+            },
+            {
+              "text": "Iron rusting",
+              "ans": "irreversible",
+              "why": "Rust is a new material."
+            },
+            {
+              "text": "Bread burning",
+              "ans": "irreversible",
+              "why": "New materials form."
+            },
+            {
+              "text": "Salt dissolving in water",
+              "ans": "reversible",
+              "why": "Salt can be recovered by evaporation."
+            },
+            {
+              "text": "Vinegar reacting with bicarbonate",
+              "ans": "irreversible",
+              "why": "New materials form, including carbon dioxide."
+            }
+          ]
+        },
+        {
+          "type": "explain",
+          "id": "q11",
+          "prompt": "Explain burning compared with melting.",
+          "model": "Melting candle wax is a reversible change of state. Burning wax reacts with oxygen and makes new materials, including carbon dioxide and water vapour. Burning is not easily reversed.",
+          "parent": "Use only a video or the digital burnt-toast picture. No flames for the learner.",
+          "starter": "My evidence is…"
+        },
+        {
+          "type": "mcq",
+          "id": "q12",
+          "prompt": "What is rust?",
+          "answer": "A new material formed when iron reacts",
+          "choices": [
+            "A new material formed when iron reacts",
+            "Ordinary dirt sitting on iron",
+            "Iron that has melted",
+            "Water frozen on metal"
+          ],
+          "hint": "It forms gradually when iron reacts with oxygen and water.",
+          "explain": "Rust is evidence of a chemical change, not simply dirt."
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Test the evidence",
+      "jeff": [
+        "Decide which observations support a chemical change and explain why."
+      ],
+      "parent": "Encourage evidence-based reasoning; a colour change alone is not proof. Adult-led only: use a small amount of bicarbonate of soda and vinegar in an open cup on a tray; protect eyes, wipe spills, never taste or seal a container. Never mix other household chemicals. Burning is digital observation only.",
+      "blocks": [
+        {
+          "type": "sort",
+          "id": "q13",
+          "prompt": "Sort the examples by whether new materials form.",
+          "hint": "Think about the starting materials and products.",
+          "explain": "Melting and dissolving do not make new materials in these examples.",
+          "bins": [
+            {
+              "id": "new",
+              "label": "New materials form"
+            },
+            {
+              "id": "same",
+              "label": "No new material forms"
+            }
+          ],
+          "tiles": [
+            {
+              "text": "Burning bread",
+              "bin": "new"
+            },
+            {
+              "text": "Iron rusting",
+              "bin": "new"
+            },
+            {
+              "text": "Ice melting",
+              "bin": "same"
+            },
+            {
+              "text": "Vinegar reacting with bicarbonate",
+              "bin": "new"
+            },
+            {
+              "text": "Salt dissolving in water",
+              "bin": "same"
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "q14",
+          "prompt": "A nail slowly rusts over weeks. Is the change irreversible?",
+          "answer": "Yes, it forms a new material",
+          "choices": [
+            "Yes, it forms a new material",
+            "No, it takes too long",
+            "No, only quick changes count",
+            "No, all metals stay unchanged"
+          ],
+          "hint": "Speed does not determine reversibility.",
+          "explain": "Slow chemical changes can be irreversible too."
+        },
+        {
+          "type": "mcq",
+          "id": "q15",
+          "prompt": "Which observation is strongest evidence of a reaction in this demonstration?",
+          "answer": "Carbon dioxide is formed",
+          "choices": [
+            "Carbon dioxide is formed",
+            "The cup is transparent",
+            "The tray is metal",
+            "The vinegar was poured"
+          ],
+          "hint": "Look for a newly formed substance.",
+          "explain": "The new gas is evidence of a chemical change."
+        },
+        {
+          "type": "mcq",
+          "id": "q16",
+          "prompt": "Does fizzing always mean danger?",
+          "answer": "No, but the substances and hazards must be checked",
+          "choices": [
+            "No, but the substances and hazards must be checked",
+            "Yes, all bubbles are harmful",
+            "No, every fizz is safe",
+            "Only if bubbles are small"
+          ],
+          "hint": "Safety depends on materials and conditions.",
+          "explain": "Even familiar substances need adult supervision; do not mix unknown chemicals."
+        },
+        {
+          "type": "mcq",
+          "id": "q17",
+          "prompt": "Why can we not un-burn toast by cooling?",
+          "answer": "Burning forms new materials",
+          "choices": [
+            "Burning forms new materials",
+            "Cooling always makes bread",
+            "Heat only changes its shape",
+            "Toast is frozen water"
+          ],
+          "hint": "Think about the blackened material.",
+          "explain": "Cooling cannot simply reverse the chemical change."
+        },
+        {
+          "type": "input",
+          "id": "q18",
+          "prompt": "What orange-brown material can form on iron?",
+          "hint": "It begins with r.",
+          "answer": "rust",
+          "inputmode": "text"
+        },
+        {
+          "type": "order",
+          "id": "q19",
+          "prompt": "Arrange the observations of the adult-led demonstration.",
+          "hint": "Start before mixing.",
+          "items": [
+            "Observe fizzing",
+            "Record the separate starting materials",
+            "Discuss the new gas",
+            "Adult combines the materials in an open cup"
+          ],
+          "answer": [
+            "Record the separate starting materials",
+            "Adult combines the materials in an open cup",
+            "Observe fizzing",
+            "Discuss the new gas"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Explain your evidence",
+      "jeff": [
+        "You can now identify changes that make new materials."
+      ],
+      "parent": "Listen for both statutory examples: burning and acid reacting with bicarbonate of soda. Adult-led only: use a small amount of bicarbonate of soda and vinegar in an open cup on a tray; protect eyes, wipe spills, never taste or seal a container. Never mix other household chemicals. Burning is digital observation only.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "q20",
+          "prompt": "Which pair includes two chemical changes?",
+          "answer": "Burning bread and vinegar reacting with bicarbonate",
+          "choices": [
+            "Burning bread and vinegar reacting with bicarbonate",
+            "Melting ice and freezing water",
+            "Dissolving salt and freezing water",
+            "Mixing rice and melting ice"
+          ],
+          "hint": "Find examples where new materials form.",
+          "explain": "Both burning and the acid reaction form new materials."
+        },
+        {
+          "type": "mcq",
+          "id": "q21",
+          "prompt": "Why is melting wax different from burning wax?",
+          "answer": "Melting changes state; burning forms new materials",
+          "choices": [
+            "Melting changes state; burning forms new materials",
+            "Both are exactly the same",
+            "Melting makes carbon dioxide",
+            "Burning only changes shape"
+          ],
+          "hint": "Think about recovering solid wax.",
+          "explain": "Melting can be reversed by cooling; burning is a chemical reaction."
+        },
+        {
+          "type": "mcq",
+          "id": "q22",
+          "prompt": "Can colour change alone prove a new material formed?",
+          "answer": "No, more evidence is needed",
+          "choices": [
+            "No, more evidence is needed",
+            "Yes, every colour change is chemical",
+            "Yes, but only red",
+            "No, colours never change in reactions"
+          ],
+          "hint": "Mixing coloured liquids can change their appearance.",
+          "explain": "Look for evidence of new materials, not appearance alone."
+        },
+        {
+          "type": "explain",
+          "id": "q23",
+          "prompt": "Explain why burning and the vinegar-bicarbonate reaction are usually irreversible.",
+          "model": "Burning forms new materials such as gases and blackened solids in burnt toast. Vinegar is an acid that reacts with bicarbonate of soda to form carbon dioxide and other products. The original materials cannot easily be recovered by simple changes such as cooling or evaporation.",
+          "parent": "Check for both examples, a named gas and why reversal is not straightforward.",
+          "starter": "My evidence is…"
+        }
+      ]
+    }
+  ],
+  "curriculum": {
+    "id": "SCI-Y5-L022",
+    "year": 5,
+    "n": 22,
+    "term": 4,
+    "term_name": "Spring 2",
+    "unit": "Properties and changes of materials",
+    "title": "Irreversible changes and new materials",
+    "objective": "I can explain that some changes make new materials and are not usually reversible, including burning and the action of acid on bicarbonate of soda.",
+    "desc": "A careful, grown-up-led look at chemical change, with bicarbonate and vinegar as the child's practical, and burning as a demonstration or video only.",
+    "vocab": "irreversible, new material, chemical change, burn, bicarbonate of soda, acid, vinegar, gas, rust (optional)",
+    "ws": "Observing a chemical change; using evidence that a new material has formed; comparing with reversible changes.",
+    "exp": "A grown-up sets a small bicarbonate-of-soda and vinegar demo in a tray (or a balloon-on-a-bottle version). Children predict, watch the fizz (a gas being made), and discuss whether you can easily get the original powder and vinegar back. Rust: look at an old nail if you have one. Burning: a grown-up may light a candle and show that the wax and the flame's products are not a simple reversible pair — or use a video. The child does not light matches.",
+    "kit": "Bicarbonate of soda, vinegar, a tray, a clear cup or a bottle and balloon, an old rusty object, optional candle for a grown-up, a grown-up at all times.",
+    "safety": "A grown-up runs anything with fire, matches, candles or a cooker. Children do not burn things, toast over a flame, or mix random household chemicals (no bleach, no drain cleaner, no ammonia). Vinegar in eyes stings — use a tray and wipe spills. Do not seal a rigid bottle so tightly that it could burst; a balloon-on-a-bottle must be supervised. Do not inhale fumes on purpose. Smoke alarms should already be working in the home.",
+    "adult": "yes",
+    "ix": "Predict-then-reveal of the bicarbonate fizz and, as animation or video, a burning example. Sort reversible vs irreversible. Practice: 'has a new material been made?' with evidence (gas, ash, rust, change of colour that will not undo). Exit: the statutory examples in the child's words. Parent notes on not mixing chemicals at home.",
+    "misc": "If it fizzes it is always dangerous; irreversible means instantly; burning is a change of state of the wax only; you can un-burn toast by cooling it; bicarbonate and vinegar are a trick with no new material; rust is dirt on top; any two kitchen liquids should be mixed to see what happens.",
+    "skin": "older",
+    "sticker": "⚗️ New Material",
+    "images": [
+      {
+        "file": "SCI-Y5-L022-predict.webp",
+        "slot": "predict",
+        "widget": "predictreveal",
+        "aspect": "16:9",
+        "shows": "The experiment SET-UP for this lesson: Irreversible changes and new materials. Show the starting scene clearly, before the change, with matching characters that can appear again in the result picture. Faces: hopeful or waiting, not yet the final mood. Home experiment flavour: A grown-up sets a small bicarbonate-of-soda and vinegar demo in a tray (or a balloon-on-a-bottle version). Children predict, watch the fizz (a gas being made), and discuss whether you can easily get the original powder and vinegar back. Rus",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. This is the EXPERIMENT SET-UP, before the change. Leave space for a matching result picture later, same camera, same characters, same layout. The experiment SET-UP for this lesson: Irreversible changes and new materials. Show the starting scene clearly, before the change, with matching characters that can appear again in the result picture. Faces: hopeful or waiting, not yet the final mood. Home experiment flavour: A grown-up sets a small bicarbonate-of-soda and vinegar demo in a tray (or a balloon-on-a-bottle version). Children predict, watch the fizz (a gas being made), and discuss whether you can easily get the original powder and vinegar back. Rus Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots. Keep set-up and result as the same scene so they can fade."
+      },
+      {
+        "file": "SCI-Y5-L022-predict-result.webp",
+        "slot": "predict-result",
+        "widget": "predictreveal",
+        "aspect": "16:9",
+        "shows": "The experiment RESULT for this lesson: Irreversible changes and new materials. Same camera, same characters and layout as the set-up. Show what changed (growth, a shadow appearing, a lamp lighting, layers settling, ice melting, a magnet moving, and so on) with faces that match the outcome (happy/glowing vs sad/droopy/dark).",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. This is the RESULT after the change, using the SAME camera, characters and layout as the set-up picture, so a fade looks like a time-lapse not a cut. The experiment RESULT for this lesson: Irreversible changes and new materials. Same camera, same characters and layout as the set-up. Show what changed (growth, a shadow appearing, a lamp lighting, layers settling, ice melting, a magnet moving, and so on) with faces that match the outcome (happy/glowing vs sad/droopy/dark). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots. Keep set-up and result as the same scene so they can fade."
+      },
+      {
+        "file": "SCI-Y5-L022-sort.webp",
+        "slot": "sort",
+        "widget": "scisort",
+        "aspect": "16:9",
+        "shows": "A set of cartoon objects for a sorting game in this lesson (Properties and changes of materials — Irreversible changes and new materials). Vocabulary flavour: irreversible, new material, chemical change, burn, bicarbonate of soda, acid, vinegar, gas, rust (optional). Interaction idea: Predict-then-reveal of the bicarbonate fizz and, as animation or video, a burning example. Sort reversible vs irreversible. Practice: 'has a new material been made?' with evidence . Space the objects apart. Faces on objects where it makes sense. No category titles and no other words.",
+        "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9. Show a clear set of cartoon objects that can be sorted into groups, spaced apart on a table or in a gentle landscape. Do not draw category names or any words. A set of cartoon objects for a sorting game in this lesson (Properties and changes of materials — Irreversible changes and new materials). Vocabulary flavour: irreversible, new material, chemical change, burn, bicarbonate of soda, acid, vinegar, gas, rust (optional). Interaction idea: Predict-then-reveal of the bicarbonate fizz and, as animation or video, a burning example. Sort reversible vs irreversible. Practice: 'has a new material been made?' with evidence . Space the objects apart. Faces on objects where it makes sense. No category titles and no other words. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots required."
+      }
+    ]
+  }
+}

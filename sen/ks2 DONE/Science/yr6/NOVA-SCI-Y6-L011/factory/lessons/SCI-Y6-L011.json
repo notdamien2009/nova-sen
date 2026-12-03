@@ -1,0 +1,519 @@
+{
+  "id": "SCI-Y6-L011",
+  "year": 6,
+  "n": 11,
+  "term": 2,
+  "term_name": "Autumn 2",
+  "unit": "Animals including humans",
+  "title": "How nutrients and water are transported",
+  "objective": "I can describe the ways in which nutrients and water are transported within animals, including humans.",
+  "desc": "The link from Year 4 digestion to Year 6 circulation: absorbed nutrients and water enter the blood and are carried to the cells that need them, and waste is carried away.",
+  "vocab": "nutrient, water, absorb, transport, blood, cell, intestine, kidney (simple), waste",
+  "ws": "Linking two systems in an explanation; using a labelled journey; sequencing.",
+  "exp": "Draw a journey for a sip of water and a bite of food: mouth to digestion (a recap) to absorbed in the intestines, into the blood, then to the body. A grown-up can talk simply about water also being lost (sweat, urine) so we need to drink. Optional: after a short drink, talk about not feeling 'wet inside' because the water is transported, not sloshing in a tank.",
+  "kit": "Paper for a journey map, coloured pens, notes from Year 4 if you have them, a glass of water, a grown-up.",
+  "safety": "No forced water-drinking contests (these can be dangerous). Be sensitive about eating disorders and about wetting or kidney issues. This is a science explanation, not a sports challenge.",
+  "adult": "no",
+  "ix": "Journey animation linking gut and blood. Order-the-steps widget. Practice: short explain of nutrient and water transport. Exit: the statutory sentence in the child's words.",
+  "misc": "Food stays in the intestines until it is used up there; water is transported in a separate set of yellow pipes with no link to blood; cells do not need nutrients; the heart digests food; you can see food travelling as a lump under the skin; drinking a huge amount at once is 'better transport'.",
+  "skin": "older",
+  "sticker": {
+    "emoji": "🚚",
+    "label": "Transport Link"
+  },
+  "images": [
+    {
+      "file": "SCI-Y6-L011-learn.webp",
+      "slot": "learn",
+      "widget": "scene",
+      "aspect": "16:9",
+      "shows": "A single clear teaching scene for “How nutrients and water are transported” (Animals including humans). The link from Year 4 digestion to Year 6 circulation: absorbed nutrients and water enter the blood and are carried to the cells that need them, and waste is carried away. Show the key idea in one picture a Year 6 child can read at a glance. Faces on objects where it makes sense. No words.",
+      "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Batteries (cells) only. No mains plugs, no wall sockets, no cut household cables. Aspect ratio 16:9, wide landscape. A single clear teaching scene for the lesson idea, uncluttered, with the key objects large and obvious. A single clear teaching scene for “How nutrients and water are transported” (Animals including humans). The link from Year 4 digestion to Year 6 circulation: absorbed nutrients and water enter the blood and are carried to the cells that need them, and waste is carried away. Show the key idea in one picture a Year 6 child can read at a glance. Faces on objects where it makes sense. No words. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+      "hotspots": [],
+      "hotspot_notes": "No hotspots required."
+    }
+  ],
+  "lesson": 11,
+  "subject": "Science",
+  "strand": "Animals including humans",
+  "subtitle": "I can describe the ways in which nutrients and water are transported within animals, including humans.",
+  "chips": [
+    "Digestion",
+    "Circulation",
+    "Science"
+  ],
+  "objects": "cookies",
+  "source": "NOVA KS2 Science V2 curriculum; lesson 011.",
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "Where does a drink go?",
+      "jeff": [
+        "Your breakfast does not travel around as tiny sandwiches. Let’s follow the useful substances that reach your cells.",
+        "We already know blood carries supplies. Today we find out how those supplies get into it."
+      ],
+      "parent": "Recall digestion and circulation; listen for food being broken down before transport. No forced water drinking; the diagram-only route is equally valid. Keep eating, drinking and kidney discussions sensitive.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "What happens to food during digestion?",
+          "answer": "It is broken down into smaller substances",
+          "choices": [
+            "It is pumped by the heart",
+            "It becomes oxygen",
+            "It travels whole through arteries",
+            "It is broken down into smaller substances"
+          ],
+          "hint": "Think about what the digestive system does.",
+          "explain": "**Digestion** breaks food down so useful nutrients can be absorbed."
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "Which system carries nutrients around the body?",
+          "answer": "Circulatory system",
+          "choices": [
+            "Skeletal system",
+            "Circulatory system",
+            "Nervous system",
+            "Digestive system alone"
+          ],
+          "hint": "Think of the heart, blood and blood vessels.",
+          "explain": "The **circulatory system** transports substances in blood."
+        },
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "s3",
+          "title": "Ready for transport?",
+          "prompt": "Choose the best group.",
+          "options": [
+            "Can be carried in blood",
+            "Must be broken down first"
+          ],
+          "items": [
+            {
+              "text": "water",
+              "ans": "Can be carried in blood",
+              "why": "Water is absorbed and carried in blood."
+            },
+            {
+              "text": "glucose from digested food",
+              "ans": "Can be carried in blood",
+              "why": "Glucose is a dissolved nutrient."
+            },
+            {
+              "text": "a chunk of bread",
+              "ans": "Must be broken down first",
+              "why": "Digestion releases nutrients; chunks do not enter blood."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "From the intestine to your cells",
+      "jeff": [
+        "Digestion breaks food into smaller nutrients. Most nutrients and water pass through the wall of the small intestine into the blood.",
+        "Blood carries these supplies to cells. Cells use nutrients for energy, growth and repair; they need water to work."
+      ],
+      "parent": "Green dots represent nutrients, cyan dots water, amber dots waste; the arrows show direction, not a literal view or scale. No forced water drinking; the diagram-only route is equally valid. Keep eating, drinking and kidney discussions sensitive.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "l-diagram",
+          "title": "Follow the journey: green nutrients, blue water, amber waste",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y6-L011-learn.webp",
+          "alt": "Model of intestine at left, blood vessel in centre and body cells on right. Green and blue arrows move supplies into blood and out to cells; an amber arrow shows waste returning.",
+          "labels": [
+            "intestine",
+            "blood vessel",
+            "body cells"
+          ],
+          "targets": [
+            {
+              "id": "gut",
+              "label": "intestine",
+              "x_pct": 17,
+              "y_pct": 50,
+              "x": 68,
+              "y": 150,
+              "hint": "The folded pink tube represents the intestine."
+            },
+            {
+              "id": "blood",
+              "label": "blood vessel",
+              "x_pct": 49,
+              "y_pct": 50,
+              "x": 196,
+              "y": 150,
+              "hint": "Find the red vessel loop with blood cells."
+            },
+            {
+              "id": "cells",
+              "label": "body cells",
+              "x_pct": 82,
+              "y_pct": 52,
+              "x": 328,
+              "y": 156,
+              "hint": "Look for the three blue cells."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "l1",
+          "prompt": "What does absorb mean in this lesson?",
+          "answer": "Pass through the intestine wall into the blood",
+          "choices": [
+            "Stay inside the intestine forever",
+            "Get pumped out of the mouth",
+            "Pass through the intestine wall into the blood",
+            "Turn into a whole meal"
+          ],
+          "hint": "Think of a substance moving through a boundary.",
+          "explain": "**Absorption** transfers digested nutrients and water from the intestine into the body."
+        },
+        {
+          "type": "mcq",
+          "id": "l2",
+          "prompt": "Where are most digested nutrients absorbed?",
+          "answer": "Small intestine",
+          "choices": [
+            "Small intestine",
+            "Heart",
+            "Lungs",
+            "Bladder"
+          ],
+          "hint": "Think of the digestive system.",
+          "explain": "The **small intestine** absorbs most digested nutrients."
+        },
+        {
+          "type": "mcq",
+          "id": "l3",
+          "prompt": "Where does absorbed water travel?",
+          "answer": "In the blood",
+          "choices": [
+            "Inside the bones only",
+            "In the blood",
+            "In separate yellow water pipes",
+            "Only inside the stomach"
+          ],
+          "hint": "Plasma is mostly water.",
+          "explain": "Water enters blood and is carried in **plasma**. The large intestine also absorbs some water."
+        },
+        {
+          "type": "mcq",
+          "id": "l4",
+          "prompt": "Why do body cells need nutrients?",
+          "answer": "For energy, growth and repair",
+          "choices": [
+            "To stop blood flowing",
+            "To fill the intestine",
+            "For energy, growth and repair",
+            "To make whole food again"
+          ],
+          "hint": "Think about what living cells do.",
+          "explain": "Different **nutrients** support energy release, growth and repair."
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Trace two journeys",
+      "jeff": [
+        "Imagine a bite of toast and a sip of water. They enter the digestive system together, but water does not need to be broken down.",
+        "The heart pumps blood; it does not digest food. Follow the supplies to a working muscle cell."
+      ],
+      "parent": "Ask the learner to compare the routes; listen for absorption, blood and cells. No forced water drinking; the diagram-only route is equally valid. Keep eating, drinking and kidney discussions sensitive.",
+      "blocks": [
+        {
+          "type": "explain",
+          "id": "e1",
+          "prompt": "Explain how nutrients from toast reach a leg muscle.",
+          "model": "Digestion breaks food down. Nutrients are **absorbed** through the intestine wall, enter the blood and are transported to muscle cells.",
+          "starter": "First the food…",
+          "parent": "Listen for digestion, absorption, blood and muscle cells."
+        },
+        {
+          "type": "order",
+          "id": "e2",
+          "prompt": "Order the journey of a nutrient from a bite of food.",
+          "items": [
+            "Blood transports nutrients to body cells",
+            "Nutrients are absorbed through the intestine wall",
+            "Digestion breaks food down",
+            "Food enters the mouth"
+          ],
+          "answer": [
+            "Food enters the mouth",
+            "Digestion breaks food down",
+            "Nutrients are absorbed through the intestine wall",
+            "Blood transports nutrients to body cells"
+          ],
+          "hint": "Digestion comes before absorption.",
+          "explain": "This sequence shows absorption followed by transport."
+        },
+        {
+          "type": "mcq",
+          "id": "e3",
+          "prompt": "What is different about the journey of water?",
+          "answer": "Water does not need digestion before absorption",
+          "choices": [
+            "Water does not need digestion before absorption",
+            "Water is digested by the heart",
+            "Water must turn into glucose",
+            "Water cannot enter blood"
+          ],
+          "hint": "Water is already a small substance.",
+          "explain": "Water can be **absorbed** without being digested."
+        },
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "e4",
+          "title": "Which organ does the job?",
+          "prompt": "Choose the best group.",
+          "options": [
+            "Intestines",
+            "Heart",
+            "Kidneys"
+          ],
+          "items": [
+            {
+              "text": "absorb nutrients from digested food",
+              "ans": "Intestines",
+              "why": "Most nutrients are absorbed in the small intestine."
+            },
+            {
+              "text": "pump blood",
+              "ans": "Heart",
+              "why": "The heart pumps blood around the body."
+            },
+            {
+              "text": "remove some waste and excess water from blood",
+              "ans": "Kidneys",
+              "why": "The kidneys filter blood and produce urine."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Make a transport map",
+      "jeff": [
+        "Draw two routes and use arrows to show where materials travel. Include a return arrow for waste.",
+        "Your arrows are evidence of your explanation. Check where each substance starts and ends."
+      ],
+      "parent": "Paper, coloured pens, optional normal sip of water, grown-up. No drinking challenge; handle glass with adult help. No forced water drinking; the diagram-only route is equally valid. Keep eating, drinking and kidney discussions sensitive.",
+      "blocks": [
+        {
+          "type": "activity",
+          "id": "p-map",
+          "title": "Draw a nutrient and water journey",
+          "steps": [
+            "Draw a mouth, intestines, blood vessel and body cells.",
+            "Use one colour to trace digested nutrients from the intestine into blood and on to cells.",
+            "Use another colour to trace water along the route. Water does not need digestion.",
+            "Add an arrow from cells back into blood for waste; show kidneys removing some waste and excess water as urine."
+          ],
+          "finish": "Explain how your arrows connect the digestive and circulatory systems.",
+          "parent": "Use the diagram on screen instead if preferred. A grown-up handles glass; no forced drinking."
+        },
+        {
+          "type": "order",
+          "id": "p-order",
+          "prompt": "Order the journey of a sip of water.",
+          "items": [
+            "Blood carries water to body cells",
+            "Water is absorbed into blood",
+            "Water reaches the intestines",
+            "Water enters the mouth"
+          ],
+          "answer": [
+            "Water enters the mouth",
+            "Water reaches the intestines",
+            "Water is absorbed into blood",
+            "Blood carries water to body cells"
+          ],
+          "hint": "Water does not have to be digested.",
+          "explain": "This sequence shows absorption followed by transport."
+        },
+        {
+          "type": "sort",
+          "id": "p-sort",
+          "prompt": "Match each statement to its process.",
+          "hint": "Absorption is entry; transport is movement; removal gets rid of waste.",
+          "explain": "The systems work together.",
+          "bins": [
+            {
+              "id": "a",
+              "label": "Absorption"
+            },
+            {
+              "id": "t",
+              "label": "Transport"
+            },
+            {
+              "id": "r",
+              "label": "Waste removal"
+            }
+          ],
+          "tiles": [
+            {
+              "text": "Nutrients pass through the intestinal wall",
+              "bin": "a"
+            },
+            {
+              "text": "Blood carries water to cells",
+              "bin": "t"
+            },
+            {
+              "text": "Kidneys produce urine",
+              "bin": "r"
+            },
+            {
+              "text": "Blood carries waste away from cells",
+              "bin": "t"
+            }
+          ]
+        },
+        {
+          "type": "input",
+          "id": "p-input",
+          "prompt": "Which liquid carries absorbed nutrients around the body? Type one word.",
+          "answer": "blood",
+          "hint": "The heart pumps it.",
+          "inputmode": "text",
+          "explain": "**Blood** transports nutrients and water."
+        },
+        {
+          "type": "mcq",
+          "id": "p1",
+          "prompt": "Can you see a lump of food travelling under your skin?",
+          "answer": "No, blood carries absorbed nutrients rather than lumps of food",
+          "choices": [
+            "Yes, the heart pushes chunks along",
+            "Only when eating quickly",
+            "Yes, whole food travels in veins",
+            "No, blood carries absorbed nutrients rather than lumps of food"
+          ],
+          "hint": "Digestion breaks food down first.",
+          "explain": "Absorbed nutrients travel in blood, not as whole lumps of food."
+        },
+        {
+          "type": "mcq",
+          "id": "p2",
+          "prompt": "What do kidneys help remove?",
+          "answer": "Some waste and excess water from blood",
+          "choices": [
+            "Whole food from the stomach",
+            "All nutrients from the intestine",
+            "Some waste and excess water from blood",
+            "All oxygen from blood"
+          ],
+          "hint": "Think about how urine is made.",
+          "explain": "The **kidneys** filter blood and produce urine containing waste and excess water."
+        },
+        {
+          "type": "mcq",
+          "id": "p3",
+          "prompt": "Why does the body need regular water intake?",
+          "answer": "Water is lost through urine, sweat and other routes",
+          "choices": [
+            "Water is only needed for digestion",
+            "Blood cannot carry water",
+            "Water is lost through urine, sweat and other routes",
+            "Water stays in the body forever"
+          ],
+          "hint": "Think of normal daily water losses.",
+          "explain": "The body loses water, including through **urine** and **sweat**."
+        },
+        {
+          "type": "mcq",
+          "id": "p4",
+          "prompt": "Does drinking a huge amount at once improve transport?",
+          "answer": "No, normal drinking is appropriate and excess can be harmful",
+          "choices": [
+            "No, normal drinking is appropriate and excess can be harmful",
+            "Yes, more is always better",
+            "Yes, water needs force to enter blood",
+            "Yes, it replaces digestion"
+          ],
+          "hint": "More is not always better.",
+          "explain": "Drink normally; excessive water intake can be dangerous."
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Explain the link",
+      "jeff": [
+        "You can now connect digestion and circulation. Tell me how a nutrient and water reach a cell, and how waste leaves it."
+      ],
+      "parent": "Listen for intestine, absorption, blood, cells and waste; accept equivalent wording. No forced water drinking; the diagram-only route is equally valid. Keep eating, drinking and kidney discussions sensitive.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "What connects digestion to circulation?",
+          "answer": "Absorbed nutrients enter the blood",
+          "choices": [
+            "The heart digests food",
+            "Food moves whole into vessels",
+            "Absorbed nutrients enter the blood",
+            "Cells are inside the stomach"
+          ],
+          "hint": "Think of the intestine wall.",
+          "explain": "Absorption connects the **digestive** and **circulatory** systems."
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "Which statement about water is correct?",
+          "answer": "It is absorbed and transported in blood",
+          "choices": [
+            "It is absorbed and transported in blood",
+            "It must be digested first",
+            "It never leaves the intestine",
+            "It travels only in separate pipes"
+          ],
+          "hint": "Remember plasma.",
+          "explain": "Water is absorbed and carried in blood."
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "What happens to some waste from cells?",
+          "answer": "Blood carries it to organs that remove it",
+          "choices": [
+            "It becomes whole food",
+            "Blood carries it to organs that remove it",
+            "The heart digests it",
+            "It stays inside every cell"
+          ],
+          "hint": "Think of kidneys and lungs.",
+          "explain": "Blood carries waste to organs such as the kidneys and lungs."
+        },
+        {
+          "type": "explain",
+          "id": "x4",
+          "prompt": "Describe how nutrients and water are transported within humans.",
+          "model": "Digested nutrients and water are **absorbed** from the intestines into the **blood**. Blood transports them to body **cells** and carries waste away.",
+          "starter": "Nutrients and water…",
+          "parent": "Listen for the complete route, not simply “blood carries things”."
+        }
+      ]
+    }
+  ]
+}

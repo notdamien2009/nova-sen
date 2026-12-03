@@ -1,0 +1,6 @@
+SCI-Y5-L002 — Life cycle of a mammal
+Curriculum row: exact title, objective, skin and sticker. Five stages, 23 tracked items. Source and assets included. Original factory engine and templates unchanged.
+Image check PASS; build PASS. Dog illustration generated; sorting illustration is an original SVG fallback (image generation rate limit). The engine's scisort widget does not render images, so the sorting illustration is displayed in a separate observation/label widget immediately before classification.
+Hotspot positions checked against artwork coordinates; rendered screenshot verification not completed.
+Browser QA BLOCKED: ERR_BLOCKED_BY_ADMINISTRATOR for local HTML navigation. Harness also expects a workspace output directory not present here. No claim of interaction, accessibility, audio or responsive testing pass.
+Safety: adult-approved sources, no graphic veterinary footage, no requirement to discuss personal family circumstances.

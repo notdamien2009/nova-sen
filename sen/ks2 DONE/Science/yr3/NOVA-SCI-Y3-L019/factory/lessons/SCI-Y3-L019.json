@@ -1,0 +1,600 @@
+{
+  "id": "SCI-Y3-L019",
+  "year": 3,
+  "lesson": 19,
+  "subject": "Science",
+  "strand": "Rocks",
+  "title": "Grouping rocks by their properties",
+  "subtitle": "I can compare and group rocks by simple physical properties such as hardness, texture and whether they let water in.",
+  "chips": [
+    "Rocks",
+    "Comparative tests",
+    "🔬 Science"
+  ],
+  "skin": "younger",
+  "objects": "cookies",
+  "sticker": {
+    "emoji": "🧪",
+    "label": "Property Grouper"
+  },
+  "source": "NOVA KS2 Science production kit v2",
+  "curriculum_plan": {
+    "id": "SCI-Y3-L019",
+    "year": 3,
+    "n": 19,
+    "term": 4,
+    "term_name": "Spring 2",
+    "unit": "Rocks",
+    "title": "Grouping rocks by their properties",
+    "objective": "I can compare and group rocks by simple physical properties such as hardness, texture and whether they let water in.",
+    "desc": "Children move from looks to tests: scratch, water-drop and feel, then group the samples.",
+    "vocab": "property, hard, soft, permeable, impermeable, group, compare, scratch",
+    "ws": "Comparative tests; grouping and classifying; recording results in a table.",
+    "exp": "With a grown-up, do gentle tests on your samples: can a nail or coin scratch it (try the sample, not the furniture)? Does a drop of water sit or soak in? Is it rough or smooth? Record a table and group the rocks. Do not use a hammer or a grinding wheel.",
+    "kit": "Rock samples, a coin or steel nail, a dropper or teaspoon of water, a results table, a tray, a grown-up.",
+    "safety": "A grown-up supervises scratch tests. Do not scratch worktops, tiles or skin. Wear eye awareness if a flake might come off — keep faces back. Wash hands. Do not taste rocks.",
+    "adult": "yes",
+    "ix": "Fair-test planner for the water-drop test. Predict-then-reveal: will water soak into this rock? Sort into groups. Practice: read a results table and choose a group. Exit: one reason for a grouping.",
+    "misc": "Hardness is the same as heaviness; if water sits on top the rock is 'waterproof forever'; chalk is not a rock; grouping is just colouring in; all smooth rocks are the same type.",
+    "skin": "younger",
+    "sticker": "🧪 Property Grouper",
+    "images": [
+      {
+        "file": "SCI-Y3-L019-predict.webp",
+        "slot": "predict",
+        "widget": "predictreveal",
+        "aspect": "16:9",
+        "shows": "The experiment SET-UP for this lesson: Grouping rocks by their properties. Show the starting scene clearly, before the change, with matching characters that can appear again in the result picture. Faces: hopeful or waiting, not yet the final mood. Home experiment flavour: With a grown-up, do gentle tests on your samples: can a nail or coin scratch it (try the sample, not the furniture)? Does a drop of water sit or soak in? Is it rough or smooth? Record a table and group the rocks. Do not use a hammer or a gr",
+        "prompt": "A bright children's-book cartoon illustration, clean flat vector style, bold outlines, soft mint (#E7F7F4) and cream background, teal accents (#0F8F83), leaf green (#29d17a), sun yellow (#ffd34d), terracotta pots (#c9844a). Give friendly faces (simple oval eyes and a clear smile or sad/wilted mouth, optional rosy cheeks) to objects where it makes sense: plants, the Sun, lamps, torches, pots, watering cans, bulbs, cells (batteries), switches, magnets, musical instruments, friendly planets. Happy faces when things are healthy, lit, complete or working; sad or droopy faces when things are in the dark, wilted, empty or broken. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. This is the EXPERIMENT SET-UP, before the change. Leave space for a matching result picture later, same camera, same characters, same layout. The experiment SET-UP for this lesson: Grouping rocks by their properties. Show the starting scene clearly, before the change, with matching characters that can appear again in the result picture. Faces: hopeful or waiting, not yet the final mood. Home experiment flavour: With a grown-up, do gentle tests on your samples: can a nail or coin scratch it (try the sample, not the furniture)? Does a drop of water sit or soak in? Is it rough or smooth? Record a table and group the rocks. Do not use a hammer or a gr Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots. Keep set-up and result as the same scene so they can fade."
+      },
+      {
+        "file": "SCI-Y3-L019-predict-result.webp",
+        "slot": "predict-result",
+        "widget": "predictreveal",
+        "aspect": "16:9",
+        "shows": "The experiment RESULT for this lesson: Grouping rocks by their properties. Same camera, same characters and layout as the set-up. Show what changed (growth, a shadow appearing, a lamp lighting, layers settling, ice melting, a magnet moving, and so on) with faces that match the outcome (happy/glowing vs sad/droopy/dark).",
+        "prompt": "A bright children's-book cartoon illustration, clean flat vector style, bold outlines, soft mint (#E7F7F4) and cream background, teal accents (#0F8F83), leaf green (#29d17a), sun yellow (#ffd34d), terracotta pots (#c9844a). Give friendly faces (simple oval eyes and a clear smile or sad/wilted mouth, optional rosy cheeks) to objects where it makes sense: plants, the Sun, lamps, torches, pots, watering cans, bulbs, cells (batteries), switches, magnets, musical instruments, friendly planets. Happy faces when things are healthy, lit, complete or working; sad or droopy faces when things are in the dark, wilted, empty or broken. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. This is the RESULT after the change, using the SAME camera, characters and layout as the set-up picture, so a fade looks like a time-lapse not a cut. The experiment RESULT for this lesson: Grouping rocks by their properties. Same camera, same characters and layout as the set-up. Show what changed (growth, a shadow appearing, a lamp lighting, layers settling, ice melting, a magnet moving, and so on) with faces that match the outcome (happy/glowing vs sad/droopy/dark). Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots. Keep set-up and result as the same scene so they can fade."
+      },
+      {
+        "file": "SCI-Y3-L019-sort.webp",
+        "slot": "sort",
+        "widget": "scisort",
+        "aspect": "16:9",
+        "shows": "A set of cartoon objects for a sorting game in this lesson (Rocks — Grouping rocks by their properties). Vocabulary flavour: property, hard, soft, permeable, impermeable, group, compare, scratch. Interaction idea: Fair-test planner for the water-drop test. Predict-then-reveal: will water soak into this rock? Sort into groups. Practice: read a results table and choose a group. Exit: one reaso. Space the objects apart. Faces on objects where it makes sense. No category titles and no other words.",
+        "prompt": "A bright children's-book cartoon illustration, clean flat vector style, bold outlines, soft mint (#E7F7F4) and cream background, teal accents (#0F8F83), leaf green (#29d17a), sun yellow (#ffd34d), terracotta pots (#c9844a). Give friendly faces (simple oval eyes and a clear smile or sad/wilted mouth, optional rosy cheeks) to objects where it makes sense: plants, the Sun, lamps, torches, pots, watering cans, bulbs, cells (batteries), switches, magnets, musical instruments, friendly planets. Happy faces when things are healthy, lit, complete or working; sad or droopy faces when things are in the dark, wilted, empty or broken. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9. Show a clear set of cartoon objects that can be sorted into groups, spaced apart on a table or in a gentle landscape. Do not draw category names or any words. A set of cartoon objects for a sorting game in this lesson (Rocks — Grouping rocks by their properties). Vocabulary flavour: property, hard, soft, permeable, impermeable, group, compare, scratch. Interaction idea: Fair-test planner for the water-drop test. Predict-then-reveal: will water soak into this rock? Sort into groups. Practice: read a results table and choose a group. Exit: one reaso. Space the objects apart. Faces on objects where it makes sense. No category titles and no other words. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots required."
+      }
+    ]
+  },
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "Rock property detective",
+      "jeff": [
+        "Last time we looked closely at rocks. Today we test them!"
+      ],
+      "parent": "A grown-up supervises scratch tests. Do not scratch worktops, tiles or skin. Wear eye awareness if a flake might come off — keep faces back. Wash hands. Do not taste rocks.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "What does texture describe?",
+          "answer": "the surface",
+          "choices": [
+            "the surface",
+            "the weight",
+            "the age"
+          ],
+          "hint": "Think rough or smooth.",
+          "explain": "Texture describes the surface.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "Which is an observation?",
+          "answer": "the rock is rough",
+          "choices": [
+            "the rock is rough",
+            "the rock is lucky",
+            "the rock is magic"
+          ],
+          "hint": "Choose what you can notice.",
+          "explain": "Roughness can be observed.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "s3",
+          "prompt": "Which is a natural rock?",
+          "answer": "chalk",
+          "choices": [
+            "chalk",
+            "plastic",
+            "glass bottle"
+          ],
+          "hint": "Think of a natural material.",
+          "explain": "Chalk is a natural rock.",
+          "shuffle": true
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "Three useful properties",
+      "jeff": [
+        "We cannot tell everything from colour alone. Let us test the samples."
+      ],
+      "parent": "A grown-up supervises scratch tests. Do not scratch worktops, tiles or skin. Wear eye awareness if a flake might come off — keep faces back. Wash hands. Do not taste rocks.",
+      "blocks": [
+        {
+          "type": "board",
+          "id": "board",
+          "title": "Test, compare, group",
+          "concepts": [
+            {
+              "title": "Three rock properties",
+              "keyWords": "**Hardness, texture, permeability**",
+              "remember": "Group rocks using evidence from a test.",
+              "watch": "Hardness is not heaviness. A drop sitting on top for one minute does not prove a rock will never let water in.",
+              "scene": {
+                "type": "cards",
+                "items": [
+                  "Scratch test",
+                  "Feel test",
+                  "Water-drop test",
+                  "Record and group"
+                ],
+                "hidden": true
+              },
+              "beats": [
+                {
+                  "say": "Hardness means how easily a rock can be scratched. A grown-up can gently test a sample using the same coin.",
+                  "write": "**Hardness**: resistance to scratching.",
+                  "do": [
+                    {
+                      "show": 0
+                    }
+                  ]
+                },
+                {
+                  "say": "Texture describes the surface. Some samples feel rough, others smooth.",
+                  "write": "**Texture**: rough or smooth.",
+                  "do": [
+                    {
+                      "show": 1
+                    }
+                  ]
+                },
+                {
+                  "say": "Permeable rocks let water pass into or through them. Less permeable rocks let water in more slowly.",
+                  "write": "**Permeable**: lets water in.",
+                  "do": [
+                    {
+                      "show": 2
+                    }
+                  ]
+                },
+                {
+                  "say": "Use equal drops and wait the same time. Record the results before grouping.",
+                  "write": "**Compare fairly**: change the rock, keep the test the same.",
+                  "do": [
+                    {
+                      "show": 3
+                    }
+                  ]
+                },
+                {
+                  "say": "Which test tells us about hardness?",
+                  "write": "Choose the right test.",
+                  "do": [],
+                  "predict": {
+                    "q": "Which test checks hardness?",
+                    "choices": [
+                      "scratch test",
+                      "water-drop test",
+                      "colour check"
+                    ],
+                    "answer": "scratch test"
+                  }
+                },
+                {
+                  "say": "A scratch test checks hardness, not weight. Now use your evidence to group samples.",
+                  "write": "**Evidence** helps us group rocks.",
+                  "do": [
+                    {
+                      "ring": 0
+                    },
+                    {
+                      "ring": 3
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "art",
+          "title": "Meet four rock samples",
+          "diagram": "earth",
+          "image_file": "art/SCI-Y3-L019-sort.webp",
+          "alt": "Four cartoon rock samples, tan sandstone, dark slate, white chalk and grey granite.",
+          "labels": [
+            "sandstone",
+            "slate",
+            "chalk",
+            "granite"
+          ],
+          "targets": [
+            {
+              "id": "rock0",
+              "label": "sandstone",
+              "x": 180,
+              "y": 100,
+              "x_pct": 27,
+              "y_pct": 43,
+              "hint": "Look at the colour and surface of the highlighted sample."
+            },
+            {
+              "id": "rock1",
+              "label": "slate",
+              "x": 180,
+              "y": 100,
+              "x_pct": 73,
+              "y_pct": 43,
+              "hint": "Look at the colour and surface of the highlighted sample."
+            },
+            {
+              "id": "rock2",
+              "label": "chalk",
+              "x": 180,
+              "y": 100,
+              "x_pct": 27,
+              "y_pct": 75,
+              "hint": "Look at the colour and surface of the highlighted sample."
+            },
+            {
+              "id": "rock3",
+              "label": "granite",
+              "x": 180,
+              "y": 100,
+              "x_pct": 73,
+              "y_pct": 75,
+              "hint": "Look at the colour and surface of the highlighted sample."
+            }
+          ],
+          "prompt": "Match the sample names to these illustrated examples. Real rocks can look different."
+        },
+        {
+          "type": "widget",
+          "widget": "predictreveal",
+          "id": "water",
+          "title": "Where did the water go?",
+          "scene": "earth",
+          "setup_image_file": "art/SCI-Y3-L019-predict.webp",
+          "result_image_file": "art/SCI-Y3-L019-predict-result.webp",
+          "items": [
+            {
+              "q": "A drop soaks into this sandstone sample. What will we see after one minute?",
+              "choices": [
+                "a damp patch on sandstone",
+                "both rocks vanish",
+                "both drops turn into stone"
+              ],
+              "answer": "a damp patch on sandstone",
+              "hint": "Water entering the pores leaves a damp patch.",
+              "why": "This sandstone sample lets water in. The slate sample still has a drop on top. This is evidence for this test, not proof that every sandstone or slate behaves the same."
+            }
+          ]
+        },
+        {
+          "type": "widget",
+          "widget": "fairtest",
+          "id": "fair",
+          "title": "Plan a fair water test",
+          "question": "How can we compare two rock samples fairly?",
+          "change": {
+            "options": [
+              "the rock sample",
+              "the size of the drop",
+              "the waiting time"
+            ],
+            "answer": "the rock sample",
+            "hint": "Compare the samples.",
+            "why": "Change only the sample."
+          },
+          "measure": {
+            "options": [
+              "whether water soaks in after one minute",
+              "the colour of the tray",
+              "the weight of the spoon"
+            ],
+            "answer": "whether water soaks in after one minute",
+            "hint": "Observe the water.",
+            "why": "Record whether water soaks in."
+          },
+          "same": {
+            "options": [
+              "drop size and waiting time",
+              "only the rock name",
+              "nothing"
+            ],
+            "answer": "drop size and waiting time",
+            "hint": "Keep the test conditions alike.",
+            "why": "Equal drops and equal waiting times make the comparison fairer."
+          }
+        },
+        {
+          "type": "mcq",
+          "id": "l1",
+          "prompt": "Which property does a scratch test compare?",
+          "answer": "hardness",
+          "choices": [
+            "hardness",
+            "colour",
+            "heaviness"
+          ],
+          "hint": "Can a mark be made?",
+          "explain": "Hardness is resistance to scratching.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "l2",
+          "prompt": "What does permeable mean?",
+          "answer": "lets water in or through",
+          "choices": [
+            "lets water in or through",
+            "always shiny",
+            "cannot be scratched"
+          ],
+          "hint": "Think of water entering pores.",
+          "explain": "Permeable materials allow water to pass into or through them.",
+          "shuffle": true
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Your rock test lab",
+      "jeff": [
+        "Record what happens, even if it surprises you."
+      ],
+      "parent": "Rock samples, a coin or steel nail, a dropper or teaspoon of water, a results table, a tray, a grown-up. A grown-up supervises scratch tests. Do not scratch worktops, tiles or skin. Wear eye awareness if a flake might come off — keep faces back. Wash hands. Do not taste rocks.",
+      "blocks": [
+        {
+          "type": "explain",
+          "id": "e0",
+          "prompt": "Sample A is scratched by a coin. Sample B is not. Which resisted scratching better?",
+          "model": "Sample B resisted scratching better in this test.",
+          "parent": "Listen for evidence from the same coin test."
+        },
+        {
+          "type": "activity",
+          "id": "lab",
+          "title": "Test and record",
+          "steps": [
+            "Ask a grown-up for safe loose samples and a tray. Label them A, B and C on paper.",
+            "Feel each safe surface. Record rough or smooth. Ask the adult to do a gentle scratch test with the same coin on each sample.",
+            "Put equal drops of water on dry samples. Wait one minute for each and record whether the water enters or stays on top.",
+            "Make a table: sample, texture, scratch mark, water result. Group by one property. Wash hands."
+          ],
+          "finish": "You have evidence for three properties."
+        },
+        {
+          "type": "mcq",
+          "id": "e1",
+          "prompt": "Why use the same coin?",
+          "answer": "to compare hardness fairly",
+          "choices": [
+            "to compare hardness fairly",
+            "to make rocks heavier",
+            "to change their colour"
+          ],
+          "hint": "Keep the tool the same.",
+          "explain": "The same tool helps make the comparison fair.",
+          "shuffle": true
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Use the evidence",
+      "jeff": [
+        "A good grouping has a clear reason."
+      ],
+      "parent": "Read the sample observations aloud if needed. A grown-up supervises scratch tests. Do not scratch worktops, tiles or skin. Wear eye awareness if a flake might come off — keep faces back. Wash hands. Do not taste rocks.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "sort",
+          "title": "Group by water test results",
+          "prompt": "Use the observations, not the rock name.",
+          "options": [
+            "water soaked in",
+            "water stayed on top"
+          ],
+          "items": [
+            {
+              "text": "Sample A: a damp patch appeared.",
+              "ans": "water soaked in",
+              "why": "The water entered the sample."
+            },
+            {
+              "text": "Sample B: the drop remained after one minute.",
+              "ans": "water stayed on top",
+              "why": "The drop stayed visible during the test."
+            },
+            {
+              "text": "Sample C: the drop disappeared into the dry sample.",
+              "ans": "water soaked in",
+              "why": "The sample absorbed water."
+            },
+            {
+              "text": "Sample D: the drop was still visible at one minute.",
+              "ans": "water stayed on top",
+              "why": "Record only what was observed."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "p1",
+          "prompt": "Sample A: rough, scratched by coin. B: smooth, not scratched. Which is rough?",
+          "answer": "A",
+          "choices": [
+            "A",
+            "B",
+            "both"
+          ],
+          "hint": "Read the texture result.",
+          "explain": "A was recorded as rough.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "p2",
+          "prompt": "Which resisted the coin scratch?",
+          "answer": "B",
+          "choices": [
+            "B",
+            "A",
+            "neither"
+          ],
+          "hint": "Read the scratch result.",
+          "explain": "B did not show a scratch.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "p3",
+          "prompt": "C: drop soaked in. D: drop stayed. Which lets water in during the test?",
+          "answer": "C",
+          "choices": [
+            "C",
+            "D",
+            "neither"
+          ],
+          "hint": "Read the water result.",
+          "explain": "C let water in.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "p4",
+          "prompt": "Two rocks feel smooth but have different colours. Can we group them by texture?",
+          "answer": "yes",
+          "choices": [
+            "yes",
+            "no",
+            "only if equally heavy"
+          ],
+          "hint": "Choose one property.",
+          "explain": "Both have a smooth texture.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "p5",
+          "prompt": "A large rock is heavier than a small rock. Does that prove it is harder?",
+          "answer": "no",
+          "choices": [
+            "no",
+            "yes",
+            "only if grey"
+          ],
+          "hint": "Weight and hardness differ.",
+          "explain": "Hardness needs a scratch test.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "p6",
+          "prompt": "The drop stays on top for one minute. What can we conclude?",
+          "answer": "water stayed on top during this test",
+          "choices": [
+            "water stayed on top during this test",
+            "the rock is waterproof forever",
+            "the rock is not natural"
+          ],
+          "hint": "Use only the evidence.",
+          "explain": "A short test cannot prove what happens forever.",
+          "shuffle": true
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Earn your Property Grouper sticker",
+      "jeff": [
+        "Show how you can use evidence to group rocks."
+      ],
+      "parent": "Listen for a property and a reason based on results. A grown-up supervises scratch tests. Do not scratch worktops, tiles or skin. Wear eye awareness if a flake might come off — keep faces back. Wash hands. Do not taste rocks.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "What should be equal in a water-drop comparison?",
+          "answer": "drop size and waiting time",
+          "choices": [
+            "drop size and waiting time",
+            "rock type",
+            "rock colour"
+          ],
+          "hint": "Change the sample only.",
+          "explain": "Keep drop size and time the same.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "Which property means rough or smooth?",
+          "answer": "texture",
+          "choices": [
+            "texture",
+            "hardness",
+            "permeability"
+          ],
+          "hint": "Think about the surface.",
+          "explain": "Texture describes a surface.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "Why do we group rocks?",
+          "answer": "to compare shared properties",
+          "choices": [
+            "to compare shared properties",
+            "to make them all the same colour",
+            "to guess their age"
+          ],
+          "hint": "Think about evidence.",
+          "explain": "Grouping helps us compare shared properties.",
+          "shuffle": true
+        },
+        {
+          "type": "explain",
+          "id": "x4",
+          "prompt": "Explain why two samples belong in the same group.",
+          "model": "I grouped A and C because water soaked into both during our test.",
+          "parent": "Accept a grouping supported by a shared recorded property."
+        }
+      ]
+    }
+  ]
+}

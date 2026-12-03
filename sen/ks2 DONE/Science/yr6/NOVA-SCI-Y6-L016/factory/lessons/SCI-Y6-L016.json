@@ -1,0 +1,481 @@
+{
+  "id": "SCI-Y6-L016",
+  "year": 6,
+  "n": 16,
+  "term": 3,
+  "term_name": "Spring 1",
+  "unit": "Evolution and inheritance",
+  "title": "Fossils as evidence of the past",
+  "objective": "I can recognise that fossils provide information about living things that inhabited the Earth millions of years ago, and I can say what a fossil can and cannot tell us.",
+  "desc": "A more careful 'reading' of fossils than Year 3, including change over time and the limits of the record (not every living thing fossilises).",
+  "vocab": "fossil, evidence, inhabit, million, extinct, transition (simple), record, limit",
+  "ws": "Using evidence to support a claim; discussing degree of trust and gaps in a record; interpreting a source.",
+  "exp": "Study two or three fossil examples (ammonites, a leaf fossil, a dinosaur skeleton in a museum photo, or a famous sequence such as horse fossils if you have a clear diagram). For each, write: what we can tell, what we cannot, and how we know it is old. Optional: a virtual or real museum visit with a grown-up. Mary Anning can appear as a scientist spotlight.",
+  "kit": "Fossil photos or a museum visit, a see / infer / cannot-tell table, a grown-up, a reputable source.",
+  "safety": "Do not chip real fossils or collect from protected sites. Wash hands after handling specimens. A grown-up checks sources. Stay respectful if a family is sensitive about deep time, and still present the scientific evidence.",
+  "adult": "yes",
+  "ix": "Evidence-cards on a timeline. Practice: a strong vs a weak fossil claim. Exit: fossils are one key source of information about living things from millions of years ago, and the record has gaps.",
+  "misc": "Every living thing becomes a fossil; a fossil is always a complete skeleton of a dinosaur; if there is a gap in the record, the idea of change over time is ruined; fossils were planted; Mary Anning is a fictional character; you can tell an animal's colour and voice from every fossil; a fossil is the living thing, still asleep.",
+  "skin": "older",
+  "sticker": {
+    "emoji": "🦴",
+    "label": "Fossil Evidence"
+  },
+  "images": [
+    {
+      "file": "SCI-Y6-L016-learn.webp",
+      "slot": "learn",
+      "widget": "scene",
+      "aspect": "16:9",
+      "shows": "A single clear teaching scene for “Fossils as evidence of the past” (Evolution and inheritance). A more careful 'reading' of fossils than Year 3, including change over time and the limits of the record (not every living thing fossilises). Show the key idea in one picture a Year 6 child can read at a glance. Faces on objects where it makes sense. No words.",
+      "prompt": "A clean flat vector cartoon for older primary children (Years 5–6), bold outlines, navy and teal palette (soft slate or #071326 background, accents #22d3ee, #a3e635, #fde047). Friendly but less babyish faces on objects where it makes sense. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. A single clear teaching scene for the lesson idea, uncluttered, with the key objects large and obvious. A single clear teaching scene for “Fossils as evidence of the past” (Evolution and inheritance). A more careful 'reading' of fossils than Year 3, including change over time and the limits of the record (not every living thing fossilises). Show the key idea in one picture a Year 6 child can read at a glance. Faces on objects where it makes sense. No words. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+      "hotspots": [],
+      "hotspot_notes": "No hotspots required."
+    }
+  ],
+  "lesson": 16,
+  "subject": "Science",
+  "strand": "Evolution and inheritance",
+  "subtitle": "I can recognise that fossils provide information about living things that inhabited the Earth millions of years ago, and I can say what a fossil can and cannot tell us.",
+  "chips": [
+    "Fossils",
+    "Evidence",
+    "Deep time"
+  ],
+  "objects": "cookies",
+  "source": "NOVA KS2 Science V2 curriculum; lesson 016.",
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "Open the rock record",
+      "jeff": [
+        "A fossil is preserved evidence of life from the past. Imagine opening a book made of rock!",
+        "Today we will learn to read that evidence carefully, including what it cannot tell us."
+      ],
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "Which could be a fossil?",
+          "answer": "An ancient footprint preserved in rock",
+          "choices": [
+            "An ancient footprint preserved in rock",
+            "A freshly fallen leaf",
+            "A plastic dinosaur",
+            "A photograph taken yesterday"
+          ],
+          "hint": "Think of preserved traces of past life.",
+          "explain": "A footprint can be a **trace fossil**."
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "What does extinct mean?",
+          "answer": "No living members of a species remain",
+          "choices": [
+            "An animal is asleep",
+            "No living members of a species remain",
+            "An animal moved away",
+            "A rock is broken"
+          ],
+          "hint": "Think of ammonites.",
+          "explain": "An extinct species has no living members."
+        },
+        {
+          "type": "mcq",
+          "id": "s3",
+          "prompt": "Which is evidence rather than a guess?",
+          "answer": "A shell shape preserved in rock",
+          "choices": [
+            "An imagined dinosaur voice",
+            "A story about a dragon",
+            "A shell shape preserved in rock",
+            "A made-up fossil age"
+          ],
+          "hint": "Look for something observable.",
+          "explain": "The fossil shape is physical **evidence**."
+        }
+      ],
+      "parent": "Do not chip real fossils or collect from protected sites. Wash hands after handling specimens. A grown-up checks sources. Stay respectful if a family is sensitive about deep time, and still present the scientific evidence. Discuss the difference between a fossil and a living organism."
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "Read the layers",
+      "jeff": [
+        "Sediment can bury remains or traces. Over long periods, some become preserved as fossils; most living things never fossilise.",
+        "In undisturbed sedimentary layers, lower layers are usually older. Scientists also use other evidence and dating methods to estimate ages."
+      ],
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "l-pic",
+          "title": "Inspect the fossil record",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y6-L016-learn.webp",
+          "alt": "Illustrated sedimentary rock layers containing a partial dinosaur skeleton, a leaf impression and an ammonite shell. Illustrative, not actual dated strata.",
+          "labels": [
+            "Partial skeleton",
+            "Leaf impression",
+            "Ammonite shell"
+          ],
+          "targets": [
+            {
+              "id": "bones",
+              "label": "Partial skeleton",
+              "x_pct": 74,
+              "y_pct": 27,
+              "x": 296,
+              "y": 81,
+              "hint": "Look for the bones in the upper layer."
+            },
+            {
+              "id": "leaf",
+              "label": "Leaf impression",
+              "x_pct": 40,
+              "y_pct": 53,
+              "x": 160,
+              "y": 159,
+              "hint": "Look for the leaf shape and veins."
+            },
+            {
+              "id": "shell",
+              "label": "Ammonite shell",
+              "x_pct": 28,
+              "y_pct": 77,
+              "x": 112,
+              "y": 231,
+              "hint": "Find the spiral shell in the lower layer."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "l1",
+          "prompt": "What can a leaf impression directly show?",
+          "answer": "The shape and visible vein pattern",
+          "choices": [
+            "The exact scent of the leaf",
+            "The shape and visible vein pattern",
+            "The exact original colour",
+            "The sound of its tree"
+          ],
+          "hint": "Look at the preserved features.",
+          "explain": "The shape and veins are observable evidence."
+        },
+        {
+          "type": "mcq",
+          "id": "l2",
+          "prompt": "Why are there gaps in the fossil record?",
+          "answer": "Most organisms decay without becoming fossils",
+          "choices": [
+            "Every organism becomes a fossil",
+            "Fossils are always complete",
+            "Most organisms decay without becoming fossils",
+            "Only dinosaurs existed in the past"
+          ],
+          "hint": "Preservation needs suitable conditions.",
+          "explain": "Fossilisation is uncommon; the record is incomplete."
+        },
+        {
+          "type": "mcq",
+          "id": "l3",
+          "prompt": "In undisturbed sedimentary layers, which is usually oldest?",
+          "answer": "The lowest layer",
+          "choices": [
+            "The highest layer",
+            "The most colourful layer",
+            "The layer with the biggest fossil",
+            "The lowest layer"
+          ],
+          "hint": "Sediments usually accumulate on top of earlier deposits.",
+          "explain": "Lower undisturbed layers are generally older."
+        },
+        {
+          "type": "explain",
+          "id": "l4",
+          "prompt": "Explain how a fossil can help us learn about an extinct animal.",
+          "model": "Its preserved features, such as teeth or shell shape, provide **evidence** about its body. It may not reveal its colour or voice.",
+          "parent": "Listen for a claim supported by evidence, in the learner’s own words."
+        }
+      ],
+      "parent": "Do not chip real fossils or collect from protected sites. Wash hands after handling specimens. A grown-up checks sources. Stay respectful if a family is sensitive about deep time, and still present the scientific evidence. Illustration is schematic, not a real site or a dated sequence. Fossils need not be bones; discuss traces and impressions."
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "See, infer, or cannot tell",
+      "jeff": [
+        "An observation is what we can see. An inference is a reasoned idea based on evidence.",
+        "A spiral ammonite shell and similar fossils in marine rocks support the inference that ammonites inhabited ancient seas."
+      ],
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "e-sort",
+          "title": "Make an evidence table",
+          "prompt": "Choose the best group for each card.",
+          "options": [
+            "See",
+            "Infer",
+            "Cannot tell from this alone"
+          ],
+          "items": [
+            {
+              "text": "A fossil shell has a spiral shape.",
+              "ans": "See",
+              "why": "The spiral is visible."
+            },
+            {
+              "text": "The shell and marine rock suggest an ancient sea.",
+              "ans": "Infer",
+              "why": "The fossil and rock together support a habitat inference."
+            },
+            {
+              "text": "The ammonite made a particular sound.",
+              "ans": "Cannot tell from this alone",
+              "why": "The shell does not preserve its sound."
+            },
+            {
+              "text": "The leaf imprint has branching veins.",
+              "ans": "See",
+              "why": "The vein pattern is visible."
+            },
+            {
+              "text": "The dinosaur had a specific skin colour.",
+              "ans": "Cannot tell from this alone",
+              "why": "These bones do not preserve skin colour."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "e1",
+          "prompt": "Which claim is best supported by a skeleton with sharp teeth?",
+          "answer": "Its teeth could help it cut food",
+          "choices": [
+            "It was definitely green",
+            "It never slept",
+            "Its teeth could help it cut food",
+            "It made a loud roar"
+          ],
+          "hint": "Consider the shape of the teeth.",
+          "explain": "Sharp teeth may indicate a way of feeding; other evidence helps test that inference."
+        },
+        {
+          "type": "mcq",
+          "id": "e2",
+          "prompt": "What else would help estimate a fossil’s age?",
+          "answer": "The rock layer and reliable dating evidence",
+          "choices": [
+            "Its colour alone",
+            "Its weight alone",
+            "A fictional story",
+            "The rock layer and reliable dating evidence"
+          ],
+          "hint": "Geologists investigate rocks and their ages.",
+          "explain": "Rock layers and dating evidence help scientists estimate ages."
+        },
+        {
+          "type": "mcq",
+          "id": "e3",
+          "prompt": "Who was Mary Anning?",
+          "answer": "A real fossil collector and pioneering palaeontologist",
+          "choices": [
+            "A real fossil collector and pioneering palaeontologist",
+            "A fictional dinosaur",
+            "An ammonite species",
+            "An invented museum mascot"
+          ],
+          "hint": "She made important discoveries in Dorset.",
+          "explain": "Mary Anning discovered and studied important fossils in the early nineteenth century."
+        }
+      ],
+      "parent": "Do not chip real fossils or collect from protected sites. Wash hands after handling specimens. A grown-up checks sources. Stay respectful if a family is sensitive about deep time, and still present the scientific evidence. Use museum photographs with a grown-up; the illustrated examples are teaching models, not specimen photos."
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Build a strong fossil claim",
+      "jeff": [
+        "Use three evidence cards from this imagined site: lower ammonite layer, middle leaf layer, upper skeleton layer.",
+        "Order them from oldest to youngest, assuming undisturbed layers. Then decide which claims the evidence supports."
+      ],
+      "blocks": [
+        {
+          "type": "order",
+          "id": "p-order",
+          "prompt": "Order the imagined rock layers from oldest to youngest.",
+          "items": [
+            "Upper skeleton layer",
+            "Lower ammonite layer",
+            "Middle leaf layer"
+          ],
+          "answer": [
+            "Lower ammonite layer",
+            "Middle leaf layer",
+            "Upper skeleton layer"
+          ],
+          "hint": "In this undisturbed example, start at the bottom.",
+          "explain": "Lower ammonite layer → middle leaf layer → upper skeleton layer."
+        },
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "p-sort",
+          "title": "Strong or unsupported claim?",
+          "prompt": "Choose the best group for each card.",
+          "options": [
+            "Supported by the stated evidence",
+            "Not supported by the stated evidence"
+          ],
+          "items": [
+            {
+              "text": "A leaf imprint shows the leaf had veins.",
+              "ans": "Supported by the stated evidence",
+              "why": "Veins are visible."
+            },
+            {
+              "text": "The incomplete skeleton proves the animal had no legs.",
+              "ans": "Not supported by the stated evidence",
+              "why": "Missing bones are not proof of missing limbs."
+            },
+            {
+              "text": "Different fossil forms in dated layers provide evidence of change over time.",
+              "ans": "Supported by the stated evidence",
+              "why": "Comparing dated fossil evidence helps investigate changes."
+            },
+            {
+              "text": "One empty rock layer proves no life existed anywhere then.",
+              "ans": "Not supported by the stated evidence",
+              "why": "Preservation and discovery are incomplete."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "p1",
+          "prompt": "Why might a soft-bodied animal leave no fossil?",
+          "answer": "It may decay before being preserved",
+          "choices": [
+            "It never lived",
+            "It may decay before being preserved",
+            "Its colour was too bright",
+            "Only living animals fossilise"
+          ],
+          "hint": "Soft tissues often decay.",
+          "explain": "Soft-bodied organisms can fossilise, but preservation is less common."
+        },
+        {
+          "type": "mcq",
+          "id": "p2",
+          "prompt": "Which statement about transitional fossils is careful?",
+          "answer": "Some show features shared with earlier and later groups",
+          "choices": [
+            "They must be half of two living animals",
+            "They prove all species fossilised",
+            "Some show features shared with earlier and later groups",
+            "They are always perfectly preserved"
+          ],
+          "hint": "Think about features compared across time.",
+          "explain": "Transitional fossils help scientists investigate changes in groups over time."
+        },
+        {
+          "type": "mcq",
+          "id": "p3",
+          "prompt": "Which source would be strongest for a fossil claim?",
+          "answer": "A museum specimen record with its location and rock layer",
+          "choices": [
+            "An anonymous picture with no context",
+            "A made-up story",
+            "A guess based on the fossil’s size",
+            "A museum specimen record with its location and rock layer"
+          ],
+          "hint": "Check the source and its evidence.",
+          "explain": "A documented specimen is more trustworthy than an unsupported claim."
+        },
+        {
+          "type": "input",
+          "id": "p4",
+          "prompt": "Complete: The fossil record has ____ because not every organism fossilises.",
+          "answer": "gaps",
+          "inputmode": "text",
+          "hint": "A word meaning missing parts.",
+          "explain": "The fossil record has **gaps**."
+        },
+        {
+          "type": "explain",
+          "id": "p5",
+          "prompt": "Choose a fossil image. Tell your grown-up what you see, what you infer and what you cannot tell.",
+          "model": "For an ammonite: I see a spiral shell. With marine-rock evidence, I infer it lived in the sea. I cannot tell its exact colour from this alone.",
+          "parent": "Listen for a claim supported by evidence, in the learner’s own words."
+        }
+      ],
+      "parent": "Do not chip real fossils or collect from protected sites. Wash hands after handling specimens. A grown-up checks sources. Stay respectful if a family is sensitive about deep time, and still present the scientific evidence. Optional grown-up-guided enquiry: choose two or three documented museum fossil images and record see / infer / cannot tell / age evidence for each. Never chip or remove fossils from protected sites."
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Evidence with limits",
+      "jeff": [
+        "Fossils show that different living things inhabited Earth millions of years ago. Comparing dated fossils helps scientists investigate evolution.",
+        "A missing page does not make the rest of the rock record useless. Good scientists explain both evidence and uncertainty."
+      ],
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "What is a fossil?",
+          "answer": "Preserved remains or traces of past life",
+          "choices": [
+            "A living animal asleep in rock",
+            "Preserved remains or traces of past life",
+            "Any stone at all",
+            "Only a complete dinosaur skeleton"
+          ],
+          "hint": "Think of a footprint or leaf imprint.",
+          "explain": "Fossils include preserved remains and traces."
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "Why is the fossil record incomplete?",
+          "answer": "Not all organisms are preserved or discovered",
+          "choices": [
+            "No organisms lived long ago",
+            "All fossils are complete skeletons",
+            "Not all organisms are preserved or discovered",
+            "Every fossil was planted"
+          ],
+          "hint": "Think of decay and discovery.",
+          "explain": "Fossilisation and discovery are incomplete; evidence still supports scientific claims."
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "Which claim is strongest from a fossil footprint alone?",
+          "answer": "An organism left a trace of movement",
+          "choices": [
+            "Its exact colour is known",
+            "Its voice is known",
+            "Its full skeleton is known",
+            "An organism left a trace of movement"
+          ],
+          "hint": "A footprint preserves a trace, not everything.",
+          "explain": "A footprint is evidence of an organism moving across a surface."
+        },
+        {
+          "type": "explain",
+          "id": "x4",
+          "prompt": "Explain why fossils are important, and give one limitation.",
+          "model": "Fossils are **evidence** of past life and change over time. The record has **gaps** because many organisms never fossilise.",
+          "parent": "Listen for a claim supported by evidence, in the learner’s own words."
+        }
+      ],
+      "parent": "Do not chip real fossils or collect from protected sites. Wash hands after handling specimens. A grown-up checks sources. Stay respectful if a family is sensitive about deep time, and still present the scientific evidence. Listen for evidence and limits, and avoid implying that gaps invalidate all fossil evidence."
+    }
+  ]
+}

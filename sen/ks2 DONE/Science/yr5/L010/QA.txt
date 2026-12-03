@@ -1,0 +1,6 @@
+Factory build PASS: 23 tracked items, 5 stages.
+Image check PASS. Original generated WebP; seven hotspots inspected against the image.
+Original templates and engine unchanged.
+Parent-led; no personal information requested; non-graphic art.
+Artwork shown using supported labeldiag before scisort because scisort does not display images.
+Browser harness BLOCKED: ERR_BLOCKED_BY_ADMINISTRATOR; interaction, narration and responsive behavior not verified.

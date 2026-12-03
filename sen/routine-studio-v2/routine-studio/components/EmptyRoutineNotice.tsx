@@ -1,0 +1,1 @@
+interface EmptyRoutineNoticeProps{title:string;body:string;cta:string;onBack:()=>void}export default function EmptyRoutineNotice({title,body,cta,onBack}:EmptyRoutineNoticeProps){return <section className="quiet"><h2>{title}</h2><p>{body}</p><button className="primary" onClick={onBack}>{cta}</button></section>;}

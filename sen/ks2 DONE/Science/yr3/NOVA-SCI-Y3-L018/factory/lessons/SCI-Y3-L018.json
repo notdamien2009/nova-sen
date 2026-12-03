@@ -1,0 +1,573 @@
+{
+  "id": "SCI-Y3-L018",
+  "year": 3,
+  "lesson": 18,
+  "subject": "Science",
+  "strand": "Rocks",
+  "title": "Looking closely at rocks",
+  "subtitle": "I can observe and describe rocks by their appearance: colour, texture, grains and whether they have layers or crystals.",
+  "chips": [
+    "Rocks",
+    "Observation",
+    "🔬 Science"
+  ],
+  "skin": "younger",
+  "objects": "cookies",
+  "sticker": {
+    "emoji": "🔎",
+    "label": "Rock Detective"
+  },
+  "source": "NOVA KS2 Science production kit v2",
+  "curriculum_plan": {
+    "id": "SCI-Y3-L018",
+    "year": 3,
+    "n": 18,
+    "term": 3,
+    "term_name": "Spring 1",
+    "unit": "Rocks",
+    "title": "Looking closely at rocks",
+    "objective": "I can observe and describe rocks by their appearance: colour, texture, grains and whether they have layers or crystals.",
+    "desc": "A close-up 'rock detective' start to the unit, using real samples or a careful look at local stone.",
+    "vocab": "rock, texture, grain, crystal, layer, observe, appearance, sample",
+    "ws": "Making systematic and careful observations; recording with drawings and simple scientific language.",
+    "exp": "Look closely at 3–5 rocks or bits of stone (a pebble, a piece of brick, a limestone or chalk fragment, a granite kitchen-chip if you have one, a slate tile). Use a hand lens or camera zoom. Draw and describe each one. Do not smash rocks.",
+    "kit": "A small collection of rocks or masonry offcuts you already have, a hand lens or phone camera, paper, a pencil, a tray.",
+    "safety": "A grown-up helps collect only loose pieces — never hammer walls, cliffs or gravestones. Do not smash rocks (chips can fly). Wash hands after handling. Watch for sharp edges.",
+    "adult": "yes",
+    "ix": "Learn: how to look (colour, grains, layers, holes, shine). Label close-up photos. Practice: match descriptions to samples. Exit: a word bank for later grouping.",
+    "misc": "All rocks are the same grey stuff; brick and concrete are types of natural rock (they are made materials that may contain rock); if it is hard it is metal; sand is not made from rock; rocks that look different cannot be grouped.",
+    "skin": "younger",
+    "sticker": "🔍 Rock Detective",
+    "images": [
+      {
+        "file": "SCI-Y3-L018-learn.webp",
+        "slot": "learn",
+        "widget": "scene",
+        "aspect": "16:9",
+        "shows": "A single clear teaching scene for “Looking closely at rocks” (Rocks). A close-up 'rock detective' start to the unit, using real samples or a careful look at local stone. Show the key idea in one picture a Year 3 child can read at a glance. Faces on objects where it makes sense. No words.",
+        "prompt": "A bright children's-book cartoon illustration, clean flat vector style, bold outlines, soft mint (#E7F7F4) and cream background, teal accents (#0F8F83), leaf green (#29d17a), sun yellow (#ffd34d), terracotta pots (#c9844a). Give friendly faces (simple oval eyes and a clear smile or sad/wilted mouth, optional rosy cheeks) to objects where it makes sense: plants, the Sun, lamps, torches, pots, watering cans, bulbs, cells (batteries), switches, magnets, musical instruments, friendly planets. Happy faces when things are healthy, lit, complete or working; sad or droopy faces when things are in the dark, wilted, empty or broken. No text, no letters, no written labels, no people, no watermarks, no photorealism. Aspect ratio 16:9, wide landscape. A single clear teaching scene for the lesson idea, uncluttered, with the key objects large and obvious. A single clear teaching scene for “Looking closely at rocks” (Rocks). A close-up 'rock detective' start to the unit, using real samples or a careful look at local stone. Show the key idea in one picture a Year 3 child can read at a glance. Faces on objects where it makes sense. No words. Do not draw any words, letters, numbers (except a simple + and − on a cell), captions or watermarks.",
+        "hotspots": [],
+        "hotspot_notes": "No hotspots required."
+      }
+    ]
+  },
+  "stages": [
+    {
+      "key": "start",
+      "label": "Start",
+      "title": "Rock detective",
+      "jeff": [
+        "Hello, rock detective! Our clues are hiding in plain sight. Let us investigate them without breaking a single rock."
+      ],
+      "parent": "Ask for descriptions rather than rock names. Prepare a tray of safe samples. A grown-up helps collect only loose pieces — never hammer walls, cliffs or gravestones. Do not smash rocks (chips can fly). Wash hands after handling. Watch for sharp edges.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "s1",
+          "prompt": "Which tool helps you see tiny details?",
+          "answer": "hand lens",
+          "choices": [
+            "hand lens",
+            "ruler",
+            "weighing scales"
+          ],
+          "hint": "Which tool makes details look bigger?",
+          "explain": "A **hand lens** magnifies small details.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "s2",
+          "prompt": "Which is a natural rock?",
+          "answer": "granite",
+          "choices": [
+            "granite",
+            "plastic",
+            "brick"
+          ],
+          "hint": "Think of material found in nature.",
+          "explain": "Granite is natural rock. Brick is made by people.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "s3",
+          "prompt": "Which is an observation?",
+          "answer": "the pebble is grey",
+          "choices": [
+            "the pebble is grey",
+            "the pebble is lucky",
+            "the pebble is my favourite"
+          ],
+          "hint": "Choose a clue you can see.",
+          "explain": "An **observation** describes something we notice.",
+          "shuffle": true
+        }
+      ]
+    },
+    {
+      "key": "learn",
+      "label": "Learn",
+      "title": "Look like a scientist",
+      "jeff": [
+        "A rock has more clues than a detective story! Look for colours, surfaces and tiny details before guessing its name."
+      ],
+      "parent": "Use the illustration to teach descriptive vocabulary. Distinguish visible sheets from how a rock formed. A grown-up helps collect only loose pieces — never hammer walls, cliffs or gravestones. Do not smash rocks (chips can fly). Wash hands after handling. Watch for sharp edges.",
+      "blocks": [
+        {
+          "type": "board",
+          "id": "board",
+          "title": "Five clues in a rock",
+          "concepts": [
+            {
+              "title": "Look, zoom, describe",
+              "keyWords": "**Colour, texture, grains, layers, crystals**",
+              "remember": "Describe what you observe before deciding what a rock is.",
+              "watch": "Rocks can have many colours. A shiny rock is not necessarily metal.",
+              "scene": {
+                "type": "cards",
+                "items": [
+                  "Colour",
+                  "Texture",
+                  "Grains",
+                  "Layers",
+                  "Crystals"
+                ],
+                "hidden": true
+              },
+              "beats": [
+                {
+                  "say": "Start with colour. A rock may be grey, white, pink or several colours together.",
+                  "write": "**Colour**: what colours can you see?",
+                  "do": [
+                    {
+                      "show": 0
+                    }
+                  ]
+                },
+                {
+                  "say": "Next notice its texture. A pebble may be smooth, while another rock looks rough.",
+                  "write": "**Texture**: smooth, rough or grainy.",
+                  "do": [
+                    {
+                      "show": 1
+                    }
+                  ]
+                },
+                {
+                  "say": "Look closely for tiny pieces called grains. Some rocks have grains too small to see easily.",
+                  "write": "**Grains**: small pieces in a rock.",
+                  "do": [
+                    {
+                      "show": 2
+                    }
+                  ]
+                },
+                {
+                  "say": "Some rocks show bands or split into thin sheets. Look for lines or layers.",
+                  "write": "**Layers**: visible bands or sheets.",
+                  "do": [
+                    {
+                      "show": 3
+                    }
+                  ]
+                },
+                {
+                  "say": "Granite often has visible crystals. They can look like shiny or coloured pieces fitted together.",
+                  "write": "**Crystals**: solid minerals with an ordered structure.",
+                  "do": [
+                    {
+                      "show": 4
+                    }
+                  ]
+                },
+                {
+                  "say": "A rock has pink, black and white flecks. Which tool would help you examine them?",
+                  "write": "Choose your detective tool.",
+                  "predict": {
+                    "q": "How can you see tiny grains more clearly?",
+                    "choices": [
+                      "use a hand lens",
+                      "turn the lights off",
+                      "measure its length"
+                    ],
+                    "answer": "use a hand lens"
+                  },
+                  "do": []
+                },
+                {
+                  "say": "A hand lens helps you spot small details. Record what you see, including any holes or shiny parts.",
+                  "write": "**Observe** carefully, then record your clues.",
+                  "do": [
+                    {
+                      "ring": 2
+                    },
+                    {
+                      "ring": 4
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "widget",
+          "widget": "labeldiag",
+          "id": "art",
+          "title": "Spot the rock clues",
+          "diagram": "plant",
+          "image_file": "art/SCI-Y3-L018-learn.webp",
+          "alt": "Four rocks on a tray: rounded grey pebble, speckled granite, sheet-like slate and pale rough rock. A lens magnifies granite crystals.",
+          "prompt": "Match each highlighted sample or detail to its description.",
+          "labels": [
+            "smooth pebble",
+            "speckled rock",
+            "thin sheets",
+            "pale rough rock",
+            "magnified crystals"
+          ],
+          "targets": [
+            {
+              "id": "r0",
+              "label": "smooth pebble",
+              "x": 180,
+              "y": 100,
+              "x_pct": 19,
+              "y_pct": 33,
+              "hint": "Find the rounded grey sample."
+            },
+            {
+              "id": "r1",
+              "label": "speckled rock",
+              "x": 180,
+              "y": 100,
+              "x_pct": 45,
+              "y_pct": 32,
+              "hint": "Look for the large rock with several colours."
+            },
+            {
+              "id": "r2",
+              "label": "thin sheets",
+              "x": 180,
+              "y": 100,
+              "x_pct": 27,
+              "y_pct": 71,
+              "hint": "Look for the flat stacked edges."
+            },
+            {
+              "id": "r3",
+              "label": "pale rough rock",
+              "x": 180,
+              "y": 100,
+              "x_pct": 66,
+              "y_pct": 72,
+              "hint": "Find the white uneven sample."
+            },
+            {
+              "id": "r4",
+              "label": "magnified crystals",
+              "x": 180,
+              "y": 100,
+              "x_pct": 67,
+              "y_pct": 23,
+              "hint": "Look inside the magnifying glass."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "l1",
+          "prompt": "What does texture describe?",
+          "answer": "how a surface looks or feels",
+          "choices": [
+            "how a surface looks or feels",
+            "how old a rock is",
+            "how much a rock costs"
+          ],
+          "hint": "Think of rough and smooth.",
+          "explain": "**Texture** describes the surface.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "l2",
+          "prompt": "Which clue describes a crystal?",
+          "answer": "a visible mineral piece",
+          "choices": [
+            "a visible mineral piece",
+            "a painted label",
+            "a shadow beside a rock"
+          ],
+          "hint": "Look at the enlarged granite.",
+          "explain": "Some rocks contain visible **crystals**.",
+          "shuffle": true
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "label": "Examples",
+      "title": "Record your rock clues",
+      "jeff": [
+        "Time for fieldwork at your table. A good scientist records what is actually there, even when a sample surprises them."
+      ],
+      "parent": "Kit: A small collection of rocks or masonry offcuts you already have, a hand lens or phone camera, paper, a pencil, a tray. Use the illustration if no safe samples are available. Listen for two or more precise observations. A grown-up helps collect only loose pieces — never hammer walls, cliffs or gravestones. Do not smash rocks (chips can fly). Wash hands after handling. Watch for sharp edges.",
+      "blocks": [
+        {
+          "type": "explain",
+          "id": "e0",
+          "prompt": "Describe the speckled rock in the picture.",
+          "model": "I see pink, white and dark pieces. Its surface looks uneven. The lens shows visible crystals.",
+          "starter": "I can see…",
+          "parent": "Listen for colour and texture or crystal detail."
+        },
+        {
+          "type": "activity",
+          "id": "survey",
+          "title": "Rock detective notebook",
+          "steps": [
+            "Ask a grown-up for 3–5 safe loose samples. Put them on a tray.",
+            "Draw each sample and give it a letter.",
+            "Use a hand lens or camera zoom. Record colour, texture, grains, layers, holes or shine.",
+            "Compare two samples. Record one similarity and one difference. Wash your hands."
+          ],
+          "finish": "Your drawings and descriptions are scientific evidence."
+        },
+        {
+          "type": "mcq",
+          "id": "e1",
+          "prompt": "Two rocks are grey. One is smooth and one is rough. What differs?",
+          "answer": "texture",
+          "choices": [
+            "texture",
+            "colour",
+            "both are grey"
+          ],
+          "hint": "Compare their surfaces.",
+          "explain": "Their **texture** differs.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "e2",
+          "prompt": "You see no grains through your lens. What should you record?",
+          "answer": "no grains visible",
+          "choices": [
+            "no grains visible",
+            "this rock has no grains at all",
+            "all grains are black"
+          ],
+          "hint": "Record only what you can see.",
+          "explain": "Some grains are too small to see. Record your observation.",
+          "shuffle": true
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "label": "Practice",
+      "title": "Match the evidence",
+      "jeff": [
+        "Jeff has muddled his notebook. Match each clue to the best description, then help him fix his rock facts."
+      ],
+      "parent": "Ask the child to explain which clue supports each answer. A grown-up helps collect only loose pieces — never hammer walls, cliffs or gravestones. Do not smash rocks (chips can fly). Wash hands after handling. Watch for sharp edges.",
+      "blocks": [
+        {
+          "type": "widget",
+          "widget": "scisort",
+          "id": "sort",
+          "title": "Which kind of clue?",
+          "prompt": "Sort each observation by the feature it describes.",
+          "options": [
+            "colour",
+            "texture",
+            "layers",
+            "grains or crystals"
+          ],
+          "items": [
+            {
+              "text": "Pink and white",
+              "ans": "colour",
+              "why": "These are colours."
+            },
+            {
+              "text": "Smooth and rounded surface",
+              "ans": "texture",
+              "why": "Smooth describes texture."
+            },
+            {
+              "text": "Thin visible sheets",
+              "ans": "layers",
+              "why": "Sheets are a layering clue."
+            },
+            {
+              "text": "Tiny fitted mineral pieces",
+              "ans": "grains or crystals",
+              "why": "These are visible mineral details."
+            },
+            {
+              "text": "Rough surface",
+              "ans": "texture",
+              "why": "Rough describes texture."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "id": "p1",
+          "prompt": "Which description best matches the slate in the picture?",
+          "answer": "dark with thin sheets",
+          "choices": [
+            "dark with thin sheets",
+            "white with large pink crystals",
+            "round and smooth"
+          ],
+          "hint": "Look at the lower left sample.",
+          "explain": "Slate can split into thin sheets.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "p2",
+          "prompt": "A rock is shiny and hard. Must it be metal?",
+          "answer": "no, minerals in rocks can shine",
+          "choices": [
+            "no, minerals in rocks can shine",
+            "yes, all shiny things are metal",
+            "yes, all hard things are metal"
+          ],
+          "hint": "Think of sparkling granite.",
+          "explain": "Some minerals are shiny; shine alone does not identify metal.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "p3",
+          "prompt": "Which material is made by people?",
+          "answer": "concrete",
+          "choices": [
+            "concrete",
+            "granite",
+            "natural limestone"
+          ],
+          "hint": "Which material is mixed and manufactured?",
+          "explain": "Concrete is a made material and can contain pieces of rock.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "p4",
+          "prompt": "What can many sand grains be made from?",
+          "answer": "small pieces of rock or minerals",
+          "choices": [
+            "small pieces of rock or minerals",
+            "only tiny pieces of plastic",
+            "only soil from plants"
+          ],
+          "hint": "Think of very small mineral pieces.",
+          "explain": "Many sands contain tiny pieces of rock or minerals.",
+          "shuffle": true
+        },
+        {
+          "type": "input",
+          "id": "p5",
+          "prompt": "A surface that is not smooth may be _____.",
+          "answer": "rough",
+          "hint": "Use the texture word starting with r.",
+          "explain": "**Rough** describes a texture.",
+          "inputmode": "text"
+        },
+        {
+          "type": "mcq",
+          "id": "p6",
+          "prompt": "Can a pink rock and a grey rock belong in the same smooth-surface group?",
+          "answer": "yes, if both are smooth",
+          "choices": [
+            "yes, if both are smooth",
+            "no, colours must match",
+            "no, all rocks are grey"
+          ],
+          "hint": "Which feature is the group based on?",
+          "explain": "Rocks can share one feature while differing in another.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "p7",
+          "prompt": "Which note gives the most useful evidence?",
+          "answer": "white, rough, with tiny holes",
+          "choices": [
+            "white, rough, with tiny holes",
+            "a nice rock",
+            "probably very old"
+          ],
+          "hint": "Choose details you can observe.",
+          "explain": "Precise observations help us compare samples.",
+          "shuffle": true
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "label": "Exit",
+      "title": "Earn your Rock Detective sticker",
+      "jeff": [
+        "You have collected clues like a real scientist. Now show that you can describe a rock without guessing its name."
+      ],
+      "parent": "Listen for precise evidence, including colour, texture and visible structure. A grown-up helps collect only loose pieces — never hammer walls, cliffs or gravestones. Do not smash rocks (chips can fly). Wash hands after handling. Watch for sharp edges.",
+      "blocks": [
+        {
+          "type": "mcq",
+          "id": "x1",
+          "prompt": "Which word means a small piece within a rock?",
+          "answer": "grain",
+          "choices": [
+            "grain",
+            "layer",
+            "colour"
+          ],
+          "hint": "Think of a tiny piece.",
+          "explain": "A **grain** is a small piece within a rock.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "x2",
+          "prompt": "Which is a useful way to record a rock?",
+          "answer": "draw it and label visible features",
+          "choices": [
+            "draw it and label visible features",
+            "guess its age",
+            "record only its size"
+          ],
+          "hint": "Think of the notebook investigation.",
+          "explain": "Drawings and descriptions record observations.",
+          "shuffle": true
+        },
+        {
+          "type": "mcq",
+          "id": "x3",
+          "prompt": "Which statement about rocks is true?",
+          "answer": "rocks can differ in colour and texture",
+          "choices": [
+            "rocks can differ in colour and texture",
+            "all rocks are grey",
+            "all rocks have visible crystals"
+          ],
+          "hint": "Recall the four samples.",
+          "explain": "Rocks have different appearances.",
+          "shuffle": true
+        },
+        {
+          "type": "explain",
+          "id": "x4",
+          "prompt": "Describe one rock using three observation words.",
+          "model": "My sample is grey, smooth and speckled. I cannot see any layers.",
+          "starter": "I can see…",
+          "parent": "Accept any accurate observations about the chosen sample; the model is only an example."
+        }
+      ]
+    }
+  ]
+}
