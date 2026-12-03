@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F6F1E8">
+<title>NOVA SEN — Product &amp; Launch Plan</title>
+<style>
+:root {
+  --bg: #F6F1E8;
+  --bg-2: #EFE8DA;
+  --paper: #FFFCF7;
+  --card: #FFFFFF;
+  --ink: #1C1914;
+  --ink-2: #3D3830;
+  --ink-3: #6A6358;
+  --line: #E4DCCE;
+  --line-2: #D3C9B6;
+  --accent: #215E54;
+  --accent-2: #2F6F8A;
+  --accent-soft: #E3F0EC;
+  --accent2-soft: #E4EEF3;
+  --gold: #8B6914;
+  --gold-soft: #F4E8C8;
+  --warn: #7A4E10;
+  --warn-soft: #F8E8CC;
+  --danger: #7A2E2E;
+  --ok: #1B5C40;
+  --ok-soft: #DCEEE4;
+  --cream: #FBF3E3;
+  --shadow: 0 1px 2px rgba(28,25,20,.05), 0 10px 28px rgba(28,25,20,.07);
+  --radius: 16px;
+  --pad: 20px;
+  --max: 720px;
+  --nav-h: 0px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 7.5rem; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  padding-bottom: 4rem;
+}
+img, svg { max-width: 100%; height: auto; display: block; }
+a { color: var(--accent); }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+  outline: 3px solid var(--accent-2);
+  outline-offset: 2px;
+}
+.wrap { width: min(var(--max), calc(100% - 32px)); margin: 0 auto; }
+header.top {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(246, 241, 232, .92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+  padding: calc(10px + env(safe-area-inset-top)) 0 10px;
+}
+.brand {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-bottom: 8px;
+}
+.brand h1 {
+  margin: 0;
+  font-size: 1.05rem;
+  letter-spacing: -.02em;
+  font-weight: 700;
+}
+.brand .meta { color: var(--ink-3); font-size: .78rem; }
+nav.jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+nav.jump a {
+  display: inline-block;
+  text-decoration: none;
+  color: var(--ink-2);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 7px 11px;
+  font-size: .78rem;
+  font-weight: 600;
+  line-height: 1.2;
+  min-height: 36px;
+}
+nav.jump a:hover, nav.jump a:active { background: var(--accent-soft); color: var(--accent); border-color: #c5ddd6; }
+section { padding: 1.75rem 0 0.4rem; }
+h2 {
+  font-size: 1.45rem;
+  line-height: 1.25;
+  letter-spacing: -.02em;
+  margin: 0 0 .7rem;
+}
+h3 { font-size: 1.08rem; margin: 1.3rem 0 .45rem; letter-spacing: -.01em; }
+p { margin: 0 0 .85rem; color: var(--ink-2); }
+.lede { font-size: 1.06rem; color: var(--ink); }
+.small { font-size: .9rem; color: var(--ink-3); }
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px 16px 14px;
+  box-shadow: var(--shadow);
+  margin: 0 0 14px;
+}
+.card h3:first-child { margin-top: 0; }
+.callout {
+  border-radius: var(--radius);
+  padding: 16px 16px 14px;
+  margin: 0 0 14px;
+  border: 1px solid var(--line);
+}
+.callout.verdict { background: var(--accent-soft); border-color: #c5ddd6; }
+.callout.warn { background: var(--warn-soft); border-color: #ead4a4; }
+.callout.ok { background: var(--ok-soft); border-color: #b9d8c8; }
+.callout.gold { background: var(--gold-soft); border-color: #e6d5a4; }
+.callout strong.kicker, .kicker {
+  display: block;
+  font-size: .72rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 700;
+  margin-bottom: .35rem;
+}
+.callout.warn .kicker { color: var(--warn); }
+.callout.ok .kicker { color: var(--ok); }
+.callout.gold .kicker { color: var(--gold); }
+.callout p:last-child { margin-bottom: 0; }
+ul, ol { margin: 0 0 .9rem; padding-left: 1.15rem; color: var(--ink-2); }
+li { margin: 0 0 .35rem; }
+.glossary dt {
+  font-weight: 700;
+  margin-top: .85rem;
+  color: var(--ink);
+}
+.glossary dd { margin: .2rem 0 0; color: var(--ink-2); }
+.grid {
+  display: grid;
+  gap: 12px;
+}
+@media (min-width: 640px) {
+  .grid.two { grid-template-columns: 1fr 1fr; }
+}
+.need-card { min-height: 0; }
+.need-card h3 { margin: 0 0 .4rem; }
+.tag {
+  display: inline-block;
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  background: var(--bg-2);
+  color: var(--ink-3);
+  border-radius: 999px;
+  padding: 3px 8px;
+  margin-bottom: 8px;
+}
+.pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+.pills button, .btn {
+  appearance: none;
+  border: 1px solid var(--line-2);
+  background: var(--paper);
+  color: var(--ink-2);
+  font: inherit;
+  font-size: .88rem;
+  font-weight: 650;
+  border-radius: 999px;
+  padding: 9px 14px;
+  min-height: 44px;
+  cursor: pointer;
+}
+.pills button[aria-pressed="true"], .btn.primary {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.btn { display: inline-block; text-decoration: none; }
+.checks { display: grid; gap: 8px; margin: 0 0 14px; }
+.check {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 12px;
+  min-height: 48px;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--ink);
+}
+.check input { width: 20px; height: 20px; margin-top: 3px; flex: 0 0 auto; accent-color: var(--accent); }
+/* Demo lesson */
+.demo-frame {
+  border-radius: 22px;
+  border: 10px solid #2A2622;
+  background: #2A2622;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  margin: 0 0 14px;
+}
+.demo-bar { height: 14px; display: flex; justify-content: center; }
+.demo-bar span { width: 68px; height: 5px; background: #5a534c; border-radius: 99px; margin-top: 4px; }
+.lesson {
+  background: #fff;
+  color: #111;
+  padding: 14px 14px 16px;
+  min-height: 280px;
+  transition: background .25s, color .25s, font-family .2s, letter-spacing .2s, line-height .2s;
+}
+.lesson.busy {
+  background: #fff8e1;
+  background-image: repeating-linear-gradient(135deg, rgba(255,0,0,.04) 0 12px, transparent 12px 24px);
+  font-size: 14px;
+  line-height: 1.25;
+}
+.lesson.cream { background: var(--cream); }
+.lesson.dyslexia {
+  font-family: Verdana, Tahoma, Geneva, sans-serif;
+  letter-spacing: .04em;
+  word-spacing: .08em;
+  line-height: 1.7;
+  font-size: 1.02rem;
+}
+.busy-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+.timer {
+  background: #d32f2f;
+  color: #fff;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  border-radius: 8px;
+  padding: 4px 8px;
+  font-size: 13px;
+}
+.qcount { font-weight: 800; color: #b71c1c; font-size: 13px; }
+.stamp {
+  display: inline-block;
+  background: #c62828;
+  color: #fff;
+  font-weight: 900;
+  letter-spacing: .08em;
+  padding: 2px 8px;
+  transform: rotate(-8deg);
+  margin: 6px 0;
+  font-size: 13px;
+}
+.q-list { margin: 8px 0; padding-left: 18px; font-size: 13px; color: #333; }
+.choices { display: grid; gap: 8px; margin-top: 10px; }
+.choice {
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  padding: 10px 12px;
+  background: #fff;
+  font-weight: 650;
+}
+.choice.wrong { border-color: #c62828; background: #fdecea; color: #8b1c1c; }
+.lesson.calm-one .q-list,
+.lesson.calm-one .stamp,
+.lesson.calm-one .busy-extra { display: none; }
+.lesson.no-punish .timer,
+.lesson.no-punish .stamp,
+.lesson.no-punish .choice.wrong { display: none; }
+.lesson.no-punish .choice.wrong + .choice { /* keep layout */ }
+.progress-pebbles { display: flex; gap: 6px; margin: 0 0 10px; }
+.pebble { width: 10px; height: 10px; border-radius: 50%; background: #d9d0c2; }
+.pebble.on { background: var(--accent); }
+.speak {
+  display: none;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font: inherit;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 8px 12px;
+  margin: 0 0 10px;
+  min-height: 44px;
+  cursor: pointer;
+}
+.lesson.show-audio .speak { display: inline-flex; }
+.hint { display: none; margin-top: 10px; color: var(--ink-3); font-size: .95rem; }
+.lesson.calm-one .hint { display: block; }
+.breather {
+  display: none;
+  margin-top: 12px;
+  width: 100%;
+  border: 1px dashed #c5b9a4;
+  background: transparent;
+  color: var(--ink-2);
+  font: inherit;
+  font-weight: 650;
+  border-radius: 12px;
+  padding: 10px;
+  min-height: 44px;
+  cursor: pointer;
+}
+.lesson.no-punish .breather { display: block; }
+/* Phone mockups */
+.phone {
+  width: 100%;
+  max-width: 360px;
+  margin: 0 auto 14px;
+  background: #2A2622;
+  border-radius: 28px;
+  padding: 12px 10px 16px;
+  box-shadow: var(--shadow);
+}
+.phone-screen {
+  background: var(--cream);
+  border-radius: 20px;
+  min-height: 420px;
+  padding: 14px 12px 16px;
+  color: var(--ink);
+  overflow: hidden;
+}
+.phone-label { text-align: center; color: #d9d0c2; font-size: .75rem; font-weight: 650; margin: 0 0 8px; }
+.screen-title { font-weight: 800; font-size: 1.05rem; margin: 0 0 10px; }
+.nnt { display: grid; gap: 8px; }
+.nnt-card {
+  border-radius: 14px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+.nnt-card .role { font-size: .7rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.nnt-card.now { border-color: var(--accent); background: var(--accent-soft); }
+.nnt-card.now .role { color: var(--accent); }
+.nnt-card.then { opacity: .85; }
+.done-btn {
+  margin-top: 8px;
+  width: 100%;
+  min-height: 44px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--accent);
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.annot {
+  font-size: .82rem;
+  color: var(--accent-2);
+  font-weight: 650;
+  margin: 0 0 6px;
+}
+.anatomy .slot {
+  border: 1px dashed #c9bda8;
+  border-radius: 12px;
+  padding: 8px 10px;
+  margin: 0 0 8px;
+  background: #fff;
+}
+/* Breathing */
+.breath-wrap { display: grid; place-items: center; padding: 18px 0 10px; }
+.breath {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 40% 35%, #d7efe8, #6fafa3 55%, #215E54);
+  box-shadow: 0 0 0 8px rgba(33,94,84,.12);
+  transform: scale(.86);
+  animation: breathe 12s ease-in-out infinite;
+}
+.breath.paused { animation-play-state: paused; }
+@keyframes breathe {
+  0%, 100% { transform: scale(.86); }
+  33% { transform: scale(1.12); }
+  50% { transform: scale(1.12); }
+  83% { transform: scale(.86); }
+}
+.breath-caption { text-align: center; font-weight: 800; margin: 8px 0 12px; min-height: 1.4em; }
+.reset-actions { display: grid; gap: 8px; }
+.reset-actions button {
+  min-height: 48px;
+  border-radius: 12px;
+  border: 1px solid var(--line-2);
+  background: #fff;
+  font: inherit;
+  font-weight: 700;
+  color: var(--ink);
+  cursor: pointer;
+  text-align: left;
+  padding: 10px 12px;
+}
+.reset-actions button.active { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+/* Parent dash */
+.win { display: flex; justify-content: space-between; gap: 8px; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: .92rem; }
+.win:last-child { border-bottom: 0; }
+.pdf-preview {
+  background: #fff;
+  border: 1px solid var(--line-2);
+  border-radius: 10px;
+  padding: 10px;
+  font-size: .8rem;
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+.pdf-preview h4 { margin: 0 0 6px; font-size: .85rem; color: var(--ink); }
+.toggle-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: .9rem; padding: 6px 0; }
+.switch {
+  width: 42px; height: 24px; border-radius: 99px; background: #cfc6b8; position: relative; flex: 0 0 auto;
+}
+.switch.on { background: var(--accent); }
+.switch i {
+  position: absolute; top: 3px; left: 3px; width: 18px; height: 18px; border-radius: 50%; background: #fff;
+  transition: left .2s;
+}
+.switch.on i { left: 21px; }
+/* Tables as cards */
+.comp-card .price { font-weight: 800; color: var(--ink); font-size: 1.02rem; }
+.comp-card .src { font-size: .8rem; word-break: break-word; }
+.hidden { display: none !important; }
+.bars { display: grid; gap: 8px; margin: 0 0 14px; }
+.bar-row { display: grid; grid-template-columns: 1fr auto; gap: 8px; align-items: center; font-size: .86rem; }
+.bar-track { height: 10px; background: var(--bg-2); border-radius: 99px; overflow: hidden; grid-column: 1 / -1; }
+.bar-fill { height: 100%; background: var(--accent-2); border-radius: 99px; }
+.bar-row.nova .bar-fill { background: var(--accent); }
+.bar-row.free .bar-fill { background: #9aa89f; }
+.stat { text-align: left; }
+.stat b { display: block; font-size: 1.25rem; letter-spacing: -.02em; }
+.stat span { font-size: .82rem; color: var(--ink-3); }
+.steps { counter-reset: step; list-style: none; padding: 0; }
+.steps li {
+  position: relative;
+  padding: 0 0 14px 40px;
+  border-left: 2px solid var(--line);
+  margin-left: 12px;
+}
+.steps li:last-child { border-left-color: transparent; padding-bottom: 0; }
+.steps li::before {
+  counter-increment: step;
+  content: counter(step);
+  position: absolute;
+  left: -13px; top: 0;
+  width: 24px; height: 24px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-size: .75rem;
+  font-weight: 800;
+  display: grid; place-items: center;
+}
+.gate { padding-left: 12px; border-left: 4px solid var(--line-2); margin: 0 0 12px; }
+.gate.go { border-color: var(--ok); }
+.gate.soft { border-color: var(--gold); }
+.gate.nogo { border-color: var(--danger); }
+.gate h3 { margin-top: 0; }
+code, .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .86em; }
+textarea#notes-box {
+  width: 100%;
+  min-height: 160px;
+  border-radius: 12px;
+  border: 1px solid var(--line-2);
+  padding: 12px;
+  font: inherit;
+  background: #fff;
+  color: var(--ink);
+  resize: vertical;
+}
+.footer-note { font-size: .82rem; color: var(--ink-3); margin-top: 2rem; }
+.source-list { padding-left: 1.1rem; }
+.source-list li { margin-bottom: .5rem; font-size: .9rem; word-break: break-word; }
+.eco-svg { width: 100%; height: auto; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); }
+.caption { font-size: .85rem; color: var(--ink-3); margin: -.4rem 0 1rem; }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <h1>NOVA SEN — Product &amp; Launch Plan</h1>
+      <div class="meta">Checked 24 Nov 2026 · Europe/London</div>
+    </div>
+    <nav class="jump" aria-label="Jump to section">
+      <a href="#start">Start</a>
+      <a href="#sen101">SEN 101</a>
+      <a href="#gap">The gap</a>
+      <a href="#demo">Calm demo</a>
+      <a href="#screens">Screens</a>
+      <a href="#market">Market</a>
+      <a href="#prices">Prices</a>
+      <a href="#offer">Our offer</a>
+      <a href="#reuse">Lessons &amp; build</a>
+      <a href="#trust">Trust</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#notes">Your notes</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+<section id="start">
+  <div class="callout verdict">
+    <span class="kicker">The blunt verdict</span>
+    <p class="lede" style="margin:0">NOVA SEN should be a calm, weekly-use learning pack for UK families whose children are neurodivergent, anxious about school, or learning at home — not another EHCP-letter robot, and not “ordinary NOVA with a bigger font”.</p>
+  </div>
+  <p>You already have a real lesson engine, a KS3 bank in <span class="mono">notdamien2009/nova</span>, and — this matters a lot — a KS1/KS2 site on your PC with curriculums ready and <strong>137 finished Year 3 Maths lessons</strong> in <span class="mono">ks2\ks2 math\</span> (codes <span class="mono">NOVA-KS2-Maths-Y3-L001</span> to <span class="mono">L144</span>, with about 7 Year 3 gaps; Years 4–6 still to make). That KS1/KS2 layer is the sweet spot for this product. Adult NOVA Functional Skills still launches first. NOVA SEN is the next major build. Before those Year 3 files can ship, shared images need extracting (they are 14–19&nbsp;MB each today). Tonight can then fill gaps and generate the next year in a lean shared template so every new lesson feeds both sites.</p>
+  <p>Lead price: <strong>£9 a month</strong> or <strong>£79 a year</strong> for one child, with a free calm taster and a founding-family offer. That sits beside Widgit, Doodle and Nessy, and is a fraction of a tutor hour or an online school.</p>
+  <p class="small">This is a working plan, not legal, medical or diagnostic advice. Prices below were checked on official UK pages on 24 November 2026 (Europe/London). Sales are labelled. Where a live price could not be read, that is said plainly.</p>
+</section>
+
+<section id="sen101">
+  <h2>SEN 101 — plain English</h2>
+  <p>You do not need to be a specialist to build this well. You do need the words parents actually use, and you must never pretend the app can diagnose, treat, or write legal paperwork.</p>
+  <div class="grid two">
+    <article class="card need-card">
+      <span class="tag">Autism</span>
+      <h3>The world can feel too much, too fast</h3>
+      <p>Autistic children often need predictability, clear visual order, and a quieter sensory environment. Bright colours, sudden motion, noisy praise and surprise timers can shut learning down. Special interests and routine are strengths, not problems to “fix”.</p>
+    </article>
+    <article class="card need-card">
+      <span class="tag">ADHD</span>
+      <h3>Attention is uneven, not missing</h3>
+      <p>A child may hyper-focus one minute and be unable to start the next. Long pages, countdowns and “you got it wrong” stamps are fuel for shame and walk-aways. Short wins, one step at a time, and a no-drama exit help more than nagging.</p>
+    </article>
+    <article class="card need-card">
+      <span class="tag">Dyslexia</span>
+      <h3>Reading is harder. Thinking is not.</h3>
+      <p>Dense text, tight spacing and cluttered fonts make the work look bigger than it is. A clear typeface, extra spacing, read-aloud, and not forcing a child to decode a whole worksheet before they can try a sum — that is the difference.</p>
+    </article>
+    <article class="card need-card">
+      <span class="tag">EBSA / school anxiety</span>
+      <h3>It is not “refusing to be bothered”</h3>
+      <p>Emotionally Based School Avoidance is when anxiety about school is so strong a child cannot get in, or cannot stay. Many of these children are still able to learn at home, in short calm bursts, especially if nothing on the screen feels like a test.</p>
+    </article>
+  </div>
+  <div class="card">
+    <h3>Glossary — no jargon left hanging</h3>
+    <dl class="glossary">
+      <dt>SEN / SEND</dt>
+      <dd>Special Educational Needs, or Special Educational Needs and Disabilities. A child who needs extra or different help than most children of the same age. It is not one condition.</dd>
+      <dt>Neurodivergent</dt>
+      <dd>A plain way of saying a brain that works differently — for example autistic, ADHD or dyslexic. Different, not broken.</dd>
+      <dt>KS1 / KS2 / KS3</dt>
+      <dd>English school stages. KS1 is roughly ages 5–7 (Years 1–2). KS2 is ages 7–11 (Years 3–6). KS3 is ages 11–14 (Years 7–9). A 12-year-old out of school is very often still working at KS2, sometimes KS1, in one or more subjects.</dd>
+      <dt>EHCP</dt>
+      <dd>Education, Health and Care Plan. A legal document from a local authority in England that sets out a child or young person’s needs and the support that must be provided. They are slow and hard-fought. NOVA SEN must never generate EHCP letters or legal advice.</dd>
+      <dt>EOTAS</dt>
+      <dd>Education Otherwise Than At School. When the council arranges education outside a school because school is not right for that child’s needs. It is usually written into an EHCP. This is different from a parent choosing home education.</dd>
+      <dt>EHE / home-ed</dt>
+      <dd>Elective Home Education — the parent has chosen to educate at home. Many SEN families arrive here after school has broken down. They still often need a record of what was actually learned.</dd>
+      <dt>Now–Next–Then</dt>
+      <dd>A simple visual board: what we are doing now, what comes next, and what comes after that. It makes transitions less scary. This is everyday SEN practice, not a medical treatment.</dd>
+      <dt>Personal budget / Direct Payments</dt>
+      <dd>If a child has an EHCP, a parent may sometimes get a say in how some of the support money is spent, including a payment into their account. It is not automatic, and a council will not fund just any app. Do not sell NOVA SEN as a “funded school”.</dd>
+    </dl>
+  </div>
+  <div class="callout warn">
+    <span class="kicker">Hard rule</span>
+    <p>No diagnosis, no screening scores dressed up as a medical result, no therapy claims, and no AI that writes EHCP appeals. The product teaches, calms the session, and keeps a factual record of learning. The parent stays in charge of anything official.</p>
+  </div>
+</section>
+
+<section id="gap">
+  <h2>Who it is for, and the gap</h2>
+  <p>Exact buyer: a UK parent or carer of a neurodivergent, dyslexic, autistic, ADHD or highly anxious child, roughly aged 7–14, who is home-educated, on a reduced timetable, in EOTAS, or stuck in EBSA / school anxiety. The child is often working one to three years behind their school-year age. That is why KS1 and KS2 content is not “too young” for this market — it is often exactly what they need, with a calm bridge into KS3 and later Entry / Level 1 Functional Skills.</p>
+  <p>The EHCP-chatbot market is already crowded (Pathway, EHCP Assist, ehcp.app, free tools such as AskEllie). Accuracy scandals have made families wary of AI legal promises. That is a trap. The unsolved job is a modern, SEN-first all-in-one they will actually open this week: adapted interactive lessons, a visual day board, a 60-second calm reset, and a factual activity log.</p>
+  <p>SEN-first means the defaults are quiet, the steps are small, there is no red-X shame, there is no countdown, audio is optional, and “enough for today” still counts as a win. A bigger font on a busy worksheet is not SEN-first.</p>
+</section>
+
+<section id="demo">
+  <h2>Live demo: a normal site vs Calm Mode</h2>
+  <p>Tap the switches and watch one Maths card change. This is the feeling the product has to have on day one — not a promise in a slide deck.</p>
+  <div class="checks" id="demo-toggles">
+    <label class="check"><input type="checkbox" data-flag="cream"> Soft cream tint</label>
+    <label class="check"><input type="checkbox" data-flag="dyslexia"> Dyslexia-friendly font &amp; spacing</label>
+    <label class="check"><input type="checkbox" data-flag="one"> One step at a time</label>
+    <label class="check"><input type="checkbox" data-flag="nopunish"> Remove timer &amp; red X</label>
+    <label class="check"><input type="checkbox" data-flag="audio"> Show read-aloud button</label>
+  </div>
+  <p class="small" id="demo-status">Showing a typical busy worksheet. Turn the switches on to see NOVA SEN Calm Mode.</p>
+  <div class="demo-frame" aria-live="polite">
+    <div class="demo-bar"><span></span></div>
+    <div id="lesson" class="lesson busy">
+      <div class="busy-row busy-extra">
+        <span class="qcount">Question 7 of 40 · Level test</span>
+        <span class="timer" id="timer">00:59</span>
+      </div>
+      <div class="progress-pebbles" hidden>
+        <span class="pebble on"></span><span class="pebble on"></span><span class="pebble"></span><span class="pebble"></span><span class="pebble"></span>
+      </div>
+      <button type="button" class="speak" id="speak-btn" aria-label="Read the question aloud">
+        <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path fill="currentColor" d="M3 7v4h3l4 3V4L6 7H3zm11.5 2a4.5 4.5 0 0 1-2.3 3.9l.9 1.4A6.1 6.1 0 0 0 16.2 9a6.1 6.1 0 0 0-3.1-5.3l-.9 1.4A4.5 4.5 0 0 1 14.5 9z"/></svg>
+        Read aloud
+      </button>
+      <p style="margin:0 0 8px;font-weight:800;color:inherit">A pack of pencils costs 80p. You pay with £1. How much change do you get?</p>
+      <div class="stamp">WRONG ✕</div>
+      <ul class="q-list">
+        <li>Also do questions 8–14 before the timer ends</li>
+        <li>Show your working in full sentences</li>
+        <li>Bonus lightning round starts automatically</li>
+      </ul>
+      <div class="choices">
+        <div class="choice wrong">10p ✕</div>
+        <div class="choice">20p</div>
+        <div class="choice">80p</div>
+      </div>
+      <p class="hint">Gentle hint: £1 is 100p. Take 80p away from 100p. There is no rush.</p>
+      <button type="button" class="breather" id="breather-jump">Need a breather</button>
+    </div>
+  </div>
+  <p class="small">In the real app, read-aloud is pre-generated ElevenLabs audio (cached, so the bill stays tiny). This demo only changes the on-screen feeling.</p>
+</section>
+
+<section id="screens">
+  <h2>The four core screens</h2>
+  <p>These are blueprints of NOVA SEN’s own screens, not copies of anyone else’s app. Try the timetable and the calm reset — they work on this page.</p>
+
+  <h3>1. Visual timetable — Now → Next → Then</h3>
+  <p>Shared later with Routine Studio. Tap <strong>Done</strong> to move the sequence forward, the way a real session should feel.</p>
+  <div class="phone">
+    <div class="phone-label">Child view · Tuesday morning</div>
+    <div class="phone-screen">
+      <p class="screen-title">Today’s board</p>
+      <div class="nnt" id="nnt-board"></div>
+      <button type="button" class="done-btn" id="nnt-done">Done — move on</button>
+      <p class="small" id="nnt-msg" style="margin:10px 0 0">Mark the Now card done when this burst of learning is enough.</p>
+    </div>
+  </div>
+
+  <h3>2. Calm micro-lesson — anatomy</h3>
+  <p>One question, not a test paper. Everything else is support the child can ignore.</p>
+  <div class="phone">
+    <div class="phone-label">Child view · Maths micro-win</div>
+    <div class="phone-screen anatomy">
+      <p class="annot">1. Soft progress pebbles — not a percent score</p>
+      <div class="progress-pebbles"><span class="pebble on"></span><span class="pebble on"></span><span class="pebble on"></span><span class="pebble"></span><span class="pebble"></span></div>
+      <p class="annot">2. Optional speaker — listen instead of decoding</p>
+      <div class="slot" style="display:flex;align-items:center;gap:8px;font-weight:700;color:var(--accent)">
+        <svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path fill="currentColor" d="M3 7v4h3l4 3V4L6 7H3z"/></svg>
+        Read aloud
+      </div>
+      <p class="annot">3. One question only</p>
+      <div class="slot">
+        <strong>Half of 8 is…</strong>
+        <div class="choices" style="margin-top:8px">
+          <div class="choice">4</div>
+          <div class="choice">6</div>
+        </div>
+      </div>
+      <p class="annot">4. Gentle hint, never a red X</p>
+      <div class="slot">Let’s try another way. Split 8 into two equal groups.</div>
+      <p class="annot">5. Corner escape — progress is saved</p>
+      <button type="button" class="breather" style="display:block">Need a breather</button>
+    </div>
+  </div>
+
+  <h3>3. 60-second Calm Reset</h3>
+  <p>The circle breathes slowly. The three buttons are zero-shame exits, not punishments.</p>
+  <div class="phone">
+    <div class="phone-label">Calm Reset</div>
+    <div class="phone-screen">
+      <p class="screen-title">Take a minute</p>
+      <div class="breath-wrap"><div class="breath" id="breath-circle" aria-hidden="true"></div></div>
+      <p class="breath-caption" id="breath-caption">Breathe in…</p>
+      <div class="reset-actions" id="reset-actions">
+        <button type="button" class="active" data-reset="breathe">Breathe 60s</button>
+        <button type="button" data-reset="game">Quiet sensory mini-game</button>
+        <button type="button" data-reset="pause">Pause — progress saved</button>
+      </div>
+      <p class="small" id="reset-msg" style="margin:10px 0 0">Stay with the slow breath. Nothing is being scored.</p>
+    </div>
+  </div>
+
+  <h3>4. Parent dashboard &amp; factual log</h3>
+  <p>The parent sees what helped, not a medical file. The export is a clean factual summary they can attach to a home-ed or EOTAS update — never legal or medical advice.</p>
+  <div class="phone">
+    <div class="phone-label">Parent view · This week</div>
+    <div class="phone-screen" style="background:#FFFCF7">
+      <p class="screen-title">Sam’s week</p>
+      <p class="small" style="margin-top:-6px">Nickname only. You control the account.</p>
+      <div class="toggle-row">Soft cream tint <span class="switch on" aria-hidden="true"><i></i></span></div>
+      <div class="toggle-row">Dyslexia spacing <span class="switch on" aria-hidden="true"><i></i></span></div>
+      <div class="toggle-row">Read-aloud on by default <span class="switch" aria-hidden="true"><i></i></span></div>
+      <h3 style="margin:10px 0 4px;font-size:.95rem">Small wins this week</h3>
+      <div class="win"><span>Tue · Change from £1</span><strong>Finished</strong></div>
+      <div class="win"><span>Wed · Half of 8</span><strong>Tried, then paused</strong></div>
+      <div class="win"><span>Thu · Now–Next board used</span><strong>3 steps</strong></div>
+      <h3 style="margin:12px 0 4px;font-size:.95rem">What helped today</h3>
+      <p class="small">“Shorter session, cream tint on, no timer. Stopped after one win.”</p>
+      <div class="pdf-preview">
+        <h4>Preview — factual activity log (PDF)</h4>
+        <div>Learner: Sam (nickname)</div>
+        <div>Period: 17–21 Nov 2026</div>
+        <div>Sessions: 4 · Total focused time: 28 minutes</div>
+        <div>Topics: money (change), halves, morning routine board</div>
+        <div>Adjustments that helped: cream tint, one question at a time, early finish honoured</div>
+        <div style="margin-top:6px;font-style:italic">This is a factual record of learning sessions. It is not a medical diagnosis, not legal advice, and not an EHCP or official report.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="market">
+  <h2>The UK market — why this is real</h2>
+  <p>Figures below are official or well-cited England / UK statistics from the 23 November 2026 research baseline (sources at the bottom). They describe demand. They are not a promise of revenue.</p>
+  <div class="grid two">
+    <div class="card stat"><b>1.8m+</b><span>Pupils in England with SEN, up 91,400 (+5.2%) in a year</span></div>
+    <div class="card stat"><b>718,838</b><span>EHC plans (ages 0–25) in January 2026, up 12.5%</span></div>
+    <div class="card stat"><b>126,000</b><span>Children home-educated at the autumn 2025/26 count. About 23% have SEN support or an EHCP. Mental health was the top recorded reason (16%).</span></div>
+    <div class="card stat"><b>36.9%</b><span>Persistent absence in 2024/25 among pupils with an EHC plan, versus 16.5% with no SEN</span></div>
+  </div>
+  <p>Families already spend serious money elsewhere (private reports, assessments, lost work). A £9-a-month weekly-use tool is a small number next to that — if, and only if, the child will actually use it.</p>
+  <div class="card">
+    <h3>Funding reality, said honestly</h3>
+    <p>Most parents will pay out of pocket. Official GOV.UK guidance says a parent <a href="https://www.gov.uk/children-with-special-educational-needs/extra-SEN-help">may be able to get a personal budget</a> if their child has an EHC plan, or has been told they need one. That can be a direct payment, a notional arrangement held by the council or school, or a third party — or a mix.</p>
+    <p>A council might occasionally agree to fund a named online resource if it is part of the provision in the plan (usually Section F) and the authority agrees it is appropriate. That is not a right to have any app paid for, and NOVA SEN is not a school, not EOTAS provision by itself, and not a guaranteed “Direct Payments product”.</p>
+    <p>EOTAS is when a local authority arranges education outside school because school is not right, usually through an EHCP. A July 2026 government consultation is looking at future EOTAS rules. Those proposals are <strong>not law</strong>. The consultation said any change would be from September 2030 at the earliest, and only if approved by Parliament. Do not market around future law.</p>
+  </div>
+</section>
+
+<section id="prices">
+  <h2>Live UK competitor prices</h2>
+  <p>Checked 24 November 2026 on official pages, unless a gap is labelled. Filter the list, then judge NOVA SEN against what a parent actually compares.</p>
+  <div class="pills" id="price-filters" role="tablist" aria-label="Filter competitors">
+    <button type="button" aria-pressed="true" data-filter="all">All</button>
+    <button type="button" aria-pressed="false" data-filter="free">Free</button>
+    <button type="button" aria-pressed="false" data-filter="apps">Apps &amp; resources</button>
+    <button type="button" aria-pressed="false" data-filter="schools">Schools &amp; tutors</button>
+  </div>
+  <div id="comp-list"></div>
+  <div class="callout warn">
+    <span class="kicker">Gaps on the day of the check</span>
+    <p><strong>Twinkl</strong> official membership prices were not readable (the membership pages were bot-blocked / empty of figures). Do not invent them — they appear at checkout on twinkl.co.uk. <strong>TTRS</strong> has Individual (1 learner), Family (2–6) and Group (7+) plans and a 30-day risk-free guarantee, but the public pricing page did not show pound amounts without the interactive checkout. <strong>EdPlace</strong> annual parent prices were not visible in the page HTML (the annual tab looks script-driven); monthly parent prices were clear. <strong>Academy21</strong> is typically commissioned by schools or local authorities, not a normal parent checkout, so no consumer price is listed here. <strong>Khan Academy Kids</strong> is treated as a free early-years app; the official site was blocked by a script check during this pass.</p>
+  </div>
+</section>
+
+<section id="offer">
+  <h2>Brutal pricing recommendation</h2>
+  <p>Parents will compare you to Doodle, Nessy, Widgit and EdPlace — and, if school has collapsed, to a tutor or an online school. Price for the first group. Use the second only as a “fraction of the alternative” line, never as if you replace a live-taught school.</p>
+  <div class="grid two">
+    <div class="card">
+      <span class="tag">Free</span>
+      <h3>Calm taster</h3>
+      <p>One interactive calm lesson, a printable Now–Next board, and the waitlist. This is the front door and the cold-start engine.</p>
+    </div>
+    <div class="card">
+      <span class="tag">1 child</span>
+      <h3>£9 / month or £79 / year</h3>
+      <p>Full lessons, sensory settings, Now–Next–Then, Calm Reset, factual activity log. Annual is the plan you want families on.</p>
+    </div>
+    <div class="card">
+      <span class="tag">Family</span>
+      <h3>£14 / month or £119 / year</h3>
+      <p>Up to 3 child nicknames on one parent account. Still under Doodle’s family bundle (£16.99 / £159.99) and well under EdPlace Family (£24.99 / month).</p>
+    </div>
+    <div class="card">
+      <span class="tag">Founding families</span>
+      <h3>£5 / month or £49 / year</h3>
+      <p>First 25 families who help shape it, locked while they stay continuously subscribed. “For life after they cancel” is a unit-economics trap — do not offer that.</p>
+    </div>
+  </div>
+  <h3>What that costs over a year, next to the others</h3>
+  <p class="small">Nessy figures are excluding VAT (their shop says so). Add VAT at checkout. Reading Eggs yearly Reading &amp; Maths price below is the 24 Nov 2026 Black Friday first-year offer; it then renews at £79.99 (RRP shown as £119).</p>
+  <div class="bars" id="year-bars"></div>
+  <div class="callout gold">
+    <span class="kicker">The squeeze test</span>
+    <p>£9 a month is a shade under Widgit Home (£9.50 inc VAT) and under Nessy once VAT is added, cheaper than EdPlace Individual (£17.99), and less than one MyTutor hour (their page headlines from £26/hr, with tutor bands from £25+). A year at £79 is in the same band as DoodleMaths annual (£69.99) and Widgit annual (£95), but you must include lessons + timetable + log — not symbols or one subject only. You will not beat Oak or BBC on price. You should not try. You beat them on calm interaction, a visual day, and a record of what actually happened.</p>
+  </div>
+  <p><strong>Churn is the real risk.</strong> Education apps often lose people quickly if the child stops opening them. Monthly first-renewal rates in education apps have been reported around the mid-50s percent; annual first renewal is much weaker (RevenueCat industry figures, cited in the earlier SEN research). Design for habit: the Now–Next board is daily, a short “small wins this week” note is weekly, and the activity log gets more valuable as it fills. “Enough for today” must still save progress. Easy, fair cancellation — Tiimo’s billing complaints are a warning, not a model.</p>
+</section>
+
+<section id="reuse">
+  <h2>Lessons, reuse &amp; how to build it</h2>
+  <div class="callout ok">
+    <span class="kicker">The unfair advantage — do not waste this</span>
+    <p>A huge share of SEN, EBSA and home-educated children aged 7–14 are working <strong>one to three years behind</strong> their school-year age. KS1 and KS2 are not a side project for NOVA SEN. They are the core curriculum sweet spot. A 24 November 2026 audit of the folders on your PC found <strong>137 finished Year 3 Maths lessons already built</strong>, plus complete KS1 and KS2 curriculums for Maths, English, Science, History and Geography, and a ready primary lesson shell. Years 4–6 Maths, almost all other KS2 lessons, and every KS1 lesson still need producing — but you are not starting from a blank page. That Year 3 Maths bank can then bridge into the existing KS3 catalogue and, later, Entry / Level 1 Functional Skills for older learners who need a gentler adult-facing step. Most competitors in this price band either start too young (early reading apps), stay generic (worksheet sites), or jump straight to “year 7 classroom” energy. You can cover the actual level these children are working at.</p>
+  </div>
+
+  <h3>What is already on disk</h3>
+  <p>Two lesson sources, not one. Keep them straight:</p>
+  <ul>
+    <li><strong>KS1 / KS2 site (audited on your PC, 24 November 2026):</strong> see the exact inventory below. These files were not in the public <span class="mono">nova-lessons</span> folders of GitHub repo <span class="mono">notdamien2009/nova</span> when that repo was inspected the same day. The Year 3 Maths set is the first bank NOVA SEN should wrap in Calm Mode — after the image extraction described underneath.</li>
+    <li><strong>Existing kids / home-ed repo <span class="mono">notdamien2009/nova</span>:</strong> catalogue total <strong>716 lessons</strong> across 12 subjects — Maths 156, English 144, Science 72, Coding 76, History 44, Financial Awareness 41, Art 36, PE 36, Life Skills 35, Food Tech 30, Geography 28, Religious Education 18. Top-level folders in <span class="mono">public/nova-lessons</span> are Year 7, Year 8, Year 9, GCSE and NOVA FS (plus lowercase year7/8/9 and curriculum HTML maps). Year 7 subject folders include English, Maths, Science, History, Geography, Food Tech, PE and coding. This is a strong KS3 (and later) bank, not a substitute for KS1/KS2.</li>
+  </ul>
+  <div class="card">
+    <h3 style="margin-top:0">Exact inventory — audited on your PC, 24 November 2026</h3>
+    <p><strong>KS1 folder:</strong> full Curriculums and Lesson Plans are ready for all five subjects (Maths, English, Science, History, Geography), plus the lean template <span class="mono">NOVA-PRIMARY-LESSON-SHELL-v3.html</span> (32&nbsp;KB) and <span class="mono">NOVA-SUBJECT-COLOURS.json</span>. <strong>Finished KS1 lessons generated: 0.</strong> The plans are ready; the actual child-facing lessons are not built yet.</p>
+    <p><strong>KS2 folder:</strong> Curriculums are ready for all five subjects. Lesson Plans are ready for Maths, Science, History and Geography — there is not yet a KS2 English Lesson Plan file. Five Teacher Shells sit alongside (about 2.4&nbsp;MB each).</p>
+    <p style="margin-bottom:0"><strong>Finished lessons today:</strong> <span class="mono">ks2\ks2 math\</span> holds <strong>137 Year 3 Maths HTML lessons</strong>, named <span class="mono">NOVA-KS2-Maths-Y3-L001</span> through <span class="mono">L144</span>, with about 7 gaps still to fill in Year 3. Years 4, 5 and 6 Maths have not been made yet. No finished KS2 English, Science, History or Geography lessons were in that audited set.</p>
+  </div>
+  <div class="callout warn">
+    <span class="kicker">Do this before Vercel or a NOVA SEN wrap</span>
+    <p>Those 137 Year 3 Maths HTML files are <strong>14–19&nbsp;MB each</strong> because every file embeds the same eight large <span class="mono">data:image/</span> assets as base64. At that size, Year 3 Maths alone is about 2&nbsp;GB of HTML. A parent’s phone will struggle, and Vercel bandwidth will too. Before launch, run a short script to extract those shared images, compress them to WebP, store them under <span class="mono">/public/assets/</span>, and point every lesson at the shared files. That should shrink a lesson from around 15&nbsp;MB to roughly 50–150&nbsp;KB. New KS1/KS2 lessons must use external images from the start — do not bake base64 into the next batch tonight.</p>
+  </div>
+  <p>Adult Functional Skills lessons in <span class="mono">nova-adult</span> stay in Adult NOVA. Do not drop those adult scenarios onto a distressed 9-year-old. A later bridge from confident KS3 into Entry / Level 1 FS is a feature, not a launch dependency.</p>
+
+  <h3>Build once, serve twice</h3>
+  <p>The remaining lessons are straightforward to generate once the template is right, and the KS1/KS2 site cannot really move until more of them exist. The practical move is not to author every lesson twice — once “normal” and once “SEN”.</p>
+  <div class="card">
+    <h3 style="margin-top:0">The shared lesson rule, from tonight onwards</h3>
+    <ol>
+      <li>Lock one lean lesson structure for every new file, starting from <span class="mono">NOVA-PRIMARY-LESSON-SHELL-v3.html</span> (32&nbsp;KB) — one question or one tiny skill per screen, hint slot, audio hook, “enough for today” exit, progress pebbles, and images as normal files, never base64 dumped into the HTML.</li>
+      <li>The mainstream KS1/KS2 site plays that lesson in its ordinary skin.</li>
+      <li>NOVA SEN plays the <em>same lesson file</em> inside a Calm Mode wrapper: soft cream tint, dyslexia font and spacing, one-step chunking, cached read-aloud, gentle hints, no timer, no red X, and the “Need a breather” button that opens Calm Reset.</li>
+      <li>New lessons (the Year 3 gaps, then Years 4–6, then KS1) should already be valid in both products. The existing 137 Year 3 files get a cleanup script plus a thin Calm Mode adapter — not a hand rewrite of all 137.</li>
+    </ol>
+    <p style="margin-bottom:0">If tonight’s next files do not follow this lean template, you will pay for that twice — in production time, in a messy SEN retrofit, and in huge downloads. If they do, and the 137 Year 3 files are slimmed, NOVA SEN’s first Maths bank is largely already paid for.</p>
+  </div>
+
+  <h3>The four product pillars</h3>
+  <ul>
+    <li><strong>MVP — Calm adapted lessons.</strong> Sensory controls as in the live demo. Start with the 137 Year 3 Maths lessons once they are slimmed, fill the roughly 7 Year 3 gaps, then Years 4–6 Maths. Add a short KS1 Maths bridge (none of those lessons exist yet, but the KS1 shell and plans are ready), then KS2 English once that lesson plan is written. Sprinkle a few Year 7 Maths / English micro-wins only where a child is ready to step up.</li>
+    <li><strong>MVP — Now–Next–Then timetable.</strong> Simple visual day board, printable. Shared engine with Routine Studio later; ship a simple version first rather than waiting for the full studio.</li>
+    <li><strong>MVP — 60-second Calm Reset.</strong> Breathe, pause with progress saved, and a hook for the later Calm &amp; regulation mini-games.</li>
+    <li><strong>MVP — Small-wins tracker and factual Home-ed / EOTAS activity log PDF.</strong> Sessions, topics, adjustments that helped. Parent-edited notes. A clear disclaimer on every export. Not an EHCP generator. A flexible “annual LA report draft” can wait until Phase 2, because local authority formats vary and it can sound like legal paperwork if you over-claim.</li>
+  </ul>
+
+  <h3>Technical shape</h3>
+  <ul>
+    <li>Next.js + Supabase + Vercel Pro + Stripe, same stack you already use. Proper <span class="mono">.co.uk</span> or <span class="mono">.com</span> domain — never <span class="mono">.vercel.app</span> for UK families.</li>
+    <li>Parent account owns billing and settings. Child profiles are nicknames only. No full legal name, no diagnosis form, no school password. Child mode loads with high-privacy defaults and no ad pixels.</li>
+    <li>Pre-generate ElevenLabs read-aloud once per lesson prompt, store in Supabase Storage / CDN. Do not stream a new voice API call on every tap.</li>
+    <li>Before any Vercel deploy of the KS2 Maths bank, extract the eight shared base64 images from the 137 Year 3 HTML files into compressed WebP under <span class="mono">/public/assets/</span>. Target about 50–150&nbsp;KB per lesson, not 14–19&nbsp;MB. Treat this as a launch blocker, not polish.</li>
+    <li>Routine Studio and Calm mini-games plug in through the shared timetable and the Reset button — same family login later, no duplicated lesson engine.</li>
+    <li>This is a separate product from Adult NOVA, even if some component patterns are reused. Children’s Code duties are different.</li>
+  </ul>
+</section>
+
+<section id="ecosystem">
+  <h3>How the pieces feed each other</h3>
+  <p class="caption">Faceless explainers earn trust. The free taster and printable board collect the waitlist. Paid NOVA SEN is the weekly product. KS1/KS2 and KS3 lesson banks feed the same Calm wrapper. Routine Studio and calm games attach once the core is loved.</p>
+  <svg class="eco-svg" viewBox="0 0 360 620" role="img" aria-label="Flow from explainer channel and lesson banks into NOVA SEN and later add-ons">
+    <rect width="360" height="620" fill="#FFFCF7"/>
+    <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#1C1914">
+      <rect x="28" y="16" width="304" height="52" rx="12" fill="#E4EEF3" stroke="#B9CDD8"/>
+      <text x="180" y="38" text-anchor="middle" font-weight="700">Faceless SEN explainer channel</text>
+      <text x="180" y="54" text-anchor="middle" font-size="11" fill="#3D3830">Calm, sourced 60-second videos — no hard sell</text>
+      <path d="M180 68 v22" stroke="#215E54" stroke-width="2" fill="none"/>
+      <polygon points="180,96 174,86 186,86" fill="#215E54"/>
+      <rect x="28" y="96" width="304" height="58" rx="12" fill="#E3F0EC" stroke="#B4D2C8"/>
+      <text x="180" y="120" text-anchor="middle" font-weight="700">Free calm taster + printable Now–Next</text>
+      <text x="180" y="138" text-anchor="middle" font-size="11" fill="#3D3830">Waitlist and founding-family test</text>
+      <path d="M180 154 v22" stroke="#215E54" stroke-width="2" fill="none"/>
+      <polygon points="180,182 174,172 186,172" fill="#215E54"/>
+      <rect x="28" y="182" width="304" height="70" rx="12" fill="#215E54"/>
+      <text x="180" y="210" text-anchor="middle" font-weight="700" fill="#fff">NOVA SEN paid app</text>
+      <text x="180" y="228" text-anchor="middle" font-size="11" fill="#E3F0EC">Calm lessons, timetable, reset, factual log</text>
+      <path d="M180 252 v18" stroke="#215E54" stroke-width="2" fill="none"/>
+      <polygon points="180,276 174,266 186,266" fill="#215E54"/>
+      <rect x="28" y="276" width="146" height="58" rx="12" fill="#FFF" stroke="#D3C9B6"/>
+      <text x="101" y="300" text-anchor="middle" font-weight="700" font-size="12">Routine Studio</text>
+      <text x="101" y="316" text-anchor="middle" font-size="10" fill="#3D3830">Shared timetable</text>
+      <rect x="186" y="276" width="146" height="58" rx="12" fill="#FFF" stroke="#D3C9B6"/>
+      <text x="259" y="300" text-anchor="middle" font-weight="700" font-size="12">Calm mini-games</text>
+      <text x="259" y="316" text-anchor="middle" font-size="10" fill="#3D3830">Hooked from Reset</text>
+      <text x="180" y="360" text-anchor="middle" font-weight="700" font-size="12">Lesson banks — build once, serve twice</text>
+      <rect x="28" y="372" width="304" height="70" rx="12" fill="#F4E8C8" stroke="#E6D5A4"/>
+      <text x="180" y="398" text-anchor="middle" font-weight="700">KS1 / KS2 · 137 Year 3 Maths done</text>
+      <text x="180" y="416" text-anchor="middle" font-size="11" fill="#3D3830">Slim the files, then wrap in Calm Mode</text>
+      <rect x="28" y="454" width="304" height="58" rx="12" fill="#FFF" stroke="#D3C9B6"/>
+      <text x="180" y="478" text-anchor="middle" font-weight="700" font-size="12">notdamien2009/nova · 716 KS3+ lessons</text>
+      <text x="180" y="496" text-anchor="middle" font-size="11" fill="#3D3830">Year 7–9, later GCSE / FS bridge</text>
+      <path d="M180 442 v12" stroke="#8B6914" stroke-width="2" fill="none"/>
+      <path d="M180 512 v12" stroke="#8B6914" stroke-width="2" fill="none"/>
+      <path d="M48 524 H312" stroke="#8B6914" stroke-width="2" fill="none"/>
+      <path d="M48 524 V200 H28" stroke="#8B6914" stroke-width="2" fill="none"/>
+      <text x="180" y="548" text-anchor="middle" font-size="11" fill="#3D3830">Same lesson files flow into the Calm wrapper</text>
+      <text x="180" y="566" text-anchor="middle" font-size="11" fill="#3D3830">Do not rewrite a mainstream set and a SEN set</text>
+      <text x="180" y="600" text-anchor="middle" font-size="11" fill="#6A6358">Adult NOVA FS stays separate, with a later optional bridge</text>
+    </g>
+  </svg>
+</section>
+
+<section id="trust">
+  <h2>Trust &amp; UK compliance — practical checklist</h2>
+  <p>Children’s health and SEN-related data can be special-category data under UK GDPR. Collect the minimum. Run a short DPIA before launch. No data selling. A clear delete-everything path for the parent.</p>
+  <p>The ICO Children’s Code (Age Appropriate Design Code) applies if children are likely to use the lesson player. Use this as the launch bar, not a later polish:</p>
+  <ul>
+    <li>Parent-controlled account; child cannot open a paid account alone.</li>
+    <li>High-privacy defaults in child mode.</li>
+    <li>Zero ad trackers, pixels or profiling for advertising in child mode.</li>
+    <li>Nickname child profiles; no diagnosis tick-list; no geolocation.</li>
+    <li>Minimize data, short retention, understandable privacy wording for a tired parent.</li>
+    <li>A simple written DPIA before the first paid family is accepted.</li>
+    <li>A non-medical, non-legal disclaimer in the app, on the log PDF, and on the marketing site.</li>
+    <li>Fair billing: no dark patterns, cancel in two taps, founding terms honoured in writing.</li>
+  </ul>
+  <p>Zero reviews at launch is normal. Overcome it with the free interactive taster, a small founding-family cohort who actually use it with their children, and SEN parent testers before any hard paid ads. Ask before posting in Facebook groups; never spam them. The faceless explainer channel can carry calm, sourced short videos that end on the free tool, not a hard sell.</p>
+</section>
+
+<section id="roadmap">
+  <h2>Roadmap &amp; go / no-go gates</h2>
+  <p>Adult NOVA Functional Skills still goes first. Do not pause that launch to build this whole app. You can run Phase 0 as a small landing page in a spare week, and you can produce KS1/KS2 lessons tonight in the shared template without waiting for the full NOVA SEN shell.</p>
+  <div class="pills" id="phase-filters">
+    <button type="button" aria-pressed="true" data-phase="0">Phase 0</button>
+    <button type="button" aria-pressed="false" data-phase="1">Phase 1</button>
+    <button type="button" aria-pressed="false" data-phase="2">Phase 2</button>
+  </div>
+  <div id="phase-0" class="phase-block">
+    <h3>Phase 0 — about 1 week, before a full app</h3>
+    <ol class="steps">
+      <li><strong>Landing page on a real domain path you control.</strong> Promise: calm lessons, visual day, factual log. Price anchor £9 / month. Three-question waitlist: child’s age/stage, in or out of school, top hassle this month.</li>
+      <li><strong>One interactive calm demo lesson</strong> (the same idea as the demo on this page) plus a printable Now–Next board.</li>
+      <li><strong>Founding-family offer</strong> at £5 / month or £49 / year, cap at 25, locked while they stay subscribed.</li>
+      <li><strong>Tonight’s lesson track (parallel, not a delay):</strong> first run a script to extract the eight shared images out of the 137 Year 3 Maths files, then lock the lean shell, fill the Year 3 gaps, and only then generate Year 4+ so every new file is already small and ready for both the KS1/KS2 site and a future Calm wrapper.</li>
+    </ol>
+  </div>
+  <div id="phase-1" class="phase-block hidden">
+    <h3>Phase 1 — weeks 2–4, MVP v1</h3>
+    <ol class="steps">
+      <li>Parent account, nickname child profiles, sensory settings, Stripe checkout, easy cancel.</li>
+      <li>Calm Mode wrapper around the shared lesson template.</li>
+      <li>First paid bank: 20–30 calm Maths (and some English) micro-lessons, drawn first from the KS2 set you already have, not invented from scratch. If a lesson is too long, split it — do not ship 20-minute “SEN” worksheets.</li>
+      <li>Now–Next–Then board, Calm Reset, factual activity log PDF.</li>
+      <li>Children’s Code pass: no child-mode trackers, DPIA drafted, disclaimers on exports.</li>
+    </ol>
+    <p class="small">Three weeks for a solo build is tight if Adult NOVA is still being polished. The lesson bank can grow in the shared template before the shell is finished. Do not pretend 137 un-slimmed, unwrapped Year 3 files already equal a shippable SEN product.</p>
+  </div>
+  <div id="phase-2" class="phase-block hidden">
+    <h3>Phase 2 — months 2–3, expansion</h3>
+    <ol class="steps">
+      <li>More KS1/KS2 coverage, then selected Year 7 steps, then a careful FS Entry / Level 1 bridge for older learners.</li>
+      <li>Cached ElevenLabs read-aloud across the bank.</li>
+      <li>First calm mini-games behind the Reset button; Routine Studio sync if the generator is ready — do not block v1 on that bundle decision.</li>
+      <li>Faceless SEN explainer funnel, plus calm organic posts. Ask group admins before sharing. No spam.</li>
+    </ol>
+  </div>
+
+  <div class="gate go">
+    <h3>Go</h3>
+    <p>About 150 or more waitlist sign-ups <strong>and</strong> 15 or more founding pre-orders (or a clear paid yes on a call), plus at least 10 parent conversations that say they would use this weekly. Then build the MVP shell around the shared lesson template.</p>
+  </div>
+  <div class="gate soft">
+    <h3>Soft go</h3>
+    <p>75–149 waitlist names, and interviews show a sharp top hassle (for example “we only get ten minutes”, or “I need a record for the council”). Reshape the pack around that hassle. Keep producing KS2 lessons anyway — they still feed the mainstream site.</p>
+  </div>
+  <div class="gate nogo">
+    <h3>No-go for a full app (for now)</h3>
+    <p>Under 50 sign-ups, and parents say Oak, Twinkl or Doodle already covers it, or they only want EHCP letter-writing. Do not sink months into a SEN skin. The KS1/KS2 lesson work can still continue for the planned mainstream site.</p>
+  </div>
+</section>
+
+<section id="notes">
+  <h2>Your notes / ideas to add</h2>
+  <p>Read the plan on your phone, then type underneath. Notes stay in this browser on this device (nothing is sent anywhere). After you have read it, these are the open decisions worth answering — especially before a lesson-making session later tonight:</p>
+  <ul>
+    <li>Tonight’s order of work: extract and compress the eight shared images first, fill the roughly 7 Year 3 Maths gaps, or start Year 4? (Recommendation: extract images first, or new files will inherit the same 14–19&nbsp;MB problem.)</li>
+    <li>When do you want the missing KS2 English Lesson Plan written, and when should the first actual KS1 lessons be generated from the ready shell?</li>
+    <li>Is the first public age band KS2 (ages 7–11) with a KS1 safety-net, or a wider 7–14 promise from day one?</li>
+    <li>Founding-family price: are you happy with £5 / month or £49 / year, locked while they stay subscribed, capped at 25 families?</li>
+    <li>Preferred domain (a real <span class="mono">.co.uk</span> or <span class="mono">.com</span> — not a Vercel default)?</li>
+    <li>Should Routine Studio be bundled inside NOVA SEN v1, or stay a separate product with a shared timetable later?</li>
+    <li>Which subject after Maths: English, or life-skills / emotional literacy if the waitlist says so?</li>
+  </ul>
+  <textarea id="notes-box" placeholder="Add anything you want to change, keep, or do tonight…" aria-label="Your notes"></textarea>
+  <p class="small" id="notes-status">Notes are saved automatically on this phone or computer.</p>
+</section>
+
+<section id="sources">
+  <h2>Sources</h2>
+  <p class="small">Competitor prices checked 24 November 2026 (Europe/London). Market counts are from the 23 November 2026 SEN research baseline, which cited the official publications below.</p>
+  <ol class="source-list">
+    <li>SEN in England 2025/26: <a href="https://explore-education-statistics.service.gov.uk/find-statistics/special-educational-needs-in-england/2025-26">explore-education-statistics.service.gov.uk</a></li>
+    <li>EHC plans 2026: <a href="https://explore-education-statistics.service.gov.uk/find-statistics/education-health-and-care-plans/2026">explore-education-statistics.service.gov.uk</a></li>
+    <li>Elective home education, autumn 2025/26: <a href="https://explore-education-statistics.service.gov.uk/find-statistics/elective-home-education/2025-26-autumn-term">explore-education-statistics.service.gov.uk</a></li>
+    <li>Pupil attendance 2024/25: <a href="https://explore-education-statistics.service.gov.uk/find-statistics/pupil-attendance-in-schools/2025-week-29-end-of-24-25-ay">explore-education-statistics.service.gov.uk</a></li>
+    <li>Personal budgets (GOV.UK): <a href="https://www.gov.uk/children-with-special-educational-needs/extra-SEN-help">gov.uk/children-with-special-educational-needs/extra-SEN-help</a></li>
+    <li>EOTAS consultation, updated 14 July 2026: <a href="https://www.gov.uk/government/consultations/send-reform-education-otherwise-than-at-school/send-reform-education-otherwise-than-at-school-what-parents-and-carers-of-children-and-young-people-need-to-know">gov.uk EOTAS parent guide</a></li>
+    <li>IPSEA on personal budgets: <a href="https://www.ipsea.org.uk/personal-budgets-and-direct-payments">ipsea.org.uk</a></li>
+    <li>Oak National Academy (free): <a href="https://www.thenational.academy/">thenational.academy</a></li>
+    <li>BBC Bitesize (free): <a href="https://www.bbc.co.uk/bitesize">bbc.co.uk/bitesize</a></li>
+    <li>Widgit Online plans: <a href="https://widgitonline.com/en/plans">widgitonline.com/en/plans</a></li>
+    <li>Nessy Reading and Spelling UK shop: <a href="https://shop.nessy.com/uk/product/nessy-reading-and-spelling/">shop.nessy.com</a> · from £10.50/month: <a href="https://nessy.com/en-gb/shop/home-products/nessy-reading-and-spelling/">nessy.com</a></li>
+    <li>DoodleLearning contract (updated 3 Sep 2026): <a href="https://doodlelearning.com/full-contract-information">doodlelearning.com/full-contract-information</a></li>
+    <li>EdPlace pricing: <a href="https://www.edplace.com/pricing/">edplace.com/pricing</a></li>
+    <li>Reading Eggs UK pricing: <a href="https://readingeggs.co.uk/pricing/">readingeggs.co.uk/pricing</a></li>
+    <li>Sumdog Family: <a href="https://learn.sumdog.com/en-gb/get-started/sumdog-family">learn.sumdog.com</a> · UK App Store from £5.99/month: <a href="https://apps.apple.com/gb/app/sumdog/id1145809959">App Store listing</a></li>
+    <li>TTRS plans (prices not listed on the public page): <a href="https://www.readandspell.com/pricing">readandspell.com/pricing</a></li>
+    <li>Minerva Virtual Academy fees: <a href="https://www.minervavirtual.com/fees">minervavirtual.com/fees</a></li>
+    <li>King’s InterHigh fees 2026/27: <a href="https://kingsinterhigh.co.uk/fees/">kingsinterhigh.co.uk/fees</a></li>
+    <li>MyTutor pricing: <a href="https://www.mytutor.co.uk/pricing">mytutor.co.uk/pricing</a></li>
+    <li>ICO Children’s Code: <a href="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/age-appropriate-design-a-code-of-practice-for-online-services/">ico.org.uk</a></li>
+  </ol>
+  <p class="footer-note">Prepared for Damien Marshall-lewis. A longer cited reference also lives at <span class="mono">/workspace/money-production/nova-sen-plan.md</span>. This page does not need the internet once you have the file.</p>
+</section>
+</main>
+<script>
+(function () {
+  "use strict";
+
+  var lesson = document.getElementById("lesson");
+  var pebbles = lesson.querySelector(".progress-pebbles");
+  var statusEl = document.getElementById("demo-status");
+  var speakBtn = document.getElementById("speak-btn");
+  var flags = { cream: false, dyslexia: false, one: false, nopunish: false, audio: false };
+
+  function renderLesson() {
+    lesson.className = "lesson";
+    var any = flags.cream || flags.dyslexia || flags.one || flags.nopunish || flags.audio;
+    if (!any) lesson.classList.add("busy");
+    if (flags.cream) lesson.classList.add("cream");
+    if (flags.dyslexia) lesson.classList.add("dyslexia");
+    if (flags.one) lesson.classList.add("calm-one");
+    if (flags.nopunish) lesson.classList.add("no-punish");
+    if (flags.audio) lesson.classList.add("show-audio");
+    if (pebbles) pebbles.hidden = !flags.one;
+    var n = 0;
+    Object.keys(flags).forEach(function (k) { if (flags[k]) n += 1; });
+    if (!statusEl) return;
+    if (n === 5) statusEl.textContent = "This is the Calm Mode target: quiet, one step, no shame, optional audio.";
+    else if (n === 0) statusEl.textContent = "Showing a typical busy worksheet. Turn the switches on to see NOVA SEN Calm Mode.";
+    else statusEl.textContent = n + " of 5 calm settings on. Add the rest to see the full shift.";
+  }
+
+  document.querySelectorAll("#demo-toggles input").forEach(function (input) {
+    input.addEventListener("change", function () {
+      flags[input.getAttribute("data-flag")] = input.checked;
+      renderLesson();
+    });
+  });
+
+  if (speakBtn) {
+    speakBtn.addEventListener("click", function () {
+      speakBtn.textContent = "Playing would start here in the app";
+      setTimeout(function () { speakBtn.innerHTML = '<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path fill="currentColor" d="M3 7v4h3l4 3V4L6 7H3zm11.5 2a4.5 4.5 0 0 1-2.3 3.9l.9 1.4A6.1 6.1 0 0 0 16.2 9a6.1 6.1 0 0 0-3.1-5.3l-.9 1.4A4.5 4.5 0 0 1 14.5 9z"/></svg> Read aloud'; }, 1600);
+    });
+  }
+
+  var breather = document.getElementById("breather-jump");
+  if (breather) {
+    breather.addEventListener("click", function () {
+      var target = document.getElementById("screens");
+      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  }
+
+  var dayPlan = [
+    { title: "Maths micro-win — change from £1", detail: "About 5 minutes" },
+    { title: "Movement break", detail: "Stretch, drink, reset" },
+    { title: "English sounds", detail: "Short listening activity" },
+    { title: "Free play", detail: "Your choice" },
+    { title: "Finished for now", detail: "Enough for today — that counts" }
+  ];
+  var dayIndex = 0;
+  var nntBoard = document.getElementById("nnt-board");
+  var nntMsg = document.getElementById("nnt-msg");
+  var nntDone = document.getElementById("nnt-done");
+
+  function paintBoard() {
+    if (!nntBoard) return;
+    var now = dayPlan[Math.min(dayIndex, dayPlan.length - 1)];
+    var next = dayPlan[dayIndex + 1];
+    var then = dayPlan[dayIndex + 2];
+    var html = "";
+    function card(role, item, extra) {
+      if (!item) {
+        return '<div class="nnt-card ' + extra + '"><div class="role">' + role + '</div><div>Rest — you are done</div></div>';
+      }
+      return '<div class="nnt-card ' + extra + '"><div class="role">' + role + '</div><div><strong>' + item.title + '</strong><br>' + item.detail + "</div></div>";
+    }
+    html += card("Now", now, "now");
+    html += card("Next", next || null, "");
+    html += card("Then", then || null, "then");
+    nntBoard.innerHTML = html;
+    if (dayIndex >= dayPlan.length - 1) {
+      if (nntDone) nntDone.disabled = true;
+      if (nntMsg) nntMsg.textContent = "Board complete. That is a good day — even if it was short.";
+    } else if (nntMsg) {
+      nntMsg.textContent = "Mark the Now card done when this burst of learning is enough.";
+    }
+  }
+  paintBoard();
+  if (nntDone) {
+    nntDone.addEventListener("click", function () {
+      if (dayIndex < dayPlan.length - 1) {
+        dayIndex += 1;
+        paintBoard();
+      }
+    });
+  }
+
+  var captions = [
+    "Breathe in… 4 seconds",
+    "Hold gently…",
+    "Breathe out… 4 seconds"
+  ];
+  var capI = 0;
+  var capEl = document.getElementById("breath-caption");
+  var breathTimer = setInterval(function () {
+    capI = (capI + 1) % captions.length;
+    if (capEl) capEl.textContent = captions[capI];
+  }, 4000);
+  var resetMsg = document.getElementById("reset-msg");
+  var circle = document.getElementById("breath-circle");
+  document.querySelectorAll("#reset-actions button").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      document.querySelectorAll("#reset-actions button").forEach(function (b) { b.classList.remove("active"); });
+      btn.classList.add("active");
+      var kind = btn.getAttribute("data-reset");
+      if (!resetMsg) return;
+      if (kind === "breathe") {
+        if (circle) circle.classList.remove("paused");
+        resetMsg.textContent = "Stay with the slow breath. Nothing is being scored.";
+      } else if (kind === "game") {
+        if (circle) circle.classList.add("paused");
+        resetMsg.textContent = "In the app this would open a quiet sensory mini-game. Progress on the lesson stays saved.";
+      } else {
+        if (circle) circle.classList.add("paused");
+        resetMsg.textContent = "Paused. The micro-lesson is saved. Come back when you are ready — no penalty.";
+      }
+    });
+  });
+
+  var competitors = [
+    { cat: "free", name: "Oak National Academy", price: "Free", note: "Official UK lessons, including SEND-aware and historically published specialist materials. A current dedicated specialist browse URL returned 404 on 24 Nov 2026, but the main site is live and free. This is your real free rival.", href: "https://www.thenational.academy/" },
+    { cat: "free", name: "BBC Bitesize", price: "Free", note: "Revision and explainers, not a SEN-first daily pack and not a visual timetable or evidence log.", href: "https://www.bbc.co.uk/bitesize" },
+    { cat: "apps", name: "Widgit Online Home", price: "£9.50 / month, £95 / year, or £210 for 3 years (inc VAT)", note: "1 home user, 21-day trial. Excellent symbols and visual supports. Not a lesson + records product.", href: "https://widgitonline.com/en/plans" },
+    { cat: "apps", name: "Nessy Reading & Spelling (Home)", price: "From £10.50 / month, or £76.50 / year for 1 child — excluding VAT", note: "Ages 6–11, structured literacy. Yearly multi-child: £51 per child for 2, £38.50 for 3, £32 for 4 or 5. Strong at dyslexia literacy. Not an all-in-one SEN day pack. VAT is added at checkout.", href: "https://shop.nessy.com/uk/product/nessy-reading-and-spelling/" },
+    { cat: "apps", name: "DoodleMaths or DoodleEnglish", price: "1 child £7.99 / month or £69.99 / year; family £12.99 / month or £119.99 / year", note: "Bundle (both subjects) 1 child £12.99 / month or £119.99 / year; family bundle £16.99 / month or £159.99 / year. Lifetime options also listed. Contract updated 3 Sep 2026. Personalised practice, not SEN-first routines or a factual log.", href: "https://doodlelearning.com/full-contract-information" },
+    { cat: "apps", name: "EdPlace (parent plans)", price: "Free: £0 with 5 activities a month. Individual £17.99 / month. Family (2+ children) £24.99 / month", note: "English, maths, science and 11+ from KS1 to GCSE. Annual parent prices were not visible in the HTML on 24 Nov 2026.", href: "https://www.edplace.com/pricing/" },
+    { cat: "apps", name: "Reading Eggs (UK)", price: "Reading: £6.99 / month or £54.99 / year. Reading & Maths: £9.99 / month", note: "Up to 4 children. Black Friday 24 Nov 2026: Reading & Maths yearly £54.99 for the first year, then £79.99 (RRP shown as £119). 2-year offer £89.99, then £159.98. Strong early reading/maths, not a 7–14 SEN operating system.", href: "https://readingeggs.co.uk/pricing/" },
+    { cat: "apps", name: "Sumdog Family", price: "From £5.99 / month", note: "Up to 3 children and 2 adults, free trial, no commitment (UK App Store, 24 Nov 2026). Game practice for maths and spelling, not SEN-first lessons plus a log.", href: "https://apps.apple.com/gb/app/sumdog/id1145809959" },
+    { cat: "apps", name: "Touch-type Read and Spell (TTRS)", price: "Price not shown on the public page", note: "Individual (1), Family (2–6), Group (7+), 30-day risk-free guarantee. Useful for typing + literacy, not the all-in-one pack.", href: "https://www.readandspell.com/pricing" },
+    { cat: "apps", name: "Twinkl", price: "Not verified today — official pages blocked", note: "Major UK printable / membership library, including SEND resources. Check live checkout on twinkl.co.uk rather than a guessed figure.", href: "https://www.twinkl.co.uk/" },
+    { cat: "schools", name: "Minerva Virtual Academy", price: "£9,365 a year (2026/27)", note: "Includes £500 deposit and £95 annual subscription. Termly £3,550, or £1,100 a month for 10 months (those routes cost more in total). Exam entries and trips extra. A live online school — not an app competitor, a price anchor.", href: "https://www.minervavirtual.com/fees" },
+    { cat: "schools", name: "King’s InterHigh (2026/27)", price: "Primary (ages 7–11) £4,395 / year; Middle / KS3 (11–14) £5,995 / year", note: "Or rolling £955 / £1,360 a half term. Total price includes VAT where applicable. Plus £100 registration and £500 UK deposit. Live-taught online school.", href: "https://kingsinterhigh.co.uk/fees/" },
+    { cat: "schools", name: "MyTutor", price: "From £26 / hour (headline)", note: "Pay as you go, no subscription. Published tutor bands £25+, £45+ and £65+. One hour already exceeds three months of recommended NOVA SEN.", href: "https://www.mytutor.co.uk/pricing" }
+  ];
+
+  var compList = document.getElementById("comp-list");
+  function showComps(filter) {
+    if (!compList) return;
+    compList.innerHTML = "";
+    competitors.forEach(function (c) {
+      if (filter !== "all" && c.cat !== filter) return;
+      var el = document.createElement("article");
+      el.className = "card comp-card";
+      var a = document.createElement("a");
+      a.href = c.href;
+      a.textContent = c.name;
+      var h = document.createElement("h3");
+      h.style.marginTop = "0";
+      h.appendChild(a);
+      var p = document.createElement("p");
+      p.className = "price";
+      p.textContent = c.price;
+      var n = document.createElement("p");
+      n.style.marginBottom = "0";
+      n.textContent = c.note;
+      el.appendChild(h);
+      el.appendChild(p);
+      el.appendChild(n);
+      compList.appendChild(el);
+    });
+  }
+  showComps("all");
+  document.querySelectorAll("#price-filters button").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      document.querySelectorAll("#price-filters button").forEach(function (b) { b.setAttribute("aria-pressed", "false"); });
+      btn.setAttribute("aria-pressed", "true");
+      showComps(btn.getAttribute("data-filter"));
+    });
+  });
+
+  var bars = [
+    { name: "Oak / BBC Bitesize", year: 0, cls: "free", label: "£0" },
+    { name: "Reading Eggs (reading annual)", year: 54.99, cls: "", label: "£54.99" },
+    { name: "DoodleMaths 1 child annual", year: 69.99, cls: "", label: "£69.99" },
+    { name: "Sumdog Family × 12", year: 71.88, cls: "", label: "£71.88" },
+    { name: "NOVA SEN 1 child annual (recommended)", year: 79, cls: "nova", label: "£79" },
+    { name: "Nessy 1 child yearly (ex VAT)", year: 76.50, cls: "", label: "£76.50 ex VAT" },
+    { name: "Widgit Home annual", year: 95, cls: "", label: "£95" },
+    { name: "Doodle bundle 1 child annual", year: 119.99, cls: "", label: "£119.99" },
+    { name: "EdPlace Individual × 12 months", year: 215.88, cls: "", label: "£215.88" },
+    { name: "MyTutor at £26 × 1 hour a week", year: 1352, cls: "", label: "£1,352" }
+  ];
+  var maxBar = 220;
+  var yearBars = document.getElementById("year-bars");
+  if (yearBars) {
+    bars.forEach(function (b) {
+      var row = document.createElement("div");
+      row.className = "bar-row " + b.cls;
+      var title = document.createElement("div");
+      title.textContent = b.name;
+      var lab = document.createElement("div");
+      lab.textContent = b.label;
+      var track = document.createElement("div");
+      track.className = "bar-track";
+      var fill = document.createElement("div");
+      fill.className = "bar-fill";
+      var pct = b.year <= 0 ? 1.5 : Math.max(3, Math.min(100, (b.year / maxBar) * 100));
+      fill.style.width = pct + "%";
+      track.appendChild(fill);
+      row.appendChild(title);
+      row.appendChild(lab);
+      row.appendChild(track);
+      yearBars.appendChild(row);
+    });
+  }
+
+  document.querySelectorAll("#phase-filters button").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      document.querySelectorAll("#phase-filters button").forEach(function (b) { b.setAttribute("aria-pressed", "false"); });
+      btn.setAttribute("aria-pressed", "true");
+      ["0", "1", "2"].forEach(function (p) {
+        var el = document.getElementById("phase-" + p);
+        if (!el) return;
+        if (p === btn.getAttribute("data-phase")) el.classList.remove("hidden");
+        else el.classList.add("hidden");
+      });
+    });
+  });
+
+  var notes = document.getElementById("notes-box");
+  var notesStatus = document.getElementById("notes-status");
+  var notesKey = "nova-sen-plan-notes-v1";
+  try {
+    var saved = localStorage.getItem(notesKey);
+    if (saved && notes) notes.value = saved;
+  } catch (e) {}
+  function saveNotes() {
+    if (!notes) return;
+    try {
+      localStorage.setItem(notesKey, notes.value);
+      if (notesStatus) notesStatus.textContent = "Saved on this device.";
+    } catch (err) {
+      if (notesStatus) notesStatus.textContent = "Could not save automatically in this browser. Copy your notes somewhere safe.";
+    }
+  }
+  if (notes) {
+    notes.addEventListener("input", saveNotes);
+  }
+})();
+</script>
+</body>
+</html>

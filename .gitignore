@@ -1,0 +1,7 @@
+node_modules/
+.env*
+!.env.example
+public/content/lesson/
+public/content/game/
+public/content/routine/
+public/content/curriculum/
