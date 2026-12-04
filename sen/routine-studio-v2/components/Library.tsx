@@ -1,9 +1,11 @@
 "use client";
 import { useMemo, useState } from "react";
-import type { StepCard } from "../lib/types";
+import type { RoutineLibrary, StepCard } from "../lib/types";
 import {
   CATEGORIES,
   POPULAR_IDS,
+  SCHOOL_POPULAR_IDS,
+  libraryCards,
   STEP_LIBRARY,
   categoryFor,
   iconFor,
@@ -11,6 +13,7 @@ import {
 import Icon from "./Icon";
 
 interface Props {
+  library: RoutineLibrary;
   addedIds: string[];
   custom: StepCard[];
   onAdd: (c: StepCard) => void;
@@ -41,14 +44,14 @@ function Card({
   );
 }
 
-export default function Library({ addedIds, custom, onAdd }: Props) {
+export default function Library({ library, addedIds, custom, onAdd }: Props) {
   const [query, setQuery] = useState("");
   const q = query.trim().toLowerCase();
   const all = useMemo(() => [...custom, ...STEP_LIBRARY], [custom]);
   const results = q ? all.filter((c) => c.label.toLowerCase().includes(q)) : [];
-  const popular = POPULAR_IDS.map((id) =>
-    STEP_LIBRARY.find((c) => c.id === id)!,
-  ).filter(Boolean);
+  const visible = useMemo(() => libraryCards(library), [library]);
+  const popularIds = library === "school" ? SCHOOL_POPULAR_IDS : POPULAR_IDS;
+  const popular = popularIds.flatMap((id) => visible.filter((c) => c.id === id));
   const grid = (cards: StepCard[]) => (
     <div className="lib-grid">
       {cards.map((c) => (
@@ -64,7 +67,7 @@ export default function Library({ addedIds, custom, onAdd }: Props) {
           <h2 id="lib-title">Add a step</h2>
         </div>
         <span className="count-pill">
-          {STEP_LIBRARY.length + custom.length} pictures
+          {(q ? results.length : visible.length + custom.length)} pictures
         </span>
       </div>
       <div className="search-wrap">
@@ -75,7 +78,7 @@ export default function Library({ addedIds, custom, onAdd }: Props) {
         <input
           className="search"
           type="search"
-          placeholder="Search pictures, e.g. bath, maths, bus"
+          placeholder="Search Home and School pictures"
           aria-label="Search pictures"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
@@ -92,7 +95,7 @@ export default function Library({ addedIds, custom, onAdd }: Props) {
         )
       ) : (
         <>
-          <h3 className="lib-heading">Popular</h3>
+          <h3 className="lib-heading">{library === "school" ? "Popular for school" : "Popular at home"}</h3>
           {grid(popular)}
           {custom.length > 0 && (
             <details className="lib-cat" open>
@@ -103,7 +106,8 @@ export default function Library({ addedIds, custom, onAdd }: Props) {
             </details>
           )}
           {CATEGORIES.map((cat) => {
-            const cards = STEP_LIBRARY.filter((c) => c.category === cat.id);
+            const cards = visible.filter((c) => c.category === cat.id);
+            if (!cards.length) return null;
             return (
               <details key={cat.id} className="lib-cat">
                 <summary>

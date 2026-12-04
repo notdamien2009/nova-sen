@@ -2,6 +2,7 @@ import { readdir, readFile, open, mkdir, writeFile, rename, rm, stat, realpath }
 import path from 'node:path';
 import { inflateRawSync } from 'node:zlib';
 import { createHash } from 'node:crypto';
+import { addSensoryAccess } from './sensory-access.mjs';
 export const gameNames = 'breathing-balloon bubble-pop-garden calm-down-corner colour-by-number colour-drip counting-garden dot-to-dot-animals feelings-faces fish-tank getting-dressed jigsaw-calm kitchen-helper lantern-release letter-trace maze-paths money-shop my-day-planner pattern-builder pet-care-buddy rain-window road-safety-walk sand-garden sequencing-steps shape-sorter social-story-comics spot-the-difference stacking-blocks starry-night telling-the-time word-builder'.split(' ');
 export const sensoryNames = ["ant-smasher","beat-pad","bubble-garden","colour-ripple","glow-trails"];
 const sensoryTitles={"ant-smasher":"Ant Smasher","beat-pad":"Beat Pad","bubble-garden":"Bubble Garden","colour-ripple":"Colour Ripple","glow-trails":"Glow Trails"};
@@ -23,7 +24,7 @@ async function extractGames(source, runtime, warnings){
  const tmp=path.join(runtime,'games.tmp'),dest=path.join(runtime,'games');await rm(tmp,{recursive:true,force:true});await mkdir(tmp,{recursive:true});const games=[];
  for(const pack of [{source,names:gameNames,prefix:'',group:null},{source:path.join(path.dirname(source),'NOVA-Sensory-Games-v3.zip'),names:sensoryNames,prefix:'nova-sensory/',group:'Sensory play'}]){
  let bytes;try{bytes=await readFile(pack.source);}catch(e){if(e.code==='ENOENT'){warnings.push('Games archive missing: '+path.basename(pack.source));continue;}throw e;}
- const byName=new Map(zipEntries(bytes).map(e=>[e.name,e]));for(const id of pack.names){const entry=byName.get(pack.prefix+id+'.html');if(!entry){warnings.push('Missing game: '+id);continue;}const target=path.join(tmp,entry.name);await mkdir(path.dirname(target),{recursive:true});await writeFile(target,entry.extract());const category=pack.group||Object.keys(gameGroups).find(k=>gameGroups[k].split(' ').includes(id))||'Other';games.push({id,title:sensoryTitles[id]||friendly(id),category,url:'/games/'+enc(entry.name),...(pack.group?{sensory:true}:{})});}
+ const byName=new Map(zipEntries(bytes).map(e=>[e.name,e]));for(const id of pack.names){const entry=byName.get(pack.prefix+id+'.html');if(!entry){warnings.push('Missing game: '+id);continue;}const target=path.join(tmp,entry.name);await mkdir(path.dirname(target),{recursive:true});const body=entry.extract();await writeFile(target,pack.group?addSensoryAccess(body.toString('utf8'),id):body);const category=pack.group||Object.keys(gameGroups).find(k=>gameGroups[k].split(' ').includes(id))||'Other';games.push({id,title:sensoryTitles[id]||friendly(id),category,url:'/games/'+enc(entry.name),...(pack.group?{sensory:true}:{})});}
  const index=byName.get(pack.prefix+'index.html');if(index){const target=path.join(tmp,index.name);await mkdir(path.dirname(target),{recursive:true});await writeFile(target,index.extract());}
  }
  await rm(dest,{recursive:true,force:true});await rename(tmp,dest);return games;

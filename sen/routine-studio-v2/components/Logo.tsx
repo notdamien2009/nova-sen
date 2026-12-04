@@ -132,7 +132,7 @@ export default function Logo({
   size?: number;
 }) {
   return (
-    <Link href={href} className="logo" aria-label="Golden Steps Routines home">
+    <Link href={href} className="logo">
       <LogoMark size={size} />
       <span className="wordmark">
         <span className="gold">Golden Steps</span>

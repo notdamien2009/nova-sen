@@ -5,11 +5,12 @@ import type {
   Routine,
   StepCard,
   TemplateId,
+  RoutineLibrary,
   Theme,
   ViewMode,
   Workspace,
 } from "../lib/types";
-import { TEMPLATES, createRoutineFromTemplate } from "../lib/data";
+import { TEMPLATES, createRoutineFromTemplate, templateLibrary } from "../lib/data";
 import { loadState, saveState } from "../lib/storage";
 import { recordNovaRoutineStep } from "../lib/nova-day-bridge";
 import { decodeRoutine } from "../lib/share";
@@ -37,6 +38,7 @@ import Library from "./Library";
 import ChildPlayer from "./ChildPlayer";
 import FirstThenBoard from "./FirstThenBoard";
 import DisplayPrefs from "./DisplayPrefs";
+import { FAMILY_ACCESS_KEY, loadProfileAccess, type ProfileAccess } from "../lib/profile-access";
 import FamilyPanel from "./FamilyPanel";
 import MoreTools from "./MoreTools";
 import Waitlist from "./Waitlist";
@@ -60,17 +62,21 @@ export default function StudioApp() {
   const [workspace, setWorkspace] = useState<Workspace>(() =>
     defaultWorkspace(routine),
   );
+  const [library, setLibrary] = useState<RoutineLibrary>("home");
   const [mode, setMode] = useState<ViewMode>("parent");
   const [childIndex, setChildIndex] = useState(0);
   const [paused, setPaused] = useState(false);
   const [ftStage, setFtStage] = useState<0 | 1 | 2>(0);
   const [theme, setTheme] = useState<Theme>("default");
+  const [profileAccess, setProfileAccess] = useState<ProfileAccess | null>(null);
+  const visibleTheme = profileAccess?.theme ?? theme;
   const [history, setHistory] = useState<Routine[]>([]);
   const [saved, setSaved] = useState(false);
   const [storageFailed, setStorageFailed] = useState(false);
   const [hydrated, setHydrated] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
   const [shared, setShared] = useState(false);
+  const [classroomPreview, setClassroomPreview] = useState(false);
   const [toast, setToast] = useState<{
     message: string;
     undo?: boolean;
@@ -107,6 +113,7 @@ export default function StudioApp() {
     if (s) {
       setWorkspace(s.collection ?? defaultWorkspace(s.routine));
       setRoutine(s.routine);
+      setLibrary(templateLibrary(s.routine.templateId) ?? "home");
       setTheme(s.theme ?? "default");
       const lm = s.lastMode;
       setMode(
@@ -118,9 +125,12 @@ export default function StudioApp() {
     }
     const incoming = decodeRoutine(location.hash);
     if (incoming) {
+      const classroom = new URLSearchParams(location.search).get("classroom") === "1"
+        && canUseChildMode(incoming.steps);
       setShared(true);
+      setClassroomPreview(classroom);
       setRoutine(incoming);
-      setMode("parent");
+      setMode(classroom ? "child" : "parent");
     }
     setHydrated(true);
     if (process.env.NODE_ENV === "production" && "serviceWorker" in navigator)
@@ -151,16 +161,34 @@ export default function StudioApp() {
   }, [mode]);
 
   useEffect(() => {
-    document.documentElement.dataset.theme = theme;
-    document.body.dataset.theme = theme;
+    const refresh = () => setProfileAccess(loadProfileAccess());
+    const sync = (event: StorageEvent) => {
+      if (event.key === FAMILY_ACCESS_KEY || event.key === null) refresh();
+    };
+    refresh();
+    window.addEventListener("storage", sync);
+    window.addEventListener("pageshow", refresh);
+    return () => {
+      window.removeEventListener("storage", sync);
+      window.removeEventListener("pageshow", refresh);
+    };
+  }, []);
+
+  useEffect(() => {
+    const root = document.documentElement;
+    root.dataset.studioMotion = profileAccess === null || profileAccess.motion ? "on" : "off";
+    root.dataset.studioSpacing = profileAccess?.spacing ? "on" : "off";
+    root.style.setProperty("--nova-studio-text", ((profileAccess?.font ?? 100) / 100).toString());
+    root.dataset.theme = visibleTheme;
+    document.body.dataset.theme = visibleTheme;
     let meta = document.querySelector('meta[name="theme-color"]');
     if (!meta) {
       meta = document.createElement("meta");
       meta.setAttribute("name", "theme-color");
       document.head.appendChild(meta);
     }
-    meta.setAttribute("content", THEME_COLOURS[theme]);
-  }, [theme]);
+    meta.setAttribute("content", THEME_COLOURS[visibleTheme]);
+  }, [visibleTheme, profileAccess]);
 
   const edit = (fn: (r: Routine) => Routine, added?: string) => {
     setNotice(null);
@@ -203,10 +231,19 @@ export default function StudioApp() {
     showToast(`Switched to ${t.shortTitle}`, true);
   };
 
+  const activeProfile = () =>
+    workspace.routines.find((r) => r.id === workspace.active)?.profile ?? "Family";
+
   const pickTemplate = (id: BuiltIn) => {
     if (id === routine.templateId && isUntouched(routine)) return;
-    if (isUntouched(routine)) doSwitch(id);
-    else setConfirmFor(id);
+    if (!isUntouched(routine)) {
+      setConfirmFor(id);
+    } else if (templateLibrary(routine.templateId) !== templateLibrary(id) &&
+        routine.steps.length > 0) {
+      newRoutine(createRoutineFromTemplate(id), activeProfile());
+    } else {
+      doSwitch(id);
+    }
   };
 
   const newRoutine = (r: Routine, profile: string) => {
@@ -218,6 +255,7 @@ export default function StudioApp() {
       routines: [...w.routines, { id, profile, routine: r }],
     });
     setRoutine(r);
+    setLibrary((current) => templateLibrary(r.templateId) ?? current);
     setHistory([]);
     reset();
     setConfirmFor(null);
@@ -230,6 +268,7 @@ export default function StudioApp() {
     if (!found) return;
     setWorkspace({ ...w, active: id });
     setRoutine(found.routine);
+    setLibrary((current) => templateLibrary(found.routine.templateId) ?? current);
     setHistory([]);
     reset();
   };
@@ -287,7 +326,7 @@ export default function StudioApp() {
 
   return (
     <main
-      className={`studio ${workspace.large ? "large-child" : ""} ${workspace.pictureOnly ? "picture-child" : ""} ${hydrated ? "is-ready" : ""}`}
+      className={`studio ${workspace.large ? "large-child" : ""} ${workspace.pictureOnly ? "picture-child" : workspace.wordsOnly ? "words-child" : ""} ${hydrated ? "is-ready" : ""}`}
     >
       <div className="no-print">
         {mode === "parent" && (
@@ -346,7 +385,26 @@ export default function StudioApp() {
                 </p>
               )}
               <div className="picker-label">Choose a routine</div>
+              <div className="routine-library-switch" role="group" aria-label="Routine library setting">
+                {(["home", "school"] as const).map((option) => (
+                  <button
+                    key={option}
+                    type="button"
+                    className="btn btn-soft"
+                    aria-pressed={library === option}
+                    onClick={() => setLibrary(option)}
+                  >
+                    {option === "home" ? "Home" : "School"}
+                  </button>
+                ))}
+              </div>
+              <p className="routine-library-note">
+                {library === "school"
+                  ? "Picture routines for school or learning at home. Switch libraries without changing your current routine."
+                  : "Picture routines for everyday life at home. Switch to School for lessons and classroom transitions."}
+              </p>
               <TemplatePicker
+                library={library}
                 value={routine.templateId}
                 onPick={pickTemplate}
               />
@@ -396,6 +454,7 @@ export default function StudioApp() {
                 </div>
               </section>
               <Library
+                library={library}
                 addedIds={routine.steps.map((c) => c.id)}
                 custom={workspace.custom}
                 onAdd={(c: StepCard) => edit((r) => addStep(r, c), c.id)}
@@ -413,6 +472,7 @@ export default function StudioApp() {
                 onDelete={deleteRoutine}
               />
               <MoreTools
+                sharedReadAloud={profileAccess?.audio}
                 workspace={workspace}
                 routine={routine}
                 onWorkspace={setWorkspace}
@@ -420,7 +480,8 @@ export default function StudioApp() {
                 onAdd={(c) => edit((r) => addStep(r, c), c.id)}
               />
               <DisplayPrefs
-                theme={theme}
+                shared={!!profileAccess}
+                theme={visibleTheme}
                 onTheme={(t) => {
                   setSaved(false);
                   setTheme(t);
@@ -450,7 +511,7 @@ export default function StudioApp() {
             routine={routine}
             index={childIndex}
             paused={paused}
-            readAloud={!!workspace.readAloud}
+            readAloud={profileAccess?.audio ?? !!workspace.readAloud}
             onDone={() => {
               if (isRoutineComplete(childIndex, routine.steps.length)) return;
               if (!shared) recordNovaRoutineStep(routine, childIndex, workspace.active);
@@ -459,7 +520,14 @@ export default function StudioApp() {
             onStartAgain={reset}
             onPause={() => setPaused(true)}
             onResume={() => setPaused(false)}
-            onParent={() => changeMode("parent")}
+            parentLabel={classroomPreview ? "Back to Today Board" : undefined}
+            onParent={() => {
+              if (classroomPreview) {
+                window.location.assign("/today-board#present");
+              } else {
+                changeMode("parent");
+              }
+            }}
           />
         )}
 
@@ -483,8 +551,7 @@ export default function StudioApp() {
             onAlt={() =>
               newRoutine(
                 createRoutineFromTemplate(confirmTemplate.id),
-                workspace.routines.find((r) => r.id === workspace.active)
-                  ?.profile || "Family",
+                activeProfile(),
               )
             }
             onCancel={() => setConfirmFor(null)}

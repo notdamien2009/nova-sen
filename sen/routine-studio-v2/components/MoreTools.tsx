@@ -8,6 +8,7 @@ import ActivityPicture from "./ActivityPicture";
 import Icon from "./Icon";
 
 interface Props {
+  sharedReadAloud?: boolean;
   workspace: Workspace;
   routine: Routine;
   onWorkspace: (w: Workspace) => void;
@@ -30,6 +31,7 @@ async function resizePhoto(f: File): Promise<string> {
 }
 
 export default function MoreTools({
+  sharedReadAloud,
   workspace: w,
   routine,
   onWorkspace,
@@ -184,7 +186,7 @@ export default function MoreTools({
 
         <details className="sub-fold">
           <summary>Child mode options</summary>
-          <label className="check">
+          {sharedReadAloud !== undefined ? <p className="muted small">Read aloud is {sharedReadAloud ? "on" : "off"} in <a href="/settings">shared settings</a>.</p> : <label className="check">
             <input
               type="checkbox"
               checked={!!w.readAloud}
@@ -193,7 +195,7 @@ export default function MoreTools({
               }
             />{" "}
             Show a “Read aloud” button (uses your device’s voice)
-          </label>
+          </label>}
           <label className="check">
             <input
               type="checkbox"
@@ -202,15 +204,23 @@ export default function MoreTools({
             />{" "}
             Larger words
           </label>
-          <label className="check">
-            <input
-              type="checkbox"
-              checked={!!w.pictureOnly}
-              onChange={(e) =>
-                onWorkspace({ ...w, pictureOnly: e.target.checked })
-              }
-            />{" "}
-            Pictures only (hide the words)
+          <label className="field">
+            <span>Show activity steps as</span>
+            <select
+              value={w.pictureOnly ? "pictures" : w.wordsOnly ? "words" : "both"}
+              onChange={(e) => {
+                const choice = e.target.value;
+                onWorkspace({
+                  ...w,
+                  pictureOnly: choice === "pictures",
+                  wordsOnly: choice === "words",
+                });
+              }}
+            >
+              <option value="both">Pictures and words</option>
+              <option value="pictures">Pictures only</option>
+              <option value="words">Words only</option>
+            </select>
           </label>
           {routine.steps.length >= 2 && (
             <div className="tool-grid">

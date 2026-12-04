@@ -135,10 +135,12 @@ export default function FamilyPanel({
               }}
             >
               <option value="">+ New from template…</option>
-              {TEMPLATES.map((t) => (
-                <option key={t.id} value={t.id}>
-                  {t.title}
-                </option>
+              {(["home", "school"] as const).map((library) => (
+                <optgroup key={library} label={library === "home" ? "Home" : "School"}>
+                  {TEMPLATES.filter((t) => t.library === library).map((t) => (
+                    <option key={t.id} value={t.id}>{t.title}</option>
+                  ))}
+                </optgroup>
               ))}
             </select>
           </label>

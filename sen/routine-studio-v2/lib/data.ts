@@ -1,4 +1,4 @@
-import type { StepCard, TemplateDef, TemplateId, Routine } from "./types";
+import type { StepCard, TemplateDef, TemplateId, Routine, RoutineLibrary } from "./types";
 import { ICONS } from "./icons";
 
 export const CATEGORIES: { id: string; label: string }[] = [
@@ -13,6 +13,11 @@ export const CATEGORIES: { id: string; label: string }[] = [
   { id: "bedtime", label: "Bedtime" },
   { id: "changes", label: "Changes" },
   { id: "grownup", label: "Grown-up tasks" },
+  { id: "school-arrival", label: "Arrival & classroom" },
+  { id: "school-learning", label: "Getting ready to learn" },
+  { id: "school-lunch", label: "Lunch & breaks" },
+  { id: "school-pe", label: "PE & movement" },
+  { id: "school-travel", label: "Moving rooms & going home" },
 ];
 
 // [id, label, minutes, category]
@@ -127,6 +132,33 @@ const RAW: [string, string, number, string][] = [
   ["extra-set-alarm", "Set alarm", 1, "bedtime"],
   ["extra-say-goodnight", "Say goodnight", 2, "bedtime"],
   ["extra-put-clothes-away", "Put clothes away", 5, "bedtime"],
+  ["school-meet-staff", "Say hello to staff", 1, "school-arrival"],
+  ["school-hang-coat", "Hang up my coat", 1, "school-arrival"],
+  ["school-put-bag-away", "Put my bag away", 1, "school-arrival"],
+  ["school-check-timetable", "Check my visual timetable", 1, "school-arrival"],
+  ["school-find-seat", "Find my seat", 1, "school-learning"],
+  ["school-get-maths-book", "Get my maths book", 1, "school-learning"],
+  ["school-get-pencil", "Get a pencil", 1, "school-learning"],
+  ["school-look-board", "Look at the board", 1, "school-learning"],
+  ["school-put-work-away", "Put my work away", 1, "school-learning"],
+  ["school-get-equipment", "Get what I need", 1, "school-learning"],
+  ["school-get-pe-kit", "Get my PE kit", 1, "school-pe"],
+  ["school-change-for-pe", "Change if I need to", 0, "school-pe"],
+  ["school-go-pe-space", "Go to the PE space", 2, "school-pe"],
+  ["school-meet-group", "Meet my group", 1, "school-pe"],
+  ["school-get-lunch", "Collect my lunch", 1, "school-lunch"],
+  ["school-eat-lunch", "Eat lunch", 20, "school-lunch"],
+  ["school-clear-lunch", "Put my lunch away", 1, "school-lunch"],
+  ["school-go-quiet", "Go to my quiet space", 1, "school-lunch"],
+  ["school-ready-return", "Check what’s next", 1, "school-lunch"],
+  ["school-wait-together", "Wait with my group", 1, "school-travel"],
+  ["school-walk-with-staff", "Move with staff", 2, "school-travel"],
+  ["school-new-room", "Go into the next room", 1, "school-travel"],
+  ["school-pack-bag", "Pack my bag", 2, "school-travel"],
+  ["school-pickup", "Go to the pickup point", 2, "school-travel"],
+  ["school-see-mum", "See Mum", 0, "school-travel"],
+  ["school-meet-grownup", "Meet my grown-up", 0, "school-travel"],
+  ["school-get-bus", "Get on the school bus", 0, "school-travel"],
 ];
 
 export const STEP_LIBRARY: StepCard[] = RAW.map(
@@ -158,6 +190,7 @@ export const POPULAR_IDS = [
 export const TEMPLATES: TemplateDef[] = [
   {
     id: "morning",
+    library: "home",
     title: "Morning routine",
     shortTitle: "Morning",
     stepIds: [
@@ -172,21 +205,80 @@ export const TEMPLATES: TemplateDef[] = [
   },
   {
     id: "after-school",
+    library: "home",
     title: "After school",
     shortTitle: "After school",
     stepIds: ["bag", "snack", "rest", "homework", "play", "tidy", "dinner"],
   },
   {
     id: "bedtime",
+    library: "home",
     title: "Bedtime routine",
     shortTitle: "Bedtime",
     stepIds: ["bath", "pjs", "teeth", "story", "lights", "sleep"],
   },
   {
     id: "leaving",
+    library: "home",
     title: "Leaving the house",
     shortTitle: "Leaving",
     stepIds: ["toilet", "shoes", "coat", "bag-out", "leave"],
+  },
+  {
+    id: "school-arrival",
+    library: "school",
+    title: "Arrive at school",
+    shortTitle: "Arrive at school",
+    stepIds: ["school-meet-staff", "school-hang-coat", "school-put-bag-away", "school-check-timetable"],
+  },
+  {
+    id: "school-any-lesson",
+    library: "school",
+    title: "Get ready for any lesson",
+    shortTitle: "Any lesson",
+    stepIds: ["school-find-seat", "school-get-equipment", "school-ready-return", "extra-start-work"],
+  },
+  {
+    id: "school-maths",
+    library: "school",
+    title: "Get ready for maths",
+    shortTitle: "Get ready for maths",
+    stepIds: ["school-find-seat", "school-get-maths-book", "school-get-pencil", "school-look-board"],
+  },
+  {
+    id: "school-pe",
+    library: "school",
+    title: "Get ready for PE",
+    shortTitle: "Get ready for PE",
+    stepIds: ["school-get-pe-kit", "school-change-for-pe", "school-go-pe-space", "school-meet-group"],
+  },
+  {
+    id: "school-lunch",
+    library: "school",
+    title: "Get ready for lunch",
+    shortTitle: "Get ready for lunch",
+    stepIds: ["extra-wash-hands", "school-get-lunch", "school-eat-lunch", "school-clear-lunch"],
+  },
+  {
+    id: "school-room-change",
+    library: "school",
+    title: "Move to another room",
+    shortTitle: "Move rooms",
+    stepIds: ["school-put-work-away", "school-wait-together", "school-walk-with-staff", "school-new-room"],
+  },
+  {
+    id: "school-break",
+    library: "school",
+    title: "Take a quiet break",
+    shortTitle: "Quiet break",
+    stepIds: ["school-go-quiet", "extra-choose-an-activity", "extra-take-a-break", "school-ready-return"],
+  },
+  {
+    id: "school-home-time",
+    library: "school",
+    title: "Get ready to go home",
+    shortTitle: "Get ready to go home",
+    stepIds: ["school-pack-bag", "coat", "school-pickup", "school-meet-grownup"],
   },
 ];
 
@@ -196,16 +288,44 @@ export const TEMPLATE_ICONS: Record<string, string> = {
   "after-school": "bag",
   bedtime: "sleep",
   leaving: "leave",
+  "school-arrival": "extra-go-to-school",
+  "school-any-lesson": "school-get-equipment",
+  "school-maths": "extra-maths",
+  "school-pe": "school-get-pe-kit",
+  "school-lunch": "extra-lunch",
+  "school-room-change": "leave",
+  "school-break": "rest",
+  "school-home-time": "home",
   custom: "star",
 };
 
-export const TEMPLATE_IDS = [
-  "morning",
-  "after-school",
-  "bedtime",
-  "leaving",
-  "custom",
-] as const;
+export const TEMPLATE_IDS: readonly TemplateId[] = [...TEMPLATES.map((t) => t.id), "custom"];
+
+export function templateLibrary(id: TemplateId): RoutineLibrary | undefined {
+  return TEMPLATES.find((t) => t.id === id)?.library;
+}
+
+export const SCHOOL_POPULAR_IDS = [
+  "school-check-timetable", "school-find-seat", "school-get-maths-book",
+  "school-get-pencil", "school-look-board", "school-get-equipment", "school-get-lunch",
+  "school-pack-bag", "school-see-mum", "school-meet-grownup", "school-get-bus",
+];
+
+const SHARED_SCHOOL_CARDS = new Set([
+  "toilet", "coat", "water", "snack", "extra-wash-hands", "extra-put-on-glasses",
+  "extra-wait", "extra-ask-for-help", "extra-change-of-plan", "extra-start-work",
+]);
+
+export function libraryCards(library: RoutineLibrary): StepCard[] {
+  return STEP_LIBRARY.filter((card) => {
+    const school = card.category?.startsWith("school-");
+    return library === "home"
+      ? !school
+      : school || SHARED_SCHOOL_CARDS.has(card.id) ||
+        ["learning", "play", "calm", "changes"].includes(card.category ?? "");
+  });
+}
+
 export const isTemplateId = (x: unknown): x is TemplateId =>
   typeof x === "string" && (TEMPLATE_IDS as readonly string[]).includes(x);
 

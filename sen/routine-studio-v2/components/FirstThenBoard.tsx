@@ -1,6 +1,8 @@
+"use client";
 import type { FirstThenPair } from "../lib/types";
 import ActivityPicture from "./ActivityPicture";
 import Celebrate from "./Celebrate";
+import { PupilSupportActions, PupilSupportPanel, usePupilSupport } from "./PupilSupport";
 
 interface Props {
   pair: FirstThenPair;
@@ -11,8 +13,9 @@ interface Props {
 }
 
 export default function FirstThenBoard(p: Props) {
+  const support = usePupilSupport();
   return (
-    <section className="child-player first-then-mode" aria-live="polite">
+    <section className="child-player first-then-mode">
       <div className="child-top">
         <h1 className="child-title">First, then</h1>
         <button
@@ -27,6 +30,9 @@ export default function FirstThenBoard(p: Props) {
           Parent
         </button>
       </div>
+      {support.choice && (
+        <PupilSupportPanel choice={support.choice} onResume={support.resume} />
+      )}
       {p.stage === 2 ? (
         <Celebrate
           title="Both done"
@@ -37,7 +43,10 @@ export default function FirstThenBoard(p: Props) {
           onSecondary={p.onParent}
         />
       ) : (
-        <>
+        <div hidden={support.choice !== null}>
+          <p className="sr-only" role="status">
+            {p.stage === 0 ? `First: ${p.pair.first.label}` : `Then: ${p.pair.then.label}`}
+          </p>
           <div className="ft-board">
             {[p.pair.first, p.pair.then].map((c, i) => (
               <div
@@ -68,7 +77,8 @@ export default function FirstThenBoard(p: Props) {
             </svg>
             {p.stage === 0 ? "Done with First" : "Done with Then"}
           </button>
-        </>
+          <PupilSupportActions onRequest={support.request} />
+        </div>
       )}
     </section>
   );

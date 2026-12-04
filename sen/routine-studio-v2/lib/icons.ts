@@ -4,6 +4,64 @@
  * and optional white fill (class "w"). Colours come from the category.
  */
 export const ICONS: Record<string, string> = {
+  // ---------- School transitions ----------
+  "school-find-seat":
+    '<path class="a" d="M13 9h16v20H13z"/><path class="w" d="M13 29h24v5H13z"/><path d="M15 34v8M35 34v8"/>',
+  "school-get-maths-book":
+    '<rect class="a" x="9" y="6" width="30" height="36" rx="4"/><path d="M15 7v34M21 17h12M27 11v12M21 31h12M21 36h12"/>',
+  "school-get-pencil":
+    '<path class="a" d="M9 29L30 8l10 10-21 21-13 3z"/><path d="M26 12l10 10M9 29l10 10M7 37l4 4"/>',
+  "school-look-board":
+    '<rect class="a" x="6" y="7" width="36" height="25" rx="3"/><path d="M12 32l-3 9M36 32l3 9M13 14h21M13 21h13M18 36h12"/>',
+  "school-get-lunch":
+    '<rect class="a" x="6" y="17" width="36" height="23" rx="5"/><path d="M17 17v-5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v5M6 25h36"/><rect class="w" x="21" y="23" width="6" height="7" rx="2"/>',
+  "school-walk-with-staff":
+    '<circle class="a" cx="14" cy="9" r="4"/><circle class="w" cx="33" cy="16" r="3.5"/><path d="M14 15v12l-7 13M14 27l7 13M14 17l10 8 8-3M33 22v10l-5 9M33 32l6 8"/>',
+  "school-pickup":
+    '<path d="M24 7v34M17 41h14"/><path class="a" d="M7 9h27l8 8-8 8H7z"/><circle class="w" cx="20" cy="17" r="4"/>',
+
+  "school-meet-staff":
+    '<circle class="a" cx="20" cy="13" r="6"/><path class="w" d="M7 39v-5a13 13 0 0 1 26 0v5z"/><path d="M32 20l5-6M38 23l5-2M37 10v3"/>',
+  "school-hang-coat":
+    '<path d="M24 6a4 4 0 0 1 4 4l-4 4v4M10 25l14-7 14 7"/><path class="a" d="M17 23l7 4 7-4 9 7-6 9-4-3v7H18v-7l-4 3-6-9z"/>',
+  "school-put-bag-away":
+    '<path d="M7 8h34v33H7zM7 15h34"/><rect class="a" x="15" y="23" width="18" height="14" rx="3"/><path d="M20 23v-3h8v3M20 31h8"/>',
+  "school-check-timetable":
+    '<rect class="a" x="8" y="8" width="32" height="32" rx="4"/><path d="M8 17h32M16 6v6M32 6v6M15 26l4 4 6-8M29 26h5M28 33h6"/>',
+  "school-put-work-away":
+    '<path class="w" d="M15 8h20v23H15z"/><path d="M19 13h10M19 18h8"/><path class="a" d="M6 25h11l4 4h21l-3 12H9z"/>',
+  "school-eat-lunch":
+    '<circle class="a" cx="24" cy="25" r="12"/><path class="w" d="M18 30l3-10 9 9z"/><path d="M7 12v9M4 12v6a3 3 0 0 0 6 0v-6M7 21v17M40 12c-3 3-4 8-4 11h4v15"/>',
+  "school-clear-lunch":
+    '<rect class="a" x="7" y="10" width="31" height="20" rx="4"/><circle class="w" cx="17" cy="20" r="5"/><path d="M27 16v8M31 16v8M18 38h23M36 34l5 4-5 4"/>',
+  "school-go-quiet":
+    '<path class="a" d="M6 39V18l18-11 18 11v21z"/><path class="w" d="M15 34a9 9 0 0 1 18 0z"/><path d="M22 19a3 3 0 0 0 5 3M9 39h30"/>',
+  "school-ready-return":
+    '<rect class="w" x="5" y="15" width="15" height="18" rx="3"/><rect class="a" x="28" y="15" width="15" height="18" rx="3"/><path d="M18 24h14M27 20l5 4-5 4"/>',
+  "school-wait-together":
+    '<circle class="a" cx="12" cy="21" r="4"/><circle class="w" cx="25" cy="21" r="4"/><path d="M5 39v-2a7 7 0 0 1 14 0v2M19 39v-2a7 7 0 0 1 14 0v2"/><circle class="a" cx="35" cy="12" r="7"/><path d="M35 8v4l2 1"/>',
+  "school-new-room":
+    '<path class="a" d="M24 7h15v34H24z"/><path d="M21 41h21M34 24h1M5 26h14M14 21l5 5-5 5"/><rect class="w" x="28" y="12" width="7" height="6" rx="1"/>',
+  "school-pack-bag":
+    '<path class="a" d="M10 25h28v12a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4z"/><path class="w" d="M13 25l6-9h11l5 9z"/><path d="M24 5v13M20 14l4 4 4-4M18 32h12"/>',
+  "school-see-mum":
+    '<circle class="a" cx="14" cy="15" r="6"/><circle class="w" cx="32" cy="23" r="4"/><path d="M5 40v-6a9 9 0 0 1 18 0v6M26 40v-3a6 6 0 0 1 12 0v3"/><path class="a" d="M35 14c-8-5-2-10 0-6 2-4 8 1 0 6z"/>',
+  "school-meet-grownup":
+    '<circle class="a" cx="13" cy="13" r="5"/><circle class="w" cx="33" cy="22" r="4"/><path d="M5 40v-7a8 8 0 0 1 16 0v7M27 40v-3a6 6 0 0 1 12 0v3M19 31l5 4 6-5M27 12l4 3 7-7"/>',
+  "school-get-bus":
+    '<rect class="a" x="5" y="12" width="38" height="23" rx="5"/><path class="w" d="M9 16h23v9H9zM35 16h5v9h-5z"/><path d="M17 16v9M24 16v9"/><circle class="w" cx="14" cy="36" r="4"/><circle class="w" cx="34" cy="36" r="4"/>',
+
+  "school-get-equipment":
+    '<rect class="a" x="6" y="27" width="36" height="13" rx="4"/><path class="w" d="M12 27V9h7v18zM23 27V14l3-6 3 6v13zM32 27v-9h5v9z"/><path d="M12 15h3M12 21h3M13 34h22"/>',
+  "school-get-pe-kit":
+    '<path class="a" d="M8 40l2-20 5-7h18l5 7 2 20z"/><path d="M10 20h28M14 20l-5 15M34 20l5 15"/><path class="w" d="M19 23l-5 3 3 5 3-1v6h8v-6l3 1 3-5-5-3z"/>',
+  "school-change-for-pe":
+    '<path class="a" d="M9 8h30v29H9z"/><path class="w" d="M18 14l-5 4 4 6 3-2v10h8V22l3 2 4-6-5-4z"/><path d="M6 41h36M24 9v3"/>',
+  "school-go-pe-space":
+    '<rect class="a" x="7" y="8" width="34" height="31" rx="4"/><path d="M24 8v31M7 15h7v17H7M41 15h-7v17h7"/><circle class="w" cx="24" cy="23.5" r="5"/>',
+  "school-meet-group":
+    '<circle class="a" cx="12" cy="15" r="4"/><circle class="w" cx="24" cy="11" r="5"/><circle class="a" cx="36" cy="15" r="4"/><path d="M5 38v-6a7 7 0 0 1 12-5M31 27a7 7 0 0 1 12 5v6M17 38v-9a7 7 0 0 1 14 0v9"/>',
+
   // ---------- Core routine cards ----------
   wake: '<path class="a" d="M12 32a12 12 0 0 1 24 0z"/><path d="M6 32h36M11 38h26M24 8v5M12.7 13.7l3.5 3.5M35.3 13.7l-3.5 3.5M6 24h4M38 24h4"/>',
   toilet:
@@ -287,6 +345,11 @@ export const CATEGORY_COLOURS: Record<
   bedtime: { tile: "#E3E7FB", accent: "#8E9CE8" },
   changes: { tile: "#FFE6EF", accent: "#F59BBB" },
   grownup: { tile: "#E8EEF5", accent: "#9DB2CC" },
+  "school-arrival": { tile: "#E5F1FC", accent: "#8CBEEF" },
+  "school-learning": { tile: "#EDE9FE", accent: "#AA9BED" },
+  "school-pe": { tile: "#DDF6E8", accent: "#6FD3A0" },
+  "school-lunch": { tile: "#FDEBDC", accent: "#F4AE76" },
+  "school-travel": { tile: "#E2F4EC", accent: "#82C9A7" },
   mine: { tile: "#FFF3C4", accent: "#FFD54A" },
 };
 

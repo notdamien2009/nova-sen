@@ -1338,6 +1338,31 @@ html[data-theme="low-sensory"] .cta-band {
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 10px;
 }
+.routine-library-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.routine-library-switch .btn {
+  min-width: 96px;
+  min-height: 44px;
+  border: 2px solid var(--line);
+}
+.routine-library-switch .btn[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--ink);
+}
+.routine-library-note {
+  font-size: 0.9rem;
+  margin: 8px 0 12px;
+}
+.template-tile .ic {
+  flex-shrink: 0;
+}
+.template-tile span:last-child {
+  overflow-wrap: anywhere;
+}
 .template-tile {
   display: flex;
   align-items: center;
@@ -2812,4 +2837,70 @@ html[data-theme="low-sensory"] *::after {
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
+}
+
+/* Pupil-led help, time and pause controls */
+.pupil-support-actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin: 14px 0 8px;
+}
+.pupil-support-actions .btn,
+.pupil-timer-toggle {
+  min-height: 48px;
+}
+.pupil-support-actions svg {
+  flex: 0 0 22px;
+}
+.pupil-support-panel .pupil-support-symbol {
+  width: 48px;
+  height: 48px;
+  color: var(--ink);
+}
+.pupil-timer-toggle {
+  display: block;
+  margin: 10px auto 0;
+  padding: 8px 14px;
+  color: var(--ink);
+  border: 1.5px solid var(--line-2);
+  border-radius: 14px;
+  background: var(--paper);
+  font-weight: 800;
+}
+.child-player .pupil-support-actions button:focus-visible,
+.child-player .pupil-timer-toggle:focus-visible,
+.child-player .pupil-support-panel button:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+.child-player .parent-escape {
+  min-height: 44px;
+}
+@media (max-width: 420px) {
+  .pupil-support-actions {
+    grid-template-columns: 1fr;
+  }
+}
+.words-child .child-player .slot-pic {
+  display: none;
+}
+.pupil-step-count {
+  margin: 0 0 8px;
+  font-weight: 800;
+  color: var(--ink-2);
+}
+
+/* Shared learner preferences apply on Studio as well as the family shell. */
+html { font-size: calc(100% * var(--nova-studio-text, 1)); }
+body { font-size: 1.0625rem; }
+html[data-studio-spacing="on"] :is(.studio p,.slot-label,.step-label,.lib-label) {
+  line-height: 1.65;
+  letter-spacing: .035em;
+  word-spacing: .1em;
+}
+html[data-studio-motion="off"] { scroll-behavior: auto; }
+html[data-studio-motion="off"] *, html[data-studio-motion="off"] *::before, html[data-studio-motion="off"] *::after {
+  animation: none !important;
+  transition: none !important;
 }

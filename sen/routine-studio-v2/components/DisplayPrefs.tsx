@@ -10,18 +10,21 @@ const THEMES: [Theme, string, string][] = [
 export default function DisplayPrefs({
   theme,
   onTheme,
+  shared,
 }: {
   theme: Theme;
   onTheme: (t: Theme) => void;
+  shared?: boolean;
 }) {
   return (
     <section className="panel" aria-labelledby="display-title">
       <span className="eyebrow">Display</span>
       <h2 id="display-title">How it looks</h2>
       <p className="muted small">
-        Applies to the builder, Child mode and First / Then on this device.
+        {shared ? "Using this learner’s shared display settings." : "Applies to the builder, Child mode and First / Then on this device."}
       </p>
-      <div className="theme-grid">
+      <p><a href="/settings">Change shared display settings</a></p>
+      {!shared && <div className="theme-grid">
         {THEMES.map(([t, name, hint]) => (
           <button
             key={t}
@@ -36,7 +39,7 @@ export default function DisplayPrefs({
             </span>
           </button>
         ))}
-      </div>
+      </div>}
     </section>
   );
 }

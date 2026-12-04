@@ -1,5 +1,19 @@
+export type RoutineLibrary = "home" | "school";
+
 export type TemplateId =
-  "morning" | "after-school" | "bedtime" | "leaving" | "custom";
+  | "morning"
+  | "after-school"
+  | "bedtime"
+  | "leaving"
+  | "school-arrival"
+  | "school-any-lesson"
+  | "school-maths"
+  | "school-pe"
+  | "school-lunch"
+  | "school-room-change"
+  | "school-break"
+  | "school-home-time"
+  | "custom";
 
 export type ViewMode = "parent" | "child" | "first-then";
 
@@ -19,6 +33,7 @@ export type TemplateDef = {
   id: Exclude<TemplateId, "custom">;
   title: string;
   shortTitle: string;
+  library: RoutineLibrary;
   stepIds: string[];
 };
 
@@ -61,6 +76,7 @@ export type Workspace = {
   readAloud?: boolean;
   large?: boolean;
   pictureOnly?: boolean;
+  wordsOnly?: boolean;
   stories?: { title: string; text: string }[];
   about?: string;
 };

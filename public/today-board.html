@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Classroom Today Board · NOVA Golden Steps</title>
+<link rel="stylesheet" href="/today-board.css">
+<script type="module" src="/today-board.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to Today Board</a>
+<header class="top">
+  <div class="brand"><img src="/brand.svg" width="36" height="36" alt=""> NOVA Golden Steps</div>
+  <nav aria-label="Board navigation"><a href="/my-day">My Day</a><a href="/studio">Routine Studio</a></nav>
+</header>
+<main id="main" tabindex="-1">
+  <header class="heading">
+    <div><p class="kicker">Classroom</p><h1>Today Board</h1><p id="date"></p></div>
+    <div class="tools"><a href="#present" class="button" id="present">Present board</a><button type="button" id="print">Print whole day</button></div>
+  </header>
+  <div id="state-notice" class="quiet-note" role="status" hidden></div>
+  <section id="display" aria-label="Now, Next and Then" tabindex="-1"></section>
+  <div class="board-controls">
+    <button type="button" id="read-board" hidden>Read board aloud</button>
+    <button type="button" id="back">Previous activity</button>
+    <button type="button" id="advance" class="primary">Move to next activity</button>
+    <button type="button" id="open-change">Change of plan</button>
+  </div>
+  <dialog id="change-dialog" aria-labelledby="change-heading">
+    <form id="change-form">
+      <h2 id="change-heading">Change today’s plan</h2>
+      <p>Replace the current activity or take it off today’s board. This doesn’t mark it finished or change your saved default.</p>
+      <label>New activity <input maxlength="64" name="label" autocomplete="off"></label>
+      <div class="field-row">
+        <label>Picture <select name="icon" data-icon-picker></select></label>
+        <label>Open a saved Studio routine (optional) <select name="routine" data-routine-picker></select></label>
+      </div>
+      <div class="tools">
+        <button class="primary" type="submit" id="replace-current">Replace current activity</button>
+        <button type="button" id="omit-current">Remove from today</button>
+        <button type="button" id="close-change">Cancel</button>
+      </div>
+    </form>
+  </dialog>
+  <section class="setup" aria-labelledby="setup-title">
+    <div class="setup-intro"><div><h2 id="setup-title">Set up the day</h2><p>Adjust today’s board here. Use class activity names, not pupil names or information.</p></div>
+    <div class="tools"><button type="button" id="save-default">Save as daily default</button><button type="button" id="reset-day">Reload saved default</button></div></div>
+    <div id="schedule"></div>
+    <form id="add-form" class="add">
+      <label>Activity name <input maxlength="64" name="label" required autocomplete="off" placeholder="e.g. English"></label>
+      <label>Picture <select name="icon" data-icon-picker></select></label>
+      <label>Open a saved Studio routine (optional) <select name="routine" data-routine-picker></select></label>
+      <button type="submit" class="primary" id="add-activity">Add activity</button>
+    </form>
+    <p class="quiet-note">This board is saved only in this browser. It doesn’t track pupils or award completion. To add a runnable routine, first save it in <a href="/studio">Routine Studio</a>, then link it to the activity here.</p>
+  </section>
+  <section id="print-sheet" class="print-only" aria-label="Printed schedule"></section>
+  <p class="sr-only" id="announce" aria-live="polite" aria-atomic="true"></p>
+</main>
+</body>
+</html>
