@@ -5,7 +5,7 @@ import {
 
 const $ = id => document.getElementById(id);
 const read = key => {try{return localStorage.getItem(key);}catch{return null;}};
-const familyKey = 'nova-sen:family:v2';
+const familyKey = window.NovaAccount.key('nova-sen:family:v2');
 const escape = value => String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const icon = code => `<svg class="picture" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="${ICONS[code]||ICONS.lesson}"/></svg>`;
 let board=loadBoard(read(STORAGE_KEY)), routines=studioRoutines(read(STUDIO_KEY)), editAt=null;
@@ -17,7 +17,7 @@ function save(next,notice) {
   board=next;
   if (!$('read-board').hidden) window.speechSynthesis.cancel();
   try {
-    localStorage.setItem(STORAGE_KEY,JSON.stringify(board));
+    localStorage.setItem(STORAGE_KEY,JSON.stringify(board));window.NovaAccount.sync?.mark();
     $('state-notice').hidden=true;
   } catch {
     $('state-notice').textContent='Could not save this board on this device. Keep it open or print today’s plan before leaving.';

@@ -1,3 +1,4 @@
+import { accountStorageKey } from "./nova-account-storage";
 import type { StoredState, StepCard, Routine, Workspace } from "./types";
 import { iconFor, isTemplateId } from "./data";
 
@@ -104,7 +105,7 @@ export function parseState(raw: string | null): StoredState | null {
 export function loadState(): StoredState | null {
   try {
     if (typeof window === "undefined") return null;
-    return parseState(window.localStorage.getItem(STORAGE_KEY));
+    return parseState(window.localStorage.getItem(accountStorageKey(STORAGE_KEY)));
   } catch {
     return null;
   }
@@ -112,7 +113,7 @@ export function loadState(): StoredState | null {
 
 export function saveState(s: StoredState): boolean {
   try {
-    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(s));
+    window.localStorage.setItem(accountStorageKey(STORAGE_KEY), JSON.stringify(s)); (window as Window & { NovaAccount?: {sync?: {mark:()=>void}} }).NovaAccount?.sync?.mark();
     return true;
   } catch {
     return false;

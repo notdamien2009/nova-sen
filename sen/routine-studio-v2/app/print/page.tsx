@@ -1,3 +1,4 @@
+import NovaAccountGate from "../../components/NovaAccountGate";
 import type { Metadata } from "next";
 import PrintView from "../../components/PrintView";
 
@@ -9,5 +10,5 @@ export const metadata: Metadata = {
 };
 
 export default function PrintPage() {
-  return <PrintView />;
+  return <NovaAccountGate><PrintView /></NovaAccountGate>;
 }

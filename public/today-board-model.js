@@ -1,5 +1,5 @@
-export const STORAGE_KEY = 'nova:classroom-board:v1';
-export const STUDIO_KEY = 'routine-studio:v1:state';
+export const STORAGE_KEY = typeof window==='undefined' ? 'nova:classroom-board:v1' : window.NovaAccount.key('nova:classroom-board:v1');
+export const STUDIO_KEY = typeof window==='undefined' ? 'routine-studio:v1:state' : window.NovaAccount.key('routine-studio:v1:state');
 export const ICONS = {
   arrival: 'M4 19h16M5 9l7-5 7 5v10M10 19v-6h4v6',
   lesson: 'M4 5h7l1 2 1-2h7v13h-7l-1 2-1-2H4zM12 7v13',

@@ -72,7 +72,7 @@ export const viewport: Viewport = {
 };
 
 // Applies the saved display theme before first paint to avoid a flash.
-const themeScript = `try{var s=JSON.parse(localStorage.getItem("routine-studio:v1:state")||"null");var t=s&&s.theme;if(t&&t!=="default"){document.documentElement.dataset.theme=t;var c={dark:"#111726","high-contrast":"#FFFFFF","low-sensory":"#F6F1E8"}[t];if(c){var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",c)}}}catch(e){}`;
+const themeScript = ``;
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (

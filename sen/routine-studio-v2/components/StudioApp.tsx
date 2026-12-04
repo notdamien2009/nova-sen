@@ -1,6 +1,7 @@
 "use client";
 import { useCallback, useEffect, useState, type MouseEvent } from "react";
 import Link from "next/link";
+import { accountStorageKey } from "../lib/nova-account-storage";
 import type {
   Routine,
   StepCard,
@@ -163,7 +164,7 @@ export default function StudioApp() {
   useEffect(() => {
     const refresh = () => setProfileAccess(loadProfileAccess());
     const sync = (event: StorageEvent) => {
-      if (event.key === FAMILY_ACCESS_KEY || event.key === null) refresh();
+      if (event.key === accountStorageKey(FAMILY_ACCESS_KEY) || event.key === null) refresh();
     };
     refresh();
     window.addEventListener("storage", sync);

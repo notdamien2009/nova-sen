@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: sync opt-in persists the initial workspace and subsequent local edits
+ok 1 - sync opt-in persists the initial workspace and subsequent local edits
+  ---
+  duration_ms: 5.152773
+  type: 'test'
+  ...
+# Subtest: new device downloads cloud copy, stale device cannot overwrite newer revision
+ok 2 - new device downloads cloud copy, stale device cannot overwrite newer revision
+  ---
+  duration_ms: 2.398083
+  type: 'test'
+  ...
+# Subtest: enable with divergent existing device data does not upload until explicit choice
+ok 3 - enable with divergent existing device data does not upload until explicit choice
+  ---
+  duration_ms: 1.112218
+  type: 'test'
+  ...
+# Subtest: a removed cloud copy is not silently recreated by a previously synced clean device
+ok 4 - a removed cloud copy is not silently recreated by a previously synced clean device
+  ---
+  duration_ms: 1.340866
+  type: 'test'
+  ...
+# Subtest: guest cannot get a storage key or open the family workspace
+ok 5 - guest cannot get a storage key or open the family workspace
+  ---
+  duration_ms: 4.756126
+  type: 'test'
+  ...
+# Subtest: parent namespaces are separate, legacy is not silently copied
+ok 6 - parent namespaces are separate, legacy is not silently copied
+  ---
+  duration_ms: 2.030669
+  type: 'test'
+  ...
+# Subtest: recovery session cannot enter protected workspace
+ok 7 - recovery session cannot enter protected workspace
+  ---
+  duration_ms: 1.062163
+  type: 'test'
+  ...
+# Subtest: invalid backups cannot overwrite the local workspace
+ok 8 - invalid backups cannot overwrite the local workspace
+  ---
+  duration_ms: 0.982065
+  type: 'test'
+  ...
+# Subtest: an account switch locks the existing tab
+ok 9 - an account switch locks the existing tab
+  ---
+  duration_ms: 1.019451
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 380.85406
