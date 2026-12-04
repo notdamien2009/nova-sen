@@ -6,3 +6,124 @@
 html[data-experience=calm] .hero-illustration,html[data-experience=calm] .game-art,html[data-experience=calm] .subject-art,html[data-experience=calm] .lesson-art{filter:saturate(.62)}html[data-experience=calm] .page-hero,html[data-experience=calm] .family-welcome{background:var(--paper)}html[data-experience=focus] .hero-illustration,html[data-experience=focus] .lesson-art,html[data-experience=focus] .sensory-decoration{display:none}html[data-experience=focus] .page-hero,html[data-experience=focus] .family-welcome{background:var(--paper)}html[data-experience=focus] .subject-grid,html[data-experience=focus] .game-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}html[data-experience=focus] .picture-step{min-width:140px}html[data-experience=focus] .picture-step .step-picture{width:90px;height:90px}html[data-experience=focus] .game-art,html[data-experience=focus] .subject-art{filter:saturate(.55)}html[data-experience=focus] .family-routine,html[data-experience=focus] .game-card,html[data-experience=focus] .subject-tile{box-shadow:none}html[data-theme=contrast] .hero-illustration,html[data-theme=contrast] .lesson-art{display:none}html[data-theme=contrast] .page-hero,html[data-theme=contrast] .family-welcome{background:var(--paper)}html[data-theme=contrast] .game-card,html[data-theme=contrast] .subject-tile,html[data-theme=contrast] .family-routine{border:2px solid var(--ink);box-shadow:none}html[data-theme=contrast] .nav-item .ico{color:inherit}
 @media(max-width:720px){.hero-illustration{width:100%;max-height:150px;object-fit:contain;flex-basis:100%;box-shadow:none;background:transparent}.family-welcome .hero-illustration{flex-basis:100%;width:100%;max-height:135px}.lesson-art{display:none}.display-options{grid-template-columns:1fr}.top-actions{gap:6px}.top-actions .button{font-size:.76rem;padding:6px 10px;min-height:38px}.game-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr))}.game-card{padding:12px}.game-card .game-art{border-radius:10px}.subject-tile{padding:12px}.family-welcome .day-count{width:100%}.sensory-decoration{min-height:120px}}
 @media(prefers-reduced-motion:reduce){.hero-illustration,.subject-tile,.game-card{animation:none!important;transition:none!important}}html[data-experience=calm] .hero-illustration,html[data-experience=focus] .hero-illustration{animation:none!important}
+/* v0.10: Golden Garden design system. All application actions, controls and picture data remain intact. */
+:root{--gs-purple:#5a247a;--gs-gold:#ffdc6e;--gs-lilac:#ead7ff;--gs-blue:#cae7ff;--gs-rose:#ffd6e6;--gs-green:#d9edcf;--gs-hero-art:url('/art/teddy-landscape.svg');--gs-edge:#fff;--gs-tile-shadow:0 5px 0 #b5a2cf44,0 12px 24px #35204814}
+:root[data-theme=cream],:root[data-theme=white]{--bg:#f5ecfa;--paper:#fffdfc;--ink:#371a49;--muted:#62516e;--line:#d8c9e6;--accent:#62298e;--accent-text:#fff;--accent-soft:#e9dcfa;--gold:#89520d;--gold-bg:#ffe9a5;--lavender:#e9d6f9;--blue:#d0e9ff;--peach:#ffdfd9;--mint:#dcefd5;--shadow:0 10px 28px #4d296018;--radius:24px}
+:root[data-theme=dark]{--bg:#21162f;--paper:#30213f;--ink:#fbf2ff;--muted:#e0cee7;--line:#665176;--accent:#e0baff;--accent-text:#281139;--accent-soft:#4a335e;--gold:#ffe0a3;--gold-bg:#654e32;--lavender:#51335f;--blue:#294a65;--peach:#593c50;--mint:#354f45;--shadow:0 10px 30px #11091b50;--gs-edge:#79618c;--gs-tile-shadow:0 5px 0 #160b23a0,0 12px 28px #130a2240}
+/* No background images behind actual lesson/game iframes, routine player, high-contrast or focus views. */
+html[data-experience=explore]:not([data-theme=contrast]) body{background:radial-gradient(ellipse at 88% 0,#ffd9ac66,transparent 36%),linear-gradient(160deg,var(--accent-soft),var(--bg) 44%,var(--paper));background-attachment:fixed}
+html[data-experience=explore]:not([data-theme=contrast]) .topbar{background:linear-gradient(110deg,#512067,#33144f 60%,#593075);color:#fff;border-bottom:2px solid #d8b3ef;box-shadow:0 5px 25px #34134f28;position:relative}
+html[data-experience=explore]:not([data-theme=contrast]) .topbar .brand{color:white;background:#391344;border:1px solid #ad75d2;border-radius:20px;padding:10px 14px;box-shadow:0 3px 9px #210d3544}
+html[data-experience=explore]:not([data-theme=contrast]) .topbar .brand strong{color:#fff;font-weight:900}
+html[data-experience=explore]:not([data-theme=contrast]) .topbar .brand-sen{color:#ffe18d;font-weight:850}
+html[data-experience=explore]:not([data-theme=contrast]) .topbar .brand small{color:#f3ddff}
+html[data-experience=explore]:not([data-theme=contrast]) .topbar .brand-mark{background:transparent}
+html[data-experience=explore]:not([data-theme=contrast]) .top-actions .button,html[data-experience=explore]:not([data-theme=contrast]) .top-actions select{background:#fff1ff;color:#422052;border:1px solid #f0d5ff;border-radius:999px;min-height:44px}
+html[data-experience=explore]:not([data-theme=contrast]) .layout{display:block;max-width:1480px;min-height:calc(100dvh - 88px);padding:0 clamp(12px,3vw,40px);background:transparent}
+html[data-experience=explore]:not([data-theme=contrast]) .sidebar{margin:16px 0 0;padding:10px;background:var(--paper);border:2px solid var(--line);border-radius:25px;box-shadow:var(--gs-tile-shadow)}
+html[data-experience=explore]:not([data-theme=contrast]) .sidebar .nav-label,html[data-experience=explore]:not([data-theme=contrast]) .sidebar-bottom{display:none}
+html[data-experience=explore]:not([data-theme=contrast]) .sidebar nav{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:7px}
+html[data-experience=explore]:not([data-theme=contrast]) .nav-item{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:4px;padding:8px 6px;min-width:0;min-height:70px;line-height:1.2;border:1px solid var(--line);border-radius:16px;background:var(--paper);color:var(--ink);font-weight:750;box-shadow:none}
+html[data-experience=explore]:not([data-theme=contrast]) .nav-item .ico{color:var(--accent);width:25px;height:25px}
+html[data-experience=explore]:not([data-theme=contrast]) .nav-item.active{border:2px solid #e5b13f;background:linear-gradient(#fff5c2,#ffdf79);color:#402240;box-shadow:0 3px 0 #d6a13a}
+html[data-experience=explore]:not([data-theme=contrast]) .nav-item.active .ico{color:#613275}
+html[data-experience=explore]:not([data-theme=contrast]) .nav-item .nav-dot{display:none}
+html[data-experience=explore]:not([data-theme=contrast]) .nav-item:not(.active):hover{background:var(--accent-soft);border-color:var(--accent)}
+html[data-experience=explore]:not([data-theme=contrast]) .layout>main{padding:clamp(14px,2vw,30px) 0 36px;min-width:0}
+/* Clear text region and framed art are separate: never rely on image text. */
+html[data-experience=explore]:not([data-theme=contrast]) :is(.page-hero,.family-welcome){display:flex;align-items:center;gap:clamp(14px,2vw,26px);min-height:230px;padding:clamp(20px,3vw,40px);margin:0 0 26px;border-radius:32px;border:3px solid var(--gs-edge);background:linear-gradient(90deg,var(--paper) 0%,var(--paper) 42%,color-mix(in srgb,var(--paper) 90%,transparent) 60%,color-mix(in srgb,var(--paper) 65%,transparent) 100%),var(--gs-hero-art) right center/cover no-repeat;box-shadow:var(--gs-tile-shadow);isolation:isolate;overflow:hidden}
+html[data-experience=explore]:not([data-theme=contrast]) :is(.page-hero,.family-welcome)>div:first-child{flex:1 1 290px;min-width:0;z-index:1}
+html[data-experience=explore]:not([data-theme=contrast]) :is(.page-hero,.family-welcome) h1{font-size:clamp(2rem,4vw,3.4rem);font-weight:850;line-height:1.1;letter-spacing:-.04em;margin:7px 0 12px;color:var(--ink)}
+html[data-experience=explore]:not([data-theme=contrast]) :is(.page-hero,.family-welcome) p{font-size:1.02rem;color:var(--muted)}
+html[data-experience=explore]:not([data-theme=contrast]) .hero-illustration{flex:0 1 310px;width:310px;max-width:100%;aspect-ratio:16/9;object-fit:cover;height:auto;max-height:none;border:3px solid var(--gs-edge);border-radius:25px;box-shadow:0 8px 20px #2f163b26}
+html[data-experience=explore]:not([data-theme=contrast]) .family-welcome .hero-illustration{flex:0 1 260px;width:260px}
+html[data-experience=explore]:not([data-theme=contrast]) .day-count{flex:0 0 auto;padding:18px;border:2px solid var(--line);border-radius:24px;background:var(--paper);box-shadow:var(--gs-tile-shadow)}
+html[data-experience=explore]:not([data-theme=contrast]) .day-count strong{color:var(--accent)}
+/* The same gold/purple visual language throughout actual panels. */
+html[data-experience=explore]:not([data-theme=contrast]) :is(.panel,.family-routine,.learning-slot,.next-lesson,.library-card,.game-card,.subject-tile,.routine-empty,.diary-summary,.sensory-intro,.stat-grid>.panel){border-radius:25px;border:2px solid var(--line);box-shadow:var(--gs-tile-shadow);background-color:var(--paper)}
+html[data-experience=explore]:not([data-theme=contrast]) :is(.panel,.family-routine,.learning-slot,.next-lesson,.library-card){background-image:linear-gradient(150deg,color-mix(in srgb,var(--accent-soft) 42%,var(--paper)),var(--paper) 48%)}
+html[data-experience=explore]:not([data-theme=contrast]) .routine-zone{padding:clamp(12px,2vw,24px);border:2px solid color-mix(in srgb,var(--gold) 25%,var(--line));border-radius:30px;background:color-mix(in srgb,var(--gold-bg) 34%,var(--paper));box-shadow:var(--gs-tile-shadow)}
+html[data-experience=explore]:not([data-theme=contrast]) .learning-zone{padding:clamp(12px,2vw,24px);border:2px solid color-mix(in srgb,#73a9e5 50%,var(--line));border-radius:30px;background:color-mix(in srgb,var(--blue) 35%,var(--paper));box-shadow:var(--gs-tile-shadow)}
+html[data-experience=explore]:not([data-theme=contrast]) .family-routine{border-left:6px solid #d7aa46;padding:clamp(14px,2vw,24px)}
+html[data-experience=explore]:not([data-theme=contrast]) .picture-step{min-height:145px;border:2px solid var(--line)!important;border-radius:20px!important;box-shadow:0 3px 0 #b29bca44}
+html[data-experience=explore]:not([data-theme=contrast]) .picture-step.is-done{border:2px solid #38865c!important;background:color-mix(in srgb,var(--paper) 86%,#70c490)!important}
+html[data-experience=explore]:not([data-theme=contrast]) .routine-sequence a{border-radius:999px;background:var(--paper);border:1px solid var(--line);padding:8px 12px}
+html[data-experience=explore]:not([data-theme=contrast]) .subject-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:20px}
+html[data-experience=explore]:not([data-theme=contrast]) .subject-tile{--subject-wash:var(--accent-soft);padding:15px;border:3px solid var(--gs-edge);border-bottom:5px solid var(--subject-accent,#a58ad4);background:linear-gradient(140deg,var(--paper),var(--subject-wash));color:var(--ink);box-shadow:var(--gs-tile-shadow);min-height:0;overflow-wrap:anywhere}
+html[data-experience=explore]:not([data-theme=contrast]) .subject-tile[data-value=Maths]{--subject-wash:var(--blue)}
+html[data-experience=explore]:not([data-theme=contrast]) .subject-tile[data-value=English]{--subject-wash:var(--peach)}
+html[data-experience=explore]:not([data-theme=contrast]) .subject-tile[data-value=Science]{--subject-wash:var(--mint)}
+html[data-experience=explore]:not([data-theme=contrast]) .subject-tile[data-value=History]{--subject-wash:var(--gold-bg)}
+html[data-experience=explore]:not([data-theme=contrast]) .subject-tile[data-value=Geography]{--subject-wash:var(--lavender)}
+html[data-experience=explore]:not([data-theme=contrast]) .subject-tile h2{font-size:1.5rem;font-weight:850;margin:8px 0}
+html[data-experience=explore]:not([data-theme=contrast]) .subject-tile .subject-art{border:2px solid var(--gs-edge);box-shadow:0 5px 12px #5139761b}
+html[data-experience=explore]:not([data-theme=contrast]) .game-grid{gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+html[data-experience=explore]:not([data-theme=contrast]) .game-card{border:3px solid var(--gs-edge);border-bottom:5px solid #b889e3;background-image:linear-gradient(145deg,var(--paper),var(--lavender));padding:13px;min-width:0}
+html[data-experience=explore]:not([data-theme=contrast]) .game-card .game-art{border:2px solid var(--gs-edge);border-radius:17px;box-shadow:0 5px 12px #39165323}
+html[data-experience=explore]:not([data-theme=contrast]) .game-card h3{font-size:1.22rem;margin:5px 0}
+html[data-experience=explore]:not([data-theme=contrast]) .sensory-intro{border:3px solid var(--gs-edge);background:linear-gradient(125deg,var(--lavender),var(--paper),var(--blue));padding:clamp(16px,2.5vw,30px);margin:20px 0}
+html[data-experience=explore]:not([data-theme=contrast]) .sensory-decoration{background-image:url('/art/sensory.svg');border:2px solid var(--gs-edge);min-width:min(280px,100%);min-height:150px}
+html[data-experience=explore]:not([data-theme=contrast]) .quiet-grid>.panel{background:linear-gradient(145deg,var(--paper),var(--mint));border-color:color-mix(in srgb,#91bd96 45%,var(--line))}
+html[data-experience=explore]:not([data-theme=contrast]) .quiet-panel .breath-visual{box-shadow:0 0 0 12px color-mix(in srgb,var(--mint) 75%,transparent)}
+html[data-experience=explore]:not([data-theme=contrast]) .parent-grid>.panel{background:linear-gradient(145deg,var(--paper),var(--lavender))}
+html[data-experience=explore]:not([data-theme=contrast]) .parent-grid>.gold-panel{background:linear-gradient(145deg,var(--paper),var(--gold-bg))}
+html[data-experience=explore]:not([data-theme=contrast]) .calendar-panel{background:linear-gradient(145deg,var(--paper),color-mix(in srgb,var(--blue) 36%,var(--paper)))}
+html[data-experience=explore]:not([data-theme=contrast]) .date-cell{border-radius:14px;min-height:48px}
+html[data-experience=explore]:not([data-theme=contrast]) .date-cell.selected{border:2px solid var(--accent);background:var(--accent-soft)}
+html[data-experience=explore]:not([data-theme=contrast]) .stat-grid .panel{background:linear-gradient(145deg,var(--paper),var(--accent-soft));border:2px solid var(--line)}
+html[data-experience=explore]:not([data-theme=contrast]) .display-choice{border:2px solid var(--line);border-radius:22px;min-height:100px;box-shadow:var(--gs-tile-shadow)}
+html[data-experience=explore]:not([data-theme=contrast]) .display-choice:has(input:checked){border-color:var(--accent);background:var(--accent-soft)}
+html[data-experience=explore]:not([data-theme=contrast]) .button{border-radius:15px;min-height:46px;font-weight:750}
+html[data-experience=explore]:not([data-theme=contrast]) .button.primary{box-shadow:0 3px 0 color-mix(in srgb,var(--accent) 70%,#191022)}
+html[data-experience=explore]:not([data-theme=contrast]) .button.gold{background:linear-gradient(#ffeaa2,#ffd66a);color:#492442;border:2px solid #f0b844;box-shadow:0 3px 0 #ca8a2a}
+html[data-experience=explore]:not([data-theme=contrast]) .tabs{padding:8px;background:var(--paper);border-radius:21px;border:1px solid var(--line)}
+html[data-experience=explore]:not([data-theme=contrast]) .notice{border-radius:18px;background:var(--paper)}
+/* Do not cover game iframe or change its height. */
+html[data-experience=explore]:not([data-theme=contrast]) .arcade-bar{background:linear-gradient(100deg,#512067,#35164e);color:#fff;border-bottom:2px solid #d2a2ec}
+html[data-experience=explore]:not([data-theme=contrast]) .arcade-bar .button,html[data-experience=explore]:not([data-theme=contrast]) .arcade-options>summary{background:#f7edff;color:#442052;border-color:#d6bae7}
+html[data-experience=explore]:not([data-theme=contrast]) .arcade-library{background:linear-gradient(150deg,var(--accent-soft),var(--bg),var(--paper))}
+html[data-experience=explore]:not([data-theme=contrast]) .arcade-library-body{max-width:1480px}
+/* Player: meaningful picture first, no mascot or scenery competing with instructions. */
+html[data-experience=explore]:not([data-theme=contrast]) .daily-player :is(.player-now,.player-next){box-shadow:var(--gs-tile-shadow);border-radius:26px;background:var(--paper)}
+html[data-experience=explore]:not([data-theme=contrast]) .daily-player .player-now{border:3px solid #dfb54f;background:linear-gradient(145deg,var(--paper),color-mix(in srgb,var(--gold-bg) 34%,var(--paper)))}
+html[data-experience=explore]:not([data-theme=contrast]) .daily-player .player-next{border:2px solid var(--line);background:color-mix(in srgb,var(--accent-soft) 35%,var(--paper))}
+@media(max-width:1040px){html[data-experience=explore]:not([data-theme=contrast]) .sidebar nav{grid-template-columns:repeat(4,minmax(0,1fr))}html[data-experience=explore]:not([data-theme=contrast]) .family-welcome .day-count{flex:1 1 200px}html[data-experience=explore]:not([data-theme=contrast]) .family-welcome .hero-illustration{width:200px;flex-basis:200px}}
+@media(max-width:680px){html[data-experience=explore]:not([data-theme=contrast]) .top-inner{padding:10px 12px;flex-wrap:wrap;gap:8px}html[data-experience=explore]:not([data-theme=contrast]) .topbar .brand{padding:7px 10px}html[data-experience=explore]:not([data-theme=contrast]) .top-actions{width:100%;justify-content:space-between}html[data-experience=explore]:not([data-theme=contrast]) .layout{padding:0 12px}html[data-experience=explore]:not([data-theme=contrast]) .sidebar{margin:10px 0 0;padding:6px;border-radius:20px;display:block}html[data-experience=explore]:not([data-theme=contrast]) .sidebar nav{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}html[data-experience=explore]:not([data-theme=contrast]) .nav-item{min-height:59px;padding:5px 3px;font-size:.72rem;overflow-wrap:anywhere}html[data-experience=explore]:not([data-theme=contrast]) .nav-item .ico{width:21px;height:21px}html[data-experience=explore]:not([data-theme=contrast]) :is(.page-hero,.family-welcome){min-height:0;padding:18px;gap:12px;border-radius:25px}html[data-experience=explore]:not([data-theme=contrast]) :is(.page-hero,.family-welcome) h1{font-size:clamp(1.8rem,7vw,2.5rem)}html[data-experience=explore]:not([data-theme=contrast]) :is(.page-hero,.family-welcome) .hero-illustration{flex:1 1 100%;width:100%;max-height:200px;aspect-ratio:16/9;object-fit:cover}html[data-experience=explore]:not([data-theme=contrast]) .day-count{flex:1 1 100%}html[data-experience=explore]:not([data-theme=contrast]) .subject-grid,html[data-experience=explore]:not([data-theme=contrast]) .game-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:11px}html[data-experience=explore]:not([data-theme=contrast]) .game-card,html[data-experience=explore]:not([data-theme=contrast]) .subject-tile{padding:10px;border-radius:19px}html[data-experience=explore]:not([data-theme=contrast]) .subject-tile h2{font-size:1.25rem}html[data-experience=explore]:not([data-theme=contrast]) .game-card h3{font-size:1.06rem}}
+@media(max-width:360px){html[data-experience=explore]:not([data-theme=contrast]) .sidebar nav{grid-template-columns:repeat(2,minmax(0,1fr))}html[data-experience=explore]:not([data-theme=contrast]) .top-actions .button{white-space:normal}}
+/* Consistent navigation geometry even when changing sensory style. */
+html[data-experience=calm] :is(.page-hero,.family-welcome),html[data-experience=focus] :is(.page-hero,.family-welcome),html[data-theme=contrast] :is(.page-hero,.family-welcome){background:var(--paper);box-shadow:none}
+html[data-experience=calm] .hero-illustration{filter:saturate(.55)}
+html[data-experience=focus] .hero-illustration,html[data-theme=contrast] .hero-illustration{display:none}
+html[data-motion=off] :is(.hero-illustration,.game-card,.subject-tile,.nav-item,.button){animation:none!important;transition:none!important}
+@media print{html[data-experience=explore]:not([data-theme=contrast]) :is(.topbar,.sidebar,.mobile-nav,.footer,.notice,.button){display:none!important}html[data-experience=explore]:not([data-theme=contrast]) :is(.layout,.layout>main,.panel,.page-hero){background:white!important;box-shadow:none!important;color:#000!important;padding:0!important}html[data-experience=explore]:not([data-theme=contrast]) .hero-illustration{display:none!important}}
+/* Keep navigation in the same position in every sensory mode. */
+html .layout{display:block;max-width:1480px;min-height:calc(100dvh - 88px);padding:0 clamp(12px,3vw,40px)}
+html .sidebar{margin:16px 0 0;padding:10px;border:1px solid var(--line);border-radius:24px;background:var(--paper);display:block}
+html .sidebar .nav-label,html .sidebar-bottom{display:none}
+html .sidebar nav{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:7px}
+html .nav-item{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:4px;min-width:0;min-height:70px;padding:8px 6px;line-height:1.2;border-radius:16px;overflow-wrap:anywhere}
+html .nav-item .ico{width:25px;height:25px}
+html .nav-item .nav-dot{display:none}
+html .layout>main{padding:clamp(14px,2vw,30px) 0 36px;min-width:0}
+html[data-theme=contrast] .nav-item{border:1px solid var(--ink)}html[data-theme=contrast] .nav-item.active{border:3px solid var(--ink)}
+@media(max-width:1040px){html .sidebar nav{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:760px){html .layout{padding:0 12px}html .sidebar{margin:10px 0 0;padding:6px;border-radius:20px}html .sidebar nav{gap:5px}html .nav-item{min-height:59px;padding:6px 3px;font-size:.72rem}html .nav-item .ico{width:21px;height:21px}html .layout>main{padding-bottom:92px}}
+@media(max-width:360px){html .sidebar nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{html .layout,html .layout>main{padding:0!important}html .sidebar{display:none!important}}
+/* Illustrated category navigation in Explore; original icons stay in the calmer modes. */
+html[data-experience=explore]:not([data-theme=contrast]) .nav-item{--nav-wash:var(--accent-soft);background:linear-gradient(145deg,var(--paper),var(--nav-wash));min-height:82px}
+html[data-experience=explore]:not([data-theme=contrast]) .nav-item[href='/my-day']{--nav-wash:var(--gold-bg);--nav-art:url('/art/teddy-day.svg')}
+html[data-experience=explore]:not([data-theme=contrast]) .nav-item[href='/golden-steps']{--nav-wash:var(--gold-bg)}
+html[data-experience=explore]:not([data-theme=contrast]) .nav-item[href='/learning']{--nav-wash:var(--blue);--nav-art:url('/art/teddy-learning.svg')}
+html[data-experience=explore]:not([data-theme=contrast]) .nav-item[href='/games']{--nav-wash:var(--peach);--nav-art:url('/art/teddy-games.svg')}
+html[data-experience=explore]:not([data-theme=contrast]) .nav-item[href='/quiet']{--nav-wash:var(--mint);--nav-art:url('/art/teddy-quiet.svg')}
+html[data-experience=explore]:not([data-theme=contrast]) .nav-item[href='/parent']{--nav-wash:var(--lavender);--nav-art:url('/art/teddy-parent.svg')}
+html[data-experience=explore]:not([data-theme=contrast]) .nav-item[href='/calendar']{--nav-wash:var(--gold-bg)}
+html[data-experience=explore]:not([data-theme=contrast]) .nav-item.active{background:linear-gradient(#fff5c2,#ffdf79);color:#402240}
+html[data-experience=explore]:not([data-theme=contrast]) .nav-item:is([href='/my-day'],[href='/learning'],[href='/games'],[href='/quiet'],[href='/parent'])::before{content:'';width:54px;height:40px;flex:none;background:var(--nav-art) center/contain no-repeat;border-radius:9px;mask-image:radial-gradient(ellipse,#000 60%,transparent 98%)}
+html[data-experience=explore]:not([data-theme=contrast]) .nav-item:is([href='/my-day'],[href='/learning'],[href='/games'],[href='/quiet'],[href='/parent']) .ico{display:none}
+html[data-experience=explore]:not([data-theme=contrast]) .nav-item:not(:is([href='/my-day'],[href='/learning'],[href='/games'],[href='/quiet'],[href='/parent'])) .ico{width:32px;height:40px}
+html[data-experience=explore]:not([data-theme=contrast]) .page-hero .hero-illustration{flex-basis:clamp(260px,30vw,410px);width:clamp(260px,30vw,410px)}
+html[data-experience=explore]:not([data-theme=contrast]) .family-welcome .hero-illustration{flex-basis:310px;width:310px}
+@media(max-width:1040px){html[data-experience=explore]:not([data-theme=contrast]) .family-welcome .hero-illustration{flex-basis:240px;width:240px}}
+@media(max-width:680px){html[data-experience=explore]:not([data-theme=contrast]) .nav-item{min-height:62px}html[data-experience=explore]:not([data-theme=contrast]) .nav-item:is([href='/my-day'],[href='/learning'],[href='/games'],[href='/quiet'],[href='/parent'])::before{width:35px;height:28px}html[data-experience=explore]:not([data-theme=contrast]) .nav-item:not(:is([href='/my-day'],[href='/learning'],[href='/games'],[href='/quiet'],[href='/parent'])) .ico{width:25px;height:28px}html[data-experience=explore]:not([data-theme=contrast]) :is(.page-hero,.family-welcome) .hero-illustration{flex-basis:100%;width:100%}}

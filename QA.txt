@@ -1,0 +1,41 @@
+PASS 1440px homepage and sensory controls
+PASS 1440px /my-day: rendering, image loading and horizontal width
+PASS 1440px /learning: rendering, image loading and horizontal width
+PASS 1440px /games: rendering, image loading and horizontal width
+PASS 1440px /quiet: rendering, image loading and horizontal width
+PASS 1440px /calendar: rendering, image loading and horizontal width
+PASS 1440px /parent: rendering, image loading and horizontal width
+PASS 1440px /settings: rendering, image loading and horizontal width
+PASS 1440px /progress: rendering, image loading and horizontal width
+PASS 1440px Focus: artwork suppressed, navigation retained
+PASS 768px homepage and sensory controls
+PASS 768px /my-day: rendering, image loading and horizontal width
+PASS 768px /learning: rendering, image loading and horizontal width
+PASS 768px /games: rendering, image loading and horizontal width
+PASS 768px /quiet: rendering, image loading and horizontal width
+PASS 768px /calendar: rendering, image loading and horizontal width
+PASS 768px /parent: rendering, image loading and horizontal width
+PASS 768px /settings: rendering, image loading and horizontal width
+PASS 768px /progress: rendering, image loading and horizontal width
+PASS 768px Focus: artwork suppressed, navigation retained
+PASS 390px homepage and sensory controls
+PASS 390px /my-day: rendering, image loading and horizontal width
+PASS 390px /learning: rendering, image loading and horizontal width
+PASS 390px /games: rendering, image loading and horizontal width
+PASS 390px /quiet: rendering, image loading and horizontal width
+PASS 390px /calendar: rendering, image loading and horizontal width
+PASS 390px /parent: rendering, image loading and horizontal width
+PASS 390px /settings: rendering, image loading and horizontal width
+PASS 390px /progress: rendering, image loading and horizontal width
+PASS 390px Focus: artwork suppressed, navigation retained
+PASS 320px homepage and sensory controls
+PASS 320px /my-day: rendering, image loading and horizontal width
+PASS 320px /learning: rendering, image loading and horizontal width
+PASS 320px /games: rendering, image loading and horizontal width
+PASS 320px /quiet: rendering, image loading and horizontal width
+PASS 320px /calendar: rendering, image loading and horizontal width
+PASS 320px /parent: rendering, image loading and horizontal width
+PASS 320px /settings: rendering, image loading and horizontal width
+PASS 320px /progress: rendering, image loading and horizontal width
+PASS 320px Focus: artwork suppressed, navigation retained
+Fixture uses prior app markup transformed with v0.7 art/auth transformations; simulated account/catalog, not live integrated v0.10.

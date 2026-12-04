@@ -1,0 +1,21 @@
+PASS 1440px explore: layout, artwork, CTA and acceptance content
+PASS 1440px calm: layout, artwork, CTA and acceptance content
+PASS 1440px focus: layout, artwork, CTA and acceptance content
+PASS 1440px dark theme and section navigation
+PASS 1024px explore: layout, artwork, CTA and acceptance content
+PASS 1024px calm: layout, artwork, CTA and acceptance content
+PASS 1024px focus: layout, artwork, CTA and acceptance content
+PASS 1024px dark theme and section navigation
+PASS 768px explore: layout, artwork, CTA and acceptance content
+PASS 768px calm: layout, artwork, CTA and acceptance content
+PASS 768px focus: layout, artwork, CTA and acceptance content
+PASS 768px dark theme and section navigation
+PASS 390px explore: layout, artwork, CTA and acceptance content
+PASS 390px calm: layout, artwork, CTA and acceptance content
+PASS 390px focus: layout, artwork, CTA and acceptance content
+PASS 390px dark theme and section navigation
+PASS 320px explore: layout, artwork, CTA and acceptance content
+PASS 320px calm: layout, artwork, CTA and acceptance content
+PASS 320px focus: layout, artwork, CTA and acceptance content
+PASS 320px dark theme and section navigation
+SVG validation and all 9 contextual raster assets decoded. Standalone homepage only; no production auth, billing or live build tests.
