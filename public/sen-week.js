@@ -177,6 +177,11 @@ export function setDone(week, date, slotId, done) {
   else delete next.done[date];
   return next;
 }
+export function sampleWeek() {
+  const week = emptyWeek();
+  for (const day of ['mon', 'tue', 'wed', 'thu', 'fri']) week.slots[day] = calmDay();
+  return normalizeWeek(week);
+}
 export function calmDay() {
   const rows = [
     ['09:00', 10, 'hello'],
@@ -331,5 +336,5 @@ export function editorHtml({week, ui = {}, topics = [], todayKey = '', access = 
   return `<header class="sen-page-head"><span class="eyebrow">SEN CONNECT</span><h1>This week</h1><p>Tap a day. Add a lesson or a break. Up and Down change the order.</p></header>${days}${picker || `${list}<div class="sen-editor-actions">${button(e, 'Add something', 'sen-add', day, 'button primary sen-big')}</div>`}<section class="sen-access-wrap"><h2>How lessons open</h2><p>This follows the learner into every lesson.</p>${accessRow}</section>${cloud ? `<p class="sen-cloud" role="status">${e(cloud)}</p>` : ''}`;
 }
 
-const SenWeek = {DAY_KEYS, DAY_LABELS, DAY_SHORT, MAX_SLOTS, TIERS, ACTIVITIES, ACCESS_MODES, STRAND_EMOJI, newId, dayKey, friendlyTime, activityById, tierById, emptyWeek, normalizeWeek, addSlot, removeSlot, moveSlot, updateSlot, setDone, calmDay, splitDay, strandList, filterTopics, groupTopics, presentSlot, dayBoardHtml, libraryHtml, editorHtml};
+const SenWeek = {DAY_KEYS, DAY_LABELS, DAY_SHORT, MAX_SLOTS, TIERS, ACTIVITIES, ACCESS_MODES, STRAND_EMOJI, newId, dayKey, friendlyTime, activityById, tierById, emptyWeek, normalizeWeek, addSlot, removeSlot, moveSlot, updateSlot, setDone, calmDay, sampleWeek, splitDay, strandList, filterTopics, groupTopics, presentSlot, dayBoardHtml, libraryHtml, editorHtml};
 if (typeof window !== 'undefined') window.SenWeek = SenWeek;

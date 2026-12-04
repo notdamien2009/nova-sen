@@ -6,7 +6,7 @@ import {buildCatalogue,walk,safeFile} from './content.mjs';
 import {readSenCatalogue} from './sen-catalogue.mjs';
 import {readRoutineIcons} from './routine-icons.mjs';
 import {installStudioBridge} from './patch-studio.mjs';
-export const appRoutes=['my-day','library','connect','learning','games','quiet','calendar','parent','settings','progress'];
+export const appRoutes=['my-day','library','connect','dev','dev/claim','learning','games','quiet','calendar','parent','settings','progress'];
 const assetExt=new Set(['.js','.mjs','.css','.json','.svg','.png','.jpg','.jpeg','.webp','.gif','.mp3','.ogg','.wav','.woff','.woff2','.pdf','.ico','.webmanifest','.mp4','.webm','.vtt']);
 async function copy(src,dst){await mkdir(path.dirname(dst),{recursive:true});await cp(src,dst,{recursive:true});}
 async function copySafe(root,rel,out){const f=await safeFile(root,rel);if(!f)throw Error('Missing or unsafe content: '+rel);await copy(f,path.join(out,rel));}

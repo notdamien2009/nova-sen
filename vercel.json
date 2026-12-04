@@ -51,6 +51,14 @@
       "destination": "/workspace.html"
     },
     {
+      "source": "/dev",
+      "destination": "/workspace.html"
+    },
+    {
+      "source": "/dev/claim",
+      "destination": "/workspace.html"
+    },
+    {
       "source": "/learning",
       "destination": "/workspace.html"
     },
