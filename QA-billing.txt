@@ -1,0 +1,74 @@
+TAP version 13
+# Golden Steps billing: 401
+# Golden Steps billing: 401
+# Golden Steps billing: 403
+# Golden Steps billing: 409
+# Subtest: guest and unverified parent cannot enter billing
+ok 1 - guest and unverified parent cannot enter billing
+  ---
+  duration_ms: 26.70449
+  type: 'test'
+  ...
+# Subtest: disabled billing mode never contacts Stripe
+ok 2 - disabled billing mode never contacts Stripe
+  ---
+  duration_ms: 2.484631
+  type: 'test'
+  ...
+# Subtest: foreign origin and trial checkout rejected; no payment creation
+ok 3 - foreign origin and trial checkout rejected; no payment creation
+  ---
+  duration_ms: 2.581775
+  type: 'test'
+  ...
+# Subtest: subscription status reads only the mapped Stripe customer and verifies metadata
+ok 4 - subscription status reads only the mapped Stripe customer and verifies metadata
+  ---
+  duration_ms: 2.133671
+  type: 'test'
+  ...
+# Subtest: checkout defaults off; live keys and four unique prices required
+ok 5 - checkout defaults off; live keys and four unique prices required
+  ---
+  duration_ms: 3.194102
+  type: 'test'
+  ...
+# Subtest: prices and product metadata verified against agreed plans
+ok 6 - prices and product metadata verified against agreed plans
+  ---
+  duration_ms: 0.641751
+  type: 'test'
+  ...
+# Subtest: active paid subscription recognised; payment issue, cancelled or expired denied
+ok 7 - active paid subscription recognised; payment issue, cancelled or expired denied
+  ---
+  duration_ms: 0.732565
+  type: 'test'
+  ...
+# Subtest: foreign customer subscription and duplicates rejected
+ok 8 - foreign customer subscription and duplicates rejected
+  ---
+  duration_ms: 0.507301
+  type: 'test'
+  ...
+# Subtest: trial expires exactly at boundary
+ok 9 - trial expires exactly at boundary
+  ---
+  duration_ms: 0.1483
+  type: 'test'
+  ...
+# Subtest: browser trial uses server time, not device clock
+ok 10 - browser trial uses server time, not device clock
+  ---
+  duration_ms: 1.347216
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 102.105309

@@ -16,9 +16,10 @@ export async function assemble(root,studioExport,{requireComplete=true}={}){
  for(const page of ['studio.html','print.html'])if(!(await stat(path.join(studioExport,page))).isFile())throw Error('Missing exported studio page '+page);
  await rm(dist,{recursive:true,force:true});await mkdir(dist,{recursive:true});await copy(studioExport,dist);
  // Next's public root is replaced by the approved NOVA homepage. Other exported pages remain intact.
- for(const f of ['app.js','style.css','home.css','home.js','brand.svg','home.html','today-board.html','today-board.css','today-board.js','today-board-model.js','account.html','account.js','account-page.js','account-gate.js','account-sync.js','account.css','supabase-browser.js','visual-experience.css','visual-home.css','visual-studio.css'])await copy(path.join(publicDir,f),path.join(dist,f));
+ for(const f of ['app.js','style.css','home.css','home.js','brand.svg','home.html','today-board.html','today-board.css','today-board.js','today-board-model.js','account.html','account.js','account-page.js','account-gate.js','account-sync.js','account.css','supabase-browser.js','visual-experience.css','visual-home.css','visual-studio.css','billing.css','billing.js','billing-config.js','billing-account.js'])await copy(path.join(publicDir,f),path.join(dist,f));
  if(requireComplete)await copy(path.join(publicDir,'art'),path.join(dist,'art'));
  await copy(path.join(publicDir,'home.html'),path.join(dist,'index.html'));
+ await writeFile(path.join(dist,'billing-config.js'),'window.GS_BILLING_ENFORCED='+String(process.env.GS_BILLING_ENABLED==='true'&&process.env.GS_PAID_CONTENT_VERIFIED==='true')+';');
  await copy(path.join(publicDir,'index.html'),path.join(dist,'workspace.html'));
  await mkdir(path.join(dist,'api'),{recursive:true});await writeFile(path.join(dist,'api','catalog.json'),JSON.stringify({...catalogue,hosted:true,routineIcons}));
  for(const item of [...catalogue.lessons,...catalogue.extras]){const rel=item.relative||decodeURIComponent(item.url.slice('/lessons/'.length));await copySafe(bank,rel,path.join(dist,'lessons'));}

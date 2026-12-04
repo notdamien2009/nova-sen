@@ -2,7 +2,7 @@ import test from 'node:test';import assert from 'node:assert/strict';import {mkd
 const base=new URL('../',import.meta.url);
 async function put(root,rel,data){const f=path.join(root,rel);await mkdir(path.dirname(f),{recursive:true});await writeFile(f,data);}
 test('static package contains homepage, workspace, Studio assets, HTTPS catalogue and selected lesson',async()=>{const root=await mkdtemp(path.join(tmpdir(),'nova-hosted-'));try{
- for(const name of ['app.js','style.css','home.css','home.js','brand.svg','home.html','index.html','today-board.html','today-board.css','today-board.js','today-board-model.js','account.html','account.js','account-page.js','account-gate.js','account-sync.js','account.css','supabase-browser.js','visual-experience.css','visual-home.css','visual-studio.css'])await put(root,'public/'+name,name);
+ for(const name of ['app.js','style.css','home.css','home.js','brand.svg','home.html','index.html','today-board.html','today-board.css','today-board.js','today-board-model.js','account.html','account.js','account-page.js','account-gate.js','account-sync.js','account.css','supabase-browser.js','visual-experience.css','visual-home.css','visual-studio.css','billing.css','billing.js','billing-config.js','billing-account.js'])await put(root,'public/'+name,name);
  for(const name of ['studio.html','print.html','index.html','_next/static/example.js','sw.js'])await put(root,'export/'+name,'export '+name);
  await put(root,'sen/ks2 DONE/Maths/Y3/NOVA-Y3-L001.html','<title>Counting</title>');await put(root,'sen/ks2 DONE/Maths/Y3/picture.svg','<svg/>');await put(root,'sen/ks2 DONE/Maths/Y3/unlisted.html','not a lesson');
  await copyFile(new URL('sen/NOVA-Sensory-Games-v3.zip',base),path.join(root,'sen/NOVA-Sensory-Games-v3.zip'));

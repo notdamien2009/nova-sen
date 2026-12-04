@@ -7,6 +7,11 @@
   "cleanUrls": false,
   "redirects": [
     {
+      "source": "/pricing",
+      "destination": "/#pricing",
+      "permanent": false
+    },
+    {
       "source": "/golden-steps",
       "destination": "/studio",
       "permanent": false
@@ -72,10 +77,6 @@
     {
       "source": "/print",
       "destination": "/print.html"
-    },
-    {
-      "source": "/pricing",
-      "destination": "/pricing.html"
     },
     {
       "source": "/privacy",
