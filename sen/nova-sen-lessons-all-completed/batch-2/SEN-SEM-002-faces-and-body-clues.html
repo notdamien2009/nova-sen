@@ -2832,7 +2832,9 @@ function interactQuiz(step, onOk, status){
   var cfg = step.interact || {};
   var box = h('div', {class:'funquiz choices', 'data-kind':'quiz', 'data-expect':String(cfg.answer || '')});
   if (cfg.prompt) box.appendChild(h('p', {class:'lead', html:N.fmt(cfg.prompt)}));
-  var seed = (L && L.id ? L.id : '') + '|' + (document.documentElement.getAttribute('data-tier') || '') + '|' + (step.title || '') + '|' + String(cfg.answer || '');
+  var lid = '';
+  try { lid = JSON.parse(document.getElementById('lesson-data').textContent).id || ''; } catch (e) {}
+  var seed = lid + '|' + (document.documentElement.getAttribute('data-tier') || '') + '|' + (step.title || '') + '|' + String(cfg.answer || '');
   var list = (cfg.shuffle === false) ? (cfg.choices || []).slice() : N.shuffle(cfg.choices || [], N.hash(seed));
   list.forEach(function(c){
     var b = h('button', {class:'choice', type:'button', 'data-val':String(c)}, (document.documentElement.hasAttribute('data-sen') && N.pics ? N.pics.face(String(c)) : String(c)));
