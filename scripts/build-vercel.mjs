@@ -3,26 +3,29 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {spawnSync} from 'node:child_process';
 import {buildCatalogue,walk,safeFile} from './content.mjs';
+import {readSenCatalogue} from './sen-catalogue.mjs';
 import {readRoutineIcons} from './routine-icons.mjs';
 import {installStudioBridge} from './patch-studio.mjs';
-export const appRoutes=['my-day','learning','games','quiet','calendar','parent','settings','progress'];
+export const appRoutes=['my-day','library','connect','learning','games','quiet','calendar','parent','settings','progress'];
 const assetExt=new Set(['.js','.mjs','.css','.json','.svg','.png','.jpg','.jpeg','.webp','.gif','.mp3','.ogg','.wav','.woff','.woff2','.pdf','.ico','.webmanifest','.mp4','.webm','.vtt']);
 async function copy(src,dst){await mkdir(path.dirname(dst),{recursive:true});await cp(src,dst,{recursive:true});}
 async function copySafe(root,rel,out){const f=await safeFile(root,rel);if(!f)throw Error('Missing or unsafe content: '+rel);await copy(f,path.join(out,rel));}
 export async function assemble(root,studioExport,{requireComplete=true}={}){
  const dist=path.join(root,'dist'),publicDir=path.join(root,'public'),sen=path.join(root,'sen'),bank=path.join(sen,'ks2 DONE'),runtime=path.join(root,'.nova-runtime');
- const catalogue=await buildCatalogue(root);const routineIcons=await readRoutineIcons(root);
+ const catalogue=await buildCatalogue(root);catalogue.senLessons=await readSenCatalogue(root);const routineIcons=await readRoutineIcons(root);
  if(requireComplete){if(catalogue.lessons.length<1200||catalogue.games.length!==35||!catalogue.fun.length||Object.keys(routineIcons).length<100)throw Error('Incomplete source catalogue: '+JSON.stringify(catalogue.stats)+'; '+catalogue.warnings.join('; '));}
  for(const page of ['studio.html','print.html'])if(!(await stat(path.join(studioExport,page))).isFile())throw Error('Missing exported studio page '+page);
  await rm(dist,{recursive:true,force:true});await mkdir(dist,{recursive:true});await copy(studioExport,dist);
  // Next's public root is replaced by the approved NOVA homepage. Other exported pages remain intact.
- for(const f of ['app.js','style.css','home.css','home.js','brand.svg','home.html','today-board.html','today-board.css','today-board.js','today-board-model.js','account.html','account.js','account-page.js','account-gate.js','account-sync.js','account.css','supabase-browser.js','visual-experience.css','visual-home.css','visual-studio.css','billing.css','billing.js','billing-config.js','billing-account.js'])await copy(path.join(publicDir,f),path.join(dist,f));
+ for(const f of ['app.js','style.css','sen.css','sen-week.js','home.css','home.js','brand.svg','home.html','today-board.html','today-board.css','today-board.js','today-board-model.js','account.html','account.js','account-page.js','account-gate.js','account-sync.js','account.css','supabase-browser.js','visual-experience.css','visual-home.css','visual-studio.css','billing.css','billing.js','billing-config.js','billing-account.js'])await copy(path.join(publicDir,f),path.join(dist,f));
  if(requireComplete)await copy(path.join(publicDir,'art'),path.join(dist,'art'));
  await copy(path.join(publicDir,'home.html'),path.join(dist,'index.html'));
  await writeFile(path.join(dist,'billing-config.js'),'window.GS_BILLING_ENFORCED='+String(process.env.GS_BILLING_ENABLED==='true'&&process.env.GS_PAID_CONTENT_VERIFIED==='true')+';');
  await copy(path.join(publicDir,'index.html'),path.join(dist,'workspace.html'));
  await mkdir(path.join(dist,'api'),{recursive:true});await writeFile(path.join(dist,'api','catalog.json'),JSON.stringify({...catalogue,hosted:true,routineIcons}));
  for(const item of [...catalogue.lessons,...catalogue.extras]){const rel=item.relative||decodeURIComponent(item.url.slice('/lessons/'.length));await copySafe(bank,rel,path.join(dist,'lessons'));}
+ const senDir=path.join(sen,'nova-sen-lessons-all-completed');
+ for(const topic of catalogue.senLessons)if(topic.file)await copySafe(senDir,topic.file,path.join(dist,'sen-lessons'));
  // Preserve relative paths for lesson images/audio/scripts without deploying other HTML lessons or archives.
  for(const rel of await walk(bank))if(assetExt.has(path.extname(rel).toLowerCase()))await copySafe(bank,rel,path.join(dist,'lessons'));
  for(const dir of ['games','fun']){await mkdir(path.join(dist,dir),{recursive:true});await copy(path.join(runtime,dir),path.join(dist,dir));}

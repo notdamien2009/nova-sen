@@ -43,6 +43,14 @@
       "destination": "/workspace.html"
     },
     {
+      "source": "/library",
+      "destination": "/workspace.html"
+    },
+    {
+      "source": "/connect",
+      "destination": "/workspace.html"
+    },
+    {
       "source": "/learning",
       "destination": "/workspace.html"
     },
@@ -94,6 +102,15 @@
         {
           "key": "X-Content-Type-Options",
           "value": "nosniff"
+        }
+      ]
+    },
+    {
+      "source": "/sen-lessons/:path*",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "sandbox allow-scripts allow-forms allow-modals allow-downloads"
         }
       ]
     },

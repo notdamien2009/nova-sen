@@ -1,0 +1,77 @@
+/* SEN lesson library, SEN Connect timetable and My Day board. */
+.sen-page-head{margin:0 0 18px}
+.sen-page-head h1{font-size:clamp(2.1rem,4vw,3rem);margin-bottom:8px}
+.sen-page-head p{max-width:40rem;font-size:1.05rem}
+.sen-board{display:grid;gap:16px;margin:0 0 28px}
+.sen-clock,.sen-progress,.sen-quiet,.sen-cloud{color:var(--muted);margin:0}
+.sen-progress{font-weight:750}
+.sen-empty,.sen-now,.sen-next,.sen-later-card,.sen-topic,.sen-slot,.sen-picker,.sen-connect-promo{background:var(--paper);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow)}
+.sen-empty{padding:28px 22px;text-align:center}
+.sen-empty h2,.sen-now h2,.sen-next h2{margin:6px 0}
+.sen-empty p,.sen-now p,.sen-next p{margin:0 auto 12px}
+.sen-pic{font-size:3.4rem;line-height:1}
+.sen-now .sen-pic,.sen-empty .sen-pic{font-size:clamp(4rem,10vw,5.5rem)}
+.sen-now{padding:clamp(22px,4vw,36px);text-align:center;border:3px solid var(--gold)}
+.sen-now h2{font-size:clamp(2rem,5vw,3.2rem)}
+.sen-next{padding:20px;text-align:center}
+.sen-next h2{font-size:clamp(1.5rem,3vw,2.1rem)}
+.sen-kicker{margin:0 0 8px;font-size:.78rem;letter-spacing:.14em;font-weight:800;color:var(--accent)}
+.sen-level-name{font-size:1.2rem;font-weight:750;color:var(--accent);margin:0 0 8px}
+.sen-time-read{font-size:1.05rem}
+.sen-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:14px}
+.sen-big{min-height:72px;min-width:148px;font-size:1.2rem;padding:14px 22px}
+.sen-later{display:grid;gap:10px}
+.sen-later h3{margin:4px 0}
+.sen-later-card{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 16px}
+.sen-later-card .sen-pic{font-size:2.4rem}
+.sen-later-card h3{font-size:1.25rem;margin:0}
+.sen-later-card p{margin:2px 0 0}
+.sen-later-card .sen-actions{margin:0;justify-content:flex-end}
+.sen-finished{margin-top:4px}
+.sen-finished summary,.sen-more-learning summary{min-height:64px;display:flex;align-items:center;padding:12px 16px;border:1px solid var(--line);border-radius:16px;background:var(--paper);font-weight:800;font-size:1.05rem;cursor:pointer}
+.sen-done-row{display:flex;align-items:center;gap:12px;padding:10px 4px;border-bottom:1px solid var(--line)}
+.sen-done-row span:nth-child(2){flex:1}
+.sen-search{display:grid;gap:6px;font-weight:750;margin:8px 0 14px}
+.sen-search input{width:100%;font-size:1.15rem;min-height:64px}
+.sen-strands,.sen-days,.sen-access{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.sen-strand,.sen-day,.sen-access-btn,.sen-pick,.sen-level{color:var(--ink);background:var(--paper);border:2px solid var(--line);border-radius:16px;font-weight:750}
+.sen-strand,.sen-day,.sen-access-btn{min-height:64px;padding:8px 12px;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.sen-strand{flex-direction:row;gap:8px}
+.sen-strand.is-on,.sen-day.is-on,.sen-access-btn.is-on,.sen-pick:hover,.sen-strand:hover,.sen-day:hover{background:var(--accent);color:var(--accent-text);border-color:var(--accent)}
+.sen-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+.sen-day small{font-size:.72rem;font-weight:700}
+.sen-slot-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.sen-slot{display:grid;grid-template-columns:minmax(140px,.7fr) minmax(120px,.5fr) minmax(0,1.4fr) auto;gap:12px;align-items:center;padding:14px}
+.sen-time-label,.sen-mins-label{display:grid;gap:4px;font-size:.85rem;font-weight:750}
+.sen-time,.sen-mins{min-height:64px;font-size:1.2rem;width:100%}
+.sen-slot-main{display:flex;align-items:center;gap:12px;min-width:0}
+.sen-slot-main .sen-pic{font-size:2.6rem}
+.sen-slot-main strong{font-size:1.2rem}
+.sen-slot-main p{margin:0;color:var(--muted)}
+.sen-slot-actions{display:flex;flex-wrap:wrap;gap:8px}
+.sen-slot-actions .button{min-height:64px;min-width:72px}
+.sen-editor-actions{margin:16px 0}
+.sen-picker{padding:18px;margin-bottom:16px}
+.sen-picker-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.sen-picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+.sen-topics{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.sen-pick{min-height:112px;padding:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:1.05rem}
+.sen-pick span{font-size:2rem;line-height:1}
+.sen-unit{margin:18px 0}
+.sen-unit h2,.sen-unit h3{display:flex;align-items:center;gap:8px;margin-bottom:4px}
+.sen-topic{padding:16px;display:flex;flex-direction:column;gap:8px;min-height:210px}
+.sen-topic h3{font-size:1.25rem;margin:0}
+.sen-levels{display:grid;grid-template-columns:1fr;gap:8px;margin-top:auto}
+.sen-level{min-height:64px;padding:10px 14px;display:flex;flex-direction:row;align-items:center;justify-content:center;gap:8px;color:#fff;line-height:1.2;width:100%}
+.sen-level small{font-weight:650;font-size:.75rem}
+.sen-level-explore{background:#1b5ea6;border-color:#1b5ea6}
+.sen-level-build{background:#17724a;border-color:#17724a}
+.sen-level-apply{background:#5a3ea8;border-color:#5a3ea8}
+.sen-access-wrap{margin-top:22px}
+.sen-connect-promo{padding:20px;margin:0 0 16px}
+.sen-more-learning{margin-top:12px}
+.sen-more-learning .learning-zone{margin-top:12px}
+[data-theme=contrast] .sen-level,[data-theme=contrast] .sen-now,[data-theme=contrast] .sen-strand.is-on,[data-theme=contrast] .sen-day.is-on,[data-theme=contrast] .sen-access-btn.is-on{background:#000;color:#fff;border:3px solid #fff}
+[data-theme=contrast] .sen-level small{color:#fff}
+@media(max-width:900px){.sen-slot{grid-template-columns:1fr 1fr}.sen-slot-main,.sen-slot-actions{grid-column:1/-1}.sen-days{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:700px){.sen-later-card{grid-template-columns:auto minmax(0,1fr)}.sen-later-card .sen-actions{grid-column:1/-1;justify-content:stretch}.sen-later-card .sen-actions .button{flex:1}.sen-topics{grid-template-columns:1fr}}
