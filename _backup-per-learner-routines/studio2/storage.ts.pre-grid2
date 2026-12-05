@@ -1,0 +1,167 @@
+import { accountStorageKey } from "./nova-account-storage";
+import type { StoredState, StepCard, Routine, Workspace, LessonRef, DayKey, PackRef } from "./types";
+import { iconFor, isTemplateId } from "./data";
+
+export const STORAGE_KEY = "routine-studio:v1:state";
+
+export function normaliseLesson(l: unknown): LessonRef | undefined {
+  if (!l || typeof l !== "object") return undefined;
+  const x = l as Record<string, unknown>;
+  if (typeof x.id !== "string" || typeof x.title !== "string" || typeof x.subject !== "string") return undefined;
+  if (x.kind !== "lesson" && x.kind !== "sen") return undefined;
+  const out: LessonRef = { id: x.id.slice(0, 80), kind: x.kind, title: x.title.slice(0, 120), subject: x.subject.slice(0, 60) };
+  if (typeof x.tier === "string") out.tier = x.tier.slice(0, 20);
+  return out;
+}
+
+export const PACK_IDS = ["maths", "english", "science", "geography", "history", "sen", "fun", "times-tables", "spelling"] as const;
+export function normalisePack(p: unknown): PackRef | undefined {
+  if (!p || typeof p !== "object") return undefined;
+  const x = p as Record<string, unknown>;
+  if (typeof x.id !== "string" || !(PACK_IDS as readonly string[]).includes(x.id)) return undefined;
+  return { id: x.id as PackRef["id"], label: typeof x.label === "string" ? x.label.slice(0, 60) : x.id };
+}
+
+function normaliseCard(c: unknown): StepCard | null {
+  if (!c || typeof c !== "object") return null;
+  const x = c as Record<string, unknown>;
+  if (typeof x.id !== "string" || typeof x.label !== "string") return null;
+  if (!Number.isInteger(x.minutes) || (x.minutes as number) < 0) return null;
+  const card: StepCard = {
+    id: x.id,
+    label: x.label,
+    icon: iconFor({
+      id: x.id,
+      icon: typeof x.icon === "string" ? x.icon : undefined,
+    }),
+    minutes: x.minutes as number,
+  };
+  if (typeof x.photoDataUrl === "string") card.photoDataUrl = x.photoDataUrl;
+  if (typeof x.category === "string") card.category = x.category;
+  const lesson = normaliseLesson(x.lesson);
+  if (lesson) card.lesson = lesson;
+  const pack = normalisePack(x.pack);
+  if (pack) card.pack = pack;
+  if (typeof x.at === "string" && /^([01]\d|2[0-3]):[0-5]\d$/.test(x.at)) card.at = x.at;
+  return card;
+}
+
+export function normaliseRoutine(r: unknown): Routine | null {
+  if (!r || typeof r !== "object") return null;
+  const x = r as Record<string, unknown>;
+  if (typeof x.title !== "string" || !Array.isArray(x.steps)) return null;
+  const steps: StepCard[] = [];
+  for (const s of x.steps) {
+    const c = normaliseCard(s);
+    if (!c) return null;
+    steps.push(c);
+  }
+  const startTime = typeof x.startTime === "string" && /^([01]\d|2[0-3]):[0-5]\d$/.test(x.startTime) ? x.startTime : undefined;
+  return {
+    ...(startTime ? { startTime } : {}),
+    templateId: isTemplateId(x.templateId) ? x.templateId : "custom",
+    title: x.title,
+    steps,
+    updatedAt:
+      typeof x.updatedAt === "string" ? x.updatedAt : new Date().toISOString(),
+  };
+}
+
+function normaliseWorkspace(w: unknown): Workspace | undefined {
+  if (!w || typeof w !== "object") return undefined;
+  const x = w as Workspace;
+  if (!Array.isArray(x.routines) || !Array.isArray(x.profiles))
+    return undefined;
+  const routines = x.routines
+    .map((s) => {
+      const routine = normaliseRoutine(s?.routine);
+      return routine && typeof s.id === "string"
+        ? {
+            id: s.id,
+            profile: typeof s.profile === "string" ? s.profile : "Family",
+            routine,
+          }
+        : null;
+    })
+    .filter((s): s is NonNullable<typeof s> => !!s);
+  if (!routines.length) return undefined;
+  const custom = (Array.isArray(x.custom) ? x.custom : [])
+    .map(normaliseCard)
+    .filter((c): c is StepCard => !!c);
+  const DAYS: DayKey[] = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"];
+  const week: Workspace["week"] = {};
+  if (x.week && typeof x.week === "object") {
+    for (const d of DAYS) {
+      const r = normaliseRoutine((x.week as Record<string, unknown>)[d]);
+      if (r) week[d] = r;
+    }
+  }
+  const hasWeek = Object.keys(week).length > 0;
+  const pending = (Array.isArray(x.pendingAdds) ? x.pendingAdds : [])
+    .map((a) => {
+      const step = normaliseCard(a?.step);
+      return step && DAYS.includes(a.day) ? { day: a.day, step } : null;
+    })
+    .filter((a): a is { day: DayKey; step: StepCard } => !!a)
+    .slice(0, 40);
+  const { week: _w, weekDay: _d, weekSetup: _s, pendingAdds: _p, ...rest } = x;
+  return {
+    ...rest,
+    routines,
+    custom,
+    active: routines.some((r) => r.id === x.active) ? x.active : routines[0].id,
+    ...(hasWeek ? { week } : {}),
+    ...(hasWeek && DAYS.includes(x.weekDay as DayKey) ? { weekDay: x.weekDay } : {}),
+    ...(typeof x.weekSetup === "boolean" ? { weekSetup: x.weekSetup } : {}),
+    ...(pending.length ? { pendingAdds: pending } : {}),
+  };
+}
+
+export function parseState(raw: string | null): StoredState | null {
+  try {
+    if (!raw) return null;
+    const x: unknown = JSON.parse(raw);
+    if (!x || typeof x !== "object") return null;
+    const a = x as Record<string, unknown>;
+    if (a.version !== 1) return null;
+    const routine = normaliseRoutine(a.routine);
+    if (!routine) return null;
+    const lastMode = ["parent", "child", "first-then"].includes(
+      String(a.lastMode),
+    )
+      ? (a.lastMode as StoredState["lastMode"])
+      : "parent";
+    const theme = ["default", "dark", "high-contrast", "low-sensory"].includes(
+      String(a.theme),
+    )
+      ? (a.theme as StoredState["theme"])
+      : "default";
+    return {
+      version: 1,
+      routine,
+      lastMode,
+      theme,
+      collection: normaliseWorkspace(a.collection),
+    };
+  } catch {
+    return null;
+  }
+}
+
+export function loadState(): StoredState | null {
+  try {
+    if (typeof window === "undefined") return null;
+    return parseState(window.localStorage.getItem(accountStorageKey(STORAGE_KEY)));
+  } catch {
+    return null;
+  }
+}
+
+export function saveState(s: StoredState): boolean {
+  try {
+    window.localStorage.setItem(accountStorageKey(STORAGE_KEY), JSON.stringify(s)); (window as Window & { NovaAccount?: {sync?: {mark:()=>void}} }).NovaAccount?.sync?.mark();
+    return true;
+  } catch {
+    return false;
+  }
+}

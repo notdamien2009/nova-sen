@@ -9,8 +9,11 @@ describe("shared display preferences", () => {
     ]});
     expect(parseProfileAccess(raw)).toEqual({theme:"high-contrast",font:140,spacing:true,motion:false,audio:true});
   });
-  it("does not override Studio defaults until explicitly set", () => {
-    expect(parseProfileAccess(JSON.stringify({version:2,active:"a",profiles:[{id:"a",theme:"cream",font:100}]}))).toBeNull();
+  it("follows the site theme even when only the theme is set", () => {
+    expect(parseProfileAccess(JSON.stringify({version:2,active:"a",profiles:[{id:"a",theme:"cream",font:100}]}))).toEqual({theme:"low-sensory",font:100,spacing:false,motion:false,audio:false});
+    expect(parseProfileAccess(JSON.stringify({version:2,active:"a",profiles:[{id:"a",theme:"dark"}]}))).toEqual({theme:"dark",font:100,spacing:false,motion:false,audio:false});
+    expect(parseProfileAccess(JSON.stringify({version:2,active:"a",profiles:[{id:"a",theme:"white"}]}))).toEqual({theme:"default",font:100,spacing:false,motion:false,audio:false});
+    expect(parseProfileAccess(JSON.stringify({version:2,active:"a",profiles:[{id:"a"}]}))).toBeNull();
     expect(parseProfileAccess(JSON.stringify({version:2,active:"a",profiles:[{id:"a",theme:"cream",font:100,accessVersion:1}]}))).toEqual({theme:"low-sensory",font:100,spacing:false,motion:false,audio:false});
     expect(parseProfileAccess("broken")).toBeNull();
   });

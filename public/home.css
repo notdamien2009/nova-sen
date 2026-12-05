@@ -39,3 +39,21 @@ html[data-experience=calm] .mascot::before{opacity:.4}
 @media(max-width:850px){.acceptance-section{grid-template-columns:1fr}.acceptance-badge{grid-column:1/-1;justify-self:center;margin:0 auto 10px}.acceptance-badge img{width:44px}.acceptance-badge span br{display:none}.acceptance-badge span{line-height:1.4}.acceptance-badge strong{font-size:inherit}.acceptance-badge{font-size:.88rem;padding:8px 15px}}
 @media(max-width:520px){.acceptance-badge{order:-1;max-width:100%;margin:10px auto 12px}.acceptance-card{grid-template-columns:minmax(70px,28%) minmax(0,1fr);gap:10px;padding:16px}.acceptance-card p{font-size:.87rem}.acceptance-card h2{font-size:1.4rem}.day-preview{padding:16px}.day-preview-list>span{padding:8px;gap:8px}}
 html[data-theme=dark] .acceptance-badge{background:#39224f;color:#f7eafc;border-color:#b995dc}html[data-experience=calm] .acceptance-art,html[data-experience=calm] .acceptance-badge img{filter:saturate(.65)}html[data-experience=focus] .acceptance-badge{display:inline-flex;background:var(--paper);color:var(--ink);border-color:var(--line);box-shadow:none;margin-top:10px}html[data-experience=focus] .acceptance-art,html[data-experience=focus] .acceptance-badge img{display:none}html[data-experience=focus] .acceptance-card{display:block;background:var(--paper);box-shadow:none}html[data-experience=focus] .day-preview{box-shadow:none}
+
+/* v0.12 consistent dropdown style for the home page preferences */
+select{-webkit-appearance:none;appearance:none;min-height:46px;padding:.45rem 2.5rem .45rem .9rem;border:1.5px solid var(--line);border-radius:999px;background-color:var(--paper);background-image:linear-gradient(45deg,transparent 50%,var(--purple) 50%),linear-gradient(135deg,var(--purple) 50%,transparent 50%);background-position:calc(100% - 21px) 50%,calc(100% - 15px) 50%;background-size:6px 6px,6px 6px;background-repeat:no-repeat;color:var(--ink);font:inherit;cursor:pointer}
+select:hover{border-color:var(--purple)}
+select option{background:var(--paper);color:var(--ink)}
+/* Customisable select popup where supported (Chrome/Edge 135+); other browsers keep the styled native list. */
+@supports (appearance:base-select){
+select,select::picker(select){-webkit-appearance:base-select;appearance:base-select}
+select::picker-icon{display:none}
+select::picker(select){margin-top:6px;padding:6px;border:1px solid var(--line);border-radius:16px;background:var(--paper);box-shadow:0 18px 44px #1f163a33,0 3px 10px #1f163a1f;max-height:min(340px,60vh)}
+select option{display:flex;align-items:center;gap:.6rem;min-height:44px;padding:.45rem .75rem;border-radius:12px;color:var(--ink);background:transparent;font-weight:650;cursor:pointer}
+select option:hover,select option:focus-visible{background:var(--soft)}
+select option:checked{background:var(--soft);font-weight:800}
+select option::checkmark{color:var(--purple);order:1;margin-left:auto}
+}
+/* Homepage decorations stay inside the hero even if home-animations.css does not load. */
+.home-hero-decor{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden;max-width:100%;max-height:100%}
+.home-hero-svg{display:block;width:100%;height:100%;max-width:100%}

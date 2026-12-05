@@ -1,0 +1,64 @@
+import type { CatalogueLesson, SenPlan } from "./week";
+import { accountStorageKey } from "./nova-account-storage";
+
+export type Catalogue = {
+  subjects: { id: string; label?: string; kind?: string; count: number; status?: string }[];
+  lessons: CatalogueLesson[];
+};
+
+let cache: Promise<Catalogue> | null = null;
+/** One shared list of every lesson: GET /api/lessons (hosted: /api/lessons.json). See public/lesson-catalogue.js. */
+export function loadCatalogue(): Promise<Catalogue> {
+  if (!cache)
+    cache = fetch("/api/lessons", { cache: "no-store" })
+      .then((r) => {
+        if (!r.ok) throw new Error("catalogue");
+        return r.json();
+      })
+      .then((c) => ({
+        subjects: Array.isArray(c.subjects) ? c.subjects : [],
+        lessons: Array.isArray(c.lessons) ? c.lessons : [],
+      }))
+      .catch((e) => {
+        cache = null;
+        throw e;
+      });
+  return cache;
+}
+
+/**
+ * The old SEN Connect week plan for the active learner (read only).
+ * It lives in the family workspace: profiles[].senPlan, profile id = family.active.
+ */
+type Family = { active?: string; profiles?: { id: string; senPlan?: SenPlan; levels?: Record<string, number | string> }[] };
+function readFamily(): { fam: Family; learner: string } | null {
+  try {
+    const raw = localStorage.getItem(accountStorageKey("nova-sen:family:v2"));
+    if (!raw) return null;
+    const fam = JSON.parse(raw) as Family;
+    // The pointer is what every page agrees on; fall back to the family's own "active".
+    const ptr = localStorage.getItem(accountStorageKey("nova-sen:active-learner"));
+    return { fam, learner: ptr || fam.active || "" };
+  } catch {
+    return null;
+  }
+}
+export function readSenPlan(): SenPlan | null {
+  const f = readFamily();
+  return f?.fam.profiles?.find((p) => p.id === f.learner)?.senPlan ?? null;
+}
+/** The learner's year per subject, e.g. { Maths: 3 }, so a pack starts at their level. */
+export function readLevels(): Record<string, number> {
+  const f = readFamily();
+  const lv = f?.fam.profiles?.find((p) => p.id === f.learner)?.levels ?? {};
+  return Object.fromEntries(Object.entries(lv).map(([k, v]) => [k, Number(v)]).filter(([, v]) => Number.isFinite(v)));
+}
+type Account = {
+  NovaAccount?: {
+    routines?: {
+      resolve?: (step: unknown, ctx: unknown) => unknown;
+      doneIds?: () => string[];
+    };
+  };
+};
+export const accountRoutines = () => (typeof window === "undefined" ? undefined : (window as Window & Account).NovaAccount?.routines);

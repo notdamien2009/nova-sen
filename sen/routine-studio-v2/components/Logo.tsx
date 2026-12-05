@@ -1,5 +1,6 @@
+"use client";
 import Link from "next/link";
-import { useId } from "react";
+import { useId, useState } from "react";
 
 export function LogoMark({ size = 40 }: { size?: number }) {
   const uid = useId().replace(/:/g, "");
@@ -124,6 +125,24 @@ export function LogoMark({ size = 40 }: { size?: number }) {
   );
 }
 
+/** The approved Golden Steps logo (public/art, shared with the main site). If that file is missing (for example Studio opened on its own port) the drawn mark below is used instead. */
+function BrandMark({ size }: { size: number }) {
+  const [bad, setBad] = useState(false);
+  if (bad) return <LogoMark size={size} />;
+  return (
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      className="logo-mark logo-art"
+      src="/art/golden-steps-128.png"
+      srcSet="/art/golden-steps-128.png 1x, /art/golden-steps-512.png 4x"
+      width={size}
+      height={size}
+      alt=""
+      onError={() => setBad(true)}
+    />
+  );
+}
+
 export default function Logo({
   href = "/",
   size = 38,
@@ -133,7 +152,7 @@ export default function Logo({
 }) {
   return (
     <Link href={href} className="logo">
-      <LogoMark size={size} />
+      <BrandMark size={size} />
       <span className="wordmark">
         <span className="gold">Golden Steps</span>
         <span>Routines</span>

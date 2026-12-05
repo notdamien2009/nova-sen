@@ -1,4 +1,8 @@
+"use client";
+import { useState } from "react";
 import type { StepCard } from "../lib/types";
+import { timetable } from "../lib/week";
+import { usePackView } from "./PackContext";
 import ActivityPicture from "./ActivityPicture";
 import MinutesSelect from "./MinutesSelect";
 
@@ -6,6 +10,8 @@ export interface StepActions {
   onRemove: (i: number) => void;
   onMove: (i: number, d: -1 | 1) => void;
   onMinutes: (i: number, m: number) => void;
+  /** Drag and drop. The up and down buttons remain for keyboard and touch. */
+  onReorder?: (from: number, to: number) => void;
 }
 
 export default function StepList({
@@ -13,6 +19,10 @@ export default function StepList({
   lastAdded,
   ...a
 }: StepActions & { steps: StepCard[]; lastAdded?: string }) {
+  const times = timetable({ steps });
+  const view = usePackView();
+  const [drag, setDrag] = useState<number | null>(null);
+  const [over, setOver] = useState<number | null>(null);
   if (!steps.length)
     return (
       <div className="empty-state">
@@ -21,25 +31,58 @@ export default function StepList({
           <span />
           <span />
         </div>
-        <h3>Your routine is empty</h3>
+        <h3>Nothing planned for this day yet</h3>
         <p>
-          Pick a routine above, or tap pictures in the library to add your first
-          step.
+          Tap a picture in the library to add a step, or add a lesson. You can
+          also copy another day from Plan the week.
         </p>
       </div>
     );
   return (
     <ol className="step-list">
-      {steps.map((step, i) => (
+      {steps.map((step, i) => {
+        const at = times[i]?.start;
+        return (
         <li
           key={step.id}
-          className={`step-row ${lastAdded === step.id ? "is-new" : ""}`}
+          className={`step-row ${lastAdded === step.id ? "is-new" : ""} ${drag === i ? "is-dragging" : ""} ${over === i && drag !== null && drag !== i ? "is-over" : ""}`}
+          draggable={!!a.onReorder}
+          onDragStart={(e) => {
+            setDrag(i);
+            e.dataTransfer.effectAllowed = "move";
+            e.dataTransfer.setData("text/plain", String(i));
+          }}
+          onDragOver={(e) => {
+            if (drag === null) return;
+            e.preventDefault();
+            setOver(i);
+          }}
+          onDrop={(e) => {
+            e.preventDefault();
+            if (drag !== null && drag !== i) a.onReorder?.(drag, i);
+            setDrag(null);
+            setOver(null);
+          }}
+          onDragEnd={() => {
+            setDrag(null);
+            setOver(null);
+          }}
         >
           <span className="step-num" aria-hidden="true">
             {i + 1}
           </span>
           <ActivityPicture card={step} size={52} />
-          <span className="step-label">{step.label}</span>
+          <span className="step-label">
+            {at && <small className="step-time">{at}</small>}
+            {step.label}
+            {(step.lesson || step.pack) && (
+              <small className="step-tag">
+                {step.pack
+                  ? `Next lesson each day${view(step, steps).ready ? ` · today: ${view(step, steps).title} (${view(step, steps).sub})` : ""}`
+                  : `Pinned lesson · ${view(step, steps).sub}`}
+              </small>
+            )}
+          </span>
           <MinutesSelect
             value={step.minutes}
             label={step.label}
@@ -80,7 +123,8 @@ export default function StepList({
             </button>
           </div>
         </li>
-      ))}
+        );
+      })}
     </ol>
   );
 }

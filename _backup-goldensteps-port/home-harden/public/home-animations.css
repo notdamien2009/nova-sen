@@ -1,0 +1,99 @@
+/* Homepage load-in and decorative motion for NOVA Golden Steps.
+   Applied only when <html> has .home-enter (added by home-animations.js
+   when the visitor has not requested reduced motion). Default styles
+   stay fully visible if JavaScript does not run. Looping motion follows
+   the existing html[data-motion=on] "gentle movement" toggle. */
+.home-hero-decor{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.home-hero-svg{display:block;width:100%;height:100%}
+.welcome-world>.wrap{position:relative;z-index:1}
+.home-swoosh{stroke-dasharray:100;stroke-dashoffset:0}
+.home-blob-a,.home-blob-b,.home-blob-c,.home-float-shape,.home-twinkle,.home-wave{transform-box:fill-box;transform-origin:center}
+
+html[data-theme=dark] .home-blob-a{fill:#ffcf54;fill-opacity:.16}
+html[data-theme=dark] .home-blob-b{fill:#d7b4ff;fill-opacity:.2}
+html[data-theme=dark] .home-blob-c{fill:#9ad0a8;fill-opacity:.14}
+html[data-theme=dark] .home-wave-fill{fill:#8a6bb8;fill-opacity:.16}
+html[data-theme=dark] .home-swoosh-line{stroke:#d7b4ff}
+html[data-theme=dark] .home-swoosh-gold{stroke:#ffdc8e}
+html[data-experience=calm] .home-hero-decor{opacity:.45}
+html[data-experience=focus] .home-hero-decor{display:none}
+
+/* Entrance sequence — complete in about 1.5s. Fill-mode is animation-only,
+   so prefers-reduced-motion (which zeroes animation) leaves content visible. */
+html.home-enter .nav{animation:home-nav-in .45s ease both}
+html.home-enter .home-hero-decor{animation:home-fade-in .8s ease .05s both}
+html.home-enter .welcome-copy .eyebrow{animation:home-slide-down .55s cubic-bezier(.22,1,.36,1) .06s both}
+html.home-enter .welcome-copy h1{animation:home-slide-up .7s cubic-bezier(.22,1,.36,1) .16s both}
+html.home-enter .welcome-copy p:not(.trial-note){animation:home-slide-up .65s cubic-bezier(.22,1,.36,1) .28s both}
+html.home-enter .hero-actions .btn{animation:home-bounce-in .75s cubic-bezier(.34,1.45,.64,1) .4s both}
+html.home-enter .trial-note{animation:home-fade-in .5s ease .7s both}
+html.home-enter .mascot{animation:home-pop .85s cubic-bezier(.34,1.4,.64,1) .18s both}
+html.home-enter .acceptance-badge{animation:home-slide-right .7s cubic-bezier(.22,1,.36,1) .48s both}
+html.home-enter .quick-card{animation:home-bounce-in .6s cubic-bezier(.34,1.4,.64,1) both}
+html.home-enter .quick-card:nth-child(1){animation-delay:.5s}
+html.home-enter .quick-card:nth-child(2){animation-delay:.58s}
+html.home-enter .quick-card:nth-child(3){animation-delay:.66s}
+html.home-enter .quick-card:nth-child(4){animation-delay:.74s}
+html.home-enter .quick-card:nth-child(5){animation-delay:.82s}
+html.home-enter .value-strip{animation:home-slide-up .55s cubic-bezier(.22,1,.36,1) .95s both}
+html.home-enter .home-swoosh{animation:home-draw 1.15s ease .2s both}
+
+html.home-enter.home-reveal-ready .home-reveal:not(.is-in){opacity:0;transform:translateY(22px)}
+html.home-enter.home-reveal-ready .home-reveal.is-in{animation:home-rise .7s cubic-bezier(.22,1,.36,1) both}
+html.home-enter.home-reveal-ready .home-reveal.is-in .routine-cards>div{animation:home-bounce-in .55s cubic-bezier(.34,1.35,.64,1) both}
+html.home-enter.home-reveal-ready .home-reveal.is-in .routine-cards>div:nth-child(1){animation-delay:.08s}
+html.home-enter.home-reveal-ready .home-reveal.is-in .routine-cards>div:nth-child(2){animation-delay:.16s}
+html.home-enter.home-reveal-ready .home-reveal.is-in .routine-cards>div:nth-child(3){animation-delay:.24s}
+html.home-enter.home-reveal-ready .home-reveal.is-in .play-card{animation:home-rise .55s cubic-bezier(.22,1,.36,1) both}
+html.home-enter.home-reveal-ready .home-reveal.is-in .play-card:nth-child(1){animation-delay:.05s}
+html.home-enter.home-reveal-ready .home-reveal.is-in .play-card:nth-child(2){animation-delay:.1s}
+html.home-enter.home-reveal-ready .home-reveal.is-in .play-card:nth-child(3){animation-delay:.15s}
+html.home-enter.home-reveal-ready .home-reveal.is-in .play-card:nth-child(4){animation-delay:.2s}
+html.home-enter.home-reveal-ready .home-reveal.is-in .play-card:nth-child(5){animation-delay:.25s}
+html.home-enter.home-reveal-ready .home-reveal.is-in .gs-plan{animation:home-bounce-in .6s cubic-bezier(.34,1.35,.64,1) both}
+html.home-enter.home-reveal-ready .home-reveal.is-in .gs-plan.family{animation-delay:.1s}
+
+/* Looping decorations and hover micro-movement stay behind the Display toggle. */
+html[data-motion=on] .mascot img{animation:home-float 4.8s ease-in-out 1.2s infinite}
+html[data-motion=on] .home-blob-a{animation:home-blob 9s ease-in-out infinite}
+html[data-motion=on] .home-blob-b{animation:home-blob 11s ease-in-out 1s infinite reverse}
+html[data-motion=on] .home-blob-c{animation:home-blob 8s ease-in-out .6s infinite}
+html[data-motion=on] .home-wave{animation:home-wave 12s ease-in-out infinite}
+html[data-motion=on] .home-float-shape.s1{animation:home-float 5.5s ease-in-out infinite}
+html[data-motion=on] .home-float-shape.s2{animation:home-float 6.5s ease-in-out .8s infinite reverse}
+html[data-motion=on] .home-float-shape.s3{animation:home-float 7s ease-in-out 1.4s infinite}
+html[data-motion=on] .home-twinkle{animation:home-twinkle 3.6s ease-in-out infinite}
+html[data-motion=on] .home-twinkle.t2{animation-delay:.6s;animation-duration:4.1s}
+html[data-motion=on] .home-twinkle.t3{animation-delay:1.1s;animation-duration:3.4s}
+html[data-motion=on] .home-twinkle.t4{animation-delay:1.7s;animation-duration:4.4s}
+html[data-motion=on] .home-twinkle.t5{animation-delay:.3s;animation-duration:3.8s}
+html[data-motion=on] .quick-card,html[data-motion=on] .play-card,html[data-motion=on] .gs-plan,html[data-motion=on] .acceptance-card,html[data-motion=on] .day-preview,html[data-motion=on] .btn.primary,html[data-motion=on] .btn.secondary,html[data-motion=on] .acceptance-badge{
+  transition:transform .22s cubic-bezier(.34,1.4,.64,1),box-shadow .22s ease
+}
+html[data-motion=on] .quick-card:hover,html[data-motion=on] .play-card:hover{transform:translateY(-6px) scale(1.02)}
+html[data-motion=on] .gs-plan:hover,html[data-motion=on] .acceptance-card:hover,html[data-motion=on] .day-preview:hover{transform:translateY(-4px)}
+html[data-motion=on] .btn.primary:hover{transform:translateY(-2px) scale(1.03)}
+html[data-motion=on] .btn.secondary:hover,html[data-motion=on] .acceptance-badge:hover{transform:translateY(-2px)}
+
+@keyframes home-nav-in{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:none}}
+@keyframes home-fade-in{from{opacity:0}to{opacity:1}}
+@keyframes home-slide-up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@keyframes home-slide-down{from{opacity:0;transform:translateY(-14px)}to{opacity:1;transform:none}}
+@keyframes home-slide-right{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+@keyframes home-pop{0%{opacity:0;transform:scale(.82) translateY(14px)}68%{opacity:1;transform:scale(1.05) translateY(-3px)}100%{opacity:1;transform:none}}
+@keyframes home-bounce-in{0%{opacity:0;transform:translateY(22px) scale(.92)}62%{opacity:1;transform:translateY(-7px) scale(1.04)}82%{transform:translateY(2px) scale(.99)}100%{opacity:1;transform:none}}
+@keyframes home-rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes home-draw{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes home-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes home-blob{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(14px,-10px) scale(1.07)}}
+@keyframes home-wave{0%,100%{transform:translateX(0)}50%{transform:translateX(-20px)}}
+@keyframes home-twinkle{0%,100%{opacity:.22;transform:scale(.85)}50%{opacity:.95;transform:scale(1.18)}}
+
+@media (prefers-reduced-motion:reduce){
+  html.home-enter.home-reveal-ready .home-reveal:not(.is-in),
+  html.home-enter.home-reveal-ready .home-reveal{
+    opacity:1!important;
+    transform:none!important
+  }
+  .home-swoosh{stroke-dashoffset:0!important}
+}

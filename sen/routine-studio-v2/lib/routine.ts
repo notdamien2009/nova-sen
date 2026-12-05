@@ -4,7 +4,7 @@ import type {
   NowNextThenSlots,
   FirstThenPair,
 } from "./types";
-export const MINUTES = [0, 1, 2, 3, 4, 5, 8, 10, 15, 20];
+export const MINUTES = [0, 1, 2, 3, 4, 5, 8, 10, 15, 20, 25, 30, 45, 60];
 const valid = (r: Routine, i: number) =>
   Number.isInteger(i) && i >= 0 && i < r.steps.length;
 const update = (r: Routine, steps: StepCard[]): Routine => ({
@@ -29,6 +29,13 @@ export function moveStep(r: Routine, i: number, d: -1 | 1): Routine {
   if (!valid(r, i) || !valid(r, i + d)) return r;
   const a = [...r.steps];
   [a[i], a[i + d]] = [a[i + d], a[i]];
+  return update(r, a);
+}
+export function reorderStep(r: Routine, from: number, to: number): Routine {
+  if (!valid(r, from) || !valid(r, to) || from === to) return r;
+  const a = [...r.steps];
+  const [moved] = a.splice(from, 1);
+  a.splice(to, 0, moved);
   return update(r, a);
 }
 export function setMinutes(r: Routine, i: number, m: number): Routine {

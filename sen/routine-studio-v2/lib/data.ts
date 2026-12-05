@@ -21,7 +21,7 @@ export const CATEGORIES: { id: string; label: string }[] = [
 ];
 
 // [id, label, minutes, category]
-const RAW: [string, string, number, string][] = [
+const RAW: [string, string, number, string, string?][] = [
   ["wake", "Wake up", 5, "morning"],
   ["toilet", "Toilet", 3, "care"],
   ["dress", "Get dressed", 8, "care"],
@@ -162,10 +162,10 @@ const RAW: [string, string, number, string][] = [
 ];
 
 export const STEP_LIBRARY: StepCard[] = RAW.map(
-  ([id, label, minutes, category]) => ({
+  ([id, label, minutes, category, icon]) => ({
     id,
     label,
-    icon: id,
+    icon: icon ?? id,
     minutes,
     category,
   }),

@@ -1,0 +1,70 @@
+/* Spelling Centre. Uses the site's own colour variables, fonts, panels and buttons (style.css / visual-experience.css).
+   Nothing here redefines the theme. Right letters are shown with weight and an underline as well as colour. */
+.spelling-page #main{outline:none}
+.sp-loading{padding:2rem;color:var(--muted)}
+.sp-wrap{display:grid;gap:18px;max-width:980px;margin:0 auto}
+.sp-hero{position:relative;display:flex;align-items:center;gap:20px;flex-wrap:wrap;border:1px solid var(--line);border-radius:28px;padding:clamp(18px,3vw,32px);background:linear-gradient(125deg,var(--paper),var(--accent-soft));box-shadow:var(--shadow)}
+.sp-hero img{width:clamp(84px,16vw,150px);height:auto;border-radius:20px;flex-shrink:0}
+.sp-hero h1{margin:.1em 0}.sp-hero p{margin:.2em 0}
+.sp-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius,20px);padding:clamp(16px,3vw,28px);box-shadow:var(--shadow)}
+.sp-card h2{margin-top:0}
+.sp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.sp-mode{display:flex;flex-direction:column;gap:8px;text-align:left;border:2px solid var(--line);border-radius:22px;padding:20px;background:var(--paper);color:var(--ink);min-height:150px;font:inherit;text-decoration:none}
+.sp-mode strong{font-size:1.5rem;letter-spacing:-.03em}.sp-mode span{color:var(--muted)}
+.sp-mode:hover,.sp-mode:focus-visible{border-color:var(--accent)}
+.sp-mode.sp-primary{background:var(--accent);color:var(--accent-text);border-color:var(--accent)}.sp-mode.sp-primary span{color:inherit;opacity:.92}
+.sp-chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:0;list-style:none}
+.sp-chip{border:1px solid var(--line);background:var(--accent-soft);color:var(--ink);border-radius:999px;padding:4px 14px;font-weight:650}
+.sp-dots{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0;padding:0;list-style:none}
+.sp-dot{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:14px;border:2px solid var(--line);background:var(--paper);font-weight:700}
+.sp-dot[data-state=done]{background:var(--accent-soft);border-color:var(--accent)}
+.sp-dot[data-state=now]{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.sp-steps{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px;padding:0;list-style:none}
+.sp-steps li{border:2px solid var(--line);border-radius:999px;padding:4px 14px;font-weight:650;color:var(--muted);background:var(--paper)}
+.sp-steps li[aria-current=step]{background:var(--accent);border-color:var(--accent);color:var(--accent-text)}
+.sp-steps li[data-done=true]{border-color:var(--accent);color:var(--ink)}
+.sp-meta{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--muted);font-weight:650;margin-bottom:8px}
+.sp-stage{display:grid;gap:16px;justify-items:center;text-align:center}
+.sp-bubble{display:flex;align-items:center;gap:12px;justify-content:center;flex-wrap:wrap;width:100%}
+.sp-bubble img{width:72px;height:72px}
+.sp-bubble p{margin:0;font-size:1.15rem;color:var(--ink);background:var(--accent-soft);border-radius:18px;padding:10px 16px;max-width:34rem}
+.sp-word{font-size:clamp(3rem,13vw,6.5rem);font-weight:800;letter-spacing:.08em;line-height:1.1;color:var(--ink);word-break:break-word;overflow-wrap:anywhere}
+.sp-covered{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;min-height:5.5rem;align-items:center}
+.sp-covered i{display:block;width:clamp(28px,7vw,52px);height:clamp(46px,9vw,70px);border-radius:12px;border:3px dashed var(--line);background:var(--accent-soft)}
+.sp-letters{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.sp-letter{min-width:clamp(40px,10vw,76px);padding:6px 4px;font-size:clamp(2rem,9vw,4rem);font-weight:800;line-height:1.1;border-radius:14px;border:3px dotted var(--line);color:var(--muted);background:var(--paper)}
+.sp-letter[data-ok=true]{border:3px solid var(--accent);background:var(--accent-soft);color:var(--ink);text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:6px}
+.sp-input{width:min(100%,30rem);font-size:clamp(1.8rem,7vw,3rem);font-weight:750;text-align:center;letter-spacing:.08em;padding:.35em .5em;min-height:72px;border:3px solid var(--line);border-radius:20px;background:var(--paper);color:var(--ink)}
+.sp-input:focus-visible{border-color:var(--accent)}
+.sp-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.sp-actions .button{min-height:56px;min-width:140px;font-size:1.1rem}
+.sp-kbd{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:40rem}
+.sp-key{min-width:52px;min-height:52px;border-radius:14px;border:2px solid var(--line);background:var(--paper);color:var(--ink);font-size:1.4rem;font-weight:700;padding:0 10px}
+.sp-key:hover{border-color:var(--accent)}
+.sp-key.sp-wide{min-width:96px}
+.sp-hint{color:var(--ink);font-weight:650;margin:0}
+.sp-score{font-size:clamp(2rem,8vw,3.5rem);font-weight:800;letter-spacing:-.03em;margin:0;color:var(--ink)}
+.sp-list{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0;padding:0;list-style:none}
+.sp-list li{background:var(--accent-soft);border:1px solid var(--line);border-radius:14px;padding:6px 16px;font-size:1.4rem;font-weight:700}
+.sp-settings{border:1px solid var(--line);border-radius:18px;padding:10px 16px;background:var(--paper)}
+.sp-settings summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700}
+.sp-settings label{display:grid;gap:4px;margin:10px 0;font-weight:650}
+.sp-settings select{min-height:48px;border:2px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);padding:0 10px}
+.sp-note{color:var(--muted);font-size:.95rem}
+.sp-back{display:flex;gap:10px;flex-wrap:wrap}
+html[data-spacing=on] .sp-word,html[data-spacing=on] .sp-input{letter-spacing:.14em}
+html[data-experience=calm] .sp-hero img,html[data-experience=calm] .sp-bubble img{filter:saturate(.62)}
+html[data-experience=calm] .sp-hero{background:var(--paper)}
+html[data-experience=focus] .sp-hero img,html[data-experience=focus] .sp-bubble img{display:none}
+html[data-experience=focus] .sp-hero{background:var(--paper);box-shadow:none}
+html[data-motion=on] .sp-mode,html[data-motion=on] .sp-key{transition:transform .15s ease,border-color .15s ease}
+html[data-motion=on] .sp-mode:hover{transform:translateY(-3px)}
+html[data-motion=on] .sp-bubble p{animation:sp-pop .25s ease-out}
+@keyframes sp-pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.sp-mode,.sp-key,.sp-bubble p{animation:none!important;transition:none!important;transform:none!important}}
+@media(max-width:560px){.sp-hero{flex-direction:column;text-align:center}.sp-actions .button{flex:1 1 100%}}
+
+.sp-sounds{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px;margin:4px 0 10px}
+.sp-sound{min-width:48px;min-height:56px;display:inline-flex;align-items:center;justify-content:center;padding:6px 12px;font-size:clamp(1.8rem,6vw,3rem);font-weight:800;border-radius:14px;background:var(--accent-soft);border:2px solid var(--line);color:var(--ink)}
+.sp-sound-join{font-size:1.6rem;font-weight:700;color:var(--muted);padding:0 2px}
+html[data-spacing=on] .sp-sounds{letter-spacing:.06em}

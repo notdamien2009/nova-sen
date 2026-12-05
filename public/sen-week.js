@@ -1,5 +1,8 @@
 // Weekly SEN timetable: pure data plus the lesson-library and My Day markup.
 // Loaded in the browser before the workspace, and imported by Node tests.
+import './lesson-catalogue.js';
+import './learning-picker.js';
+import './skills-library.js';
 
 export const DAY_KEYS = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'];
 export const DAY_LABELS = {mon:'Monday', tue:'Tuesday', wed:'Wednesday', thu:'Thursday', fri:'Friday', sat:'Saturday', sun:'Sunday'};
@@ -237,6 +240,10 @@ export function groupTopics(topics) {
   return groups;
 }
 export function presentSlot(slot, topics) {
+  // A step from the Golden Steps (Routine Studio) week: it already carries its own title, picture and lesson.
+  if (slot?.kind === 'step') {
+    return {emoji:slot.emoji || '📌', art:slot.art || '', pic:slot.pic || '', title:slot.title || 'Step', detail:slot.detail || '', canOpen:!!slot.lessonId, lessonId:slot.lessonId || '', tier:slot.tier || 'explore', href:slot.href || ''};
+  }
   if (slot?.kind === 'activity') {
     const activity = activityById(slot.activity);
     return {emoji:activity.emoji, title:activity.label, detail:'', canOpen:false};
@@ -247,18 +254,21 @@ export function presentSlot(slot, topics) {
   return {emoji:topic.emoji || STRAND_EMOJI[topic.strand] || '📘', title:topic.title, detail:tier.label, canOpen:true, lessonId:topic.id, tier:tier.id};
 }
 
+function pic(esc, shown) {
+  return shown.art ? `<img src="${esc(shown.art)}" alt="" onerror="this.replaceWith(document.createTextNode(this.dataset.emoji))" data-emoji="${esc(shown.emoji)}">` : shown.pic ? shown.pic : shown.emoji;
+}
 function button(esc, label, action, value, cls, extra = '') {
   return `<button type="button" class="${cls}" data-action="${esc(action)}" data-value="${esc(value)}" ${extra}>${label}</button>`;
 }
 function slotActions(esc, slot, view, dateKey) {
   const shown = presentSlot(slot, view.topics);
-  const open = shown.canOpen ? button(esc, 'Open', 'open-sen', `${shown.lessonId}|${shown.tier}|${slot.id}|${dateKey}`, 'button primary sen-big') : '';
+  const open = shown.href && !shown.canOpen ? `<a class="button primary sen-big" href="${esc(shown.href)}">Open</a>` : shown.canOpen ? button(esc, 'Open', 'open-sen', `${shown.lessonId}|${shown.tier}|${slot.id}|${dateKey}`, 'button primary sen-big') : '';
   const done = button(esc, 'Done', 'sen-done', slot.id, 'button gold sen-big');
   return {shown, actions:`<div class="sen-actions">${open}${done}</div>`};
 }
 function card(esc, slot, view, dateKey, cls, kicker) {
   const {shown, actions} = slotActions(esc, slot, view, dateKey);
-  return `<article class="${cls}"><p class="sen-kicker">${esc(kicker)}</p><div class="sen-pic" aria-hidden="true">${shown.emoji}</div><h2>${esc(shown.title)}</h2>${shown.detail ? `<p class="sen-level-name">${esc(shown.detail)}</p>` : ''}<p class="sen-time-read">${esc(friendlyTime(slot.time))} · ${slot.minutes} minutes</p>${actions}</article>`;
+  return `<article class="${cls}"><p class="sen-kicker">${esc(kicker)}</p><div class="sen-pic" aria-hidden="true">${pic(esc, shown)}</div><h2>${esc(shown.title)}</h2>${shown.detail ? `<p class="sen-level-name">${esc(shown.detail)}</p>` : ''}<p class="sen-time-read">${esc([friendlyTime(slot.time), slot.minutes > 0 ? `${slot.minutes} ${slot.minutes === 1 ? 'minute' : 'minutes'}` : ''].filter(Boolean).join(' · '))}</p>${actions}</article>`;
 }
 export function dayBoardHtml({slots = [], doneIds = [], topics = [], dateLabel = '', clockLabel = '', dateKey = '', esc} = {}) {
   const e = useEsc(esc);
@@ -273,12 +283,12 @@ export function dayBoardHtml({slots = [], doneIds = [], topics = [], dateLabel =
   }
   const later = parts.later.map(slot => {
     const shown = presentSlot(slot, topics);
-    const open = shown.canOpen ? button(e, 'Open', 'open-sen', `${shown.lessonId}|${shown.tier}|${slot.id}|${dateKey}`, 'button secondary') : '';
-    return `<article class="sen-later-card"><div class="sen-pic" aria-hidden="true">${shown.emoji}</div><div><p class="sen-kicker">Later</p><h3>${e(shown.title)}</h3><p>${e(friendlyTime(slot.time))}${shown.detail ? ` · ${e(shown.detail)}` : ''}</p></div><div class="sen-actions">${open}${button(e, 'Done', 'sen-done', slot.id, 'button secondary')}</div></article>`;
+    const open = shown.href && !shown.canOpen ? `<a class="button secondary" href="${e(shown.href)}">Open</a>` : shown.canOpen ? button(e, 'Open', 'open-sen', `${shown.lessonId}|${shown.tier}|${slot.id}|${dateKey}`, 'button secondary') : '';
+    return `<article class="sen-later-card"><div class="sen-pic" aria-hidden="true">${pic(e, shown)}</div><div><p class="sen-kicker">Later</p><h3>${e(shown.title)}</h3><p>${[friendlyTime(slot.time) && e(friendlyTime(slot.time)), shown.detail && e(shown.detail)].filter(Boolean).join(' · ')}</p></div><div class="sen-actions">${open}${button(e, 'Done', 'sen-done', slot.id, 'button secondary')}</div></article>`;
   }).join('');
   const finished = parts.done.length ? `<details class="sen-finished"><summary>Finished · ${parts.done.length}</summary>${parts.done.map(slot => {
     const shown = presentSlot(slot, topics);
-    return `<div class="sen-done-row"><span aria-hidden="true">${shown.emoji}</span><span>${e(shown.title)}</span>${button(e, 'Undo', 'sen-undo', slot.id, 'button subtle')}</div>`;
+    return `<div class="sen-done-row"><span aria-hidden="true">${pic(e, shown)}</span><span>${e(shown.title)}</span>${button(e, 'Undo', 'sen-undo', slot.id, 'button subtle')}</div>`;
   }).join('')}</details>` : '';
   const count = `<p class="sen-progress">${parts.done.length} of ${slots.length} finished</p>`;
   return `<section class="sen-board" aria-label="Today">${head}${count}<div class="sen-now-wrap">${card(e, parts.now, view, dateKey, 'sen-now', 'Now')}</div>${parts.next ? `<div class="sen-next-wrap">${card(e, parts.next, view, dateKey, 'sen-next', 'Next')}</div>` : '<p class="sen-quiet">Nothing after this.</p>'}${later ? `<div class="sen-later"><h3>Later</h3>${later}</div>` : ''}${finished}</section>`;
@@ -333,7 +343,7 @@ export function editorHtml({week, ui = {}, topics = [], todayKey = '', access = 
     ? `<ol class="sen-slot-list">${rows}</ol>`
     : `<div class="sen-empty"><div class="sen-pic" aria-hidden="true">📅</div><h2>Nothing on ${e(DAY_LABELS[day])}</h2><p>Add a lesson or a break. Or start with a calm day and change it.</p>${button(e, 'Use a calm day', 'sen-calm', day, 'button primary sen-big')}</div>`;
   const picker = ui.picker ? pickerHtml(e, topics, {...ui, day}) : '';
-  return `<header class="sen-page-head"><span class="eyebrow">SEN CONNECT</span><h1>This week</h1><p>Tap a day. Add a lesson or a break. Up and Down change the order.</p></header>${days}${picker || `${list}<div class="sen-editor-actions">${button(e, 'Add something', 'sen-add', day, 'button primary sen-big')}</div>`}<section class="sen-access-wrap"><h2>How lessons open</h2><p>This follows the learner into every lesson.</p>${accessRow}</section>${cloud ? `<p class="sen-cloud" role="status">${e(cloud)}</p>` : ''}`;
+  return `<header class="sen-page-head"><span class="eyebrow">GOLDEN STEPS ROUTINE</span><h1>This week</h1><p>Tap a day. Add a lesson or a break. Up and Down change the order.</p></header>${days}${picker || `${list}<div class="sen-editor-actions">${button(e, 'Add something', 'sen-add', day, 'button primary sen-big')}</div>`}<section class="sen-access-wrap"><h2>How lessons open</h2><p>This follows the learner into every lesson.</p>${accessRow}</section>${cloud ? `<p class="sen-cloud" role="status">${e(cloud)}</p>` : ''}`;
 }
 
 const SenWeek = {DAY_KEYS, DAY_LABELS, DAY_SHORT, MAX_SLOTS, TIERS, ACTIVITIES, ACCESS_MODES, STRAND_EMOJI, newId, dayKey, friendlyTime, activityById, tierById, emptyWeek, normalizeWeek, addSlot, removeSlot, moveSlot, updateSlot, setDone, calmDay, sampleWeek, splitDay, strandList, filterTopics, groupTopics, presentSlot, dayBoardHtml, libraryHtml, editorHtml};

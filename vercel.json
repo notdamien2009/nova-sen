@@ -15,6 +15,26 @@
       "source": "/golden-steps",
       "destination": "/studio",
       "permanent": false
+    },
+    {
+      "source": "/library",
+      "destination": "/learning",
+      "permanent": false
+    },
+    {
+      "source": "/lessons",
+      "destination": "/learning",
+      "permanent": false
+    },
+    {
+      "source": "/connect",
+      "destination": "/golden-steps",
+      "permanent": false
+    },
+    {
+      "source": "/sen-connect",
+      "destination": "/golden-steps",
+      "permanent": false
     }
   ],
   "rewrites": [
@@ -35,8 +55,16 @@
       "destination": "/today-board.html"
     },
     {
+      "source": "/spelling",
+      "destination": "/spelling-centre.html"
+    },
+    {
       "source": "/api/catalog",
       "destination": "/api/catalog.json"
+    },
+    {
+      "source": "/api/lessons",
+      "destination": "/api/lessons.json"
     },
     {
       "source": "/my-day",
@@ -63,6 +91,10 @@
       "destination": "/workspace.html"
     },
     {
+      "source": "/practice",
+      "destination": "/workspace.html"
+    },
+    {
       "source": "/games",
       "destination": "/workspace.html"
     },
@@ -84,6 +116,10 @@
     },
     {
       "source": "/progress",
+      "destination": "/workspace.html"
+    },
+    {
+      "source": "/who",
       "destination": "/workspace.html"
     },
     {

@@ -3,7 +3,9 @@ import { useState } from "react";
 import type { Routine } from "../lib/types";
 import { getNowNextThen, isRoutineComplete } from "../lib/routine";
 import { routineShortName } from "../lib/data";
+import { usePackView } from "./PackContext";
 import ActivityPicture from "./ActivityPicture";
+import Timetable from "./Timetable";
 import VisualTimer from "./VisualTimer";
 import Celebrate from "./Celebrate";
 
@@ -33,6 +35,7 @@ function speak(text: string) {
 
 export default function ChildPlayer(p: Props) {
   const support = usePupilSupport();
+  const view = usePackView();
   const [showTimer, setShowTimer] = useState(false);
   const steps = p.routine.steps;
   const done = isRoutineComplete(p.index, steps.length);
@@ -111,11 +114,22 @@ export default function ChildPlayer(p: Props) {
                   size="min(46vw, 210px)"
                   className="slot-pic"
                 />
-                <strong className="slot-label">{slots.now.label}</strong>
+                <strong className="slot-label">{view(slots.now, steps).title}</strong>
+                {view(slots.now, steps).sub && (
+                  <span className="slot-sub">{view(slots.now, steps).sub}</span>
+                )}
+                {view(slots.now, steps).href && (
+                  <a
+                    className="btn btn-primary btn-sm start-lesson"
+                    href={view(slots.now, steps).href!}
+                  >
+                    Start lesson
+                  </a>
+                )}
                 {p.readAloud && (
                   <button
                     className="btn btn-ghost btn-sm speak"
-                    onClick={() => speak(slots.now!.label)}
+                    onClick={() => speak(view(slots.now!, steps).title)}
                   >
                     <svg
                       viewBox="0 0 24 24"
@@ -141,7 +155,7 @@ export default function ChildPlayer(p: Props) {
                       size={72}
                       className="slot-pic"
                     />
-                    <strong className="slot-label">{slots[role]!.label}</strong>
+                    <strong className="slot-label">{view(slots[role]!, steps).title}</strong>
                   </>
                 ) : (
                   <em className="slot-empty">Finished</em>
@@ -149,6 +163,12 @@ export default function ChildPlayer(p: Props) {
               </div>
             ))}
           </div>
+          {steps.length > 2 && (
+            <details className="child-plan" open>
+              <summary>Today&rsquo;s plan</summary>
+              <Timetable routine={p.routine} index={p.index} variant="child" />
+            </details>
+          )}
           {slots.now && slots.now.minutes > 0 && (
             <div hidden={!showTimer}>
               <VisualTimer

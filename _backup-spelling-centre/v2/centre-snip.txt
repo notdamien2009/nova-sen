@@ -1,0 +1,57 @@
+99:function homeView() {
+100:  const p = learner(), sp = C.ensure(p), sm = C.summary(p), list = C.listById(sp.list), cur = C.currentSet(p, sp.list);
+101:  const needs = C.needsPracticeSet(p);
+102:  const dots = list.sets.map((s, i) => `<li class="sp-dot" data-state="${sp.sets[s.id]?.passed ? 'done' : s.id === cur.id ? 'now' : 'todo'}" aria-label="Set ${i + 1}${sp.sets[s.id]?.passed ? ', finished' : s.id === cur.id ? ', your set now' : ''}">${sp.sets[s.id]?.passed ? '✓ ' : ''}${i + 1}</li>`).join('');
+103:  const listOpts = C.LISTS.map(l => `<option value="${esc(l.id)}" ${l.id === list.id ? 'selected' : ''}>${esc(l.name)}</option>`).join('');
+104:  const setOpts = list.sets.map((s, i) => `<option value="${esc(s.id)}" ${s.id === cur.id ? 'selected' : ''}>${esc(s.name)} (${s.words.length} words)${sp.sets[s.id]?.passed ? ' ✓' : ''}</option>`).join('');
+105:  return `<div class="sp-wrap">
+106:  <section class="sp-hero"><img src="/art/spelling.png" alt="" width="150" height="150"><div><span class="eyebrow">SPELLING CENTRE</span><h1>Hello ${esc(p.name || 'there')}!</h1><p>Practise your words, then try a test. Take your time.</p></div></section>
+107:  ${saveProblem ? '<div class="sp-card"><p>Your results could not be saved on this device. You can still practise.</p></div>' : ''}
+108:  <section class="sp-card" aria-labelledby="sp-now"><h2 id="sp-now">${esc(sm.listShort)} · ${esc(cur.name)} <span class="sp-note">(set ${sm.setNumber} of ${sm.setCount})</span></h2>
+109:    <ul class="sp-chips" aria-label="Words in this set">${cur.words.map(w => `<li class="sp-chip">${esc(w.w)}</li>`).join('')}</ul>
+110:    <div class="sp-grid" style="margin-top:16px"><button type="button" class="sp-mode sp-primary" data-act="start-practice"><strong>Practice</strong><span>Look, say, cover, write, check.</span></button><button type="button" class="sp-mode" data-act="start-test"><strong>Test</strong><span>Hear each word and type it. You see your score at the end.</span></button></div>
+111:    <ol class="sp-dots" aria-label="Sets in this list">${dots}</ol>
+112:    ${sm.finished ? '<p class="sp-note">You have finished every set in this list. Well done! You can keep practising any time.</p>' : ''}
+113:  </section>
+114:  ${needs ? `<section class="sp-card" aria-labelledby="sp-needs"><h2 id="sp-needs">Words to practise</h2><ul class="sp-list">${needs.words.map(w => `<li>${esc(w.w)}</li>`).join('')}</ul><div class="sp-actions" style="margin-top:14px"><button type="button" class="button primary" data-act="practise-needs">Practise these</button><button type="button" class="button secondary" data-act="test-needs">Test these</button></div></section>` : ''}
+115:  <details class="sp-settings" ${ui.settingsOpen ? 'open' : ''}><summary>Choose a word list (for grown-ups)</summary>
+116:    <label>Word list<select id="sp-list">${listOpts}</select></label>
+117:    <label>Set to work on<select id="sp-set">${setOpts}</select></label>
+118:    <p class="sp-note">${esc(list.blurb)} When a test is passed (${Math.round(C.PASS_MARK * 100)}% or more) the next set comes up by itself. Otherwise the same set stays.${ui.saved ? ' <strong>Saved.</strong>' : ''}</p>
+119:  </details>
+120:  <p class="sp-note">Word lists: National curriculum in England, English Appendix 1: Spelling (DfE), Open Government Licence v3.0.</p>
+121:  ${backLinks()}
+122:  </div>`;
+123:}
+124:
+125:function practiceView() {
+126:  const u = ui, w = u.queue[u.i], si = stepIds.indexOf(u.step);
+127:  const chips = `<ol class="sp-steps" aria-label="Practice steps">${stepNames.map((n, i) => `<li ${i === si ? 'aria-current="step"' : ''} data-done="${i < si}">${i + 1}. ${n}</li>`).join('')}</ol>`;
+128:  const meta = `<div class="sp-meta"><span>${esc(C.listById(u.set.listId)?.short || 'Spelling')} · ${esc(u.set.name)}</span><span>Word ${Math.min(u.i + 1, u.queue.length)} of ${u.queue.length}</span></div>`;
+129:  const bubble = msg => `<div class="sp-bubble">${teddy('learning')}<p>${esc(msg)}</p></div>`;
+130:  let body = '';
+131:  if (u.step === 'look') {
+132:    body = `${bubble('Look carefully at the word.')}<div class="sp-word" lang="en-GB">${esc(w.w)}</div><div class="sp-actions">${hearButtons(w.w)}<button type="button" class="button primary" data-act="next-step" data-autofocus>I have looked</button></div>`;
+133:  } else if (u.step === 'say') {
+134:    body = `${bubble('Say the word out loud.')}<div class="sp-word" lang="en-GB">${esc(w.w)}</div><div class="sp-actions">${hearButtons(w.w)}<button type="button" class="button primary" data-act="next-step" data-autofocus>I said it</button></div>`;
+135:  } else if (u.step === 'cover') {
+136:    body = `${bubble('The word is covered. Can you see it in your head?')}<div class="sp-covered" aria-label="The word is covered">${[...w.w].map(() => '<i></i>').join('')}</div><div class="sp-actions"><button type="button" class="button secondary" data-act="look-again">Look again</button><button type="button" class="button primary" data-act="next-step" data-autofocus>Ready to write</button></div>`;
+137:  } else if (u.step === 'write') {
+138:    const hint = u.hint === 1 ? `<p class="sp-hint">It starts with “${esc(w.w[0])}”.</p>` : '';
+139:    const tiles = u.hint >= 2 ? `<p class="sp-hint">Tap the letters to help you:</p>${kbdHtml(tilesFor(w.w))}` : '';
+140:    body = `${bubble(u.attempts ? C.teddyMessage('again', u.attempts) : 'Type the word. Take your time.')}<div class="sp-actions">${hearButtons(w.w)}</div>${peekHtml(w.w)}${inputHtml(u.typed, pref.kbd)}${hint}${tiles}${pref.kbd && u.hint < 2 ? kbdHtml() : ''}<div class="sp-actions"><button type="button" class="button primary" data-act="check">Check</button><button type="button" class="button secondary" data-act="hint">${u.hint === 0 ? 'Give me a hint' : u.hint === 1 ? 'More help' : 'Hint shown'}</button><button type="button" class="button subtle" data-act="kbd-toggle" aria-pressed="${pref.kbd}">${pref.kbd ? 'Hide letter keyboard' : 'Letter keyboard'}</button></div>`;
+141:  } else if (u.step === 'check') {
+142:    const r = u.last;
+143:    const letters = `<div class="sp-letters" role="img" aria-label="${esc(r.correct ? w.w + ', spelled right' : `${r.rightCount} of ${r.total} letters already in the right place in ${w.w}`)}">${r.letters.map(l => `<span class="sp-letter" data-ok="${l.ok}">${esc(l.ch)}</span>`).join('')}</div>`;
+144:    if (r.correct) body = `${bubble(u.msg)}${letters}<div class="sp-actions"><button type="button" class="button primary" data-act="next-word" data-autofocus>${u.i + 1 >= u.queue.length ? 'Finish' : 'Next word'}</button></div>`;
+145:    else body = `${bubble(u.msg)}${letters}${r.rightCount > 0 ? `<p class="sp-hint">${r.rightCount} of ${r.total} letters are already in the right place (the ones with a line under them).</p>` : ''}<div class="sp-actions"><button type="button" class="button primary" data-act="try-again" data-autofocus>Try again</button><button type="button" class="button secondary" data-act="look-again">Look at the word again</button><button type="button" class="button subtle" data-act="later">Come back to this word later</button></div>`;
+146:  }
+147:  return `<div class="sp-wrap"><section class="sp-card"><h1 class="sr">Spelling practice</h1>${meta}${chips}<div class="sp-stage">${body}</div></section>${backLinks()}</div>`;
+148:}
+149:const peekHtml = word => ui.peek ? `<div class="sp-word" lang="en-GB" aria-live="polite">${esc(word)}</div>` : '';
+150:function tilesFor(word) {
+151:  const l = [...word.toLowerCase()].filter(c => /[a-z']/.test(c));
+152:  // stable, gentle shuffle: alphabetical so the order does not give the spelling away
+153:  return [...new Set(l)].sort();
+154:}
+155:

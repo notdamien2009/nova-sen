@@ -1,0 +1,55 @@
+/* Golden Steps library layer: My Skills tab, Spelling & Times Tables page, Parent Hub lesson library, Golden Steps logo tile.
+   Layout only. It reuses the site's own colour variables, card, tab and pill styles and adds no new colours, fonts or themes. */
+.gl-art{display:block;width:100%;height:auto;border-radius:14px;object-fit:cover}
+.gl-skills-head{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin:6px 0 14px}
+.gl-skills-head h2{margin:2px 0 4px}.gl-skills-head p{margin:0;max-width:60ch}
+.gl-head-art{width:200px;flex:none}
+.gl-next{display:flex;align-items:center;gap:16px;padding:16px;margin:0 0 16px;border:1px solid var(--line);border-radius:20px;background:var(--paper);box-shadow:var(--shadow)}
+.gl-next-art{flex:0 0 150px}.gl-next-main{flex:1;min-width:0;overflow-wrap:anywhere}.gl-next-main h3{margin:4px 0}.gl-next-main p{margin:0}
+.gl-filters{display:flex;flex-wrap:wrap;gap:14px 18px;align-items:flex-end;margin:0 0 16px}
+.gl-field{display:flex;flex-direction:column;gap:6px;font-weight:650;min-width:0}
+.gl-field.search{flex:1 1 240px}.gl-field select{min-width:220px;max-width:100%}
+.gl-label{font-weight:650}
+.gl-pills{display:flex;flex-wrap:wrap;gap:8px}
+.gl-pills .sen-strand,.gl-pills .sen-day{min-height:44px;padding:8px 16px}
+.gl-bar{margin:0 0 14px}
+.gl-grid{align-items:stretch}
+.gl-skill-head{display:flex;gap:12px;align-items:flex-start}.gl-skill-head h3{margin:0}.gl-skill-head p{margin:4px 0 0;font-size:.88rem}
+.gl-skill .gl-open,.gl-lib-card .button{width:100%}
+.gl-chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.gl-chip.sen-level{min-height:44px;padding:6px 8px;font-size:.85rem}
+.gl-lib-actions{display:grid;gap:8px;margin-top:auto}
+.gl-thumb{flex:0 0 96px}.gl-thumb .gl-art{border-radius:10px}
+.gl-tabs .button small{font-weight:650;opacity:.85}
+.gl-pack{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:14px 16px;margin:0 0 14px;border:1px solid var(--line);border-radius:16px;background:var(--paper)}
+.gl-pack p{margin:4px 0 0;font-size:.88rem}
+.gl-msg{margin:0 0 14px}
+.gl-practice-grid{margin-top:8px}
+.gl-practice{cursor:default;min-height:0}
+.gl-practice .gl-practice-art{margin-bottom:6px}
+.gl-practice .button{margin:8px 8px 0 0}
+.gl-practice.is-soon{opacity:.92}
+.gl-note{margin:18px 2px 0}
+.nav-item .nav-brand-img{display:block;object-fit:contain;border-radius:10px;flex:none}
+html[data-experience=explore]:not([data-theme=contrast]) .nav-item .ico.nav-brand-img{width:46px;height:40px;border-radius:10px}
+html:not([data-experience=explore]) .nav-item .ico.nav-brand-img{width:26px;height:26px}
+@media(max-width:680px){html[data-experience=explore]:not([data-theme=contrast]) .nav-item .ico.nav-brand-img{width:32px;height:28px}.gl-head-art{width:100%}.gl-next{flex-wrap:wrap}.gl-next-art{flex:1 0 100%}.gl-next>.button{width:100%}.gl-field select{min-width:0;width:100%}.gl-thumb{flex-basis:72px}}
+@media(max-width:1050px){.gl-practice-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.gl-practice-grid{grid-template-columns:1fr}}
+
+/* Parent Hub: single merged Golden Steps Routine card (layout only; uses existing colours) */
+.gs-routine-card{display:flex;gap:18px;align-items:center;margin:0 0 22px;padding:22px 24px}
+.gs-routine-card .gs-routine-logo{width:64px;height:64px;flex:0 0 auto;border-radius:16px;object-fit:contain}
+.gs-routine-card .gs-routine-main{flex:1 1 auto;min-width:0}
+.gs-routine-card h2{margin:2px 0 6px}
+.gs-routine-card .button-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.parent-grid:has(>.panel:only-child){grid-template-columns:1fr}
+@media (max-width:640px){.gs-routine-card{flex-direction:column;align-items:flex-start}}
+
+/* Parent library is browse-only: where the learner is in each pack (existing variables only) */
+.gl-lib-card{position:relative}
+.gl-badge{position:absolute;top:10px;right:10px;padding:2px 10px;border:1px solid var(--line);border-radius:999px;background:var(--paper);font-size:.78rem;font-weight:700}
+.gl-lib-card.is-next{box-shadow:var(--shadow)}
+.gl-upnext{margin:0 0 12px}
+.gl-plan-link{font-weight:700;white-space:nowrap}
+a.subject-tile{display:block;text-decoration:none;color:inherit}

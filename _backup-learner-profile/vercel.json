@@ -1,0 +1,162 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "npm --prefix sen/routine-studio-v2 ci",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "cleanUrls": false,
+  "redirects": [
+    {
+      "source": "/pricing",
+      "destination": "/#pricing",
+      "permanent": false
+    },
+    {
+      "source": "/golden-steps",
+      "destination": "/studio",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/login",
+      "destination": "/account.html"
+    },
+    {
+      "source": "/account",
+      "destination": "/account.html"
+    },
+    {
+      "source": "/sign-in",
+      "destination": "/account.html"
+    },
+    {
+      "source": "/today-board",
+      "destination": "/today-board.html"
+    },
+    {
+      "source": "/api/catalog",
+      "destination": "/api/catalog.json"
+    },
+    {
+      "source": "/my-day",
+      "destination": "/workspace.html"
+    },
+    {
+      "source": "/library",
+      "destination": "/workspace.html"
+    },
+    {
+      "source": "/connect",
+      "destination": "/workspace.html"
+    },
+    {
+      "source": "/dev",
+      "destination": "/workspace.html"
+    },
+    {
+      "source": "/dev/claim",
+      "destination": "/workspace.html"
+    },
+    {
+      "source": "/learning",
+      "destination": "/workspace.html"
+    },
+    {
+      "source": "/games",
+      "destination": "/workspace.html"
+    },
+    {
+      "source": "/quiet",
+      "destination": "/workspace.html"
+    },
+    {
+      "source": "/calendar",
+      "destination": "/workspace.html"
+    },
+    {
+      "source": "/parent",
+      "destination": "/workspace.html"
+    },
+    {
+      "source": "/settings",
+      "destination": "/workspace.html"
+    },
+    {
+      "source": "/progress",
+      "destination": "/workspace.html"
+    },
+    {
+      "source": "/studio",
+      "destination": "/studio.html"
+    },
+    {
+      "source": "/print",
+      "destination": "/print.html"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        }
+      ]
+    },
+    {
+      "source": "/sen-lessons/:path*",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "sandbox allow-scripts allow-forms allow-modals allow-downloads"
+        }
+      ]
+    },
+    {
+      "source": "/lessons/:path*",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "sandbox allow-scripts allow-forms allow-modals allow-downloads"
+        }
+      ]
+    },
+    {
+      "source": "/games/:path*",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "sandbox allow-scripts allow-forms allow-modals allow-downloads"
+        }
+      ]
+    },
+    {
+      "source": "/fun/:path*",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "sandbox allow-scripts allow-forms allow-modals allow-downloads"
+        }
+      ]
+    },
+    {
+      "source": "/curriculum/:path*",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "sandbox allow-scripts allow-forms allow-modals allow-downloads"
+        }
+      ]
+    }
+  ]
+}

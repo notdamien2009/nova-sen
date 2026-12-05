@@ -1,0 +1,292 @@
+"use client";
+import { useEffect, useMemo, useState } from "react";
+import type { StepCard } from "../lib/types";
+import {
+  SUBJECTS,
+  DEFAULT_LESSON_MINUTES,
+  MARKERS,
+  PACK_LIST,
+  lessonStep,
+  markerStep,
+  packStep,
+  refFromRecord,
+  subjectLook,
+} from "../lib/week";
+import Icon from "./Icon";
+import ActivityPicture from "./ActivityPicture";
+import { loadCatalogue, type Catalogue } from "../lib/catalogue";
+
+type SubjectInfo = Catalogue["subjects"][number];
+
+const PAGE = 40;
+const EVERYDAY = "Everyday skills";
+
+/** Add a lesson in two taps: pick a subject, then pick the lesson. */
+export default function LessonPicker({
+  addedIds,
+  onAdd,
+}: {
+  addedIds: string[];
+  onAdd: (c: StepCard) => void;
+}) {
+  const [catalogue, setCatalogue] = useState<Catalogue | null>(null);
+  const [failed, setFailed] = useState(false);
+  const [subject, setSubject] = useState<string | null>(null);
+  const [year, setYear] = useState(0);
+  const [strand, setStrand] = useState("");
+  const [query, setQuery] = useState("");
+  const [limit, setLimit] = useState(PAGE);
+  useEffect(() => {
+    let live = true;
+    loadCatalogue().then((c) => live && setCatalogue(c)).catch(() => live && setFailed(true));
+    return () => {
+      live = false;
+    };
+  }, []);
+
+  const mine = useMemo(
+    () => (catalogue && subject ? catalogue.lessons.filter((l) => l.subject === subject) : []),
+    [catalogue, subject],
+  );
+  const years = useMemo(
+    () => [...new Set(mine.map((l) => l.year).filter((y): y is number => !!y))].sort(),
+    [mine],
+  );
+  const strands = useMemo(() => [...new Set(mine.map((l) => l.strand).filter((s): s is string => !!s))], [mine]);
+  const q = query.trim().toLowerCase();
+  const items = useMemo(
+    () =>
+      mine.filter(
+        (l) =>
+          (!year || l.year === year) &&
+          (!strand || l.strand === strand) &&
+          (!q || `${l.title} ${l.topic ?? ""} ${l.strand ?? ""}`.toLowerCase().includes(q)),
+      ),
+    [mine, year, strand, q],
+  );
+
+  const reset = (s: string | null) => {
+    setSubject(s);
+    setYear(0);
+    setStrand("");
+    setQuery("");
+    setLimit(PAGE);
+  };
+  const lookFor = (id: string) => subjectLook(id);
+  const subjects: SubjectInfo[] = catalogue
+    ? (catalogue.subjects.length
+        ? catalogue.subjects
+        : [...SUBJECTS.map((s) => ({ id: s.id, count: 0 })), { id: EVERYDAY, count: 0 }])
+    : [];
+
+  return (
+    <section className="panel lesson-picker" aria-labelledby="lesson-title">
+      <div className="panel-head">
+        <div>
+          <span className="eyebrow">Lessons</span>
+          <h2 id="lesson-title">Add a lesson</h2>
+        </div>
+        {subject && (
+          <button type="button" className="btn btn-ghost btn-sm" onClick={() => reset(null)}>
+            ← All subjects
+          </button>
+        )}
+      </div>
+      {failed && (
+        <p className="muted small" role="status">
+          The lessons could not load. Check your connection and reload this page.
+        </p>
+      )}
+      {!failed && !catalogue && <p className="muted small">Loading lessons…</p>}
+      {catalogue && !subject && (
+        <>
+          <p className="muted small lesson-hint">Pick a subject, then tap the lesson. It goes onto this day with a time.</p>
+          <div className="template-picker lesson-subjects" role="group" aria-label="Subjects">
+            {subjects.map((s) => {
+              const look = lookFor(s.id);
+              const label = s.label || s.id;
+              const soon = s.status === "soon" || s.count === 0;
+              return (
+                <button
+                  type="button"
+                  key={s.id}
+                  className="template-tile"
+                  disabled={soon}
+                  onClick={() => reset(s.id)}
+                  aria-label={soon ? `${label}, coming soon` : `${label}, ${s.count} lessons`}
+                >
+                  <Icon name={look.icon} category={look.category} size={44} />
+                  <span>
+                    {label}
+                    <small className="lesson-count">{soon ? "Coming soon" : `${s.count} lessons`}</small>
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+          <h3 className="picker-label lesson-group">Let the plan choose</h3>
+          <p className="muted small lesson-hint">
+            One step that opens the next lesson in order each day. It shows the lesson name and &ldquo;Lesson 4 of 50&rdquo;.
+          </p>
+          <div className="template-picker lesson-subjects" role="group" aria-label="Automatic next lesson">
+            {PACK_LIST.map((p) => {
+              const step = packStep(p.id);
+              const added = addedIds.includes(step.id);
+              return (
+                <button
+                  type="button"
+                  key={p.id}
+                  className="template-tile"
+                  disabled={added}
+                  onClick={() => onAdd(step)}
+                  aria-label={added ? `${p.hint} (already on this day)` : `Add automatic step: ${p.hint}`}
+                >
+                  <ActivityPicture card={step} size={44} />
+                  <span>
+                    {p.label}
+                    <small className="lesson-count">{added ? "On this day" : p.hint}</small>
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+          <h3 className="picker-label lesson-group">Block headings</h3>
+          <p className="muted small lesson-hint">Put one before a group of steps so the day reads clearly.</p>
+          <div className="template-picker lesson-subjects" role="group" aria-label="Block headings">
+            {MARKERS.map((m) => {
+              const step = markerStep(m.id);
+              const added = addedIds.includes(step.id);
+              return (
+                <button
+                  type="button"
+                  key={m.id}
+                  className="template-tile"
+                  disabled={added}
+                  onClick={() => onAdd(step)}
+                  aria-label={added ? `${m.label} (already on this day)` : `Add heading: ${m.label}`}
+                >
+                  <ActivityPicture card={step} size={44} />
+                  <span>{m.label}</span>
+                </button>
+              );
+            })}
+          </div>
+        </>
+      )}
+      {catalogue && subject && (
+        <>
+          {(() => {
+            const pack = PACK_LIST.find((p) => subjectLook(subject).label === p.label || (subject === "Everyday skills" && p.id === "sen"));
+            if (!pack) return null;
+            const step = packStep(pack.id);
+            const added = addedIds.includes(step.id);
+            return (
+              <button
+                type="button"
+                className="btn btn-soft btn-sm lesson-auto"
+                disabled={added}
+                onClick={() => onAdd(step)}
+              >
+                {added ? `Automatic ${pack.label} step is on this day` : `Add “${pack.hint}” instead (opens the next one each day)`}
+              </button>
+            );
+          })()}
+          <div className="lesson-filters">
+            <div className="search-wrap">
+              <svg viewBox="0 0 24 24" aria-hidden="true" className="ui-ic">
+                <circle cx="11" cy="11" r="7" />
+                <path d="M20 20l-4-4" />
+              </svg>
+              <input
+                className="search"
+                type="search"
+                placeholder={`Search ${subject} lessons`}
+                aria-label="Search lessons"
+                value={query}
+                onChange={(e) => {
+                  setQuery(e.target.value);
+                  setLimit(PAGE);
+                }}
+              />
+            </div>
+            {years.length > 1 && (
+              <div className="routine-library-switch" role="group" aria-label="Year">
+                {[0, ...years].map((y) => (
+                  <button
+                    key={y}
+                    type="button"
+                    className="btn btn-soft btn-sm"
+                    aria-pressed={year === y}
+                    onClick={() => {
+                      setYear(y);
+                      setLimit(PAGE);
+                    }}
+                  >
+                    {y ? `Year ${y}` : "All years"}
+                  </button>
+                ))}
+              </div>
+            )}
+            {strands.length > 1 && (
+              <label className="lesson-strand">
+                <span>Topic</span>
+                <select
+                  value={strand}
+                  onChange={(e) => {
+                    setStrand(e.target.value);
+                    setLimit(PAGE);
+                  }}
+                  aria-label="Topic"
+                >
+                  <option value="">All topics</option>
+                  {strands.map((s) => (
+                    <option key={s} value={s}>
+                      {s}
+                    </option>
+                  ))}
+                </select>
+              </label>
+            )}
+          </div>
+          {items.length === 0 ? (
+            <p className="muted small">No lessons match. Try another year or word.</p>
+          ) : (
+            <div className="lib-grid lesson-grid">
+              {items.slice(0, limit).map((l) => {
+                const look = lookFor(l.subject);
+                const ref = refFromRecord(l);
+                const step = lessonStep(ref, l.kind === "sen" ? 15 : DEFAULT_LESSON_MINUTES);
+                const added = addedIds.includes(step.id);
+                const meta = l.kind === "sen" ? l.topic || l.strand || "" : `Year ${l.year} · Lesson ${l.number}`;
+                return (
+                  <button
+                    key={l.id}
+                    type="button"
+                    className="lib-card lesson-card"
+                    disabled={added}
+                    onClick={() => onAdd(step)}
+                    aria-label={added ? `${l.title} (already on this day)` : `Add lesson: ${l.title}`}
+                  >
+                    <Icon name={look.icon} category={look.category} size={46} />
+                    <span className="lib-label">
+                      {l.title}
+                      {meta && <small className="lesson-count">{meta}</small>}
+                    </span>
+                    <span className="lib-action" aria-hidden="true">
+                      {added ? "✓" : "+"}
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          )}
+          {items.length > limit && (
+            <button type="button" className="btn btn-soft btn-sm lesson-more" onClick={() => setLimit(limit + PAGE)}>
+              Show more ({items.length - limit} left)
+            </button>
+          )}
+        </>
+      )}
+    </section>
+  );
+}

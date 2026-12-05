@@ -1,0 +1,174 @@
+"use client";
+import { useEffect, useRef, useState } from "react";
+import type { DayKey, Routine } from "../lib/types";
+import { DAY_KEYS, DAY_LABELS, STARTERS, WEEKDAYS, WEEKEND, starterRoutine, timetable } from "../lib/week";
+import { setMinutes } from "../lib/routine";
+import MinutesSelect from "./MinutesSelect";
+import ActivityPicture from "./ActivityPicture";
+
+/** "Set up your week" in three steps for a parent or teacher. */
+export default function SetupWizard({
+  onFinish,
+  onClose,
+}: {
+  onFinish: (routine: Routine, days: DayKey[]) => void;
+  onClose: () => void;
+}) {
+  const [step, setStep] = useState<1 | 2 | 3>(1);
+  const [choice, setChoice] = useState<string>(STARTERS[0].id);
+  const [days, setDays] = useState<DayKey[]>(STARTERS[0].days);
+  const [start, setStart] = useState(STARTERS[0].start);
+  const [draft, setDraft] = useState<Routine>(() => starterRoutine(STARTERS[0]));
+  const first = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    first.current?.focus();
+    const k = (e: KeyboardEvent) => e.key === "Escape" && onClose();
+    window.addEventListener("keydown", k);
+    return () => window.removeEventListener("keydown", k);
+  }, [onClose]);
+
+  const pick = (id: string) => {
+    setChoice(id);
+    const s = STARTERS.find((x) => x.id === id);
+    if (s) {
+      setDays(s.days);
+      setStart(s.start);
+      setDraft(starterRoutine(s));
+    } else {
+      setDays(WEEKDAYS);
+      setStart("09:00");
+      setDraft({ templateId: "custom", title: "My routine", steps: [], updatedAt: new Date().toISOString() });
+    }
+  };
+  const toggle = (d: DayKey) =>
+    setDays((cur) => (cur.includes(d) ? cur.filter((x) => x !== d) : DAY_KEYS.filter((k) => k === d || cur.includes(k))));
+  const final: Routine = { ...draft, startTime: start || undefined };
+  const rows = timetable(final);
+
+  return (
+    <div className="dialog-backdrop" onClick={onClose}>
+      <div
+        className="dialog wizard"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="wiz-title"
+        onClick={(e) => e.stopPropagation()}
+      >
+        <p className="eyebrow">Step {step} of 3</p>
+        <h2 id="wiz-title">
+          {step === 1 && "Pick a starting point"}
+          {step === 2 && "Which days, and what time?"}
+          {step === 3 && "Check the day"}
+        </h2>
+
+        {step === 1 && (
+          <>
+            <p className="muted small">
+              Choose the one closest to your day, whether you are a parent or a teacher. You can change anything afterwards.
+            </p>
+            <div className="wizard-choices" role="group" aria-label="Starting points">
+              {STARTERS.map((s, i) => (
+                <button
+                  key={s.id}
+                  ref={i === 0 ? first : undefined}
+                  type="button"
+                  className="template-tile wizard-tile"
+                  aria-pressed={choice === s.id}
+                  onClick={() => pick(s.id)}
+                >
+                  <span>
+                    {s.title}
+                    <small className="lesson-count">{s.blurb}</small>
+                  </span>
+                </button>
+              ))}
+              <button
+                type="button"
+                className="template-tile wizard-tile"
+                aria-pressed={choice === "blank"}
+                onClick={() => pick("blank")}
+              >
+                <span>
+                  Start blank
+                  <small className="lesson-count">Build every day yourself.</small>
+                </span>
+              </button>
+            </div>
+          </>
+        )}
+
+        {step === 2 && (
+          <>
+            <p className="muted small">Pick the days this should apply to. The other days stay as they are.</p>
+            <div className="week-strip wizard-days" role="group" aria-label="Days">
+              {DAY_KEYS.map((d) => (
+                <button key={d} type="button" className="week-day" aria-pressed={days.includes(d)} onClick={() => toggle(d)}>
+                  <span className="week-day-name">{DAY_LABELS[d].short}</span>
+                </button>
+              ))}
+            </div>
+            <div className="week-actions">
+              <button type="button" className="btn btn-soft btn-sm" onClick={() => setDays(WEEKDAYS)}>
+                Mon–Fri
+              </button>
+              <button type="button" className="btn btn-soft btn-sm" onClick={() => setDays(DAY_KEYS)}>
+                Every day
+              </button>
+              <button type="button" className="btn btn-soft btn-sm" onClick={() => setDays(WEEKEND)}>
+                Weekend
+              </button>
+            </div>
+            <label className="week-start wizard-start">
+              <span>The day starts at</span>
+              <input type="time" value={start} onChange={(e) => setStart(e.target.value)} />
+            </label>
+          </>
+        )}
+
+        {step === 3 && (
+          <>
+            <p className="muted small">
+              {rows.length
+                ? "Change how long each step takes if you need to. You can add lessons and more steps once you finish."
+                : "Nothing to check yet. You will add steps and lessons next."}
+            </p>
+            {rows.length > 0 && (
+              <ol className="timetable timetable-preview wizard-list">
+                {rows.map(({ step: s, index, start: at }) => (
+                  <li key={s.id} className="tt-row">
+                    {at && <span className="tt-time">{at}</span>}
+                    <ActivityPicture card={s} size={40} />
+                    <span className="tt-main">
+                      <strong className="tt-label">{s.label}</strong>
+                    </span>
+                    <MinutesSelect value={s.minutes} label={s.label} onChange={(m) => setDraft((r) => setMinutes(r, index, m))} />
+                  </li>
+                ))}
+              </ol>
+            )}
+          </>
+        )}
+
+        <div className="dialog-actions">
+          {step < 3 ? (
+            <button type="button" className="btn btn-primary" onClick={() => setStep((s) => (s + 1) as 2 | 3)} disabled={step === 2 && days.length === 0}>
+              Next
+            </button>
+          ) : (
+            <button type="button" className="btn btn-primary" onClick={() => onFinish(final, days)}>
+              Finish — build my week
+            </button>
+          )}
+          {step > 1 && (
+            <button type="button" className="btn btn-soft" onClick={() => setStep((s) => (s - 1) as 1 | 2)}>
+              Back
+            </button>
+          )}
+          <button type="button" className="btn btn-ghost" onClick={onClose}>
+            Skip for now
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}

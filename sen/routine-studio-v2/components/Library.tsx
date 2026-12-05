@@ -11,12 +11,13 @@ import {
   iconFor,
 } from "../lib/data";
 import Icon from "./Icon";
+import { useArmable } from "./armable";
 
 interface Props {
   library: RoutineLibrary;
   addedIds: string[];
   custom: StepCard[];
-  onAdd: (c: StepCard) => void;
+  onAdd?: (c: StepCard) => void;
 }
 
 function Card({
@@ -26,13 +27,14 @@ function Card({
 }: {
   c: StepCard;
   added: boolean;
-  onAdd: (c: StepCard) => void;
+  onAdd?: (c: StepCard) => void;
 }) {
+  const arm = useArmable();
   return (
     <button
       className="lib-card"
       disabled={added}
-      onClick={() => onAdd(c)}
+      {...arm(() => ({ kind: "steps", label: c.label, steps: [c] }), onAdd ? () => onAdd(c) : undefined)}
       aria-label={added ? `${c.label} (already in routine)` : `Add ${c.label}`}
     >
       <Icon name={iconFor(c)} category={categoryFor(c)} size={46} />

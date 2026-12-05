@@ -72,13 +72,15 @@ export const viewport: Viewport = {
 };
 
 // Applies the saved display theme before first paint to avoid a flash.
-const themeScript = ``;
+const themeScript = "(function(){try{var M={cream:\"low-sensory\",white:\"default\",dark:\"dark\",contrast:\"high-contrast\"};function map(t){return M[t]||\"\"}function parse(raw){try{var s=JSON.parse(raw||\"null\");if(!s||s.version!==2||!Array.isArray(s.profiles))return\"\";var p=s.profiles.find(function(r){return r&&r.id===s.active});return p?map(p.theme):\"\"}catch(e){return\"\"}}var theme=\"\";try{var q=new URLSearchParams(location.search).get(\"nova-theme\");if(q&&M[q])theme=map(q)}catch(e){}if(!theme){for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k&&k.indexOf(\"nova-sen:family:v2\")===0){theme=parse(localStorage.getItem(k));if(theme)break}}}if(theme)document.documentElement.setAttribute(\"data-theme\",theme)}catch(e){}})();";
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en-GB" className={nunito.variable} suppressHydrationWarning>
-      <body>
+      <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
+      <body>
         <a className="skip-link" href="#main">
           Skip to content
         </a>
