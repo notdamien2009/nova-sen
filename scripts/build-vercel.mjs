@@ -1,3 +1,4 @@
+import {installVoice} from './nova-voice.mjs';
 import {cp, mkdir, readFile, writeFile, rm, stat} from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -36,6 +37,9 @@ export async function assemble(root,studioExport,{requireComplete=true}={}){
  await writeFile(path.join(dist,'robots.txt'),'User-agent: *\nDisallow: /\n');
  await rm(path.join(dist,'sitemap.xml'),{force:true});
  console.log('Hosted catalogue:',catalogue.stats,'artwork:',Object.keys(routineIcons).length,'warnings:',catalogue.warnings);
+ for(const f of ['nova-voice.js','nova-recordings.js'])await copy(path.join(publicDir,f),path.join(dist,f));
+ try{await stat(path.join(publicDir,'nova-recordings'));await copy(path.join(publicDir,'nova-recordings'),path.join(dist,'nova-recordings'));}catch(e){if(e.code!=='ENOENT')throw e;}
+ await installVoice(dist);
  return catalogue;
 }
 export async function build(root){

@@ -1,0 +1,1 @@
+window.NovaRecordedPhrases=Object.freeze({});

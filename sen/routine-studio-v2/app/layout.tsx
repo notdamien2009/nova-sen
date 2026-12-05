@@ -78,6 +78,8 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en-GB" className={nunito.variable} suppressHydrationWarning>
       <head>
+        <script src="/nova-recordings.js" />
+        <script src="/nova-voice.js" />
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body>
